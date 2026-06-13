@@ -1,0 +1,307 @@
+[
+  {
+    "word": "surrounded",
+    "valid": true,
+    "phonetic": "/səˈraʊndɪd/",
+    "definition": "包围（surround的过去式/过去分词）",
+    "definition_en": "encircled on all sides",
+    "segments": [
+      { "text": "surround", "type": "root", "phon": "səˈraʊnd", "meaning": "包围" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "swallow",
+    "valid": true,
+    "phonetic": "/ˈswɒləʊ/",
+    "definition": "吞咽；燕子",
+    "definition_en": "to make food pass down the throat; a swallow bird",
+    "segments": [
+      { "text": "swallow", "type": "root", "phon": "ˈswɒləʊ", "meaning": "吞咽" }
+    ]
+  },
+  {
+    "word": "swallowed",
+    "valid": true,
+    "phonetic": "/ˈswɒləʊd/",
+    "definition": "吞咽（swallow的过去式/过去分词）",
+    "definition_en": "swallowed (past tense of swallow)",
+    "segments": [
+      { "text": "swallow", "type": "root", "phon": "ˈswɒləʊ", "meaning": "吞咽" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "swam",
+    "valid": true,
+    "phonetic": "/swæm/",
+    "definition": "游泳（swim的过去式）",
+    "definition_en": "swam (past tense of swim)",
+    "segments": [
+      { "text": "swam", "type": "root", "phon": "swæm", "meaning": "游泳（过去式）" }
+    ]
+  },
+  {
+    "word": "swedish",
+    "valid": true,
+    "phonetic": "/ˈswiːdɪʃ/",
+    "definition": "瑞典的；瑞典语",
+    "definition_en": "of Sweden; the Swedish language",
+    "segments": [
+      { "text": "swed", "type": "root", "phon": "ˈswiːd", "meaning": "瑞典" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "……的（表国籍/语言）" }
+    ]
+  },
+  {
+    "word": "sweep",
+    "valid": true,
+    "phonetic": "/swiːp/",
+    "definition": "扫；清扫",
+    "definition_en": "to clean with a brush or broom",
+    "segments": [
+      { "text": "sweep", "type": "root", "phon": "swiːp", "meaning": "扫" }
+    ]
+  },
+  {
+    "word": "sweeping",
+    "valid": true,
+    "phonetic": "/ˈswiːpɪŋ/",
+    "definition": "扫（sweep的现在分词）；大范围的",
+    "definition_en": "sweeping (present participle of sweep)",
+    "segments": [
+      { "text": "sweep", "type": "root", "phon": "ˈswiːp", "meaning": "扫" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "sweet",
+    "valid": true,
+    "phonetic": "/swiːt/",
+    "definition": "甜的；糖果",
+    "definition_en": "having a sugary taste",
+    "segments": [
+      { "text": "sweet", "type": "root", "phon": "swiːt", "meaning": "甜的" }
+    ]
+  },
+  {
+    "word": "swept",
+    "valid": true,
+    "phonetic": "/swept/",
+    "definition": "扫（sweep的过去式/过去分词）",
+    "definition_en": "swept (past tense of sweep)",
+    "segments": [
+      { "text": "swept", "type": "root", "phon": "swept", "meaning": "扫（过去式）" }
+    ]
+  },
+  {
+    "word": "swerve",
+    "valid": true,
+    "phonetic": "/swɜːv/",
+    "definition": "突然转向；急转弯",
+    "definition_en": "to change direction suddenly",
+    "segments": [
+      { "text": "swerve", "type": "root", "phon": "swɜːv", "meaning": "突然转向" }
+    ]
+  },
+  {
+    "word": "swim",
+    "valid": true,
+    "phonetic": "/swɪm/",
+    "definition": "游泳",
+    "definition_en": "to move through water",
+    "segments": [
+      { "text": "swim", "type": "root", "phon": "swɪm", "meaning": "游泳" }
+    ]
+  },
+  {
+    "word": "swimming",
+    "valid": true,
+    "phonetic": "/ˈswɪmɪŋ/",
+    "definition": "游泳（swim的现在分词）",
+    "definition_en": "swimming (present participle of swim)",
+    "segments": [
+      { "text": "swim", "type": "root", "phon": "ˈswɪm", "meaning": "游泳" },
+      { "text": "m", "type": "connector", "phon": "", "meaning": "重复辅音字母" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "swims",
+    "valid": true,
+    "phonetic": "/swɪmz/",
+    "definition": "游泳（swim的第三人称单数）",
+    "definition_en": "swims (third person singular of swim)",
+    "segments": [
+      { "text": "swim", "type": "root", "phon": "swɪm", "meaning": "游泳" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "swum",
+    "valid": true,
+    "phonetic": "/swʌm/",
+    "definition": "游泳（swim的过去分词）",
+    "definition_en": "swum (past participle of swim)",
+    "segments": [
+      { "text": "swum", "type": "root", "phon": "swʌm", "meaning": "游泳（过去分词）" }
+    ]
+  },
+  {
+    "word": "symbols",
+    "valid": true,
+    "phonetic": "/ˈsɪmbəlz/",
+    "definition": "符号；象征（复数）",
+    "definition_en": "symbols (plural of symbol)",
+    "segments": [
+      { "text": "symbol", "type": "root", "phon": "ˈsɪmbəl", "meaning": "符号；象征" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "table",
+    "valid": true,
+    "phonetic": "/ˈteɪbl/",
+    "definition": "桌子；表格",
+    "definition_en": "a piece of furniture with a flat top",
+    "segments": [
+      { "text": "table", "type": "root", "phon": "ˈteɪbl", "meaning": "桌子" }
+    ]
+  },
+  {
+    "word": "tad",
+    "valid": true,
+    "phonetic": "/tæd/",
+    "definition": "少许；一点点",
+    "definition_en": "a small amount",
+    "segments": [
+      { "text": "tad", "type": "root", "phon": "tæd", "meaning": "少许" }
+    ]
+  },
+  {
+    "word": "tai",
+    "valid": false,
+    "reason": "OCR碎片/非独立英语单词（如太极拼音片段）"
+  },
+  {
+    "word": "take",
+    "valid": true,
+    "phonetic": "/teɪk/",
+    "definition": "拿；取；带",
+    "definition_en": "to get hold of; to carry",
+    "segments": [
+      { "text": "take", "type": "root", "phon": "teɪk", "meaning": "拿" }
+    ]
+  },
+  {
+    "word": "taken",
+    "valid": true,
+    "phonetic": "/ˈteɪkən/",
+    "definition": "拿（take的过去分词）",
+    "definition_en": "taken (past participle of take)",
+    "segments": [
+      { "text": "take", "type": "root", "phon": "teɪk", "meaning": "拿" },
+      { "text": "n", "type": "suffix", "phon": "ən", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "takes",
+    "valid": true,
+    "phonetic": "/teɪks/",
+    "definition": "拿（take的第三人称单数）",
+    "definition_en": "takes (third person singular of take)",
+    "segments": [
+      { "text": "take", "type": "root", "phon": "teɪk", "meaning": "拿" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "taking",
+    "valid": true,
+    "phonetic": "/ˈteɪkɪŋ/",
+    "definition": "拿（take的现在分词）",
+    "definition_en": "taking (present participle of take)",
+    "segments": [
+      { "text": "tak", "type": "root", "phon": "teɪk", "meaning": "拿" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "talk",
+    "valid": true,
+    "phonetic": "/tɔːk/",
+    "definition": "说话；谈话",
+    "definition_en": "to speak; to converse",
+    "segments": [
+      { "text": "talk", "type": "root", "phon": "tɔːk", "meaning": "说话" }
+    ]
+  },
+  {
+    "word": "talked",
+    "valid": true,
+    "phonetic": "/tɔːkt/",
+    "definition": "说话（talk的过去式/过去分词）",
+    "definition_en": "talked (past tense of talk)",
+    "segments": [
+      { "text": "talk", "type": "root", "phon": "tɔːk", "meaning": "说话" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "talking",
+    "valid": true,
+    "phonetic": "/ˈtɔːkɪŋ/",
+    "definition": "说话（talk的现在分词）",
+    "definition_en": "talking (present participle of talk)",
+    "segments": [
+      { "text": "talk", "type": "root", "phon": "ˈtɔːk", "meaning": "说话" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "tall",
+    "valid": true,
+    "phonetic": "/tɔːl/",
+    "definition": "高的",
+    "definition_en": "of great height",
+    "segments": [
+      { "text": "tall", "type": "root", "phon": "tɔːl", "meaning": "高的" }
+    ]
+  },
+  {
+    "word": "taller",
+    "valid": true,
+    "phonetic": "/ˈtɔːlə/",
+    "definition": "更高的（tall的比较级）",
+    "definition_en": "taller (comparative of tall)",
+    "segments": [
+      { "text": "tall", "type": "root", "phon": "tɔːl", "meaning": "高的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "tallest",
+    "valid": true,
+    "phonetic": "/ˈtɔːlɪst/",
+    "definition": "最高的（tall的最高级）",
+    "definition_en": "tallest (superlative of tall)",
+    "segments": [
+      { "text": "tall", "type": "root", "phon": "tɔːl", "meaning": "高的" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "tam",
+    "valid": false,
+    "reason": "OCR碎片/苏格兰无檐帽专名片段，非NCE基础词汇"
+  },
+  {
+    "word": "tan",
+    "valid": true,
+    "phonetic": "/tæn/",
+    "definition": "晒黑；棕褐色",
+    "definition_en": "a brown skin colour from the sun; to make brown",
+    "segments": [
+      { "text": "tan", "type": "root", "phon": "tæn", "meaning": "晒黑；棕褐色" }
+    ]
+  }
+]

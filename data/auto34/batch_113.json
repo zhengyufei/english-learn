@@ -1,0 +1,397 @@
+[
+  {
+    "word": "unpack",
+    "valid": true,
+    "phonetic": "/ʌnˈpæk/",
+    "definition": "打开（包裹）；卸下",
+    "definition_en": "to remove things from a container or bag",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "相反；解除" },
+      { "text": "pack", "type": "root", "phon": "pæk", "meaning": "打包；装" }
+    ]
+  },
+  {
+    "word": "unpopular",
+    "valid": true,
+    "phonetic": "/ʌnˈpɒpjələ/",
+    "definition": "不受欢迎的",
+    "definition_en": "not liked by many people",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "popul", "type": "root", "phon": "pɒpjʊl", "meaning": "人民；大众" },
+      { "text": "ar", "type": "suffix", "phon": "ə", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "unpredictable",
+    "valid": true,
+    "phonetic": "/ˌʌnprɪˈdɪktəbl/",
+    "definition": "不可预测的",
+    "definition_en": "not able to be predicted",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先；之前" },
+      { "text": "dict", "type": "root", "phon": "dɪkt", "meaning": "说" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能够……的" }
+    ]
+  },
+  {
+    "word": "unpunctual",
+    "valid": true,
+    "phonetic": "/ʌnˈpʌŋktʃuəl/",
+    "definition": "不准时的",
+    "definition_en": "not on time",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "punct", "type": "root", "phon": "pʌŋkt", "meaning": "点；刺" },
+      { "text": "ual", "type": "suffix", "phon": "ʃuəl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "unpunctuality",
+    "valid": true,
+    "phonetic": "/ˌʌnpʌŋktʃuˈæləti/",
+    "definition": "不准时；不守时",
+    "definition_en": "the quality of not being on time",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "punct", "type": "root", "phon": "pʌŋkt", "meaning": "点；刺" },
+      { "text": "ual", "type": "suffix", "phon": "tʃu", "meaning": "形容词后缀" },
+      { "text": "ity", "type": "suffix", "phon": "æləti", "meaning": "名词后缀，性质" }
+    ]
+  },
+  {
+    "word": "unreal",
+    "valid": true,
+    "phonetic": "/ʌnˈrɪəl/",
+    "definition": "不真实的；虚幻的",
+    "definition_en": "not real; imaginary",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "real", "type": "root", "phon": "rɪəl", "meaning": "真实的" }
+    ]
+  },
+  {
+    "word": "unrealistic",
+    "valid": true,
+    "phonetic": "/ˌʌnrɪəˈlɪstɪk/",
+    "definition": "不切实际的",
+    "definition_en": "not realistic; impractical",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "real", "type": "root", "phon": "rɪə", "meaning": "真实的" },
+      { "text": "ist", "type": "suffix", "phon": "lɪst", "meaning": "……者；……主义" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "unreasonable",
+    "valid": true,
+    "phonetic": "/ʌnˈriːznəbl/",
+    "definition": "不合理的；不讲理的",
+    "definition_en": "not fair or sensible",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "reason", "type": "root", "phon": "riːzn", "meaning": "理由；理性" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能够……的" }
+    ]
+  },
+  {
+    "word": "unrelenting",
+    "valid": true,
+    "phonetic": "/ˌʌnrɪˈlentɪŋ/",
+    "definition": "不松懈的；持续强烈的",
+    "definition_en": "not stopping or weakening; relentless",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；再" },
+      { "text": "lent", "type": "root", "phon": "lent", "meaning": "变软；放松" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "unreliable",
+    "valid": true,
+    "phonetic": "/ˌʌnrɪˈlaɪəbl/",
+    "definition": "不可靠的",
+    "definition_en": "not able to be trusted or depended on",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再；回" },
+      { "text": "li", "type": "root", "phon": "laɪ", "meaning": "依靠（rely）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能够……的" }
+    ]
+  },
+  {
+    "word": "unsaid",
+    "valid": true,
+    "phonetic": "/ʌnˈsed/",
+    "definition": "未说出口的",
+    "definition_en": "not said or expressed",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "said", "type": "root", "phon": "sed", "meaning": "说（say的过去分词）" }
+    ]
+  },
+  {
+    "word": "unscientific",
+    "valid": true,
+    "phonetic": "/ˌʌnsaɪənˈtɪfɪk/",
+    "definition": "不科学的",
+    "definition_en": "not based on scientific principles",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "sci", "type": "root", "phon": "saɪ", "meaning": "知道（scio）" },
+      { "text": "ent", "type": "suffix", "phon": "ən", "meaning": "形容词/名词后缀" },
+      { "text": "ific", "type": "suffix", "phon": "tɪfɪk", "meaning": "构成……的；形容词后缀" }
+    ]
+  },
+  {
+    "word": "unscrew",
+    "valid": true,
+    "phonetic": "/ʌnˈskruː/",
+    "definition": "旋开；拧下",
+    "definition_en": "to remove by turning; to undo a screw",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "相反；解除" },
+      { "text": "screw", "type": "root", "phon": "skruː", "meaning": "螺丝；拧" }
+    ]
+  },
+  {
+    "word": "unscrewed",
+    "valid": true,
+    "phonetic": "/ʌnˈskruːd/",
+    "definition": "旋开了；拧下了",
+    "definition_en": "having been unscrewed",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "相反；解除" },
+      { "text": "screw", "type": "root", "phon": "skruː", "meaning": "螺丝；拧" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "unsettling",
+    "valid": true,
+    "phonetic": "/ʌnˈsetlɪŋ/",
+    "definition": "令人不安的",
+    "definition_en": "causing worry or unease",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；相反" },
+      { "text": "settl", "type": "root", "phon": "setl", "meaning": "安定；安顿" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "unshakable",
+    "valid": true,
+    "phonetic": "/ʌnˈʃeɪkəbl/",
+    "definition": "不可动摇的；坚定的",
+    "definition_en": "firm; not able to be shaken",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "shak", "type": "root", "phon": "ʃeɪk", "meaning": "摇动（shake）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能够……的" }
+    ]
+  },
+  {
+    "word": "unsinkable",
+    "valid": true,
+    "phonetic": "/ʌnˈsɪŋkəbl/",
+    "definition": "不会沉没的",
+    "definition_en": "not able to be sunk",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "sink", "type": "root", "phon": "sɪŋk", "meaning": "下沉" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能够……的" }
+    ]
+  },
+  {
+    "word": "unspeakable",
+    "valid": true,
+    "phonetic": "/ʌnˈspiːkəbl/",
+    "definition": "难以言表的；糟糕透顶的",
+    "definition_en": "too bad to be expressed in words",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "speak", "type": "root", "phon": "spiːk", "meaning": "说话" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能够……的" }
+    ]
+  },
+  {
+    "word": "unstable",
+    "valid": true,
+    "phonetic": "/ʌnˈsteɪbl/",
+    "definition": "不稳定的",
+    "definition_en": "not stable; likely to change",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "st", "type": "root", "phon": "st", "meaning": "站立；稳固" },
+      { "text": "able", "type": "suffix", "phon": "eɪbl", "meaning": "能够……的；形容词后缀" }
+    ]
+  },
+  {
+    "word": "unsuccessful",
+    "valid": true,
+    "phonetic": "/ˌʌnsəkˈsesfl/",
+    "definition": "不成功的；失败的",
+    "definition_en": "not successful",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "suc", "type": "prefix", "phon": "sək", "meaning": "在下；接续（sub-）" },
+      { "text": "cess", "type": "root", "phon": "ses", "meaning": "走；行进" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "充满……的" }
+    ]
+  },
+  {
+    "word": "unsuitable",
+    "valid": true,
+    "phonetic": "/ʌnˈsuːtəbl/",
+    "definition": "不合适的",
+    "definition_en": "not suitable; inappropriate",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "suit", "type": "root", "phon": "suːt", "meaning": "适合" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能够……的" }
+    ]
+  },
+  {
+    "word": "unsympathetic",
+    "valid": true,
+    "phonetic": "/ˌʌnsɪmpəˈθetɪk/",
+    "definition": "无同情心的；不赞同的",
+    "definition_en": "not showing sympathy or approval",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "sym", "type": "prefix", "phon": "sɪm", "meaning": "共同；一起" },
+      { "text": "path", "type": "root", "phon": "pæ", "meaning": "感情；感受" },
+      { "text": "etic", "type": "suffix", "phon": "θetɪk", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "untie",
+    "valid": true,
+    "phonetic": "/ʌnˈtaɪ/",
+    "definition": "解开（结）",
+    "definition_en": "to undo a knot or fastening",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "相反；解除" },
+      { "text": "tie", "type": "root", "phon": "taɪ", "meaning": "系；绑" }
+    ]
+  },
+  {
+    "word": "untold",
+    "valid": true,
+    "phonetic": "/ʌnˈtəʊld/",
+    "definition": "未说出的；无数的",
+    "definition_en": "not told; too great to be counted",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "told", "type": "root", "phon": "təʊld", "meaning": "讲述（tell的过去分词）" }
+    ]
+  },
+  {
+    "word": "untouched",
+    "valid": true,
+    "phonetic": "/ʌnˈtʌtʃt/",
+    "definition": "未触动的；未受影响的",
+    "definition_en": "not touched or affected",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "touch", "type": "root", "phon": "tʌtʃ", "meaning": "触碰" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "untreated",
+    "valid": true,
+    "phonetic": "/ʌnˈtriːtɪd/",
+    "definition": "未经处理的；未经治疗的",
+    "definition_en": "not treated or processed",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "treat", "type": "root", "phon": "triːt", "meaning": "对待；处理" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "unwanted",
+    "valid": true,
+    "phonetic": "/ʌnˈwɒntɪd/",
+    "definition": "不需要的；多余的",
+    "definition_en": "not wanted or desired",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "want", "type": "root", "phon": "wɒnt", "meaning": "想要；需要" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "unwelcome",
+    "valid": true,
+    "phonetic": "/ʌnˈwelkəm/",
+    "definition": "不受欢迎的",
+    "definition_en": "not welcome; not wanted",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "welcome", "type": "root", "phon": "welkəm", "meaning": "欢迎" }
+    ]
+  },
+  {
+    "word": "unwillingness",
+    "valid": true,
+    "phonetic": "/ʌnˈwɪlɪŋnəs/",
+    "definition": "不情愿；不愿意",
+    "definition_en": "the state of not wanting to do something",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "will", "type": "root", "phon": "wɪl", "meaning": "意愿" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀，状态" }
+    ]
+  },
+  {
+    "word": "unwisely",
+    "valid": true,
+    "phonetic": "/ʌnˈwaɪzli/",
+    "definition": "不明智地",
+    "definition_en": "in a foolish or unwise way",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "wise", "type": "root", "phon": "waɪz", "meaning": "明智的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "upon",
+    "valid": true,
+    "phonetic": "/əˈpɒn/",
+    "definition": "在……之上；在……之时",
+    "definition_en": "on; at the time of",
+    "segments": [
+      { "text": "up", "type": "prefix", "phon": "ə", "meaning": "向上；在上" },
+      { "text": "on", "type": "root", "phon": "pɒn", "meaning": "在……上" }
+    ]
+  },
+  {
+    "word": "ups",
+    "valid": true,
+    "phonetic": "/ʌps/",
+    "definition": "上升；顺境（复数）",
+    "definition_en": "upward movements or good times (plural of up)",
+    "segments": [
+      { "text": "up", "type": "root", "phon": "ʌp", "meaning": "向上；顺境" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "upstream",
+    "valid": true,
+    "phonetic": "/ˌʌpˈstriːm/",
+    "definition": "逆流而上的；上游的",
+    "definition_en": "against the current; toward the source",
+    "segments": [
+      { "text": "up", "type": "prefix", "phon": "ʌp", "meaning": "向上；逆" },
+      { "text": "stream", "type": "root", "phon": "striːm", "meaning": "溪流；水流" }
+    ]
+  }
+]

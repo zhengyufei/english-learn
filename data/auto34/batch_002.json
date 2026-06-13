@@ -1,0 +1,403 @@
+[
+  {
+    "word": "administrative",
+    "valid": true,
+    "phonetic": "/ədˈmɪnɪstrətɪv/",
+    "definition": "行政的；管理的",
+    "definition_en": "relating to the running of an organization",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "minister", "type": "root", "phon": "ˈmɪnɪstə", "meaning": "管理，服务" },
+      { "text": "ative", "type": "suffix", "phon": "ətɪv", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "administrators",
+    "valid": true,
+    "phonetic": "/ədˈmɪnɪstreɪtəz/",
+    "definition": "管理者；行政人员（复数）",
+    "definition_en": "people who manage an organization",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "ministr", "type": "root", "phon": "ˈmɪnɪstr", "meaning": "管理，服务" },
+      { "text": "ator", "type": "suffix", "phon": "eɪtə", "meaning": "……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "admiring",
+    "valid": true,
+    "phonetic": "/ədˈmaɪərɪŋ/",
+    "definition": "钦佩的；赞赏的",
+    "definition_en": "showing admiration",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "mir", "type": "root", "phon": "maɪər", "meaning": "惊奇，看" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词" }
+    ]
+  },
+  {
+    "word": "admits",
+    "valid": true,
+    "phonetic": "/ədˈmɪts/",
+    "definition": "承认；准许进入",
+    "definition_en": "confesses or allows to enter",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "mit", "type": "root", "phon": "mɪt", "meaning": "送，放" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "admittedly",
+    "valid": true,
+    "phonetic": "/ədˈmɪtɪdli/",
+    "definition": "公认地；诚然",
+    "definition_en": "as is generally agreed",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "mit", "type": "root", "phon": "mɪt", "meaning": "送，放" },
+      { "text": "ted", "type": "suffix", "phon": "tɪd", "meaning": "过去分词" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "admitting",
+    "valid": true,
+    "phonetic": "/ədˈmɪtɪŋ/",
+    "definition": "承认；准许进入（现在分词）",
+    "definition_en": "confessing or allowing to enter",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "mit", "type": "root", "phon": "mɪt", "meaning": "送，放" },
+      { "text": "ting", "type": "suffix", "phon": "tɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "adolescents",
+    "valid": true,
+    "phonetic": "/ˌædəˈlesnts/",
+    "definition": "青少年（复数）",
+    "definition_en": "young people developing into adults",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "向，朝" },
+      { "text": "olesc", "type": "root", "phon": "ˈles", "meaning": "成长" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "……的人" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "adopted",
+    "valid": true,
+    "phonetic": "/əˈdɒptɪd/",
+    "definition": "采用的；被收养的",
+    "definition_en": "taken on or chosen as one's own",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "ə", "meaning": "向，朝" },
+      { "text": "opt", "type": "root", "phon": "dɒpt", "meaning": "选择" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "adore",
+    "valid": true,
+    "phonetic": "/əˈdɔː/",
+    "definition": "热爱；崇拜",
+    "definition_en": "to love and respect deeply",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "ə", "meaning": "向，朝" },
+      { "text": "ore", "type": "root", "phon": "dɔː", "meaning": "祈求，说话" }
+    ]
+  },
+  {
+    "word": "adored",
+    "valid": true,
+    "phonetic": "/əˈdɔːd/",
+    "definition": "热爱的；崇拜的（过去式）",
+    "definition_en": "loved and respected deeply",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "ə", "meaning": "向，朝" },
+      { "text": "or", "type": "root", "phon": "dɔː", "meaning": "祈求，说话" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "adorn",
+    "valid": true,
+    "phonetic": "/əˈdɔːn/",
+    "definition": "装饰；点缀",
+    "definition_en": "to decorate or make more attractive",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "ə", "meaning": "向，朝" },
+      { "text": "orn", "type": "root", "phon": "dɔːn", "meaning": "装饰" }
+    ]
+  },
+  {
+    "word": "adorns",
+    "valid": true,
+    "phonetic": "/əˈdɔːnz/",
+    "definition": "装饰；点缀（第三人称单数）",
+    "definition_en": "decorates or makes more attractive",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "ə", "meaning": "向，朝" },
+      { "text": "orn", "type": "root", "phon": "dɔːn", "meaning": "装饰" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "adults",
+    "valid": true,
+    "phonetic": "/ˈædʌlts/",
+    "definition": "成年人（复数）",
+    "definition_en": "fully grown people",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "向，朝" },
+      { "text": "ult", "type": "root", "phon": "ʌlt", "meaning": "成长" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "advance",
+    "valid": true,
+    "phonetic": "/ədˈvɑːns/",
+    "definition": "前进；进步",
+    "definition_en": "to move forward or make progress",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vance", "type": "root", "phon": "vɑːns", "meaning": "前面，之前" }
+    ]
+  },
+  {
+    "word": "advanced",
+    "valid": true,
+    "phonetic": "/ədˈvɑːnst/",
+    "definition": "高级的；先进的",
+    "definition_en": "highly developed or progressed",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vanc", "type": "root", "phon": "vɑːns", "meaning": "前面，之前" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/形容词" }
+    ]
+  },
+  {
+    "word": "advancing",
+    "valid": true,
+    "phonetic": "/ədˈvɑːnsɪŋ/",
+    "definition": "前进；进步（现在分词）",
+    "definition_en": "moving forward or progressing",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vanc", "type": "root", "phon": "vɑːns", "meaning": "前面，之前" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "advantage",
+    "valid": true,
+    "phonetic": "/ədˈvɑːntɪdʒ/",
+    "definition": "优势；好处",
+    "definition_en": "a favorable position or benefit",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vant", "type": "root", "phon": "vɑːnt", "meaning": "前面" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "状态，名词" }
+    ]
+  },
+  {
+    "word": "advantages",
+    "valid": true,
+    "phonetic": "/ədˈvɑːntɪdʒɪz/",
+    "definition": "优势；好处（复数）",
+    "definition_en": "favorable positions or benefits",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vant", "type": "root", "phon": "vɑːnt", "meaning": "前面" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "状态，名词" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "advent",
+    "valid": true,
+    "phonetic": "/ˈædvent/",
+    "definition": "到来；出现",
+    "definition_en": "the arrival of something notable",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "向，朝" },
+      { "text": "vent", "type": "root", "phon": "vent", "meaning": "来" }
+    ]
+  },
+  {
+    "word": "adventure",
+    "valid": true,
+    "phonetic": "/ədˈventʃə/",
+    "definition": "冒险；奇遇",
+    "definition_en": "an exciting or risky experience",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vent", "type": "root", "phon": "vent", "meaning": "来" },
+      { "text": "ure", "type": "suffix", "phon": "ʃə", "meaning": "行为，名词" }
+    ]
+  },
+  {
+    "word": "adventures",
+    "valid": true,
+    "phonetic": "/ədˈventʃəz/",
+    "definition": "冒险；奇遇（复数）",
+    "definition_en": "exciting or risky experiences",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vent", "type": "root", "phon": "vent", "meaning": "来" },
+      { "text": "ure", "type": "suffix", "phon": "ʃə", "meaning": "行为，名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "adverse",
+    "valid": true,
+    "phonetic": "/ˈædvɜːs/",
+    "definition": "不利的；相反的",
+    "definition_en": "unfavorable or harmful",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "向，朝" },
+      { "text": "verse", "type": "root", "phon": "vɜːs", "meaning": "转" }
+    ]
+  },
+  {
+    "word": "advertise",
+    "valid": true,
+    "phonetic": "/ˈædvətaɪz/",
+    "definition": "做广告；宣传",
+    "definition_en": "to promote a product publicly",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "向，朝" },
+      { "text": "vert", "type": "root", "phon": "və", "meaning": "转，使注意" },
+      { "text": "ise", "type": "suffix", "phon": "taɪz", "meaning": "使……（动词）" }
+    ]
+  },
+  {
+    "word": "advertised",
+    "valid": true,
+    "phonetic": "/ˈædvətaɪzd/",
+    "definition": "做广告的（过去式）",
+    "definition_en": "promoted publicly",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "向，朝" },
+      { "text": "vert", "type": "root", "phon": "və", "meaning": "转，使注意" },
+      { "text": "is", "type": "suffix", "phon": "taɪz", "meaning": "使……（动词）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "advertisement",
+    "valid": true,
+    "phonetic": "/ədˈvɜːtɪsmənt/",
+    "definition": "广告",
+    "definition_en": "a public notice promoting something",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vert", "type": "root", "phon": "ˈvɜːt", "meaning": "转，使注意" },
+      { "text": "ise", "type": "suffix", "phon": "ɪs", "meaning": "使……（动词）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "advertisers",
+    "valid": true,
+    "phonetic": "/ˈædvətaɪzəz/",
+    "definition": "广告商（复数）",
+    "definition_en": "people or companies that advertise",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "向，朝" },
+      { "text": "vert", "type": "root", "phon": "və", "meaning": "转，使注意" },
+      { "text": "is", "type": "suffix", "phon": "taɪz", "meaning": "使……（动词）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "advertises",
+    "valid": true,
+    "phonetic": "/ˈædvətaɪzɪz/",
+    "definition": "做广告（第三人称单数）",
+    "definition_en": "promotes a product publicly",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "向，朝" },
+      { "text": "vert", "type": "root", "phon": "və", "meaning": "转，使注意" },
+      { "text": "is", "type": "suffix", "phon": "taɪz", "meaning": "使……（动词）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "advertising",
+    "valid": true,
+    "phonetic": "/ˈædvətaɪzɪŋ/",
+    "definition": "广告业；广告活动",
+    "definition_en": "the activity of promoting products",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "向，朝" },
+      { "text": "vert", "type": "root", "phon": "və", "meaning": "转，使注意" },
+      { "text": "is", "type": "suffix", "phon": "taɪz", "meaning": "使……（动词）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/名词" }
+    ]
+  },
+  {
+    "word": "advisable",
+    "valid": true,
+    "phonetic": "/ədˈvaɪzəbl/",
+    "definition": "明智的；可取的",
+    "definition_en": "sensible or recommended",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vis", "type": "root", "phon": "vaɪz", "meaning": "看" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可……的" }
+    ]
+  },
+  {
+    "word": "advisers",
+    "valid": true,
+    "phonetic": "/ədˈvaɪzəz/",
+    "definition": "顾问（复数）",
+    "definition_en": "people who give advice",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vis", "type": "root", "phon": "vaɪz", "meaning": "看" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "advisory",
+    "valid": true,
+    "phonetic": "/ədˈvaɪzəri/",
+    "definition": "顾问的；咨询的",
+    "definition_en": "giving advice or recommendations",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "向，朝" },
+      { "text": "vis", "type": "root", "phon": "vaɪz", "meaning": "看" },
+      { "text": "ory", "type": "suffix", "phon": "əri", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "aerodrome",
+    "valid": true,
+    "phonetic": "/ˈeərədrəʊm/",
+    "definition": "小型机场；飞机场",
+    "definition_en": "a small airfield",
+    "segments": [
+      { "text": "aero", "type": "root", "phon": "ˈeərə", "meaning": "空气，航空" },
+      { "text": "drome", "type": "root", "phon": "drəʊm", "meaning": "跑道，奔跑" }
+    ]
+  },
+  {
+    "word": "aesthetic",
+    "valid": true,
+    "phonetic": "/iːsˈθetɪk/",
+    "definition": "审美的；美学的",
+    "definition_en": "concerned with beauty",
+    "segments": [
+      { "text": "aesthet", "type": "root", "phon": "iːsˈθet", "meaning": "感知，审美" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词）" }
+    ]
+  }
+]

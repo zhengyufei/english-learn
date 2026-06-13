@@ -1,0 +1,401 @@
+[
+  {
+    "word": "commented",
+    "valid": true,
+    "phonetic": "/ˈkɒmentɪd/",
+    "definition": "评论；发表意见（过去式）",
+    "definition_en": "made a remark or expressed an opinion (past tense)",
+    "segments": [
+      { "text": "comment", "type": "root", "phon": "ˈkɒment", "meaning": "评论" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "comments",
+    "valid": true,
+    "phonetic": "/ˈkɒments/",
+    "definition": "评论；意见（复数）",
+    "definition_en": "remarks or opinions (plural)",
+    "segments": [
+      { "text": "comment", "type": "root", "phon": "ˈkɒment", "meaning": "评论" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "commerce",
+    "valid": true,
+    "phonetic": "/ˈkɒmɜːs/",
+    "definition": "商业；贸易",
+    "definition_en": "trade or business activity",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kɒm", "meaning": "共同；一起" },
+      { "text": "merce", "type": "root", "phon": "mɜːs", "meaning": "买卖；货物" }
+    ]
+  },
+  {
+    "word": "commercial",
+    "valid": true,
+    "phonetic": "/kəˈmɜːʃl/",
+    "definition": "商业的；商务的",
+    "definition_en": "relating to commerce or business",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kə", "meaning": "共同；一起" },
+      { "text": "merc", "type": "root", "phon": "mɜː", "meaning": "买卖；货物" },
+      { "text": "ial", "type": "suffix", "phon": "ʃl", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "commercialization",
+    "valid": true,
+    "phonetic": "/kəˌmɜːʃəlaɪˈzeɪʃn/",
+    "definition": "商业化",
+    "definition_en": "the act of making something commercial",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kə", "meaning": "共同；一起" },
+      { "text": "merc", "type": "root", "phon": "mɜː", "meaning": "买卖；货物" },
+      { "text": "ial", "type": "suffix", "phon": "ʃəl", "meaning": "……的（形容词）" },
+      { "text": "iz", "type": "suffix", "phon": "aɪz", "meaning": "使……化（动词）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "……的行为（名词）" }
+    ]
+  },
+  {
+    "word": "commissariat",
+    "valid": true,
+    "phonetic": "/ˌkɒmɪˈseəriət/",
+    "definition": "（军队）军需处；粮秣供应部门",
+    "definition_en": "the department responsible for food supplies in an army",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˌkɒm", "meaning": "共同；一起" },
+      { "text": "miss", "type": "root", "phon": "ɪ", "meaning": "送；委托" },
+      { "text": "ariat", "type": "suffix", "phon": "ˈseəriət", "meaning": "……部门；……职位" }
+    ]
+  },
+  {
+    "word": "commission",
+    "valid": true,
+    "phonetic": "/kəˈmɪʃn/",
+    "definition": "委员会；委托；佣金",
+    "definition_en": "a committee, a task assigned, or a fee for services",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kə", "meaning": "共同；一起" },
+      { "text": "miss", "type": "root", "phon": "ˈmɪ", "meaning": "送；委托" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "……的行为（名词）" }
+    ]
+  },
+  {
+    "word": "commitment",
+    "valid": true,
+    "phonetic": "/kəˈmɪtmənt/",
+    "definition": "承诺；投入；责任",
+    "definition_en": "a pledge or dedication to something",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kə", "meaning": "共同；一起" },
+      { "text": "mit", "type": "root", "phon": "ˈmɪt", "meaning": "送；交付" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "……的状态（名词）" }
+    ]
+  },
+  {
+    "word": "committee",
+    "valid": true,
+    "phonetic": "/kəˈmɪti/",
+    "definition": "委员会",
+    "definition_en": "a group appointed for a specific function",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kə", "meaning": "共同；一起" },
+      { "text": "mit", "type": "root", "phon": "ˈmɪt", "meaning": "送；交付" },
+      { "text": "tee", "type": "suffix", "phon": "i", "meaning": "被……者（名词）" }
+    ]
+  },
+  {
+    "word": "commodity",
+    "valid": true,
+    "phonetic": "/kəˈmɒdəti/",
+    "definition": "商品；日用品",
+    "definition_en": "a useful or traded article",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kə", "meaning": "共同；一起" },
+      { "text": "mod", "type": "root", "phon": "ˈmɒd", "meaning": "尺度；方式" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "……性质（名词）" }
+    ]
+  },
+  {
+    "word": "commonplace",
+    "valid": true,
+    "phonetic": "/ˈkɒmənpleɪs/",
+    "definition": "平常的；司空见惯的事物",
+    "definition_en": "ordinary; not unusual",
+    "segments": [
+      { "text": "common", "type": "root", "phon": "ˈkɒmən", "meaning": "普通的；共同的" },
+      { "text": "place", "type": "root", "phon": "pleɪs", "meaning": "地方；位置" }
+    ]
+  },
+  {
+    "word": "commonsense",
+    "valid": true,
+    "phonetic": "/ˌkɒmənˈsens/",
+    "definition": "常识的；符合常理的",
+    "definition_en": "based on sound practical judgment",
+    "segments": [
+      { "text": "common", "type": "root", "phon": "ˌkɒmən", "meaning": "普通的；共同的" },
+      { "text": "sense", "type": "root", "phon": "ˈsens", "meaning": "感觉；判断力" }
+    ]
+  },
+  {
+    "word": "communal",
+    "valid": true,
+    "phonetic": "/kəˈmjuːnl/",
+    "definition": "公共的；社区的",
+    "definition_en": "shared by a community",
+    "segments": [
+      { "text": "commun", "type": "root", "phon": "kəˈmjuːn", "meaning": "共同；公社" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "communicated",
+    "valid": true,
+    "phonetic": "/kəˈmjuːnɪkeɪtɪd/",
+    "definition": "传达；交流（过去式）",
+    "definition_en": "conveyed or shared information (past tense)",
+    "segments": [
+      { "text": "commun", "type": "root", "phon": "kəˈmjuːn", "meaning": "共同；分享" },
+      { "text": "ic", "type": "connector", "phon": "ɪ", "meaning": "连接成分" },
+      { "text": "ate", "type": "suffix", "phon": "keɪt", "meaning": "使……（动词）" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "communication",
+    "valid": true,
+    "phonetic": "/kəˌmjuːnɪˈkeɪʃn/",
+    "definition": "交流；通讯",
+    "definition_en": "the exchange of information",
+    "segments": [
+      { "text": "commun", "type": "root", "phon": "kəˌmjuːn", "meaning": "共同；分享" },
+      { "text": "ic", "type": "connector", "phon": "ɪ", "meaning": "连接成分" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃn", "meaning": "……的行为（名词）" }
+    ]
+  },
+  {
+    "word": "communications",
+    "valid": true,
+    "phonetic": "/kəˌmjuːnɪˈkeɪʃnz/",
+    "definition": "通讯；通讯系统（复数）",
+    "definition_en": "means of sending information (plural)",
+    "segments": [
+      { "text": "commun", "type": "root", "phon": "kəˌmjuːn", "meaning": "共同；分享" },
+      { "text": "ic", "type": "connector", "phon": "ɪ", "meaning": "连接成分" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃn", "meaning": "……的行为（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "companions",
+    "valid": true,
+    "phonetic": "/kəmˈpæniənz/",
+    "definition": "同伴；伙伴（复数）",
+    "definition_en": "people one spends time with (plural)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "pan", "type": "root", "phon": "ˈpæn", "meaning": "面包（拉丁 panis）" },
+      { "text": "ion", "type": "suffix", "phon": "iən", "meaning": "……的人（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "comparable",
+    "valid": true,
+    "phonetic": "/ˈkɒmprəbl/",
+    "definition": "可比较的；类似的",
+    "definition_en": "able to be compared; similar",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˈkɒm", "meaning": "共同；一起" },
+      { "text": "par", "type": "root", "phon": "prə", "meaning": "相等；并列" },
+      { "text": "able", "type": "suffix", "phon": "bl", "meaning": "可……的（形容词）" }
+    ]
+  },
+  {
+    "word": "comparative",
+    "valid": true,
+    "phonetic": "/kəmˈpærətɪv/",
+    "definition": "比较的；相对的",
+    "definition_en": "involving comparison; relative",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "par", "type": "root", "phon": "ˈpær", "meaning": "相等；并列" },
+      { "text": "ative", "type": "suffix", "phon": "ətɪv", "meaning": "有……倾向的（形容词）" }
+    ]
+  },
+  {
+    "word": "comparatively",
+    "valid": true,
+    "phonetic": "/kəmˈpærətɪvli/",
+    "definition": "相对地；比较地",
+    "definition_en": "in a relative or comparative way",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "par", "type": "root", "phon": "ˈpær", "meaning": "相等；并列" },
+      { "text": "ative", "type": "suffix", "phon": "ətɪv", "meaning": "有……倾向的（形容词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "compared",
+    "valid": true,
+    "phonetic": "/kəmˈpeəd/",
+    "definition": "比较；对比（过去式）",
+    "definition_en": "examined for similarities (past tense)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "pare", "type": "root", "phon": "ˈpeə", "meaning": "相等；并列" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "comparing",
+    "valid": true,
+    "phonetic": "/kəmˈpeərɪŋ/",
+    "definition": "比较；对比（现在分词）",
+    "definition_en": "examining for similarities (present participle)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "par", "type": "root", "phon": "ˈpeər", "meaning": "相等；并列" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "comparison",
+    "valid": true,
+    "phonetic": "/kəmˈpærɪsn/",
+    "definition": "比较；对比",
+    "definition_en": "the act of comparing",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "par", "type": "root", "phon": "ˈpær", "meaning": "相等；并列" },
+      { "text": "ison", "type": "suffix", "phon": "ɪsn", "meaning": "……的行为（名词）" }
+    ]
+  },
+  {
+    "word": "compartments",
+    "valid": true,
+    "phonetic": "/kəmˈpɑːtmənts/",
+    "definition": "隔间；车厢分隔（复数）",
+    "definition_en": "separate sections of a space (plural)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "part", "type": "root", "phon": "ˈpɑːt", "meaning": "部分；分开" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "……物（名词）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "compensated",
+    "valid": true,
+    "phonetic": "/ˈkɒmpenseɪtɪd/",
+    "definition": "补偿；赔偿（过去式）",
+    "definition_en": "gave something to make up for loss (past tense)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˈkɒm", "meaning": "共同；一起" },
+      { "text": "pens", "type": "root", "phon": "pen", "meaning": "称量；衡量" },
+      { "text": "ate", "type": "suffix", "phon": "seɪt", "meaning": "使……（动词）" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "compensates",
+    "valid": true,
+    "phonetic": "/ˈkɒmpenseɪts/",
+    "definition": "补偿；赔偿（第三人称单数）",
+    "definition_en": "gives something to make up for loss (3rd person sing.)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˈkɒm", "meaning": "共同；一起" },
+      { "text": "pens", "type": "root", "phon": "pen", "meaning": "称量；衡量" },
+      { "text": "ate", "type": "suffix", "phon": "seɪt", "meaning": "使……（动词）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "compensations",
+    "valid": true,
+    "phonetic": "/ˌkɒmpenˈseɪʃnz/",
+    "definition": "补偿；赔偿（复数）",
+    "definition_en": "things given to make up for loss (plural)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˌkɒm", "meaning": "共同；一起" },
+      { "text": "pens", "type": "root", "phon": "pen", "meaning": "称量；衡量" },
+      { "text": "ation", "type": "suffix", "phon": "ˈseɪʃn", "meaning": "……的行为（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "competes",
+    "valid": true,
+    "phonetic": "/kəmˈpiːts/",
+    "definition": "竞争；比赛（第三人称单数）",
+    "definition_en": "strives against others (3rd person sing.)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "pete", "type": "root", "phon": "ˈpiːt", "meaning": "追求；争取" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "competitions",
+    "valid": true,
+    "phonetic": "/ˌkɒmpəˈtɪʃnz/",
+    "definition": "竞争；比赛（复数）",
+    "definition_en": "contests or rivalries (plural)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˌkɒm", "meaning": "共同；一起" },
+      { "text": "pet", "type": "root", "phon": "pə", "meaning": "追求；争取" },
+      { "text": "ition", "type": "suffix", "phon": "ˈtɪʃn", "meaning": "……的行为（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "competitive",
+    "valid": true,
+    "phonetic": "/kəmˈpetətɪv/",
+    "definition": "竞争的；有竞争力的",
+    "definition_en": "relating to or characterized by competition",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "pet", "type": "root", "phon": "ˈpet", "meaning": "追求；争取" },
+      { "text": "itive", "type": "suffix", "phon": "ətɪv", "meaning": "有……倾向的（形容词）" }
+    ]
+  },
+  {
+    "word": "compile",
+    "valid": true,
+    "phonetic": "/kəmˈpaɪl/",
+    "definition": "编辑；汇编",
+    "definition_en": "to collect and assemble into one work",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "pile", "type": "root", "phon": "ˈpaɪl", "meaning": "堆积；聚集" }
+    ]
+  },
+  {
+    "word": "complaint",
+    "valid": true,
+    "phonetic": "/kəmˈpleɪnt/",
+    "definition": "抱怨；投诉",
+    "definition_en": "an expression of dissatisfaction",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "加强语气" },
+      { "text": "plaint", "type": "root", "phon": "ˈpleɪnt", "meaning": "悲叹；哀诉" }
+    ]
+  },
+  {
+    "word": "complaints",
+    "valid": true,
+    "phonetic": "/kəmˈpleɪnts/",
+    "definition": "抱怨；投诉（复数）",
+    "definition_en": "expressions of dissatisfaction (plural)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "加强语气" },
+      { "text": "plaint", "type": "root", "phon": "ˈpleɪnt", "meaning": "悲叹；哀诉" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  }
+]

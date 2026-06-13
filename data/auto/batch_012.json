@@ -1,0 +1,322 @@
+[
+  {
+    "word": "dreaming",
+    "valid": true,
+    "phonetic": "/ˈdriːmɪŋ/",
+    "definition": "做梦；梦想（dream的现在分词）",
+    "definition_en": "present participle of dream",
+    "segments": [
+      { "text": "dream", "type": "root", "phon": "driːm", "meaning": "梦；做梦" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "dress",
+    "valid": true,
+    "phonetic": "/dres/",
+    "definition": "连衣裙；穿衣",
+    "definition_en": "a one-piece garment; to put on clothes",
+    "segments": [
+      { "text": "dress", "type": "root", "phon": "dres", "meaning": "连衣裙；穿衣" }
+    ]
+  },
+  {
+    "word": "dressed",
+    "valid": true,
+    "phonetic": "/drest/",
+    "definition": "穿好衣服的（dress的过去式/过去分词）",
+    "definition_en": "past tense of dress; clothed",
+    "segments": [
+      { "text": "dress", "type": "root", "phon": "dres", "meaning": "穿衣" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "dresses",
+    "valid": true,
+    "phonetic": "/ˈdresɪz/",
+    "definition": "连衣裙（复数）；穿衣（第三人称单数）",
+    "definition_en": "plural of dress; third-person singular of dress",
+    "segments": [
+      { "text": "dress", "type": "root", "phon": "dres", "meaning": "连衣裙；穿衣" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "dressing",
+    "valid": true,
+    "phonetic": "/ˈdresɪŋ/",
+    "definition": "穿衣；调味汁（dress的现在分词）",
+    "definition_en": "present participle of dress; salad dressing",
+    "segments": [
+      { "text": "dress", "type": "root", "phon": "dres", "meaning": "穿衣" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "drink",
+    "valid": true,
+    "phonetic": "/drɪŋk/",
+    "definition": "喝；饮料",
+    "definition_en": "to consume liquid; a beverage",
+    "segments": [
+      { "text": "drink", "type": "root", "phon": "drɪŋk", "meaning": "喝；饮料" }
+    ]
+  },
+  {
+    "word": "drinking",
+    "valid": true,
+    "phonetic": "/ˈdrɪŋkɪŋ/",
+    "definition": "喝（drink的现在分词）",
+    "definition_en": "present participle of drink",
+    "segments": [
+      { "text": "drink", "type": "root", "phon": "drɪŋk", "meaning": "喝" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "drinks",
+    "valid": true,
+    "phonetic": "/drɪŋks/",
+    "definition": "饮料（复数）；喝（第三人称单数）",
+    "definition_en": "plural of drink; third-person singular of drink",
+    "segments": [
+      { "text": "drink", "type": "root", "phon": "drɪŋk", "meaning": "喝；饮料" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "drive",
+    "valid": true,
+    "phonetic": "/draɪv/",
+    "definition": "驾驶；驱动",
+    "definition_en": "to operate a vehicle; to propel",
+    "segments": [
+      { "text": "drive", "type": "root", "phon": "draɪv", "meaning": "驾驶；驱动" }
+    ]
+  },
+  {
+    "word": "driver",
+    "valid": true,
+    "phonetic": "/ˈdraɪvə/",
+    "definition": "司机；驾驶员",
+    "definition_en": "a person who drives",
+    "segments": [
+      { "text": "driv", "type": "root", "phon": "draɪv", "meaning": "驾驶" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人的后缀（……者）" }
+    ]
+  },
+  {
+    "word": "drivers",
+    "valid": true,
+    "phonetic": "/ˈdraɪvəz/",
+    "definition": "司机（复数）",
+    "definition_en": "plural of driver",
+    "segments": [
+      { "text": "driv", "type": "root", "phon": "draɪv", "meaning": "驾驶" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人的后缀（……者）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "driving",
+    "valid": true,
+    "phonetic": "/ˈdraɪvɪŋ/",
+    "definition": "驾驶（drive的现在分词）",
+    "definition_en": "present participle of drive",
+    "segments": [
+      { "text": "driv", "type": "root", "phon": "draɪv", "meaning": "驾驶" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "drop",
+    "valid": true,
+    "phonetic": "/drɒp/",
+    "definition": "落下；水滴",
+    "definition_en": "to fall; a small amount of liquid",
+    "segments": [
+      { "text": "drop", "type": "root", "phon": "drɒp", "meaning": "落下；水滴" }
+    ]
+  },
+  {
+    "word": "dropped",
+    "valid": true,
+    "phonetic": "/drɒpt/",
+    "definition": "落下（drop的过去式/过去分词）",
+    "definition_en": "past tense of drop",
+    "segments": [
+      { "text": "drop", "type": "root", "phon": "drɒp", "meaning": "落下" },
+      { "text": "ped", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "drove",
+    "valid": true,
+    "phonetic": "/drəʊv/",
+    "definition": "驾驶（drive的过去式）",
+    "definition_en": "past tense of drive",
+    "segments": [
+      { "text": "drove", "type": "root", "phon": "drəʊv", "meaning": "驾驶（过去式）" }
+    ]
+  },
+  {
+    "word": "dry",
+    "valid": true,
+    "phonetic": "/draɪ/",
+    "definition": "干的；弄干",
+    "definition_en": "not wet; to make dry",
+    "segments": [
+      { "text": "dry", "type": "root", "phon": "draɪ", "meaning": "干的" }
+    ]
+  },
+  {
+    "word": "dunking",
+    "valid": true,
+    "phonetic": "/ˈdʌŋkɪŋ/",
+    "definition": "蘸；浸（dunk的现在分词）",
+    "definition_en": "present participle of dunk",
+    "segments": [
+      { "text": "dunk", "type": "root", "phon": "dʌŋk", "meaning": "蘸；浸" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "during",
+    "valid": true,
+    "phonetic": "/ˈdjʊərɪŋ/",
+    "definition": "在……期间",
+    "definition_en": "throughout the course of",
+    "segments": [
+      { "text": "during", "type": "root", "phon": "ˈdjʊərɪŋ", "meaning": "在……期间" }
+    ]
+  },
+  {
+    "word": "dust",
+    "valid": true,
+    "phonetic": "/dʌst/",
+    "definition": "灰尘；除尘",
+    "definition_en": "fine dry particles; to remove dust",
+    "segments": [
+      { "text": "dust", "type": "root", "phon": "dʌst", "meaning": "灰尘；除尘" }
+    ]
+  },
+  {
+    "word": "dusted",
+    "valid": true,
+    "phonetic": "/ˈdʌstɪd/",
+    "definition": "除尘（dust的过去式/过去分词）",
+    "definition_en": "past tense of dust",
+    "segments": [
+      { "text": "dust", "type": "root", "phon": "dʌst", "meaning": "除尘" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "dusting",
+    "valid": true,
+    "phonetic": "/ˈdʌstɪŋ/",
+    "definition": "除尘（dust的现在分词）",
+    "definition_en": "present participle of dust",
+    "segments": [
+      { "text": "dust", "type": "root", "phon": "dʌst", "meaning": "除尘" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "each",
+    "valid": true,
+    "phonetic": "/iːtʃ/",
+    "definition": "每个；各自",
+    "definition_en": "every one of two or more",
+    "segments": [
+      { "text": "each", "type": "root", "phon": "iːtʃ", "meaning": "每个；各自" }
+    ]
+  },
+  {
+    "word": "earache",
+    "valid": true,
+    "phonetic": "/ˈɪəreɪk/",
+    "definition": "耳朵痛",
+    "definition_en": "pain in the ear",
+    "segments": [
+      { "text": "ear", "type": "root", "phon": "ɪə", "meaning": "耳朵" },
+      { "text": "ache", "type": "root", "phon": "eɪk", "meaning": "疼痛" }
+    ]
+  },
+  {
+    "word": "early",
+    "valid": true,
+    "phonetic": "/ˈɜːli/",
+    "definition": "早的；提早地",
+    "definition_en": "before the usual time",
+    "segments": [
+      { "text": "ear", "type": "root", "phon": "ɜː", "meaning": "早" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "east",
+    "valid": true,
+    "phonetic": "/iːst/",
+    "definition": "东方；东边的",
+    "definition_en": "the direction of sunrise",
+    "segments": [
+      { "text": "east", "type": "root", "phon": "iːst", "meaning": "东方" }
+    ]
+  },
+  {
+    "word": "easy",
+    "valid": true,
+    "phonetic": "/ˈiːzi/",
+    "definition": "容易的；轻松的",
+    "definition_en": "not difficult",
+    "segments": [
+      { "text": "eas", "type": "root", "phon": "iːz", "meaning": "安逸；容易" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "eat",
+    "valid": true,
+    "phonetic": "/iːt/",
+    "definition": "吃",
+    "definition_en": "to consume food",
+    "segments": [
+      { "text": "eat", "type": "root", "phon": "iːt", "meaning": "吃" }
+    ]
+  },
+  {
+    "word": "eaten",
+    "valid": true,
+    "phonetic": "/ˈiːtn/",
+    "definition": "吃（eat的过去分词）",
+    "definition_en": "past participle of eat",
+    "segments": [
+      { "text": "eat", "type": "root", "phon": "iːt", "meaning": "吃" },
+      { "text": "en", "type": "suffix", "phon": "n", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "eating",
+    "valid": true,
+    "phonetic": "/ˈiːtɪŋ/",
+    "definition": "吃（eat的现在分词）",
+    "definition_en": "present participle of eat",
+    "segments": [
+      { "text": "eat", "type": "root", "phon": "iːt", "meaning": "吃" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "eats",
+    "valid": true,
+    "phonetic": "/iːts/",
+    "definition": "吃（第三人称单数）",
+    "definition_en": "third-person singular of eat",
+    "segments": [
+      { "text": "eat", "type": "root", "phon": "iːt", "meaning": "吃" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  }
+]

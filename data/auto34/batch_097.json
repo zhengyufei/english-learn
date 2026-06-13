@@ -1,0 +1,359 @@
+[
+  {
+    "word": "sink",
+    "valid": true,
+    "phonetic": "/sɪŋk/",
+    "definition": "下沉；水槽",
+    "definition_en": "to go down below the surface; a basin",
+    "segments": [
+      { "text": "sink", "type": "root", "phon": "sɪŋk", "meaning": "下沉；水槽" }
+    ]
+  },
+  {
+    "word": "sire",
+    "valid": true,
+    "phonetic": "/ˈsaɪə/",
+    "definition": "（动物的）父；陛下",
+    "definition_en": "male parent of an animal; a form of address to a king",
+    "segments": [
+      { "text": "sire", "type": "root", "phon": "ˈsaɪə", "meaning": "（动物的）父；陛下" }
+    ]
+  },
+  {
+    "word": "sited",
+    "valid": true,
+    "phonetic": "/ˈsaɪtɪd/",
+    "definition": "选址；定位（过去式）",
+    "definition_en": "located or positioned in a place",
+    "segments": [
+      { "text": "sit", "type": "root", "phon": "saɪt", "meaning": "地点；位置" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "sites",
+    "valid": true,
+    "phonetic": "/saɪts/",
+    "definition": "地点；场所（复数）",
+    "definition_en": "places or locations (plural)",
+    "segments": [
+      { "text": "site", "type": "root", "phon": "saɪt", "meaning": "地点；场所" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "situated",
+    "valid": true,
+    "phonetic": "/ˈsɪtʃueɪtɪd/",
+    "definition": "位于；坐落于",
+    "definition_en": "located in a particular place",
+    "segments": [
+      { "text": "situat", "type": "root", "phon": "ˈsɪtʃueɪt", "meaning": "放置；位于" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "sixties",
+    "valid": true,
+    "phonetic": "/ˈsɪkstiz/",
+    "definition": "六十几岁；六十年代",
+    "definition_en": "the years from sixty to sixty-nine",
+    "segments": [
+      { "text": "six", "type": "root", "phon": "sɪks", "meaning": "六" },
+      { "text": "ti", "type": "suffix", "phon": "ti", "meaning": "十（数字后缀）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "skeleton",
+    "valid": true,
+    "phonetic": "/ˈskelɪtən/",
+    "definition": "骨架；骨骼",
+    "definition_en": "the framework of bones of a body",
+    "segments": [
+      { "text": "skeleton", "type": "root", "phon": "ˈskelɪtən", "meaning": "骨架；骨骼" }
+    ]
+  },
+  {
+    "word": "skeletons",
+    "valid": true,
+    "phonetic": "/ˈskelɪtənz/",
+    "definition": "骨架；骨骼（复数）",
+    "definition_en": "frameworks of bones (plural)",
+    "segments": [
+      { "text": "skeleton", "type": "root", "phon": "ˈskelɪtən", "meaning": "骨架；骨骼" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "sketch",
+    "valid": true,
+    "phonetic": "/sketʃ/",
+    "definition": "素描；草图",
+    "definition_en": "a rough drawing or outline",
+    "segments": [
+      { "text": "sketch", "type": "root", "phon": "sketʃ", "meaning": "素描；草图" }
+    ]
+  },
+  {
+    "word": "sketches",
+    "valid": true,
+    "phonetic": "/ˈsketʃɪz/",
+    "definition": "素描；草图（复数）",
+    "definition_en": "rough drawings (plural)",
+    "segments": [
+      { "text": "sketch", "type": "root", "phon": "sketʃ", "meaning": "素描；草图" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "skier",
+    "valid": true,
+    "phonetic": "/ˈskiːə/",
+    "definition": "滑雪者",
+    "definition_en": "a person who skis",
+    "segments": [
+      { "text": "ski", "type": "root", "phon": "skiː", "meaning": "滑雪" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "skiers",
+    "valid": true,
+    "phonetic": "/ˈskiːəz/",
+    "definition": "滑雪者（复数）",
+    "definition_en": "people who ski (plural)",
+    "segments": [
+      { "text": "ski", "type": "root", "phon": "skiː", "meaning": "滑雪" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "skies",
+    "valid": true,
+    "phonetic": "/skaɪz/",
+    "definition": "天空（复数）",
+    "definition_en": "the regions of the atmosphere seen from the earth (plural)",
+    "segments": [
+      { "text": "ski", "type": "root", "phon": "skaɪ", "meaning": "天空" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "skilled",
+    "valid": true,
+    "phonetic": "/skɪld/",
+    "definition": "熟练的；有技能的",
+    "definition_en": "having skill; trained",
+    "segments": [
+      { "text": "skill", "type": "root", "phon": "skɪl", "meaning": "技能" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "形容词后缀（具有……的）" }
+    ]
+  },
+  {
+    "word": "skills",
+    "valid": true,
+    "phonetic": "/skɪlz/",
+    "definition": "技能（复数）",
+    "definition_en": "abilities to do things well (plural)",
+    "segments": [
+      { "text": "skill", "type": "root", "phon": "skɪl", "meaning": "技能" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "skins",
+    "valid": true,
+    "phonetic": "/skɪnz/",
+    "definition": "皮肤；外皮（复数）",
+    "definition_en": "outer coverings of bodies (plural)",
+    "segments": [
+      { "text": "skin", "type": "root", "phon": "skɪn", "meaning": "皮肤；外皮" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "skirmishes",
+    "valid": true,
+    "phonetic": "/ˈskɜːmɪʃɪz/",
+    "definition": "小规模冲突；小冲突（复数）",
+    "definition_en": "minor fights or conflicts (plural)",
+    "segments": [
+      { "text": "skirmish", "type": "root", "phon": "ˈskɜːmɪʃ", "meaning": "小规模冲突" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "skis",
+    "valid": true,
+    "phonetic": "/skiːz/",
+    "definition": "滑雪板（复数）",
+    "definition_en": "long narrow runners for sliding over snow (plural)",
+    "segments": [
+      { "text": "ski", "type": "root", "phon": "skiː", "meaning": "滑雪板" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "slack",
+    "valid": true,
+    "phonetic": "/slæk/",
+    "definition": "松弛的；懈怠的",
+    "definition_en": "not tight; not busy or active",
+    "segments": [
+      { "text": "slack", "type": "root", "phon": "slæk", "meaning": "松弛的；懈怠的" }
+    ]
+  },
+  {
+    "word": "slam",
+    "valid": true,
+    "phonetic": "/slæm/",
+    "definition": "猛关；砰地关上",
+    "definition_en": "to shut with force and noise",
+    "segments": [
+      { "text": "slam", "type": "root", "phon": "slæm", "meaning": "猛关；砰地关上" }
+    ]
+  },
+  {
+    "word": "slamming",
+    "valid": true,
+    "phonetic": "/ˈslæmɪŋ/",
+    "definition": "猛关（现在分词）",
+    "definition_en": "shutting with force and noise",
+    "segments": [
+      { "text": "slam", "type": "root", "phon": "slæm", "meaning": "猛关" },
+      { "text": "m", "type": "connector", "phon": "", "meaning": "重复辅音（拼写）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "slander",
+    "valid": true,
+    "phonetic": "/ˈslɑːndə/",
+    "definition": "诽谤；造谣中伤",
+    "definition_en": "a false spoken statement that damages someone's reputation",
+    "segments": [
+      { "text": "slander", "type": "root", "phon": "ˈslɑːndə", "meaning": "诽谤；造谣中伤" }
+    ]
+  },
+  {
+    "word": "slaughtered",
+    "valid": true,
+    "phonetic": "/ˈslɔːtəd/",
+    "definition": "屠宰；屠杀（过去式）",
+    "definition_en": "killed in large numbers or butchered",
+    "segments": [
+      { "text": "slaughter", "type": "root", "phon": "ˈslɔːtə", "meaning": "屠宰；屠杀" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "slaves",
+    "valid": true,
+    "phonetic": "/sleɪvz/",
+    "definition": "奴隶（复数）",
+    "definition_en": "people owned and forced to work (plural)",
+    "segments": [
+      { "text": "slave", "type": "root", "phon": "sleɪv", "meaning": "奴隶" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "sledge",
+    "valid": true,
+    "phonetic": "/sledʒ/",
+    "definition": "雪橇",
+    "definition_en": "a vehicle on runners for travelling over snow",
+    "segments": [
+      { "text": "sledge", "type": "root", "phon": "sledʒ", "meaning": "雪橇" }
+    ]
+  },
+  {
+    "word": "sleeper",
+    "valid": true,
+    "phonetic": "/ˈsliːpə/",
+    "definition": "睡眠者；卧铺车",
+    "definition_en": "one who sleeps; a sleeping car",
+    "segments": [
+      { "text": "sleep", "type": "root", "phon": "sliːp", "meaning": "睡眠" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人/物" }
+    ]
+  },
+  {
+    "word": "sleepless",
+    "valid": true,
+    "phonetic": "/ˈsliːpləs/",
+    "definition": "失眠的；不眠的",
+    "definition_en": "without sleep",
+    "segments": [
+      { "text": "sleep", "type": "root", "phon": "sliːp", "meaning": "睡眠" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "没有……的" }
+    ]
+  },
+  {
+    "word": "sleeves",
+    "valid": true,
+    "phonetic": "/sliːvz/",
+    "definition": "袖子（复数）",
+    "definition_en": "the parts of a garment covering the arms (plural)",
+    "segments": [
+      { "text": "sleeve", "type": "root", "phon": "sliːv", "meaning": "袖子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "slid",
+    "valid": true,
+    "phonetic": "/slɪd/",
+    "definition": "滑动（slide的过去式）",
+    "definition_en": "moved smoothly (past tense of slide)",
+    "segments": [
+      { "text": "slid", "type": "root", "phon": "slɪd", "meaning": "滑动（过去式）" }
+    ]
+  },
+  {
+    "word": "slide",
+    "valid": true,
+    "phonetic": "/slaɪd/",
+    "definition": "滑动；滑梯",
+    "definition_en": "to move smoothly along a surface",
+    "segments": [
+      { "text": "slide", "type": "root", "phon": "slaɪd", "meaning": "滑动；滑梯" }
+    ]
+  },
+  {
+    "word": "sliding",
+    "valid": true,
+    "phonetic": "/ˈslaɪdɪŋ/",
+    "definition": "滑动（现在分词）",
+    "definition_en": "moving smoothly along a surface",
+    "segments": [
+      { "text": "slid", "type": "root", "phon": "slaɪd", "meaning": "滑动" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "slightest",
+    "valid": true,
+    "phonetic": "/ˈslaɪtɪst/",
+    "definition": "最轻微的（最高级）",
+    "definition_en": "the smallest in degree",
+    "segments": [
+      { "text": "slight", "type": "root", "phon": "slaɪt", "meaning": "轻微的" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "slipping",
+    "valid": true,
+    "phonetic": "/ˈslɪpɪŋ/",
+    "definition": "滑倒；滑动（现在分词）",
+    "definition_en": "sliding or losing one's footing",
+    "segments": [
+      { "text": "slip", "type": "root", "phon": "slɪp", "meaning": "滑；滑倒" },
+      { "text": "p", "type": "connector", "phon": "", "meaning": "重复辅音（拼写）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  }
+]

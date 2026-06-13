@@ -1,0 +1,365 @@
+[
+  {
+    "word": "cast",
+    "valid": true,
+    "phonetic": "/kɑːst/",
+    "definition": "投掷；铸造；演员阵容",
+    "definition_en": "to throw; to mould metal; the actors in a play",
+    "segments": [
+      { "text": "cast", "type": "root", "phon": "kɑːst", "meaning": "投掷；铸造" }
+    ]
+  },
+  {
+    "word": "castle",
+    "valid": true,
+    "phonetic": "/ˈkɑːsl/",
+    "definition": "城堡",
+    "definition_en": "a large fortified building",
+    "segments": [
+      { "text": "castle", "type": "root", "phon": "ˈkɑːsl", "meaning": "城堡" }
+    ]
+  },
+  {
+    "word": "casual",
+    "valid": true,
+    "phonetic": "/ˈkæʒuəl/",
+    "definition": "随意的；偶然的",
+    "definition_en": "relaxed and informal; happening by chance",
+    "segments": [
+      { "text": "casu", "type": "root", "phon": "ˈkæʒu", "meaning": "偶然、落下（来自拉丁 casus）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "catastrophe",
+    "valid": true,
+    "phonetic": "/kəˈtæstrəfi/",
+    "definition": "大灾难",
+    "definition_en": "a sudden great disaster",
+    "segments": [
+      { "text": "cata", "type": "prefix", "phon": "kə", "meaning": "向下（希腊语前缀）" },
+      { "text": "strophe", "type": "root", "phon": "ˈtæstrəfi", "meaning": "转、扭转（希腊 strophē）" }
+    ]
+  },
+  {
+    "word": "catastrophes",
+    "valid": true,
+    "phonetic": "/kəˈtæstrəfiz/",
+    "definition": "大灾难（复数）",
+    "definition_en": "sudden great disasters",
+    "segments": [
+      { "text": "cata", "type": "prefix", "phon": "kə", "meaning": "向下（希腊语前缀）" },
+      { "text": "strophe", "type": "root", "phon": "ˈtæstrəfi", "meaning": "转、扭转（希腊 strophē）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "catastrophic",
+    "valid": true,
+    "phonetic": "/ˌkætəˈstrɒfɪk/",
+    "definition": "灾难性的",
+    "definition_en": "extremely harmful; disastrous",
+    "segments": [
+      { "text": "cata", "type": "prefix", "phon": "ˌkætə", "meaning": "向下（希腊语前缀）" },
+      { "text": "stroph", "type": "root", "phon": "ˈstrɒf", "meaning": "转、扭转（希腊 strophē）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "cater",
+    "valid": true,
+    "phonetic": "/ˈkeɪtə/",
+    "definition": "提供饮食；迎合",
+    "definition_en": "to provide food; to satisfy needs",
+    "segments": [
+      { "text": "cater", "type": "root", "phon": "ˈkeɪtə", "meaning": "供应食物" }
+    ]
+  },
+  {
+    "word": "cautious",
+    "valid": true,
+    "phonetic": "/ˈkɔːʃəs/",
+    "definition": "谨慎的",
+    "definition_en": "careful to avoid danger",
+    "segments": [
+      { "text": "caut", "type": "root", "phon": "ˈkɔː", "meaning": "小心、提防（拉丁 cautus）" },
+      { "text": "ious", "type": "suffix", "phon": "ʃəs", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "cautiously",
+    "valid": true,
+    "phonetic": "/ˈkɔːʃəsli/",
+    "definition": "谨慎地",
+    "definition_en": "in a careful way",
+    "segments": [
+      { "text": "caut", "type": "root", "phon": "ˈkɔː", "meaning": "小心、提防（拉丁 cautus）" },
+      { "text": "ious", "type": "suffix", "phon": "ʃəs", "meaning": "形容词后缀，…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "caveman",
+    "valid": true,
+    "phonetic": "/ˈkeɪvmæn/",
+    "definition": "穴居人",
+    "definition_en": "a prehistoric human living in a cave",
+    "segments": [
+      { "text": "cave", "type": "root", "phon": "keɪv", "meaning": "洞穴" },
+      { "text": "man", "type": "root", "phon": "mæn", "meaning": "人、男人" }
+    ]
+  },
+  {
+    "word": "cavemen",
+    "valid": true,
+    "phonetic": "/ˈkeɪvmen/",
+    "definition": "穴居人（复数）",
+    "definition_en": "prehistoric humans living in caves",
+    "segments": [
+      { "text": "cave", "type": "root", "phon": "keɪv", "meaning": "洞穴" },
+      { "text": "men", "type": "root", "phon": "men", "meaning": "人们（man 的复数）" }
+    ]
+  },
+  {
+    "word": "cavern",
+    "valid": true,
+    "phonetic": "/ˈkævən/",
+    "definition": "大洞穴",
+    "definition_en": "a large cave",
+    "segments": [
+      { "text": "cavern", "type": "root", "phon": "ˈkævən", "meaning": "大洞穴" }
+    ]
+  },
+  {
+    "word": "ceased",
+    "valid": true,
+    "phonetic": "/siːst/",
+    "definition": "停止（过去式）",
+    "definition_en": "stopped",
+    "segments": [
+      { "text": "ceas", "type": "root", "phon": "siːs", "meaning": "停止、走（拉丁 cessare）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "ceaselessly",
+    "valid": true,
+    "phonetic": "/ˈsiːsləsli/",
+    "definition": "不停地",
+    "definition_en": "without stopping",
+    "segments": [
+      { "text": "ceas", "type": "root", "phon": "siːs", "meaning": "停止（拉丁 cessare）" },
+      { "text": "e", "type": "connector", "phon": "", "meaning": "连接字母" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "无…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "ceases",
+    "valid": true,
+    "phonetic": "/ˈsiːsɪz/",
+    "definition": "停止（第三人称单数）",
+    "definition_en": "stops",
+    "segments": [
+      { "text": "ceas", "type": "root", "phon": "siːs", "meaning": "停止（拉丁 cessare）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "ceasing",
+    "valid": true,
+    "phonetic": "/ˈsiːsɪŋ/",
+    "definition": "停止（现在分词）",
+    "definition_en": "stopping",
+    "segments": [
+      { "text": "ceas", "type": "root", "phon": "siːs", "meaning": "停止（拉丁 cessare）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "celebrations",
+    "valid": true,
+    "phonetic": "/ˌselɪˈbreɪʃnz/",
+    "definition": "庆祝活动（复数）",
+    "definition_en": "festive events held to mark an occasion",
+    "segments": [
+      { "text": "celebr", "type": "root", "phon": "ˈselɪbr", "meaning": "庆祝、颂扬（拉丁 celebrare）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "名词后缀，行为/状态" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cellar",
+    "valid": true,
+    "phonetic": "/ˈselə/",
+    "definition": "地窖；地下室",
+    "definition_en": "an underground room for storage",
+    "segments": [
+      { "text": "cellar", "type": "root", "phon": "ˈselə", "meaning": "地窖" }
+    ]
+  },
+  {
+    "word": "census",
+    "valid": true,
+    "phonetic": "/ˈsensəs/",
+    "definition": "人口普查",
+    "definition_en": "an official count of a population",
+    "segments": [
+      { "text": "census", "type": "root", "phon": "ˈsensəs", "meaning": "人口普查（拉丁 censere 评估）" }
+    ]
+  },
+  {
+    "word": "certainty",
+    "valid": true,
+    "phonetic": "/ˈsɜːtnti/",
+    "definition": "确定性；必然",
+    "definition_en": "the state of being certain",
+    "segments": [
+      { "text": "certain", "type": "root", "phon": "ˈsɜːtn", "meaning": "确定的" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "名词后缀，性质/状态" }
+    ]
+  },
+  {
+    "word": "certifying",
+    "valid": true,
+    "phonetic": "/ˈsɜːtɪfaɪɪŋ/",
+    "definition": "证明（现在分词）",
+    "definition_en": "officially confirming",
+    "segments": [
+      { "text": "cert", "type": "root", "phon": "ˈsɜːt", "meaning": "确定、确实（拉丁 certus）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "fy", "type": "suffix", "phon": "faɪ", "meaning": "动词后缀，使…" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "chain",
+    "valid": true,
+    "phonetic": "/tʃeɪn/",
+    "definition": "链条；一连串",
+    "definition_en": "a series of connected metal links",
+    "segments": [
+      { "text": "chain", "type": "root", "phon": "tʃeɪn", "meaning": "链条" }
+    ]
+  },
+  {
+    "word": "chains",
+    "valid": true,
+    "phonetic": "/tʃeɪnz/",
+    "definition": "链条（复数）",
+    "definition_en": "series of connected metal links",
+    "segments": [
+      { "text": "chain", "type": "root", "phon": "tʃeɪn", "meaning": "链条" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "champagne",
+    "valid": true,
+    "phonetic": "/ʃæmˈpeɪn/",
+    "definition": "香槟酒",
+    "definition_en": "a sparkling white wine",
+    "segments": [
+      { "text": "champagne", "type": "root", "phon": "ʃæmˈpeɪn", "meaning": "香槟（源自法国地名 Champagne）" }
+    ]
+  },
+  {
+    "word": "chant",
+    "valid": true,
+    "phonetic": "/tʃɑːnt/",
+    "definition": "吟唱；反复呼喊",
+    "definition_en": "to sing or shout repeatedly",
+    "segments": [
+      { "text": "chant", "type": "root", "phon": "tʃɑːnt", "meaning": "唱、咏（拉丁 cantare）" }
+    ]
+  },
+  {
+    "word": "chaos",
+    "valid": true,
+    "phonetic": "/ˈkeɪɒs/",
+    "definition": "混乱",
+    "definition_en": "complete disorder",
+    "segments": [
+      { "text": "chaos", "type": "root", "phon": "ˈkeɪɒs", "meaning": "混乱（希腊 khaos）" }
+    ]
+  },
+  {
+    "word": "characteristic",
+    "valid": true,
+    "phonetic": "/ˌkærəktəˈrɪstɪk/",
+    "definition": "特征；典型的",
+    "definition_en": "a typical feature; typical",
+    "segments": [
+      { "text": "character", "type": "root", "phon": "ˈkærəktə", "meaning": "特征、性格（希腊 kharaktēr）" },
+      { "text": "ist", "type": "suffix", "phon": "ˈrɪst", "meaning": "名词/形容词后缀" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "characteristics",
+    "valid": true,
+    "phonetic": "/ˌkærəktəˈrɪstɪks/",
+    "definition": "特征（复数）",
+    "definition_en": "typical features",
+    "segments": [
+      { "text": "character", "type": "root", "phon": "ˈkærəktə", "meaning": "特征、性格（希腊 kharaktēr）" },
+      { "text": "ist", "type": "suffix", "phon": "ˈrɪst", "meaning": "名词/形容词后缀" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "characters",
+    "valid": true,
+    "phonetic": "/ˈkærəktəz/",
+    "definition": "角色；性格；字符（复数）",
+    "definition_en": "people in a story; personalities; symbols",
+    "segments": [
+      { "text": "character", "type": "root", "phon": "ˈkærəktə", "meaning": "特征、性格、人物（希腊 kharaktēr）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "charges",
+    "valid": true,
+    "phonetic": "/ˈtʃɑːdʒɪz/",
+    "definition": "费用；指控（复数）",
+    "definition_en": "fees; accusations",
+    "segments": [
+      { "text": "charge", "type": "root", "phon": "ˈtʃɑːdʒ", "meaning": "收费、指控、负载（拉丁 carrus 车）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "charitable",
+    "valid": true,
+    "phonetic": "/ˈtʃærətəbl/",
+    "definition": "慈善的；宽厚的",
+    "definition_en": "generous in giving to those in need",
+    "segments": [
+      { "text": "charit", "type": "root", "phon": "ˈtʃærɪt", "meaning": "慈爱、施舍（拉丁 caritas）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "形容词后缀，可…的、有…性质的" }
+    ]
+  },
+  {
+    "word": "charming",
+    "valid": true,
+    "phonetic": "/ˈtʃɑːmɪŋ/",
+    "definition": "迷人的",
+    "definition_en": "very pleasant and attractive",
+    "segments": [
+      { "text": "charm", "type": "root", "phon": "tʃɑːm", "meaning": "魅力、迷人（拉丁 carmen 歌/咒）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀，使人…的" }
+    ]
+  },
+  {
+    "word": "chase",
+    "valid": true,
+    "phonetic": "/tʃeɪs/",
+    "definition": "追逐",
+    "definition_en": "to run after in order to catch",
+    "segments": [
+      { "text": "chase", "type": "root", "phon": "tʃeɪs", "meaning": "追逐（拉丁 captiare 捕捉）" }
+    ]
+  }
+]

@@ -1,0 +1,370 @@
+[
+  {
+    "word": "clumps",
+    "valid": true,
+    "phonetic": "/klʌmps/",
+    "definition": "丛；簇；团块",
+    "definition_en": "clusters or thick masses of something",
+    "segments": [
+      { "text": "clump", "type": "root", "phon": "klʌmp", "meaning": "丛；团块" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "clung",
+    "valid": true,
+    "phonetic": "/klʌŋ/",
+    "definition": "紧抓；紧贴（cling的过去式）",
+    "definition_en": "held on tightly (past tense of cling)",
+    "segments": [
+      { "text": "clung", "type": "root", "phon": "klʌŋ", "meaning": "紧抓；紧贴" }
+    ]
+  },
+  {
+    "word": "cluster",
+    "valid": true,
+    "phonetic": "/ˈklʌstə/",
+    "definition": "群；簇；聚集",
+    "definition_en": "a group of similar things close together",
+    "segments": [
+      { "text": "cluster", "type": "root", "phon": "ˈklʌstə", "meaning": "群；簇" }
+    ]
+  },
+  {
+    "word": "clutch",
+    "valid": true,
+    "phonetic": "/klʌtʃ/",
+    "definition": "紧抓；离合器",
+    "definition_en": "to grasp tightly; a clutch mechanism",
+    "segments": [
+      { "text": "clutch", "type": "root", "phon": "klʌtʃ", "meaning": "紧抓；离合器" }
+    ]
+  },
+  {
+    "word": "clutching",
+    "valid": true,
+    "phonetic": "/ˈklʌtʃɪŋ/",
+    "definition": "紧抓（clutch的现在分词）",
+    "definition_en": "grasping tightly",
+    "segments": [
+      { "text": "clutch", "type": "root", "phon": "klʌtʃ", "meaning": "紧抓" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "clutter",
+    "valid": true,
+    "phonetic": "/ˈklʌtə/",
+    "definition": "杂乱；凌乱地堆放",
+    "definition_en": "a disordered collection of things",
+    "segments": [
+      { "text": "clutter", "type": "root", "phon": "ˈklʌtə", "meaning": "杂乱" }
+    ]
+  },
+  {
+    "word": "coarse",
+    "valid": true,
+    "phonetic": "/kɔːs/",
+    "definition": "粗糙的；粗俗的",
+    "definition_en": "rough in texture; vulgar",
+    "segments": [
+      { "text": "coarse", "type": "root", "phon": "kɔːs", "meaning": "粗糙的" }
+    ]
+  },
+  {
+    "word": "coastal",
+    "valid": true,
+    "phonetic": "/ˈkəʊstl/",
+    "definition": "沿海的；海岸的",
+    "definition_en": "relating to the coast",
+    "segments": [
+      { "text": "coast", "type": "root", "phon": "kəʊst", "meaning": "海岸" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "coasts",
+    "valid": true,
+    "phonetic": "/kəʊsts/",
+    "definition": "海岸（复数）",
+    "definition_en": "shorelines (plural of coast)",
+    "segments": [
+      { "text": "coast", "type": "root", "phon": "kəʊst", "meaning": "海岸" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cobras",
+    "valid": true,
+    "phonetic": "/ˈkəʊbrəz/",
+    "definition": "眼镜蛇（复数）",
+    "definition_en": "venomous hooded snakes (plural)",
+    "segments": [
+      { "text": "cobra", "type": "root", "phon": "ˈkəʊbrə", "meaning": "眼镜蛇" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cockcrow",
+    "valid": true,
+    "phonetic": "/ˈkɒkkrəʊ/",
+    "definition": "黎明；鸡鸣（时分）",
+    "definition_en": "dawn; the time when cocks crow",
+    "segments": [
+      { "text": "cock", "type": "root", "phon": "kɒk", "meaning": "公鸡" },
+      { "text": "crow", "type": "root", "phon": "krəʊ", "meaning": "啼叫" }
+    ]
+  },
+  {
+    "word": "code",
+    "valid": true,
+    "phonetic": "/kəʊd/",
+    "definition": "代码；密码；准则",
+    "definition_en": "a system of symbols or rules",
+    "segments": [
+      { "text": "code", "type": "root", "phon": "kəʊd", "meaning": "代码；准则" }
+    ]
+  },
+  {
+    "word": "coincidences",
+    "valid": true,
+    "phonetic": "/kəʊˈɪnsɪdənsɪz/",
+    "definition": "巧合（复数）",
+    "definition_en": "chance events happening together (plural)",
+    "segments": [
+      { "text": "co", "type": "prefix", "phon": "kəʊ", "meaning": "共同；一起" },
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；上" },
+      { "text": "cid", "type": "root", "phon": "ˈsɪd", "meaning": "落下；降临（cad/cid=落）" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "状态（名词）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "collapsed",
+    "valid": true,
+    "phonetic": "/kəˈlæpst/",
+    "definition": "倒塌；崩溃（过去式）",
+    "definition_en": "fell down or broke down (past tense)",
+    "segments": [
+      { "text": "col", "type": "prefix", "phon": "kə", "meaning": "一起；完全（com-同化）" },
+      { "text": "laps", "type": "root", "phon": "læps", "meaning": "滑落；倒下（laps=滑）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "collar",
+    "valid": true,
+    "phonetic": "/ˈkɒlə/",
+    "definition": "衣领；颈圈",
+    "definition_en": "a band around the neck",
+    "segments": [
+      { "text": "collar", "type": "root", "phon": "ˈkɒlə", "meaning": "衣领" }
+    ]
+  },
+  {
+    "word": "collector",
+    "valid": true,
+    "phonetic": "/kəˈlektə/",
+    "definition": "收藏家；收集者",
+    "definition_en": "a person who collects things",
+    "segments": [
+      { "text": "col", "type": "prefix", "phon": "kə", "meaning": "一起（com-同化）" },
+      { "text": "lect", "type": "root", "phon": "ˈlekt", "meaning": "挑选；收集（lect=选/读）" },
+      { "text": "or", "type": "suffix", "phon": "tə", "meaning": "…的人" }
+    ]
+  },
+  {
+    "word": "collectors",
+    "valid": true,
+    "phonetic": "/kəˈlektəz/",
+    "definition": "收藏家；收集者（复数）",
+    "definition_en": "people who collect things (plural)",
+    "segments": [
+      { "text": "col", "type": "prefix", "phon": "kə", "meaning": "一起（com-同化）" },
+      { "text": "lect", "type": "root", "phon": "ˈlekt", "meaning": "挑选；收集（lect=选/读）" },
+      { "text": "or", "type": "suffix", "phon": "tə", "meaning": "…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "collide",
+    "valid": true,
+    "phonetic": "/kəˈlaɪd/",
+    "definition": "碰撞；相撞",
+    "definition_en": "to crash into something",
+    "segments": [
+      { "text": "col", "type": "prefix", "phon": "kə", "meaning": "一起；相互（com-同化）" },
+      { "text": "lide", "type": "root", "phon": "ˈlaɪd", "meaning": "撞击（lid=打/撞）" }
+    ]
+  },
+  {
+    "word": "collided",
+    "valid": true,
+    "phonetic": "/kəˈlaɪdɪd/",
+    "definition": "碰撞（过去式）",
+    "definition_en": "crashed into (past tense)",
+    "segments": [
+      { "text": "col", "type": "prefix", "phon": "kə", "meaning": "一起；相互（com-同化）" },
+      { "text": "lid", "type": "root", "phon": "ˈlaɪd", "meaning": "撞击（lid=打/撞）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "collision",
+    "valid": true,
+    "phonetic": "/kəˈlɪʒn/",
+    "definition": "碰撞；冲突",
+    "definition_en": "a crash; a conflict",
+    "segments": [
+      { "text": "col", "type": "prefix", "phon": "kə", "meaning": "一起；相互（com-同化）" },
+      { "text": "lis", "type": "root", "phon": "ˈlɪ", "meaning": "撞击（lid/lis=撞）" },
+      { "text": "ion", "type": "suffix", "phon": "ʒn", "meaning": "行为；状态（名词）" }
+    ]
+  },
+  {
+    "word": "colonizing",
+    "valid": true,
+    "phonetic": "/ˈkɒlənaɪzɪŋ/",
+    "definition": "殖民；拓殖（现在分词）",
+    "definition_en": "establishing colonies",
+    "segments": [
+      { "text": "colon", "type": "root", "phon": "ˈkɒlən", "meaning": "殖民地；耕作地（colon=农民/定居）" },
+      { "text": "iz", "type": "suffix", "phon": "aɪz", "meaning": "使…（动词化）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "colossal",
+    "valid": true,
+    "phonetic": "/kəˈlɒsl/",
+    "definition": "巨大的；庞大的",
+    "definition_en": "extremely large",
+    "segments": [
+      { "text": "coloss", "type": "root", "phon": "kəˈlɒs", "meaning": "巨像；庞然大物（colossus）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "com",
+    "valid": false,
+    "reason": "裸前缀片段，非独立单词"
+  },
+  {
+    "word": "combative",
+    "valid": true,
+    "phonetic": "/ˈkɒmbətɪv/",
+    "definition": "好斗的；好战的",
+    "definition_en": "eager to fight or argue",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˈkɒm", "meaning": "一起；相互" },
+      { "text": "bat", "type": "root", "phon": "bə", "meaning": "打；击（bat=打）" },
+      { "text": "ive", "type": "suffix", "phon": "tɪv", "meaning": "有…倾向的（形容词）" }
+    ]
+  },
+  {
+    "word": "combinations",
+    "valid": true,
+    "phonetic": "/ˌkɒmbɪˈneɪʃnz/",
+    "definition": "组合；结合（复数）",
+    "definition_en": "arrangements or unions of things (plural)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˌkɒm", "meaning": "一起" },
+      { "text": "bin", "type": "root", "phon": "bɪ", "meaning": "二；成对（bin=两两）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈneɪʃn", "meaning": "行为；状态（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "combining",
+    "valid": true,
+    "phonetic": "/kəmˈbaɪnɪŋ/",
+    "definition": "结合；联合（现在分词）",
+    "definition_en": "joining things together",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "一起" },
+      { "text": "bin", "type": "root", "phon": "ˈbaɪn", "meaning": "二；成对（bin=两两）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "comedian",
+    "valid": true,
+    "phonetic": "/kəˈmiːdiən/",
+    "definition": "喜剧演员；滑稽人物",
+    "definition_en": "a performer who makes people laugh",
+    "segments": [
+      { "text": "comedi", "type": "root", "phon": "kəˈmiːdi", "meaning": "喜剧（comedy）" },
+      { "text": "an", "type": "suffix", "phon": "ən", "meaning": "…的人" }
+    ]
+  },
+  {
+    "word": "comforted",
+    "valid": true,
+    "phonetic": "/ˈkʌmfətɪd/",
+    "definition": "安慰；使宽慰（过去式）",
+    "definition_en": "gave comfort to (past tense)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˈkʌm", "meaning": "完全；加强" },
+      { "text": "fort", "type": "root", "phon": "fə", "meaning": "强壮；力量（fort=强）" },
+      { "text": "ed", "type": "suffix", "phon": "tɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "comforting",
+    "valid": true,
+    "phonetic": "/ˈkʌmfətɪŋ/",
+    "definition": "令人宽慰的；安慰的",
+    "definition_en": "giving comfort or reassurance",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˈkʌm", "meaning": "完全；加强" },
+      { "text": "fort", "type": "root", "phon": "fə", "meaning": "强壮；力量（fort=强）" },
+      { "text": "ing", "type": "suffix", "phon": "tɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "comforts",
+    "valid": true,
+    "phonetic": "/ˈkʌmfəts/",
+    "definition": "安慰；舒适（复数/第三人称）",
+    "definition_en": "comforts or eases (plural/3rd person)",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˈkʌm", "meaning": "完全；加强" },
+      { "text": "fort", "type": "root", "phon": "fə", "meaning": "强壮；力量（fort=强）" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数/第三人称" }
+    ]
+  },
+  {
+    "word": "comic",
+    "valid": true,
+    "phonetic": "/ˈkɒmɪk/",
+    "definition": "滑稽的；喜剧的；连环画",
+    "definition_en": "funny; relating to comedy",
+    "segments": [
+      { "text": "com", "type": "root", "phon": "ˈkɒm", "meaning": "喜剧；狂欢（com=欢宴）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "command",
+    "valid": true,
+    "phonetic": "/kəˈmɑːnd/",
+    "definition": "命令；指挥",
+    "definition_en": "to order; to be in charge of",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kə", "meaning": "完全；加强" },
+      { "text": "mand", "type": "root", "phon": "ˈmɑːnd", "meaning": "命令；委托（mand=命令）" }
+    ]
+  },
+  {
+    "word": "commander",
+    "valid": true,
+    "phonetic": "/kəˈmɑːndə/",
+    "definition": "指挥官；司令",
+    "definition_en": "a person in command",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kə", "meaning": "完全；加强" },
+      { "text": "mand", "type": "root", "phon": "ˈmɑːnd", "meaning": "命令；委托（mand=命令）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "…的人" }
+    ]
+  }
+]

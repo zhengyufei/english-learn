@@ -1,0 +1,379 @@
+[
+  {
+    "word": "peeped",
+    "valid": true,
+    "phonetic": "/piːpt/",
+    "definition": "偷看；窥视（过去式）",
+    "definition_en": "looked quickly and secretly",
+    "segments": [
+      { "text": "peep", "type": "root", "phon": "piːp", "meaning": "偷看；窥视" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "peer",
+    "valid": true,
+    "phonetic": "/pɪə/",
+    "definition": "凝视；同辈；贵族",
+    "definition_en": "to look closely; an equal",
+    "segments": [
+      { "text": "peer", "type": "root", "phon": "pɪə", "meaning": "凝视；同辈" }
+    ]
+  },
+  {
+    "word": "peered",
+    "valid": true,
+    "phonetic": "/pɪəd/",
+    "definition": "凝视（过去式）",
+    "definition_en": "looked closely or with difficulty",
+    "segments": [
+      { "text": "peer", "type": "root", "phon": "pɪə", "meaning": "凝视" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "peering",
+    "valid": true,
+    "phonetic": "/ˈpɪərɪŋ/",
+    "definition": "凝视（现在分词）",
+    "definition_en": "looking closely or with difficulty",
+    "segments": [
+      { "text": "peer", "type": "root", "phon": "pɪər", "meaning": "凝视" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "penalized",
+    "valid": true,
+    "phonetic": "/ˈpiːnəlaɪzd/",
+    "definition": "处罚；惩罚（过去式）",
+    "definition_en": "punished or disadvantaged",
+    "segments": [
+      { "text": "penal", "type": "root", "phon": "ˈpiːnəl", "meaning": "刑罚的；惩罚" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "使……；动词化" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "penalty",
+    "valid": true,
+    "phonetic": "/ˈpenəlti/",
+    "definition": "处罚；罚款；点球",
+    "definition_en": "a punishment for breaking a rule",
+    "segments": [
+      { "text": "penal", "type": "root", "phon": "ˈpiːnəl", "meaning": "刑罚的；惩罚" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "名词后缀，状态" }
+    ]
+  },
+  {
+    "word": "penetrate",
+    "valid": true,
+    "phonetic": "/ˈpenɪtreɪt/",
+    "definition": "穿透；渗入",
+    "definition_en": "to pass into or through something",
+    "segments": [
+      { "text": "penetr", "type": "root", "phon": "ˈpenɪtr", "meaning": "进入；穿入" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" }
+    ]
+  },
+  {
+    "word": "pennants",
+    "valid": true,
+    "phonetic": "/ˈpenənts/",
+    "definition": "三角旗；锦旗（复数）",
+    "definition_en": "long narrow triangular flags",
+    "segments": [
+      { "text": "pennant", "type": "root", "phon": "ˈpenənt", "meaning": "三角旗" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pennies",
+    "valid": true,
+    "phonetic": "/ˈpeniz/",
+    "definition": "便士（复数）",
+    "definition_en": "small coins; pennies",
+    "segments": [
+      { "text": "penni", "type": "root", "phon": "ˈpeni", "meaning": "便士；硬币" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pensions",
+    "valid": true,
+    "phonetic": "/ˈpenʃənz/",
+    "definition": "养老金；退休金（复数）",
+    "definition_en": "regular payments made to retired people",
+    "segments": [
+      { "text": "pens", "type": "root", "phon": "pens", "meaning": "支付；称量（源自pendere）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pent",
+    "valid": true,
+    "phonetic": "/pent/",
+    "definition": "被压抑的；被关闭的",
+    "definition_en": "shut in; confined or repressed",
+    "segments": [
+      { "text": "pent", "type": "root", "phon": "pent", "meaning": "被关闭的；压抑的" }
+    ]
+  },
+  {
+    "word": "peoples",
+    "valid": true,
+    "phonetic": "/ˈpiːpəlz/",
+    "definition": "民族；种族（复数）",
+    "definition_en": "groups of people; nations or ethnic groups",
+    "segments": [
+      { "text": "people", "type": "root", "phon": "ˈpiːpəl", "meaning": "民族；人民" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "perceive",
+    "valid": true,
+    "phonetic": "/pəˈsiːv/",
+    "definition": "察觉；感知；认为",
+    "definition_en": "to become aware of through the senses",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "pə", "meaning": "彻底；完全" },
+      { "text": "ceive", "type": "root", "phon": "siːv", "meaning": "拿取；抓住（capere）" }
+    ]
+  },
+  {
+    "word": "perceptibly",
+    "valid": true,
+    "phonetic": "/pəˈseptəbli/",
+    "definition": "可察觉地；明显地",
+    "definition_en": "in a way that can be noticed",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "pə", "meaning": "彻底；完全" },
+      { "text": "cept", "type": "root", "phon": "sept", "meaning": "拿取；抓住（capere）" },
+      { "text": "ible", "type": "suffix", "phon": "əb", "meaning": "可……的" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "perception",
+    "valid": true,
+    "phonetic": "/pəˈsepʃən/",
+    "definition": "感知；知觉；看法",
+    "definition_en": "the ability to perceive; awareness",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "pə", "meaning": "彻底；完全" },
+      { "text": "cept", "type": "root", "phon": "sept", "meaning": "拿取；抓住（capere）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "perch",
+    "valid": true,
+    "phonetic": "/pɜːtʃ/",
+    "definition": "栖息；栖木；鲈鱼",
+    "definition_en": "to sit or rest on something high",
+    "segments": [
+      { "text": "perch", "type": "root", "phon": "pɜːtʃ", "meaning": "栖息；栖木" }
+    ]
+  },
+  {
+    "word": "perched",
+    "valid": true,
+    "phonetic": "/pɜːtʃt/",
+    "definition": "栖息；位于高处（过去式）",
+    "definition_en": "rested or sat on something high",
+    "segments": [
+      { "text": "perch", "type": "root", "phon": "pɜːtʃ", "meaning": "栖息" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "perfectly",
+    "valid": true,
+    "phonetic": "/ˈpɜːfɪktli/",
+    "definition": "完美地；完全地",
+    "definition_en": "in a perfect way; completely",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "ˈpɜː", "meaning": "彻底；完全" },
+      { "text": "fect", "type": "root", "phon": "fɪkt", "meaning": "做；制作（facere）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "perfume",
+    "valid": true,
+    "phonetic": "/ˈpɜːfjuːm/",
+    "definition": "香水；香味",
+    "definition_en": "a pleasant-smelling liquid; fragrance",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "ˈpɜː", "meaning": "彻底；通过" },
+      { "text": "fume", "type": "root", "phon": "fjuːm", "meaning": "烟；气味（fumus）" }
+    ]
+  },
+  {
+    "word": "perfumed",
+    "valid": true,
+    "phonetic": "/ˈpɜːfjuːmd/",
+    "definition": "有香味的；洒香水的",
+    "definition_en": "having a pleasant smell; scented",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "ˈpɜː", "meaning": "彻底；通过" },
+      { "text": "fume", "type": "root", "phon": "fjuːm", "meaning": "烟；气味（fumus）" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/形容词" }
+    ]
+  },
+  {
+    "word": "perilous",
+    "valid": true,
+    "phonetic": "/ˈperələs/",
+    "definition": "危险的；冒险的",
+    "definition_en": "full of danger; risky",
+    "segments": [
+      { "text": "peril", "type": "root", "phon": "ˈperəl", "meaning": "危险" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "充满……的" }
+    ]
+  },
+  {
+    "word": "period",
+    "valid": true,
+    "phonetic": "/ˈpɪəriəd/",
+    "definition": "时期；时段；句号",
+    "definition_en": "a length of time",
+    "segments": [
+      { "text": "peri", "type": "prefix", "phon": "ˈpɪəri", "meaning": "周围；环绕" },
+      { "text": "od", "type": "root", "phon": "əd", "meaning": "路径；道路（hodos）" }
+    ]
+  },
+  {
+    "word": "periods",
+    "valid": true,
+    "phonetic": "/ˈpɪəriədz/",
+    "definition": "时期；时段（复数）",
+    "definition_en": "lengths of time",
+    "segments": [
+      { "text": "peri", "type": "prefix", "phon": "ˈpɪəri", "meaning": "周围；环绕" },
+      { "text": "od", "type": "root", "phon": "əd", "meaning": "路径；道路（hodos）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "permanent",
+    "valid": true,
+    "phonetic": "/ˈpɜːmənənt/",
+    "definition": "永久的；持久的",
+    "definition_en": "lasting forever; not temporary",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "ˈpɜː", "meaning": "贯穿；始终" },
+      { "text": "man", "type": "root", "phon": "mə", "meaning": "停留；保持（manere）" },
+      { "text": "ent", "type": "suffix", "phon": "nənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "perpetual",
+    "valid": true,
+    "phonetic": "/pəˈpetʃuəl/",
+    "definition": "永久的；不断的",
+    "definition_en": "never ending or changing",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "pə", "meaning": "贯穿；始终" },
+      { "text": "pet", "type": "root", "phon": "ˈpet", "meaning": "寻求；趋向（petere）" },
+      { "text": "ual", "type": "suffix", "phon": "ʃuəl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "persecute",
+    "valid": true,
+    "phonetic": "/ˈpɜːsɪkjuːt/",
+    "definition": "迫害；残害",
+    "definition_en": "to treat cruelly, especially for beliefs",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "ˈpɜː", "meaning": "彻底；贯穿" },
+      { "text": "secute", "type": "root", "phon": "sɪkjuːt", "meaning": "跟随；追逐（sequi）" }
+    ]
+  },
+  {
+    "word": "perseverance",
+    "valid": true,
+    "phonetic": "/ˌpɜːsɪˈvɪərəns/",
+    "definition": "毅力；坚持不懈",
+    "definition_en": "continued effort despite difficulty",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "ˌpɜː", "meaning": "彻底；贯穿" },
+      { "text": "severe", "type": "root", "phon": "sɪˈvɪər", "meaning": "严格；认真（severus）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "persists",
+    "valid": true,
+    "phonetic": "/pəˈsɪsts/",
+    "definition": "坚持；持续（第三人称单数）",
+    "definition_en": "continues firmly; keeps existing",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "pə", "meaning": "彻底；始终" },
+      { "text": "sist", "type": "root", "phon": "ˈsɪst", "meaning": "站立（sistere）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "personal",
+    "valid": true,
+    "phonetic": "/ˈpɜːsənəl/",
+    "definition": "个人的；私人的",
+    "definition_en": "relating to a particular person; private",
+    "segments": [
+      { "text": "person", "type": "root", "phon": "ˈpɜːsən", "meaning": "人；个人" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "personalities",
+    "valid": true,
+    "phonetic": "/ˌpɜːsəˈnælətiz/",
+    "definition": "个性；名人（复数）",
+    "definition_en": "characters; well-known people",
+    "segments": [
+      { "text": "person", "type": "root", "phon": "ˈpɜːsən", "meaning": "人；个人" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "……的（形容词）" },
+      { "text": "iti", "type": "suffix", "phon": "ˈæləti", "meaning": "名词后缀，状态" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "personality",
+    "valid": true,
+    "phonetic": "/ˌpɜːsəˈnæləti/",
+    "definition": "个性；性格；名人",
+    "definition_en": "a person's character; a famous person",
+    "segments": [
+      { "text": "person", "type": "root", "phon": "ˈpɜːsən", "meaning": "人；个人" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "……的（形容词）" },
+      { "text": "ity", "type": "suffix", "phon": "ˈæləti", "meaning": "名词后缀，状态" }
+    ]
+  },
+  {
+    "word": "perspective",
+    "valid": true,
+    "phonetic": "/pəˈspektɪv/",
+    "definition": "观点；视角；透视",
+    "definition_en": "a particular way of viewing things",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "pə", "meaning": "彻底；贯穿" },
+      { "text": "spect", "type": "root", "phon": "ˈspekt", "meaning": "看（spectare）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "名词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "persuaded",
+    "valid": true,
+    "phonetic": "/pəˈsweɪdɪd/",
+    "definition": "说服；劝服（过去式）",
+    "definition_en": "convinced someone to do something",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "pə", "meaning": "彻底；完全" },
+      { "text": "suade", "type": "root", "phon": "ˈsweɪd", "meaning": "劝告；甜言（suadere）" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  }
+]

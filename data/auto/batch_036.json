@@ -1,0 +1,316 @@
+[
+  {
+    "word": "pure",
+    "valid": true,
+    "phonetic": "/pjʊə/",
+    "definition": "纯净的；纯粹的",
+    "definition_en": "clean and not mixed with anything else",
+    "segments": [
+      { "text": "pure", "type": "root", "phon": "pjʊə", "meaning": "纯净的" }
+    ]
+  },
+  {
+    "word": "pus",
+    "valid": true,
+    "phonetic": "/pʌs/",
+    "definition": "脓",
+    "definition_en": "thick yellowish fluid from an infection",
+    "segments": [
+      { "text": "pus", "type": "root", "phon": "pʌs", "meaning": "脓" }
+    ]
+  },
+  {
+    "word": "put",
+    "valid": true,
+    "phonetic": "/pʊt/",
+    "definition": "放；放置",
+    "definition_en": "to place something somewhere",
+    "segments": [
+      { "text": "put", "type": "root", "phon": "pʊt", "meaning": "放置" }
+    ]
+  },
+  {
+    "word": "putting",
+    "valid": true,
+    "phonetic": "/ˈpʊtɪŋ/",
+    "definition": "放置（put的现在分词）",
+    "definition_en": "present participle of put",
+    "segments": [
+      { "text": "putt", "type": "root", "phon": "pʊt", "meaning": "放置" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "quarter",
+    "valid": true,
+    "phonetic": "/ˈkwɔːtə/",
+    "definition": "四分之一；一刻钟",
+    "definition_en": "one of four equal parts",
+    "segments": [
+      { "text": "quart", "type": "root", "phon": "kwɔːt", "meaning": "四分之一" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "question",
+    "valid": true,
+    "phonetic": "/ˈkwestʃən/",
+    "definition": "问题；询问",
+    "definition_en": "a sentence asking for information",
+    "segments": [
+      { "text": "quest", "type": "root", "phon": "kwest", "meaning": "寻求；探询" },
+      { "text": "ion", "type": "suffix", "phon": "tʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "quick",
+    "valid": true,
+    "phonetic": "/kwɪk/",
+    "definition": "快的；迅速的",
+    "definition_en": "moving or happening fast",
+    "segments": [
+      { "text": "quick", "type": "root", "phon": "kwɪk", "meaning": "快的" }
+    ]
+  },
+  {
+    "word": "quickly",
+    "valid": true,
+    "phonetic": "/ˈkwɪkli/",
+    "definition": "快地；迅速地",
+    "definition_en": "in a fast way",
+    "segments": [
+      { "text": "quick", "type": "root", "phon": "kwɪk", "meaning": "快的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "quiet",
+    "valid": true,
+    "phonetic": "/ˈkwaɪət/",
+    "definition": "安静的",
+    "definition_en": "making little or no noise",
+    "segments": [
+      { "text": "quiet", "type": "root", "phon": "ˈkwaɪət", "meaning": "安静的" }
+    ]
+  },
+  {
+    "word": "race",
+    "valid": true,
+    "phonetic": "/reɪs/",
+    "definition": "赛跑；比赛",
+    "definition_en": "a competition of speed",
+    "segments": [
+      { "text": "race", "type": "root", "phon": "reɪs", "meaning": "赛跑" }
+    ]
+  },
+  {
+    "word": "radio",
+    "valid": true,
+    "phonetic": "/ˈreɪdiəʊ/",
+    "definition": "收音机；无线电",
+    "definition_en": "a device for receiving broadcasts",
+    "segments": [
+      { "text": "radio", "type": "root", "phon": "ˈreɪdiəʊ", "meaning": "收音机；无线电" }
+    ]
+  },
+  {
+    "word": "rage",
+    "valid": true,
+    "phonetic": "/reɪdʒ/",
+    "definition": "盛怒；狂怒",
+    "definition_en": "violent uncontrollable anger",
+    "segments": [
+      { "text": "rage", "type": "root", "phon": "reɪdʒ", "meaning": "盛怒" }
+    ]
+  },
+  {
+    "word": "rain",
+    "valid": true,
+    "phonetic": "/reɪn/",
+    "definition": "雨；下雨",
+    "definition_en": "water falling from clouds",
+    "segments": [
+      { "text": "rain", "type": "root", "phon": "reɪn", "meaning": "雨" }
+    ]
+  },
+  {
+    "word": "rained",
+    "valid": true,
+    "phonetic": "/reɪnd/",
+    "definition": "下雨（过去式）",
+    "definition_en": "past tense of rain",
+    "segments": [
+      { "text": "rain", "type": "root", "phon": "reɪn", "meaning": "雨；下雨" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "raining",
+    "valid": true,
+    "phonetic": "/ˈreɪnɪŋ/",
+    "definition": "下雨（现在分词）",
+    "definition_en": "present participle of rain",
+    "segments": [
+      { "text": "rain", "type": "root", "phon": "reɪn", "meaning": "雨；下雨" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "rains",
+    "valid": true,
+    "phonetic": "/reɪnz/",
+    "definition": "下雨（第三人称单数）；雨",
+    "definition_en": "third person singular / plural of rain",
+    "segments": [
+      { "text": "rain", "type": "root", "phon": "reɪn", "meaning": "雨；下雨" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数后缀" }
+    ]
+  },
+  {
+    "word": "rakes",
+    "valid": true,
+    "phonetic": "/reɪks/",
+    "definition": "耙子（复数）；用耙子耙",
+    "definition_en": "plural of rake / third person singular",
+    "segments": [
+      { "text": "rake", "type": "root", "phon": "reɪk", "meaning": "耙子" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "ran",
+    "valid": true,
+    "phonetic": "/ræn/",
+    "definition": "跑（run的过去式）",
+    "definition_en": "past tense of run",
+    "segments": [
+      { "text": "ran", "type": "root", "phon": "ræn", "meaning": "跑（过去式）" }
+    ]
+  },
+  {
+    "word": "rang",
+    "valid": true,
+    "phonetic": "/ræŋ/",
+    "definition": "响（ring的过去式）",
+    "definition_en": "past tense of ring",
+    "segments": [
+      { "text": "rang", "type": "root", "phon": "ræŋ", "meaning": "响（过去式）" }
+    ]
+  },
+  {
+    "word": "rat",
+    "valid": true,
+    "phonetic": "/ræt/",
+    "definition": "老鼠",
+    "definition_en": "a large rodent",
+    "segments": [
+      { "text": "rat", "type": "root", "phon": "ræt", "meaning": "老鼠" }
+    ]
+  },
+  {
+    "word": "ray",
+    "valid": true,
+    "phonetic": "/reɪ/",
+    "definition": "光线",
+    "definition_en": "a narrow beam of light",
+    "segments": [
+      { "text": "ray", "type": "root", "phon": "reɪ", "meaning": "光线" }
+    ]
+  },
+  {
+    "word": "read",
+    "valid": true,
+    "phonetic": "/riːd/",
+    "definition": "阅读；读",
+    "definition_en": "to look at and understand writing",
+    "segments": [
+      { "text": "read", "type": "root", "phon": "riːd", "meaning": "阅读" }
+    ]
+  },
+  {
+    "word": "reading",
+    "valid": true,
+    "phonetic": "/ˈriːdɪŋ/",
+    "definition": "阅读（现在分词）；读物",
+    "definition_en": "present participle of read; the act of reading",
+    "segments": [
+      { "text": "read", "type": "root", "phon": "riːd", "meaning": "阅读" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "reads",
+    "valid": true,
+    "phonetic": "/riːdz/",
+    "definition": "阅读（第三人称单数）",
+    "definition_en": "third person singular of read",
+    "segments": [
+      { "text": "read", "type": "root", "phon": "riːd", "meaning": "阅读" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "ready",
+    "valid": true,
+    "phonetic": "/ˈredi/",
+    "definition": "准备好的",
+    "definition_en": "prepared for something",
+    "segments": [
+      { "text": "ready", "type": "root", "phon": "ˈredi", "meaning": "准备好的" }
+    ]
+  },
+  {
+    "word": "real",
+    "valid": true,
+    "phonetic": "/rɪəl/",
+    "definition": "真实的；真正的",
+    "definition_en": "actually existing; not imaginary",
+    "segments": [
+      { "text": "real", "type": "root", "phon": "rɪəl", "meaning": "真实的" }
+    ]
+  },
+  {
+    "word": "really",
+    "valid": true,
+    "phonetic": "/ˈrɪəli/",
+    "definition": "真正地；确实",
+    "definition_en": "in fact; truly",
+    "segments": [
+      { "text": "real", "type": "root", "phon": "rɪəl", "meaning": "真实的" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "reasons",
+    "valid": true,
+    "phonetic": "/ˈriːznz/",
+    "definition": "原因（复数）",
+    "definition_en": "plural of reason; causes",
+    "segments": [
+      { "text": "reason", "type": "root", "phon": "ˈriːzn", "meaning": "原因；理由" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "recognize",
+    "valid": true,
+    "phonetic": "/ˈrekəɡnaɪz/",
+    "definition": "认出；识别",
+    "definition_en": "to know someone or something from before",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "re", "meaning": "再次；回" },
+      { "text": "cogn", "type": "root", "phon": "kəɡ", "meaning": "知道；认识" },
+      { "text": "ize", "type": "suffix", "phon": "naɪz", "meaning": "动词后缀" }
+    ]
+  },
+  {
+    "word": "red",
+    "valid": true,
+    "phonetic": "/red/",
+    "definition": "红色的",
+    "definition_en": "the color of blood",
+    "segments": [
+      { "text": "red", "type": "root", "phon": "red", "meaning": "红色的" }
+    ]
+  }
+]

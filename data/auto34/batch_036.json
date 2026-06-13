@@ -1,0 +1,392 @@
+[
+  {
+    "word": "emphasize",
+    "valid": true,
+    "phonetic": "/ˈemfəsaɪz/",
+    "definition": "强调；着重",
+    "definition_en": "to give special importance to something",
+    "segments": [
+      { "text": "emphas", "type": "root", "phon": "ˈemfəs", "meaning": "强调；显示" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "使……（动词后缀）" }
+    ]
+  },
+  {
+    "word": "empire",
+    "valid": true,
+    "phonetic": "/ˈempaɪə/",
+    "definition": "帝国",
+    "definition_en": "a group of states ruled by one supreme authority",
+    "segments": [
+      { "text": "em", "type": "prefix", "phon": "em", "meaning": "在……之中（in-变体）" },
+      { "text": "pire", "type": "root", "phon": "paɪə", "meaning": "命令；统治（par/imper=命令）" }
+    ]
+  },
+  {
+    "word": "employing",
+    "valid": true,
+    "phonetic": "/ɪmˈplɔɪɪŋ/",
+    "definition": "雇用；运用",
+    "definition_en": "giving work to or making use of",
+    "segments": [
+      { "text": "em", "type": "prefix", "phon": "ɪm", "meaning": "使……（in-变体）" },
+      { "text": "ploy", "type": "root", "phon": "ˈplɔɪ", "meaning": "折叠；使用（plic/ply=折）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行时（动名词后缀）" }
+    ]
+  },
+  {
+    "word": "enable",
+    "valid": true,
+    "phonetic": "/ɪˈneɪbl/",
+    "definition": "使能够；使可能",
+    "definition_en": "to make someone able to do something",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪ", "meaning": "使……（动词前缀）" },
+      { "text": "able", "type": "root", "phon": "ˈneɪbl", "meaning": "能够的（hab/able=能）" }
+    ]
+  },
+  {
+    "word": "enables",
+    "valid": true,
+    "phonetic": "/ɪˈneɪblz/",
+    "definition": "使能够（第三人称单数）",
+    "definition_en": "makes someone able to do something",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪ", "meaning": "使……（动词前缀）" },
+      { "text": "able", "type": "root", "phon": "ˈneɪbl", "meaning": "能够的（hab/able=能）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "enclosed",
+    "valid": true,
+    "phonetic": "/ɪnˈkləʊzd/",
+    "definition": "封闭的；附上的",
+    "definition_en": "surrounded or shut in; included with",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……进入；包围" },
+      { "text": "clos", "type": "root", "phon": "ˈkləʊz", "meaning": "关闭（clud/clos=关）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "enclosing",
+    "valid": true,
+    "phonetic": "/ɪnˈkləʊzɪŋ/",
+    "definition": "围住；附上",
+    "definition_en": "surrounding or including",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……进入；包围" },
+      { "text": "clos", "type": "root", "phon": "ˈkləʊz", "meaning": "关闭（clud/clos=关）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行时（动名词后缀）" }
+    ]
+  },
+  {
+    "word": "enclosure",
+    "valid": true,
+    "phonetic": "/ɪnˈkləʊʒə/",
+    "definition": "围场；附件",
+    "definition_en": "an enclosed area; an item included with a letter",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……进入；包围" },
+      { "text": "clos", "type": "root", "phon": "ˈkləʊ", "meaning": "关闭（clud/clos=关）" },
+      { "text": "ure", "type": "suffix", "phon": "ʒə", "meaning": "动作/结果（名词后缀）" }
+    ]
+  },
+  {
+    "word": "encounter",
+    "valid": true,
+    "phonetic": "/ɪnˈkaʊntə/",
+    "definition": "遭遇；偶遇",
+    "definition_en": "to meet or come across, especially unexpectedly",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "counter", "type": "root", "phon": "ˈkaʊntə", "meaning": "相对；对面（contra=相对）" }
+    ]
+  },
+  {
+    "word": "encouraging",
+    "valid": true,
+    "phonetic": "/ɪnˈkʌrɪdʒɪŋ/",
+    "definition": "鼓舞的；激励的",
+    "definition_en": "giving support, confidence, or hope",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "cour", "type": "root", "phon": "ˈkʌr", "meaning": "心；勇气（cor/cour=心）" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "状态（名词后缀）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词（形容词化）" }
+    ]
+  },
+  {
+    "word": "encroaching",
+    "valid": true,
+    "phonetic": "/ɪnˈkrəʊtʃɪŋ/",
+    "definition": "侵占；蚕食",
+    "definition_en": "gradually intruding on others' territory or rights",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "croach", "type": "root", "phon": "ˈkrəʊtʃ", "meaning": "钩；抓取（croc=钩）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行时（动名词后缀）" }
+    ]
+  },
+  {
+    "word": "endangering",
+    "valid": true,
+    "phonetic": "/ɪnˈdeɪndʒərɪŋ/",
+    "definition": "危及；使遭受危险",
+    "definition_en": "putting in danger or at risk",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "danger", "type": "root", "phon": "ˈdeɪndʒər", "meaning": "危险" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行时（动名词后缀）" }
+    ]
+  },
+  {
+    "word": "endearing",
+    "valid": true,
+    "phonetic": "/ɪnˈdɪərɪŋ/",
+    "definition": "讨人喜欢的；惹人怜爱的",
+    "definition_en": "inspiring affection or love",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "dear", "type": "root", "phon": "ˈdɪər", "meaning": "亲爱的；珍贵的" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词（形容词化）" }
+    ]
+  },
+  {
+    "word": "endlessly",
+    "valid": true,
+    "phonetic": "/ˈendləsli/",
+    "definition": "无穷尽地；不停地",
+    "definition_en": "without limit or end; continually",
+    "segments": [
+      { "text": "end", "type": "root", "phon": "ˈend", "meaning": "末端；结束" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "没有……的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "endowed",
+    "valid": true,
+    "phonetic": "/ɪnˈdaʊd/",
+    "definition": "赋予；捐赠",
+    "definition_en": "given a quality or provided with funds",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "dow", "type": "root", "phon": "ˈdaʊ", "meaning": "给予（dot/dow=给）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "endure",
+    "valid": true,
+    "phonetic": "/ɪnˈdjʊə/",
+    "definition": "忍受；持续",
+    "definition_en": "to suffer patiently; to last",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（in-变体）" },
+      { "text": "dure", "type": "root", "phon": "ˈdjʊə", "meaning": "坚硬；持久（dur=硬）" }
+    ]
+  },
+  {
+    "word": "energetic",
+    "valid": true,
+    "phonetic": "/ˌenəˈdʒetɪk/",
+    "definition": "精力充沛的",
+    "definition_en": "showing or having great energy",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "en", "meaning": "在……之中（en-=in）" },
+      { "text": "erg", "type": "root", "phon": "əˈdʒe", "meaning": "工作；能量（erg=工作）" },
+      { "text": "etic", "type": "suffix", "phon": "tɪk", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "energize",
+    "valid": true,
+    "phonetic": "/ˈenədʒaɪz/",
+    "definition": "使有活力；供能",
+    "definition_en": "to give energy or vitality to",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ˈen", "meaning": "在……之中（en-=in）" },
+      { "text": "erg", "type": "root", "phon": "ədʒ", "meaning": "工作；能量（erg=工作）" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "使……（动词后缀）" }
+    ]
+  },
+  {
+    "word": "energy",
+    "valid": true,
+    "phonetic": "/ˈenədʒi/",
+    "definition": "能量；精力",
+    "definition_en": "the strength and vitality for activity",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ˈen", "meaning": "在……之中（en-=in）" },
+      { "text": "erg", "type": "root", "phon": "ədʒ", "meaning": "工作；能量（erg=工作）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "enforced",
+    "valid": true,
+    "phonetic": "/ɪnˈfɔːst/",
+    "definition": "强制执行的；被迫的",
+    "definition_en": "compelled or imposed by force",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "forc", "type": "root", "phon": "ˈfɔːs", "meaning": "力量（fort/forc=力）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "engrave",
+    "valid": true,
+    "phonetic": "/ɪnˈɡreɪv/",
+    "definition": "雕刻；铭记",
+    "definition_en": "to cut a design or words into a hard surface",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "grave", "type": "root", "phon": "ˈɡreɪv", "meaning": "刻；挖（graph/grave=刻写）" }
+    ]
+  },
+  {
+    "word": "engraved",
+    "valid": true,
+    "phonetic": "/ɪnˈɡreɪvd/",
+    "definition": "雕刻的；铭刻的",
+    "definition_en": "carved or cut into a surface",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "grav", "type": "root", "phon": "ˈɡreɪv", "meaning": "刻；挖（graph/grave=刻写）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "enhanced",
+    "valid": true,
+    "phonetic": "/ɪnˈhɑːnst/",
+    "definition": "增强的；提高的",
+    "definition_en": "improved or increased in quality or value",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "hanc", "type": "root", "phon": "ˈhɑːns", "meaning": "高（altus/hanc=高）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "enjoyable",
+    "valid": true,
+    "phonetic": "/ɪnˈdʒɔɪəbl/",
+    "definition": "令人愉快的",
+    "definition_en": "giving pleasure or delight",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "joy", "type": "root", "phon": "ˈdʒɔɪ", "meaning": "欢乐（gaud/joy=喜）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "enlightened",
+    "valid": true,
+    "phonetic": "/ɪnˈlaɪtnd/",
+    "definition": "开明的；有见识的",
+    "definition_en": "having or showing rational, informed understanding",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "light", "type": "root", "phon": "ˈlaɪt", "meaning": "光；照亮" },
+      { "text": "en", "type": "suffix", "phon": "n", "meaning": "使……（动词后缀）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "ensued",
+    "valid": true,
+    "phonetic": "/ɪnˈsjuːd/",
+    "definition": "接着发生；随后发生",
+    "definition_en": "happened afterwards as a result",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "在……之后（ex-/in-变体）" },
+      { "text": "su", "type": "root", "phon": "ˈsjuː", "meaning": "跟随（sequ/su=跟随）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "ensure",
+    "valid": true,
+    "phonetic": "/ɪnˈʃʊə/",
+    "definition": "确保；保证",
+    "definition_en": "to make certain that something happens",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "sure", "type": "root", "phon": "ˈʃʊə", "meaning": "确定的；安全（secur/sure=确定）" }
+    ]
+  },
+  {
+    "word": "entails",
+    "valid": true,
+    "phonetic": "/ɪnˈteɪlz/",
+    "definition": "需要；牵涉",
+    "definition_en": "involves something as a necessary part",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "tail", "type": "root", "phon": "ˈteɪl", "meaning": "切割；裁定（tali/tail=切）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "enterprise",
+    "valid": true,
+    "phonetic": "/ˈentəpraɪz/",
+    "definition": "事业；企业；进取心",
+    "definition_en": "a project or business; bold initiative",
+    "segments": [
+      { "text": "enter", "type": "prefix", "phon": "ˈentə", "meaning": "在……之间；进入（inter=之间）" },
+      { "text": "prise", "type": "root", "phon": "praɪz", "meaning": "抓取；承担（prehend/pris=抓）" }
+    ]
+  },
+  {
+    "word": "enterprising",
+    "valid": true,
+    "phonetic": "/ˈentəpraɪzɪŋ/",
+    "definition": "有进取心的；有事业心的",
+    "definition_en": "showing initiative and resourcefulness",
+    "segments": [
+      { "text": "enter", "type": "prefix", "phon": "ˈentə", "meaning": "在……之间；进入（inter=之间）" },
+      { "text": "pris", "type": "root", "phon": "praɪz", "meaning": "抓取；承担（prehend/pris=抓）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词（形容词化）" }
+    ]
+  },
+  {
+    "word": "entertainment",
+    "valid": true,
+    "phonetic": "/ˌentəˈteɪnmənt/",
+    "definition": "娱乐；消遣",
+    "definition_en": "activity that provides amusement or enjoyment",
+    "segments": [
+      { "text": "enter", "type": "prefix", "phon": "ˌentə", "meaning": "在……之间（inter=之间）" },
+      { "text": "tain", "type": "root", "phon": "ˈteɪn", "meaning": "握住；保持（ten/tain=持）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "动作/结果（名词后缀）" }
+    ]
+  },
+  {
+    "word": "enthusiasm",
+    "valid": true,
+    "phonetic": "/ɪnˈθjuːziæzəm/",
+    "definition": "热情；热忱",
+    "definition_en": "intense and eager enjoyment or interest",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "在……之中（en-=in）" },
+      { "text": "thus", "type": "root", "phon": "ˈθjuːzi", "meaning": "神（theos/thus=神）" },
+      { "text": "iasm", "type": "suffix", "phon": "æzəm", "meaning": "状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "entranced",
+    "valid": true,
+    "phonetic": "/ɪnˈtrɑːnst/",
+    "definition": "出神的；着迷的",
+    "definition_en": "filled with wonder and delight; spellbound",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使……（动词前缀）" },
+      { "text": "tranc", "type": "root", "phon": "ˈtrɑːns", "meaning": "恍惚；越过（trans=越过）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

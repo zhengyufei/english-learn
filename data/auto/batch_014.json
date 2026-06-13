@@ -1,0 +1,302 @@
+[
+  {
+    "word": "enough",
+    "valid": true,
+    "phonetic": "/ɪˈnʌf/",
+    "definition": "足够的；充足",
+    "definition_en": "as much as required",
+    "segments": [
+      { "text": "enough", "type": "root", "phon": "ɪˈnʌf", "meaning": "足够的" }
+    ]
+  },
+  {
+    "word": "enter",
+    "valid": true,
+    "phonetic": "/ˈentə/",
+    "definition": "进入",
+    "definition_en": "to come or go into",
+    "segments": [
+      { "text": "enter", "type": "root", "phon": "ˈentə", "meaning": "进入" }
+    ]
+  },
+  {
+    "word": "entered",
+    "valid": true,
+    "phonetic": "/ˈentəd/",
+    "definition": "进入（过去式）",
+    "definition_en": "came or went into (past tense)",
+    "segments": [
+      { "text": "enter", "type": "root", "phon": "ˈentə", "meaning": "进入" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "envelope",
+    "valid": true,
+    "phonetic": "/ˈenvələʊp/",
+    "definition": "信封",
+    "definition_en": "a paper cover for a letter",
+    "segments": [
+      { "text": "envelope", "type": "root", "phon": "ˈenvələʊp", "meaning": "信封" }
+    ]
+  },
+  {
+    "word": "envelopes",
+    "valid": true,
+    "phonetic": "/ˈenvələʊps/",
+    "definition": "信封（复数）",
+    "definition_en": "paper covers for letters (plural)",
+    "segments": [
+      { "text": "envelope", "type": "root", "phon": "ˈenvələʊp", "meaning": "信封" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "eon",
+    "valid": true,
+    "phonetic": "/ˈiːən/",
+    "definition": "极长的时期；万古",
+    "definition_en": "an extremely long period of time",
+    "segments": [
+      { "text": "eon", "type": "root", "phon": "ˈiːən", "meaning": "极长的时期" }
+    ]
+  },
+  {
+    "word": "ere",
+    "valid": true,
+    "phonetic": "/eə/",
+    "definition": "在…之前（古语）",
+    "definition_en": "before (archaic)",
+    "segments": [
+      { "text": "ere", "type": "root", "phon": "eə", "meaning": "在…之前" }
+    ]
+  },
+  {
+    "word": "erk",
+    "valid": false,
+    "reason": "OCR noise / not a standard English word"
+  },
+  {
+    "word": "etch",
+    "valid": true,
+    "phonetic": "/etʃ/",
+    "definition": "蚀刻；蚀镂",
+    "definition_en": "to cut a design into a surface with acid",
+    "segments": [
+      { "text": "etch", "type": "root", "phon": "etʃ", "meaning": "蚀刻" }
+    ]
+  },
+  {
+    "word": "eth",
+    "valid": false,
+    "reason": "OCR noise / bare fragment, not a standalone word"
+  },
+  {
+    "word": "eva",
+    "valid": false,
+    "reason": "proper noun / personal name"
+  },
+  {
+    "word": "eve",
+    "valid": true,
+    "phonetic": "/iːv/",
+    "definition": "前夕；前夜",
+    "definition_en": "the evening or day before an event",
+    "segments": [
+      { "text": "eve", "type": "root", "phon": "iːv", "meaning": "前夕" }
+    ]
+  },
+  {
+    "word": "even",
+    "valid": true,
+    "phonetic": "/ˈiːvn/",
+    "definition": "甚至；平的",
+    "definition_en": "used to emphasize; flat or level",
+    "segments": [
+      { "text": "even", "type": "root", "phon": "ˈiːvn", "meaning": "甚至；平的" }
+    ]
+  },
+  {
+    "word": "evening",
+    "valid": true,
+    "phonetic": "/ˈiːvnɪŋ/",
+    "definition": "傍晚；晚上",
+    "definition_en": "the end of the day and early night",
+    "segments": [
+      { "text": "evening", "type": "root", "phon": "ˈiːvnɪŋ", "meaning": "傍晚" }
+    ]
+  },
+  {
+    "word": "ever",
+    "valid": true,
+    "phonetic": "/ˈevə/",
+    "definition": "曾经；永远",
+    "definition_en": "at any time; always",
+    "segments": [
+      { "text": "ever", "type": "root", "phon": "ˈevə", "meaning": "曾经；永远" }
+    ]
+  },
+  {
+    "word": "every",
+    "valid": true,
+    "phonetic": "/ˈevri/",
+    "definition": "每一个",
+    "definition_en": "each one of a group",
+    "segments": [
+      { "text": "every", "type": "root", "phon": "ˈevri", "meaning": "每一个" }
+    ]
+  },
+  {
+    "word": "everything",
+    "valid": true,
+    "phonetic": "/ˈevriθɪŋ/",
+    "definition": "每件事；一切",
+    "definition_en": "all things",
+    "segments": [
+      { "text": "every", "type": "root", "phon": "ˈevri", "meaning": "每一个" },
+      { "text": "thing", "type": "root", "phon": "θɪŋ", "meaning": "事物" }
+    ]
+  },
+  {
+    "word": "everywhere",
+    "valid": true,
+    "phonetic": "/ˈevriweə/",
+    "definition": "到处；处处",
+    "definition_en": "in or to all places",
+    "segments": [
+      { "text": "every", "type": "root", "phon": "ˈevri", "meaning": "每一个" },
+      { "text": "where", "type": "root", "phon": "weə", "meaning": "地方" }
+    ]
+  },
+  {
+    "word": "exact",
+    "valid": true,
+    "phonetic": "/ɪɡˈzækt/",
+    "definition": "精确的；准确的",
+    "definition_en": "completely correct and precise",
+    "segments": [
+      { "text": "exact", "type": "root", "phon": "ɪɡˈzækt", "meaning": "精确的" }
+    ]
+  },
+  {
+    "word": "exam",
+    "valid": true,
+    "phonetic": "/ɪɡˈzæm/",
+    "definition": "考试",
+    "definition_en": "a test of knowledge",
+    "segments": [
+      { "text": "exam", "type": "root", "phon": "ɪɡˈzæm", "meaning": "考试" }
+    ]
+  },
+  {
+    "word": "examination",
+    "valid": true,
+    "phonetic": "/ɪɡˌzæmɪˈneɪʃn/",
+    "definition": "考试；检查",
+    "definition_en": "a test or detailed inspection",
+    "segments": [
+      { "text": "examin", "type": "root", "phon": "ɪɡˈzæmɪn", "meaning": "检查；考察" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "名词后缀（行为/状态）" }
+    ]
+  },
+  {
+    "word": "examples",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɑːmplz/",
+    "definition": "例子（复数）",
+    "definition_en": "things that illustrate a rule (plural)",
+    "segments": [
+      { "text": "example", "type": "root", "phon": "ɪɡˈzɑːmpl", "meaning": "例子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "except",
+    "valid": true,
+    "phonetic": "/ɪkˈsept/",
+    "definition": "除…之外",
+    "definition_en": "not including; other than",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "出；离开" },
+      { "text": "cept", "type": "root", "phon": "ˈsept", "meaning": "取；拿" }
+    ]
+  },
+  {
+    "word": "excited",
+    "valid": true,
+    "phonetic": "/ɪkˈsaɪtɪd/",
+    "definition": "兴奋的；激动的",
+    "definition_en": "feeling very happy and energetic",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "出；向外" },
+      { "text": "cit", "type": "root", "phon": "ˈsaɪt", "meaning": "引起；激起" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词/过去分词" }
+    ]
+  },
+  {
+    "word": "exciting",
+    "valid": true,
+    "phonetic": "/ɪkˈsaɪtɪŋ/",
+    "definition": "令人兴奋的",
+    "definition_en": "causing strong feelings of excitement",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "出；向外" },
+      { "text": "cit", "type": "root", "phon": "ˈsaɪt", "meaning": "引起；激起" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词" }
+    ]
+  },
+  {
+    "word": "excuse",
+    "valid": true,
+    "phonetic": "/ɪkˈskjuːs/",
+    "definition": "借口；原谅",
+    "definition_en": "a reason given; to forgive",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "出；离开" },
+      { "text": "cuse", "type": "root", "phon": "ˈskjuːs", "meaning": "原因；指控" }
+    ]
+  },
+  {
+    "word": "exercise",
+    "valid": true,
+    "phonetic": "/ˈeksəsaɪz/",
+    "definition": "练习；锻炼",
+    "definition_en": "physical activity or practice",
+    "segments": [
+      { "text": "exercise", "type": "root", "phon": "ˈeksəsaɪz", "meaning": "练习；锻炼" }
+    ]
+  },
+  {
+    "word": "exercises",
+    "valid": true,
+    "phonetic": "/ˈeksəsaɪzɪz/",
+    "definition": "练习（复数）",
+    "definition_en": "activities or practices (plural)",
+    "segments": [
+      { "text": "exercise", "type": "root", "phon": "ˈeksəsaɪz", "meaning": "练习；锻炼" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "expensive",
+    "valid": true,
+    "phonetic": "/ɪkˈspensɪv/",
+    "definition": "昂贵的",
+    "definition_en": "costing a lot of money",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "出；向外" },
+      { "text": "pens", "type": "root", "phon": "ˈspens", "meaning": "花费；称重" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "extra",
+    "valid": true,
+    "phonetic": "/ˈekstrə/",
+    "definition": "额外的；附加的",
+    "definition_en": "additional; more than usual",
+    "segments": [
+      { "text": "extra", "type": "root", "phon": "ˈekstrə", "meaning": "额外的" }
+    ]
+  }
+]

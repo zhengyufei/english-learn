@@ -1,0 +1,364 @@
+[
+  {
+    "word": "transmitter",
+    "valid": true,
+    "phonetic": "/trænzˈmɪtə/",
+    "definition": "发射机；传送者",
+    "definition_en": "a device that sends out signals",
+    "segments": [
+      { "text": "trans", "type": "prefix", "phon": "trænz", "meaning": "横越；穿过" },
+      { "text": "mitt", "type": "root", "phon": "ˈmɪt", "meaning": "送；发送（mit=送）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示物或人" }
+    ]
+  },
+  {
+    "word": "transporting",
+    "valid": true,
+    "phonetic": "/trænˈspɔːtɪŋ/",
+    "definition": "运输；搬运",
+    "definition_en": "carrying goods or people from one place to another",
+    "segments": [
+      { "text": "trans", "type": "prefix", "phon": "træn", "meaning": "横越；穿过" },
+      { "text": "port", "type": "root", "phon": "ˈspɔːt", "meaning": "携带（port=携带）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行时／动名词" }
+    ]
+  },
+  {
+    "word": "transverse",
+    "valid": true,
+    "phonetic": "/trænzˈvɜːs/",
+    "definition": "横向的；横断的",
+    "definition_en": "lying or extending across something",
+    "segments": [
+      { "text": "trans", "type": "prefix", "phon": "trænz", "meaning": "横越；穿过" },
+      { "text": "verse", "type": "root", "phon": "ˈvɜːs", "meaning": "转（vert/vers=转）" }
+    ]
+  },
+  {
+    "word": "traveler",
+    "valid": true,
+    "phonetic": "/ˈtrævələ/",
+    "definition": "旅行者",
+    "definition_en": "a person who travels",
+    "segments": [
+      { "text": "travel", "type": "root", "phon": "ˈtrævəl", "meaning": "旅行" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人" }
+    ]
+  },
+  {
+    "word": "traveller",
+    "valid": true,
+    "phonetic": "/ˈtrævələ/",
+    "definition": "旅行者（英式拼写）",
+    "definition_en": "a person who travels",
+    "segments": [
+      { "text": "travel", "type": "root", "phon": "ˈtrævəl", "meaning": "旅行" },
+      { "text": "l", "type": "connector", "phon": "", "meaning": "重复辅音（拼写连接）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人" }
+    ]
+  },
+  {
+    "word": "travellers",
+    "valid": true,
+    "phonetic": "/ˈtrævələz/",
+    "definition": "旅行者们",
+    "definition_en": "people who travel",
+    "segments": [
+      { "text": "travel", "type": "root", "phon": "ˈtrævəl", "meaning": "旅行" },
+      { "text": "l", "type": "connector", "phon": "", "meaning": "重复辅音（拼写连接）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "travels",
+    "valid": true,
+    "phonetic": "/ˈtrævəlz/",
+    "definition": "旅行；行程",
+    "definition_en": "journeys; acts of travelling",
+    "segments": [
+      { "text": "travel", "type": "root", "phon": "ˈtrævəl", "meaning": "旅行" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数／第三人称单数" }
+    ]
+  },
+  {
+    "word": "treasures",
+    "valid": true,
+    "phonetic": "/ˈtreʒəz/",
+    "definition": "珍宝；财富",
+    "definition_en": "valuable objects; great wealth",
+    "segments": [
+      { "text": "treasure", "type": "root", "phon": "ˈtreʒə", "meaning": "珍宝；珍藏" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数／第三人称单数" }
+    ]
+  },
+  {
+    "word": "treat",
+    "valid": true,
+    "phonetic": "/triːt/",
+    "definition": "对待；治疗；款待",
+    "definition_en": "to behave towards; to give medical care",
+    "segments": [
+      { "text": "treat", "type": "root", "phon": "triːt", "meaning": "对待；处理" }
+    ]
+  },
+  {
+    "word": "treated",
+    "valid": true,
+    "phonetic": "/ˈtriːtɪd/",
+    "definition": "对待过；治疗过",
+    "definition_en": "behaved towards; gave care to",
+    "segments": [
+      { "text": "treat", "type": "root", "phon": "ˈtriːt", "meaning": "对待；处理" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式／过去分词" }
+    ]
+  },
+  {
+    "word": "treating",
+    "valid": true,
+    "phonetic": "/ˈtriːtɪŋ/",
+    "definition": "对待；治疗",
+    "definition_en": "behaving towards; giving care to",
+    "segments": [
+      { "text": "treat", "type": "root", "phon": "ˈtriːt", "meaning": "对待；处理" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行时／动名词" }
+    ]
+  },
+  {
+    "word": "treatments",
+    "valid": true,
+    "phonetic": "/ˈtriːtmənts/",
+    "definition": "治疗；处理方法",
+    "definition_en": "medical care or ways of dealing with something",
+    "segments": [
+      { "text": "treat", "type": "root", "phon": "ˈtriːt", "meaning": "对待；治疗" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "表示行为或结果（名词）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "treaty",
+    "valid": true,
+    "phonetic": "/ˈtriːti/",
+    "definition": "条约；协定",
+    "definition_en": "a formal agreement between states",
+    "segments": [
+      { "text": "treaty", "type": "root", "phon": "ˈtriːti", "meaning": "条约；协定" }
+    ]
+  },
+  {
+    "word": "trek",
+    "valid": true,
+    "phonetic": "/trek/",
+    "definition": "长途跋涉",
+    "definition_en": "a long difficult journey on foot",
+    "segments": [
+      { "text": "trek", "type": "root", "phon": "trek", "meaning": "跋涉；长途旅行" }
+    ]
+  },
+  {
+    "word": "tremble",
+    "valid": true,
+    "phonetic": "/ˈtrembl/",
+    "definition": "颤抖；发抖",
+    "definition_en": "to shake slightly, especially from fear or cold",
+    "segments": [
+      { "text": "tremble", "type": "root", "phon": "ˈtrembl", "meaning": "颤抖" }
+    ]
+  },
+  {
+    "word": "trembling",
+    "valid": true,
+    "phonetic": "/ˈtremblɪŋ/",
+    "definition": "颤抖的；发抖",
+    "definition_en": "shaking slightly",
+    "segments": [
+      { "text": "trembl", "type": "root", "phon": "ˈtrembl", "meaning": "颤抖" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行时／动名词" }
+    ]
+  },
+  {
+    "word": "tremors",
+    "valid": true,
+    "phonetic": "/ˈtreməz/",
+    "definition": "震动；颤抖",
+    "definition_en": "shaking movements; small earthquakes",
+    "segments": [
+      { "text": "trem", "type": "root", "phon": "ˈtrem", "meaning": "颤抖；震动（trem=抖）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "表示状态或行为（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "trends",
+    "valid": true,
+    "phonetic": "/trendz/",
+    "definition": "趋势；潮流",
+    "definition_en": "general directions of change",
+    "segments": [
+      { "text": "trend", "type": "root", "phon": "trend", "meaning": "趋势" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数／第三人称单数" }
+    ]
+  },
+  {
+    "word": "trickle",
+    "valid": true,
+    "phonetic": "/ˈtrɪkl/",
+    "definition": "细流；缓缓流动",
+    "definition_en": "to flow slowly in a thin stream",
+    "segments": [
+      { "text": "trickle", "type": "root", "phon": "ˈtrɪkl", "meaning": "细流；滴流" }
+    ]
+  },
+  {
+    "word": "trifling",
+    "valid": true,
+    "phonetic": "/ˈtraɪflɪŋ/",
+    "definition": "微不足道的；琐碎的",
+    "definition_en": "unimportant; trivial",
+    "segments": [
+      { "text": "trifl", "type": "root", "phon": "ˈtraɪfl", "meaning": "琐事；小事" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀（…的）" }
+    ]
+  },
+  {
+    "word": "tripped",
+    "valid": true,
+    "phonetic": "/trɪpt/",
+    "definition": "绊倒；轻快地走",
+    "definition_en": "caught the foot and stumbled",
+    "segments": [
+      { "text": "trip", "type": "root", "phon": "trɪp", "meaning": "绊倒；旅行" },
+      { "text": "p", "type": "connector", "phon": "", "meaning": "重复辅音（拼写连接）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式／过去分词" }
+    ]
+  },
+  {
+    "word": "trips",
+    "valid": true,
+    "phonetic": "/trɪps/",
+    "definition": "旅行；绊倒",
+    "definition_en": "journeys; acts of stumbling",
+    "segments": [
+      { "text": "trip", "type": "root", "phon": "trɪp", "meaning": "旅行；绊倒" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数／第三人称单数" }
+    ]
+  },
+  {
+    "word": "triumph",
+    "valid": true,
+    "phonetic": "/ˈtraɪʌmf/",
+    "definition": "胜利；凯旋",
+    "definition_en": "a great victory or success",
+    "segments": [
+      { "text": "triumph", "type": "root", "phon": "ˈtraɪʌmf", "meaning": "胜利；凯旋" }
+    ]
+  },
+  {
+    "word": "triumphal",
+    "valid": true,
+    "phonetic": "/traɪˈʌmfl/",
+    "definition": "凯旋的；庆祝胜利的",
+    "definition_en": "celebrating a victory",
+    "segments": [
+      { "text": "triumph", "type": "root", "phon": "traɪˈʌmf", "meaning": "胜利；凯旋" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀（…的）" }
+    ]
+  },
+  {
+    "word": "triumphant",
+    "valid": true,
+    "phonetic": "/traɪˈʌmfənt/",
+    "definition": "得胜的；得意洋洋的",
+    "definition_en": "having won a victory; jubilant",
+    "segments": [
+      { "text": "triumph", "type": "root", "phon": "traɪˈʌmf", "meaning": "胜利；凯旋" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀（…的）" }
+    ]
+  },
+  {
+    "word": "triumphantly",
+    "valid": true,
+    "phonetic": "/traɪˈʌmfəntli/",
+    "definition": "得意洋洋地；胜利地",
+    "definition_en": "in a triumphant way",
+    "segments": [
+      { "text": "triumph", "type": "root", "phon": "traɪˈʌmf", "meaning": "胜利；凯旋" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀（…的）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀（…地）" }
+    ]
+  },
+  {
+    "word": "trivial",
+    "valid": true,
+    "phonetic": "/ˈtrɪviəl/",
+    "definition": "琐碎的；微不足道的",
+    "definition_en": "of little value or importance",
+    "segments": [
+      { "text": "trivi", "type": "root", "phon": "ˈtrɪvi", "meaning": "三岔路口；琐事（trivium）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀（…的）" }
+    ]
+  },
+  {
+    "word": "troop",
+    "valid": true,
+    "phonetic": "/truːp/",
+    "definition": "部队；一群",
+    "definition_en": "a group of soldiers or people",
+    "segments": [
+      { "text": "troop", "type": "root", "phon": "truːp", "meaning": "部队；一群" }
+    ]
+  },
+  {
+    "word": "trot",
+    "valid": true,
+    "phonetic": "/trɒt/",
+    "definition": "小跑；快步走",
+    "definition_en": "to move at a pace faster than a walk",
+    "segments": [
+      { "text": "trot", "type": "root", "phon": "trɒt", "meaning": "小跑" }
+    ]
+  },
+  {
+    "word": "troubled",
+    "valid": true,
+    "phonetic": "/ˈtrʌbld/",
+    "definition": "烦恼的；动荡的",
+    "definition_en": "worried; full of problems",
+    "segments": [
+      { "text": "trouble", "type": "root", "phon": "ˈtrʌbl", "meaning": "麻烦；困扰" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式／过去分词" }
+    ]
+  },
+  {
+    "word": "troubles",
+    "valid": true,
+    "phonetic": "/ˈtrʌblz/",
+    "definition": "麻烦；困难",
+    "definition_en": "problems or difficulties",
+    "segments": [
+      { "text": "trouble", "type": "root", "phon": "ˈtrʌbl", "meaning": "麻烦；困扰" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数／第三人称单数" }
+    ]
+  },
+  {
+    "word": "trough",
+    "valid": true,
+    "phonetic": "/trɒf/",
+    "definition": "槽；低谷",
+    "definition_en": "a long container for animal food or water; a low point",
+    "segments": [
+      { "text": "trough", "type": "root", "phon": "trɒf", "meaning": "槽；低谷" }
+    ]
+  },
+  {
+    "word": "truck",
+    "valid": true,
+    "phonetic": "/trʌk/",
+    "definition": "卡车；货车",
+    "definition_en": "a large road vehicle for carrying goods",
+    "segments": [
+      { "text": "truck", "type": "root", "phon": "trʌk", "meaning": "卡车" }
+    ]
+  }
+]

@@ -1,0 +1,384 @@
+[
+  {
+    "word": "alludes",
+    "valid": true,
+    "phonetic": "/əˈluːdz/",
+    "definition": "暗指；间接提到",
+    "definition_en": "refers to something indirectly",
+    "segments": [
+      { "text": "al", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-同化）" },
+      { "text": "lud", "type": "root", "phon": "luːd", "meaning": "玩、戏（拉丁ludere）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "ally",
+    "valid": true,
+    "phonetic": "/ˈælaɪ/",
+    "definition": "盟友；结盟",
+    "definition_en": "a partner or associate, especially in war",
+    "segments": [
+      { "text": "al", "type": "prefix", "phon": "æ", "meaning": "朝向（ad-同化）" },
+      { "text": "ly", "type": "root", "phon": "laɪ", "meaning": "捆绑（拉丁ligare）" }
+    ]
+  },
+  {
+    "word": "alongside",
+    "valid": true,
+    "phonetic": "/əˌlɒŋˈsaɪd/",
+    "definition": "在……旁边；与……一起",
+    "definition_en": "next to or beside something",
+    "segments": [
+      { "text": "along", "type": "root", "phon": "əˈlɒŋ", "meaning": "沿着" },
+      { "text": "side", "type": "root", "phon": "saɪd", "meaning": "边、侧" }
+    ]
+  },
+  {
+    "word": "altered",
+    "valid": true,
+    "phonetic": "/ˈɔːltəd/",
+    "definition": "改变了的；已修改",
+    "definition_en": "changed or modified",
+    "segments": [
+      { "text": "alter", "type": "root", "phon": "ˈɔːltə", "meaning": "改变（拉丁alter=其他）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "alternates",
+    "valid": true,
+    "phonetic": "/ˈɔːltəneɪts/",
+    "definition": "交替；轮流",
+    "definition_en": "occurs in turn repeatedly",
+    "segments": [
+      { "text": "altern", "type": "root", "phon": "ˈɔːltən", "meaning": "交替（拉丁alternus）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "alternatively",
+    "valid": true,
+    "phonetic": "/ɔːlˈtɜːnətɪvli/",
+    "definition": "或者；作为替代",
+    "definition_en": "as another possibility",
+    "segments": [
+      { "text": "altern", "type": "root", "phon": "ɔːlˈtɜːn", "meaning": "交替（拉丁alternus）" },
+      { "text": "ative", "type": "suffix", "phon": "ətɪv", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "altogether",
+    "valid": true,
+    "phonetic": "/ˌɔːltəˈɡeðə/",
+    "definition": "完全；总共",
+    "definition_en": "completely; in total",
+    "segments": [
+      { "text": "al", "type": "prefix", "phon": "ɔːl", "meaning": "全部（all）" },
+      { "text": "together", "type": "root", "phon": "təˈɡeðə", "meaning": "一起" }
+    ]
+  },
+  {
+    "word": "amass",
+    "valid": true,
+    "phonetic": "/əˈmæs/",
+    "definition": "积累；聚集",
+    "definition_en": "to gather or accumulate a large amount",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-）" },
+      { "text": "mass", "type": "root", "phon": "mæs", "meaning": "团块、大量" }
+    ]
+  },
+  {
+    "word": "amazed",
+    "valid": true,
+    "phonetic": "/əˈmeɪzd/",
+    "definition": "惊讶的；大为吃惊",
+    "definition_en": "greatly surprised or astonished",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "加强（古英a-）" },
+      { "text": "maz", "type": "root", "phon": "meɪz", "meaning": "迷惑、迷宫（maze）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "amazingly",
+    "valid": true,
+    "phonetic": "/əˈmeɪzɪŋli/",
+    "definition": "惊人地；令人惊讶地",
+    "definition_en": "in a way that causes great surprise",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "加强（古英a-）" },
+      { "text": "maz", "type": "root", "phon": "meɪz", "meaning": "迷惑（maze）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "amber",
+    "valid": true,
+    "phonetic": "/ˈæmbə/",
+    "definition": "琥珀；琥珀色",
+    "definition_en": "a hard yellowish-brown fossil resin",
+    "segments": [
+      { "text": "amber", "type": "root", "phon": "ˈæmbə", "meaning": "琥珀" }
+    ]
+  },
+  {
+    "word": "ambitions",
+    "valid": true,
+    "phonetic": "/æmˈbɪʃənz/",
+    "definition": "抱负；雄心",
+    "definition_en": "strong desires to achieve something",
+    "segments": [
+      { "text": "amb", "type": "prefix", "phon": "æm", "meaning": "四处、围绕（拉丁ambi-）" },
+      { "text": "it", "type": "root", "phon": "ˈbɪ", "meaning": "走（拉丁ire=go）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "ambitious",
+    "valid": true,
+    "phonetic": "/æmˈbɪʃəs/",
+    "definition": "有抱负的；雄心勃勃的",
+    "definition_en": "having a strong desire for success",
+    "segments": [
+      { "text": "amb", "type": "prefix", "phon": "æm", "meaning": "四处、围绕（拉丁ambi-）" },
+      { "text": "it", "type": "root", "phon": "ˈbɪ", "meaning": "走（拉丁ire=go）" },
+      { "text": "ious", "type": "suffix", "phon": "ʃəs", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "amid",
+    "valid": true,
+    "phonetic": "/əˈmɪd/",
+    "definition": "在……中间；在……期间",
+    "definition_en": "in the middle of; surrounded by",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "在（古英on-）" },
+      { "text": "mid", "type": "root", "phon": "mɪd", "meaning": "中间" }
+    ]
+  },
+  {
+    "word": "ammunition",
+    "valid": true,
+    "phonetic": "/ˌæmjʊˈnɪʃən/",
+    "definition": "弹药；军火",
+    "definition_en": "bullets, shells, and other projectiles",
+    "segments": [
+      { "text": "am", "type": "prefix", "phon": "æm", "meaning": "朝向（ad-变体）" },
+      { "text": "munit", "type": "root", "phon": "mjʊˈnɪ", "meaning": "防御、城墙（拉丁munire）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "amongst",
+    "valid": true,
+    "phonetic": "/əˈmʌŋst/",
+    "definition": "在……之中",
+    "definition_en": "in the middle of; among",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "在（古英on-）" },
+      { "text": "mongst", "type": "root", "phon": "mʌŋst", "meaning": "混合、人群（古英gemang）" }
+    ]
+  },
+  {
+    "word": "amply",
+    "valid": true,
+    "phonetic": "/ˈæmpli/",
+    "definition": "充足地；丰富地",
+    "definition_en": "more than enough; sufficiently",
+    "segments": [
+      { "text": "ampl", "type": "root", "phon": "ˈæmp", "meaning": "宽广、丰富（拉丁amplus）" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "amuses",
+    "valid": true,
+    "phonetic": "/əˈmjuːzɪz/",
+    "definition": "逗乐；使发笑",
+    "definition_en": "makes someone laugh or smile",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "朝向（拉丁ad-）" },
+      { "text": "mus", "type": "root", "phon": "mjuːz", "meaning": "凝视、出神（古法muser）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "analogous",
+    "valid": true,
+    "phonetic": "/əˈnæləɡəs/",
+    "definition": "类似的；相似的",
+    "definition_en": "comparable in certain respects",
+    "segments": [
+      { "text": "ana", "type": "prefix", "phon": "ə", "meaning": "按照、向上（希腊ana-）" },
+      { "text": "log", "type": "root", "phon": "ˈnælə", "meaning": "比例、言语（希腊logos）" },
+      { "text": "ous", "type": "suffix", "phon": "ɡəs", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "analysis",
+    "valid": true,
+    "phonetic": "/əˈnæləsɪs/",
+    "definition": "分析；解析",
+    "definition_en": "detailed examination of elements",
+    "segments": [
+      { "text": "ana", "type": "prefix", "phon": "ə", "meaning": "分开、彻底（希腊ana-）" },
+      { "text": "lys", "type": "root", "phon": "ˈnælə", "meaning": "松开、分解（希腊lysis）" },
+      { "text": "is", "type": "suffix", "phon": "sɪs", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "anarchy",
+    "valid": true,
+    "phonetic": "/ˈænəki/",
+    "definition": "无政府状态；混乱",
+    "definition_en": "absence of government or order",
+    "segments": [
+      { "text": "an", "type": "prefix", "phon": "ˈæn", "meaning": "无、没有（希腊an-）" },
+      { "text": "arch", "type": "root", "phon": "ək", "meaning": "统治、首领（希腊arkhos）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "ancestors",
+    "valid": true,
+    "phonetic": "/ˈænsestəz/",
+    "definition": "祖先；祖宗",
+    "definition_en": "people from whom one is descended",
+    "segments": [
+      { "text": "an", "type": "prefix", "phon": "ˈæn", "meaning": "在前（拉丁ante-）" },
+      { "text": "cess", "type": "root", "phon": "ses", "meaning": "走（拉丁cedere）" },
+      { "text": "or", "type": "suffix", "phon": "tə", "meaning": "表人后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "anchor",
+    "valid": true,
+    "phonetic": "/ˈæŋkə/",
+    "definition": "锚；抛锚固定",
+    "definition_en": "a heavy device that holds a ship in place",
+    "segments": [
+      { "text": "anchor", "type": "root", "phon": "ˈæŋkə", "meaning": "锚（希腊ankura）" }
+    ]
+  },
+  {
+    "word": "anchored",
+    "valid": true,
+    "phonetic": "/ˈæŋkəd/",
+    "definition": "抛锚的；固定的",
+    "definition_en": "held in place by an anchor",
+    "segments": [
+      { "text": "anchor", "type": "root", "phon": "ˈæŋkə", "meaning": "锚" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "ancients",
+    "valid": true,
+    "phonetic": "/ˈeɪnʃənts/",
+    "definition": "古人；古代人",
+    "definition_en": "people who lived in ancient times",
+    "segments": [
+      { "text": "anci", "type": "root", "phon": "ˈeɪnʃ", "meaning": "前、早（拉丁ante）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词/名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "anecdote",
+    "valid": true,
+    "phonetic": "/ˈænɪkdəʊt/",
+    "definition": "轶事；趣闻",
+    "definition_en": "a short amusing or interesting story",
+    "segments": [
+      { "text": "an", "type": "prefix", "phon": "ˈæn", "meaning": "不、未（希腊an-）" },
+      { "text": "ec", "type": "prefix", "phon": "ɪk", "meaning": "出、外（希腊ek-）" },
+      { "text": "dote", "type": "root", "phon": "dəʊt", "meaning": "给予（希腊didonai）" }
+    ]
+  },
+  {
+    "word": "anger",
+    "valid": true,
+    "phonetic": "/ˈæŋɡə/",
+    "definition": "愤怒；怒火",
+    "definition_en": "a strong feeling of annoyance or hostility",
+    "segments": [
+      { "text": "anger", "type": "root", "phon": "ˈæŋɡə", "meaning": "愤怒（古诺斯angr）" }
+    ]
+  },
+  {
+    "word": "angle",
+    "valid": true,
+    "phonetic": "/ˈæŋɡl/",
+    "definition": "角度；角",
+    "definition_en": "the space between two intersecting lines",
+    "segments": [
+      { "text": "angle", "type": "root", "phon": "ˈæŋɡl", "meaning": "角（拉丁angulus）" }
+    ]
+  },
+  {
+    "word": "animal",
+    "valid": true,
+    "phonetic": "/ˈænɪml/",
+    "definition": "动物",
+    "definition_en": "a living organism that feeds and moves",
+    "segments": [
+      { "text": "anim", "type": "root", "phon": "ˈænɪm", "meaning": "气息、生命（拉丁anima）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "名词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "animals",
+    "valid": true,
+    "phonetic": "/ˈænɪmlz/",
+    "definition": "动物（复数）",
+    "definition_en": "living organisms that feed and move",
+    "segments": [
+      { "text": "anim", "type": "root", "phon": "ˈænɪm", "meaning": "气息、生命（拉丁anima）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "announcing",
+    "valid": true,
+    "phonetic": "/əˈnaʊnsɪŋ/",
+    "definition": "宣布；通告",
+    "definition_en": "making something publicly known",
+    "segments": [
+      { "text": "an", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-同化）" },
+      { "text": "nounc", "type": "root", "phon": "ˈnaʊns", "meaning": "报告、传信（拉丁nuntiare）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "annually",
+    "valid": true,
+    "phonetic": "/ˈænjuəli/",
+    "definition": "每年地；年度地",
+    "definition_en": "once every year",
+    "segments": [
+      { "text": "ann", "type": "root", "phon": "ˈæn", "meaning": "年（拉丁annus）" },
+      { "text": "u", "type": "connector", "phon": "ju", "meaning": "连接元音" },
+      { "text": "al", "type": "suffix", "phon": "ə", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "anonymous",
+    "valid": true,
+    "phonetic": "/əˈnɒnɪməs/",
+    "definition": "匿名的；无名的",
+    "definition_en": "of unknown name or identity",
+    "segments": [
+      { "text": "an", "type": "prefix", "phon": "ə", "meaning": "无、没有（希腊an-）" },
+      { "text": "onym", "type": "root", "phon": "ˈnɒnɪm", "meaning": "名字（希腊onoma）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀" }
+    ]
+  }
+]

@@ -1,0 +1,357 @@
+[
+  {
+    "word": "civil",
+    "valid": true,
+    "phonetic": "/ˈsɪvl/",
+    "definition": "公民的；文明的；民事的",
+    "definition_en": "relating to citizens or civic society; polite",
+    "segments": [
+      { "text": "civil", "type": "root", "phon": "ˈsɪvl", "meaning": "公民；市民" }
+    ]
+  },
+  {
+    "word": "civilization",
+    "valid": true,
+    "phonetic": "/ˌsɪvəlaɪˈzeɪʃn/",
+    "definition": "文明；文明社会",
+    "definition_en": "an advanced stage of human social development",
+    "segments": [
+      { "text": "civil", "type": "root", "phon": "ˈsɪvəl", "meaning": "公民；市民" },
+      { "text": "iz", "type": "suffix", "phon": "aɪz", "meaning": "使……化（动词后缀）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "……的状态/行为（名词后缀）" }
+    ]
+  },
+  {
+    "word": "civilized",
+    "valid": true,
+    "phonetic": "/ˈsɪvəlaɪzd/",
+    "definition": "文明的；有教养的",
+    "definition_en": "having an advanced or humane culture",
+    "segments": [
+      { "text": "civil", "type": "root", "phon": "ˈsɪvəl", "meaning": "公民；市民" },
+      { "text": "iz", "type": "suffix", "phon": "aɪz", "meaning": "使……化（动词后缀）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "claims",
+    "valid": true,
+    "phonetic": "/kleɪmz/",
+    "definition": "声称；索赔（第三人称单数/复数）",
+    "definition_en": "asserts; demands as a right; (plural) assertions",
+    "segments": [
+      { "text": "claim", "type": "root", "phon": "kleɪm", "meaning": "声称；要求" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "clamp",
+    "valid": true,
+    "phonetic": "/klæmp/",
+    "definition": "夹子；夹紧",
+    "definition_en": "a device to hold things tightly; to fasten",
+    "segments": [
+      { "text": "clamp", "type": "root", "phon": "klæmp", "meaning": "夹子；夹紧" }
+    ]
+  },
+  {
+    "word": "clamps",
+    "valid": true,
+    "phonetic": "/klæmps/",
+    "definition": "夹子（复数）；夹紧（第三人称单数）",
+    "definition_en": "fastening devices; fastens tightly",
+    "segments": [
+      { "text": "clamp", "type": "root", "phon": "klæmp", "meaning": "夹子；夹紧" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "clap",
+    "valid": true,
+    "phonetic": "/klæp/",
+    "definition": "拍手；鼓掌",
+    "definition_en": "to strike hands together; applaud",
+    "segments": [
+      { "text": "clap", "type": "root", "phon": "klæp", "meaning": "拍手" }
+    ]
+  },
+  {
+    "word": "clash",
+    "valid": true,
+    "phonetic": "/klæʃ/",
+    "definition": "冲突；碰撞（声）",
+    "definition_en": "a violent conflict or collision",
+    "segments": [
+      { "text": "clash", "type": "root", "phon": "klæʃ", "meaning": "冲突；碰撞" }
+    ]
+  },
+  {
+    "word": "classes",
+    "valid": true,
+    "phonetic": "/ˈklɑːsɪz/",
+    "definition": "班级；课程；阶级（复数）",
+    "definition_en": "groups of students; categories; social ranks",
+    "segments": [
+      { "text": "class", "type": "root", "phon": "klɑːs", "meaning": "班级；阶级；类别" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "classified",
+    "valid": true,
+    "phonetic": "/ˈklæsɪfaɪd/",
+    "definition": "分类的；机密的",
+    "definition_en": "arranged in categories; officially secret",
+    "segments": [
+      { "text": "class", "type": "root", "phon": "ˈklæs", "meaning": "类别；阶级" },
+      { "text": "ifi", "type": "connector", "phon": "ɪfɪ", "meaning": "连接成分（来自 -ify）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/形容词后缀" }
+    ]
+  },
+  {
+    "word": "classify",
+    "valid": true,
+    "phonetic": "/ˈklæsɪfaɪ/",
+    "definition": "分类；归类",
+    "definition_en": "to arrange in categories",
+    "segments": [
+      { "text": "class", "type": "root", "phon": "ˈklæs", "meaning": "类别；阶级" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "fy", "type": "suffix", "phon": "faɪ", "meaning": "使……化（动词后缀）" }
+    ]
+  },
+  {
+    "word": "clatter",
+    "valid": true,
+    "phonetic": "/ˈklætə/",
+    "definition": "哗啦声；发出咔嗒声",
+    "definition_en": "a continuous rattling sound",
+    "segments": [
+      { "text": "clatter", "type": "root", "phon": "ˈklætə", "meaning": "哗啦声；咔嗒声" }
+    ]
+  },
+  {
+    "word": "clause",
+    "valid": true,
+    "phonetic": "/klɔːz/",
+    "definition": "从句；条款",
+    "definition_en": "a grammatical unit; a section of a legal document",
+    "segments": [
+      { "text": "clause", "type": "root", "phon": "klɔːz", "meaning": "从句；条款" }
+    ]
+  },
+  {
+    "word": "clay",
+    "valid": true,
+    "phonetic": "/kleɪ/",
+    "definition": "黏土；陶土",
+    "definition_en": "a stiff sticky fine-grained earth",
+    "segments": [
+      { "text": "clay", "type": "root", "phon": "kleɪ", "meaning": "黏土" }
+    ]
+  },
+  {
+    "word": "cleaner",
+    "valid": true,
+    "phonetic": "/ˈkliːnə/",
+    "definition": "清洁工；清洁剂；更干净的",
+    "definition_en": "a person or substance that cleans; more clean",
+    "segments": [
+      { "text": "clean", "type": "root", "phon": "kliːn", "meaning": "干净；清洁" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "……者/物；比较级" }
+    ]
+  },
+  {
+    "word": "cleaners",
+    "valid": true,
+    "phonetic": "/ˈkliːnəz/",
+    "definition": "清洁工；干洗店（复数）",
+    "definition_en": "people or shops that clean (plural)",
+    "segments": [
+      { "text": "clean", "type": "root", "phon": "kliːn", "meaning": "干净；清洁" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "……者/物" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cleft",
+    "valid": true,
+    "phonetic": "/kleft/",
+    "definition": "裂缝；劈开的",
+    "definition_en": "a split or crack; divided",
+    "segments": [
+      { "text": "cleft", "type": "root", "phon": "kleft", "meaning": "裂缝；劈开" }
+    ]
+  },
+  {
+    "word": "clerical",
+    "valid": true,
+    "phonetic": "/ˈklerɪkl/",
+    "definition": "文书的；神职人员的",
+    "definition_en": "relating to office work or to the clergy",
+    "segments": [
+      { "text": "cleric", "type": "root", "phon": "ˈklerɪk", "meaning": "文书；神职人员" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "cleverness",
+    "valid": true,
+    "phonetic": "/ˈklevənəs/",
+    "definition": "聪明；机灵",
+    "definition_en": "the quality of being clever",
+    "segments": [
+      { "text": "clever", "type": "root", "phon": "ˈklevə", "meaning": "聪明的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "……性/状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "click",
+    "valid": true,
+    "phonetic": "/klɪk/",
+    "definition": "咔嗒声；点击",
+    "definition_en": "a short sharp sound; to press a button",
+    "segments": [
+      { "text": "click", "type": "root", "phon": "klɪk", "meaning": "咔嗒声；点击" }
+    ]
+  },
+  {
+    "word": "clicking",
+    "valid": true,
+    "phonetic": "/ˈklɪkɪŋ/",
+    "definition": "点击；发出咔嗒声（现在分词）",
+    "definition_en": "making clicking sounds; pressing (gerund)",
+    "segments": [
+      { "text": "click", "type": "root", "phon": "klɪk", "meaning": "咔嗒声；点击" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "climates",
+    "valid": true,
+    "phonetic": "/ˈklaɪmɪts/",
+    "definition": "气候（复数）",
+    "definition_en": "the weather conditions of regions (plural)",
+    "segments": [
+      { "text": "climat", "type": "root", "phon": "ˈklaɪmɪt", "meaning": "气候" },
+      { "text": "es", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "climax",
+    "valid": true,
+    "phonetic": "/ˈklaɪmæks/",
+    "definition": "高潮；顶点",
+    "definition_en": "the most intense or highest point",
+    "segments": [
+      { "text": "climax", "type": "root", "phon": "ˈklaɪmæks", "meaning": "高潮；顶点" }
+    ]
+  },
+  {
+    "word": "cling",
+    "valid": true,
+    "phonetic": "/klɪŋ/",
+    "definition": "紧抓；依附",
+    "definition_en": "to hold on tightly; to stick to",
+    "segments": [
+      { "text": "cling", "type": "root", "phon": "klɪŋ", "meaning": "紧抓；依附" }
+    ]
+  },
+  {
+    "word": "clinging",
+    "valid": true,
+    "phonetic": "/ˈklɪŋɪŋ/",
+    "definition": "紧抓的；依附的（现在分词）",
+    "definition_en": "holding on tightly; sticking (gerund)",
+    "segments": [
+      { "text": "cling", "type": "root", "phon": "klɪŋ", "meaning": "紧抓；依附" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "clog",
+    "valid": true,
+    "phonetic": "/klɒɡ/",
+    "definition": "堵塞；木屐",
+    "definition_en": "to block up; a wooden-soled shoe",
+    "segments": [
+      { "text": "clog", "type": "root", "phon": "klɒɡ", "meaning": "堵塞" }
+    ]
+  },
+  {
+    "word": "clogged",
+    "valid": true,
+    "phonetic": "/klɒɡd/",
+    "definition": "堵塞的；被阻塞（过去式）",
+    "definition_en": "blocked up (past tense/participle)",
+    "segments": [
+      { "text": "clog", "type": "root", "phon": "klɒɡ", "meaning": "堵塞" },
+      { "text": "g", "type": "connector", "phon": "", "meaning": "重复辅音（拼写变化）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "closeness",
+    "valid": true,
+    "phonetic": "/ˈkləʊsnəs/",
+    "definition": "亲密；接近",
+    "definition_en": "the state of being close or intimate",
+    "segments": [
+      { "text": "close", "type": "root", "phon": "kləʊs", "meaning": "接近的；亲密的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "……性/状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "closer",
+    "valid": true,
+    "phonetic": "/ˈkləʊsə/",
+    "definition": "更近的；更亲密的（比较级）",
+    "definition_en": "nearer; more intimate (comparative)",
+    "segments": [
+      { "text": "close", "type": "root", "phon": "kləʊs", "meaning": "接近的；亲密的" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "比较级（拼写省略e）" }
+    ]
+  },
+  {
+    "word": "cloudless",
+    "valid": true,
+    "phonetic": "/ˈklaʊdləs/",
+    "definition": "无云的；晴朗的",
+    "definition_en": "without clouds; clear",
+    "segments": [
+      { "text": "cloud", "type": "root", "phon": "klaʊd", "meaning": "云" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "无……的（否定后缀）" }
+    ]
+  },
+  {
+    "word": "clue",
+    "valid": true,
+    "phonetic": "/kluː/",
+    "definition": "线索；提示",
+    "definition_en": "a hint that helps solve a problem",
+    "segments": [
+      { "text": "clue", "type": "root", "phon": "kluː", "meaning": "线索" }
+    ]
+  },
+  {
+    "word": "clues",
+    "valid": true,
+    "phonetic": "/kluːz/",
+    "definition": "线索（复数）",
+    "definition_en": "hints that help solve problems (plural)",
+    "segments": [
+      { "text": "clue", "type": "root", "phon": "kluː", "meaning": "线索" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "clump",
+    "valid": true,
+    "phonetic": "/klʌmp/",
+    "definition": "丛；簇；块",
+    "definition_en": "a cluster or mass of something",
+    "segments": [
+      { "text": "clump", "type": "root", "phon": "klʌmp", "meaning": "丛；簇；块" }
+    ]
+  }
+]

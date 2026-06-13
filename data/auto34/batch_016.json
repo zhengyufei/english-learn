@@ -1,0 +1,367 @@
+[
+  {
+    "word": "chasm",
+    "valid": true,
+    "phonetic": "/ˈkæzəm/",
+    "definition": "深渊；裂口；分歧",
+    "definition_en": "a deep crack or gap in the ground",
+    "segments": [
+      { "text": "chasm", "type": "root", "phon": "ˈkæzəm", "meaning": "深渊；裂口" }
+    ]
+  },
+  {
+    "word": "chat",
+    "valid": true,
+    "phonetic": "/tʃæt/",
+    "definition": "闲聊；聊天",
+    "definition_en": "to talk in a friendly informal way",
+    "segments": [
+      { "text": "chat", "type": "root", "phon": "tʃæt", "meaning": "闲聊" }
+    ]
+  },
+  {
+    "word": "cheaply",
+    "valid": true,
+    "phonetic": "/ˈtʃiːpli/",
+    "definition": "便宜地；廉价地",
+    "definition_en": "at a low price",
+    "segments": [
+      { "text": "cheap", "type": "root", "phon": "tʃiːp", "meaning": "便宜的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "cheated",
+    "valid": true,
+    "phonetic": "/ˈtʃiːtɪd/",
+    "definition": "欺骗；作弊（过去式）",
+    "definition_en": "deceived or acted dishonestly (past tense)",
+    "segments": [
+      { "text": "cheat", "type": "root", "phon": "tʃiːt", "meaning": "欺骗" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "checkers",
+    "valid": true,
+    "phonetic": "/ˈtʃekəz/",
+    "definition": "跳棋；检查者们",
+    "definition_en": "the game of draughts; or people who check",
+    "segments": [
+      { "text": "check", "type": "root", "phon": "tʃek", "meaning": "检查；格子" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表人/物的后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "cheerfully",
+    "valid": true,
+    "phonetic": "/ˈtʃɪəfəli/",
+    "definition": "高兴地；愉快地",
+    "definition_en": "in a happy, cheerful way",
+    "segments": [
+      { "text": "cheer", "type": "root", "phon": "tʃɪə", "meaning": "高兴；欢呼" },
+      { "text": "ful", "type": "suffix", "phon": "fə", "meaning": "充满…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "chemical",
+    "valid": true,
+    "phonetic": "/ˈkemɪkl/",
+    "definition": "化学的；化学品",
+    "definition_en": "relating to chemistry; a substance",
+    "segments": [
+      { "text": "chemic", "type": "root", "phon": "ˈkemɪk", "meaning": "化学的（源自化学）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "cherish",
+    "valid": true,
+    "phonetic": "/ˈtʃerɪʃ/",
+    "definition": "珍爱；珍惜",
+    "definition_en": "to love and protect something dearly",
+    "segments": [
+      { "text": "cherish", "type": "root", "phon": "ˈtʃerɪʃ", "meaning": "珍爱" }
+    ]
+  },
+  {
+    "word": "chest",
+    "valid": true,
+    "phonetic": "/tʃest/",
+    "definition": "胸部；箱子",
+    "definition_en": "the front of the body; or a large box",
+    "segments": [
+      { "text": "chest", "type": "root", "phon": "tʃest", "meaning": "胸部；箱子" }
+    ]
+  },
+  {
+    "word": "chew",
+    "valid": true,
+    "phonetic": "/tʃuː/",
+    "definition": "咀嚼；嚼",
+    "definition_en": "to crush food with the teeth",
+    "segments": [
+      { "text": "chew", "type": "root", "phon": "tʃuː", "meaning": "咀嚼" }
+    ]
+  },
+  {
+    "word": "chickens",
+    "valid": true,
+    "phonetic": "/ˈtʃɪkɪnz/",
+    "definition": "鸡（复数）",
+    "definition_en": "domestic fowl (plural)",
+    "segments": [
+      { "text": "chicken", "type": "root", "phon": "ˈtʃɪkɪn", "meaning": "鸡" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "chief",
+    "valid": true,
+    "phonetic": "/tʃiːf/",
+    "definition": "首领；主要的",
+    "definition_en": "the leader; or most important",
+    "segments": [
+      { "text": "chief", "type": "root", "phon": "tʃiːf", "meaning": "首领；主要的" }
+    ]
+  },
+  {
+    "word": "chiefly",
+    "valid": true,
+    "phonetic": "/ˈtʃiːfli/",
+    "definition": "主要地；首要地",
+    "definition_en": "mainly; mostly",
+    "segments": [
+      { "text": "chief", "type": "root", "phon": "tʃiːf", "meaning": "主要的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "childish",
+    "valid": true,
+    "phonetic": "/ˈtʃaɪldɪʃ/",
+    "definition": "孩子气的；幼稚的",
+    "definition_en": "like a child; immature",
+    "segments": [
+      { "text": "child", "type": "root", "phon": "tʃaɪld", "meaning": "孩子" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "像…的；具…性质的" }
+    ]
+  },
+  {
+    "word": "chilly",
+    "valid": true,
+    "phonetic": "/ˈtʃɪli/",
+    "definition": "寒冷的；冷飕飕的",
+    "definition_en": "cold in an unpleasant way",
+    "segments": [
+      { "text": "chill", "type": "root", "phon": "tʃɪl", "meaning": "寒冷" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "china",
+    "valid": true,
+    "phonetic": "/ˈtʃaɪnə/",
+    "definition": "瓷器",
+    "definition_en": "porcelain; fine pottery",
+    "segments": [
+      { "text": "china", "type": "root", "phon": "ˈtʃaɪnə", "meaning": "瓷器" }
+    ]
+  },
+  {
+    "word": "chipped",
+    "valid": true,
+    "phonetic": "/tʃɪpt/",
+    "definition": "削；碰缺（过去式）",
+    "definition_en": "broke a small piece off (past tense)",
+    "segments": [
+      { "text": "chip", "type": "root", "phon": "tʃɪp", "meaning": "碎片；削" },
+      { "text": "p", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "chipping",
+    "valid": true,
+    "phonetic": "/ˈtʃɪpɪŋ/",
+    "definition": "削；碰缺（现在分词）",
+    "definition_en": "breaking small pieces off (present participle)",
+    "segments": [
+      { "text": "chip", "type": "root", "phon": "tʃɪp", "meaning": "碎片；削" },
+      { "text": "p", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "chocolates",
+    "valid": true,
+    "phonetic": "/ˈtʃɒkləts/",
+    "definition": "巧克力（复数）",
+    "definition_en": "sweets made of chocolate (plural)",
+    "segments": [
+      { "text": "chocolate", "type": "root", "phon": "ˈtʃɒklət", "meaning": "巧克力" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "chug",
+    "valid": true,
+    "phonetic": "/tʃʌɡ/",
+    "definition": "（机器）突突地响着行进",
+    "definition_en": "to move with a deep regular engine sound",
+    "segments": [
+      { "text": "chug", "type": "root", "phon": "tʃʌɡ", "meaning": "突突响地行进" }
+    ]
+  },
+  {
+    "word": "chugging",
+    "valid": true,
+    "phonetic": "/ˈtʃʌɡɪŋ/",
+    "definition": "突突响地行进（现在分词）",
+    "definition_en": "moving with a deep engine sound (present participle)",
+    "segments": [
+      { "text": "chug", "type": "root", "phon": "tʃʌɡ", "meaning": "突突响地行进" },
+      { "text": "g", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "chunk",
+    "valid": true,
+    "phonetic": "/tʃʌŋk/",
+    "definition": "大块；厚块",
+    "definition_en": "a thick solid piece of something",
+    "segments": [
+      { "text": "chunk", "type": "root", "phon": "tʃʌŋk", "meaning": "大块" }
+    ]
+  },
+  {
+    "word": "chunks",
+    "valid": true,
+    "phonetic": "/tʃʌŋks/",
+    "definition": "大块（复数）",
+    "definition_en": "thick solid pieces (plural)",
+    "segments": [
+      { "text": "chunk", "type": "root", "phon": "tʃʌŋk", "meaning": "大块" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "churches",
+    "valid": true,
+    "phonetic": "/ˈtʃɜːtʃɪz/",
+    "definition": "教堂（复数）",
+    "definition_en": "buildings for Christian worship (plural)",
+    "segments": [
+      { "text": "church", "type": "root", "phon": "tʃɜːtʃ", "meaning": "教堂" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "churned",
+    "valid": true,
+    "phonetic": "/tʃɜːnd/",
+    "definition": "搅动；翻腾（过去式）",
+    "definition_en": "stirred or moved violently (past tense)",
+    "segments": [
+      { "text": "churn", "type": "root", "phon": "tʃɜːn", "meaning": "搅动；翻腾" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "circles",
+    "valid": true,
+    "phonetic": "/ˈsɜːklz/",
+    "definition": "圆圈；圈子（复数）",
+    "definition_en": "round shapes; or groups (plural)",
+    "segments": [
+      { "text": "circ", "type": "root", "phon": "sɜːk", "meaning": "环；圆（circ=环绕）" },
+      { "text": "le", "type": "suffix", "phon": "l", "meaning": "名词后缀（指小）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "circuits",
+    "valid": true,
+    "phonetic": "/ˈsɜːkɪts/",
+    "definition": "电路；环行（复数）",
+    "definition_en": "electrical paths; or circular routes (plural)",
+    "segments": [
+      { "text": "circu", "type": "root", "phon": "ˈsɜːkj", "meaning": "环绕（circ=环）" },
+      { "text": "it", "type": "root", "phon": "ɪt", "meaning": "走（it=行走）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "circular",
+    "valid": true,
+    "phonetic": "/ˈsɜːkjələ/",
+    "definition": "圆形的；环形的",
+    "definition_en": "shaped like a circle; round",
+    "segments": [
+      { "text": "circul", "type": "root", "phon": "ˈsɜːkjəl", "meaning": "圆；环（circ=环）" },
+      { "text": "ar", "type": "suffix", "phon": "ə", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "circulate",
+    "valid": true,
+    "phonetic": "/ˈsɜːkjəleɪt/",
+    "definition": "循环；流通；传播",
+    "definition_en": "to move around or spread widely",
+    "segments": [
+      { "text": "circul", "type": "root", "phon": "ˈsɜːkjəl", "meaning": "圆；环（circ=环）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀（使…）" }
+    ]
+  },
+  {
+    "word": "circumstance",
+    "valid": true,
+    "phonetic": "/ˈsɜːkəmstəns/",
+    "definition": "情况；环境；境遇",
+    "definition_en": "a fact or condition affecting a situation",
+    "segments": [
+      { "text": "circum", "type": "prefix", "phon": "ˈsɜːkəm", "meaning": "围绕；周围" },
+      { "text": "st", "type": "root", "phon": "st", "meaning": "站立（sta=站）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀（状态）" }
+    ]
+  },
+  {
+    "word": "circumstances",
+    "valid": true,
+    "phonetic": "/ˈsɜːkəmstənsɪz/",
+    "definition": "情况；环境（复数）",
+    "definition_en": "facts or conditions of a situation (plural)",
+    "segments": [
+      { "text": "circum", "type": "prefix", "phon": "ˈsɜːkəm", "meaning": "围绕；周围" },
+      { "text": "st", "type": "root", "phon": "st", "meaning": "站立（sta=站）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀（状态）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "citizen",
+    "valid": true,
+    "phonetic": "/ˈsɪtɪzn/",
+    "definition": "公民；市民",
+    "definition_en": "a legally recognized member of a country",
+    "segments": [
+      { "text": "cit", "type": "root", "phon": "sɪt", "meaning": "城市（civ/cit=城/民）" },
+      { "text": "izen", "type": "suffix", "phon": "ɪzn", "meaning": "表人的名词后缀" }
+    ]
+  },
+  {
+    "word": "citizens",
+    "valid": true,
+    "phonetic": "/ˈsɪtɪznz/",
+    "definition": "公民（复数）",
+    "definition_en": "legally recognized members of a country (plural)",
+    "segments": [
+      { "text": "cit", "type": "root", "phon": "sɪt", "meaning": "城市（civ/cit=城/民）" },
+      { "text": "izen", "type": "suffix", "phon": "ɪzn", "meaning": "表人的名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  }
+]

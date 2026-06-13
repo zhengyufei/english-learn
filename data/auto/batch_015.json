@@ -1,0 +1,307 @@
+[
+  {
+    "word": "fable",
+    "valid": true,
+    "phonetic": "/ˈfeɪbl̩/",
+    "definition": "寓言；神话",
+    "definition_en": "a short story that teaches a moral, often with animals",
+    "segments": [
+      { "text": "fable", "type": "root", "phon": "ˈfeɪbl̩", "meaning": "寓言" }
+    ]
+  },
+  {
+    "word": "face",
+    "valid": true,
+    "phonetic": "/feɪs/",
+    "definition": "脸；面对",
+    "definition_en": "the front part of the head",
+    "segments": [
+      { "text": "face", "type": "root", "phon": "feɪs", "meaning": "脸" }
+    ]
+  },
+  {
+    "word": "fail",
+    "valid": true,
+    "phonetic": "/feɪl/",
+    "definition": "失败",
+    "definition_en": "to be unsuccessful",
+    "segments": [
+      { "text": "fail", "type": "root", "phon": "feɪl", "meaning": "失败" }
+    ]
+  },
+  {
+    "word": "failed",
+    "valid": true,
+    "phonetic": "/feɪld/",
+    "definition": "失败了（过去式）",
+    "definition_en": "past tense of fail",
+    "segments": [
+      { "text": "fail", "type": "root", "phon": "feɪl", "meaning": "失败" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "fain",
+    "valid": true,
+    "phonetic": "/feɪn/",
+    "definition": "乐意地；情愿地（古语）",
+    "definition_en": "gladly; willingly (archaic)",
+    "segments": [
+      { "text": "fain", "type": "root", "phon": "feɪn", "meaning": "乐意地" }
+    ]
+  },
+  {
+    "word": "fake",
+    "valid": true,
+    "phonetic": "/feɪk/",
+    "definition": "假的；伪造",
+    "definition_en": "not genuine; an imitation",
+    "segments": [
+      { "text": "fake", "type": "root", "phon": "feɪk", "meaning": "假的" }
+    ]
+  },
+  {
+    "word": "fall",
+    "valid": true,
+    "phonetic": "/fɔːl/",
+    "definition": "落下；跌倒；秋天",
+    "definition_en": "to move downward; autumn",
+    "segments": [
+      { "text": "fall", "type": "root", "phon": "fɔːl", "meaning": "落下" }
+    ]
+  },
+  {
+    "word": "fallen",
+    "valid": true,
+    "phonetic": "/ˈfɔːlən/",
+    "definition": "落下的（过去分词）",
+    "definition_en": "past participle of fall",
+    "segments": [
+      { "text": "fall", "type": "root", "phon": "fɔːl", "meaning": "落下" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "falls",
+    "valid": true,
+    "phonetic": "/fɔːlz/",
+    "definition": "落下（第三人称单数）；瀑布",
+    "definition_en": "third person singular of fall; waterfalls",
+    "segments": [
+      { "text": "fall", "type": "root", "phon": "fɔːl", "meaning": "落下" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "famed",
+    "valid": true,
+    "phonetic": "/feɪmd/",
+    "definition": "著名的",
+    "definition_en": "famous; well-known",
+    "segments": [
+      { "text": "fame", "type": "root", "phon": "feɪm", "meaning": "名声" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "形容词后缀（有…的）" }
+    ]
+  },
+  {
+    "word": "family",
+    "valid": true,
+    "phonetic": "/ˈfæməli/",
+    "definition": "家庭",
+    "definition_en": "a group of people related to each other",
+    "segments": [
+      { "text": "famil", "type": "root", "phon": "ˈfæməl", "meaning": "家庭" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "famous",
+    "valid": true,
+    "phonetic": "/ˈfeɪməs/",
+    "definition": "著名的",
+    "definition_en": "well-known",
+    "segments": [
+      { "text": "fam", "type": "root", "phon": "feɪm", "meaning": "名声" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀（充满…的）" }
+    ]
+  },
+  {
+    "word": "fare",
+    "valid": true,
+    "phonetic": "/feə/",
+    "definition": "车费；票价",
+    "definition_en": "the money paid for a journey",
+    "segments": [
+      { "text": "fare", "type": "root", "phon": "feə", "meaning": "车费" }
+    ]
+  },
+  {
+    "word": "fashion",
+    "valid": true,
+    "phonetic": "/ˈfæʃn̩/",
+    "definition": "时尚；流行式样",
+    "definition_en": "a popular style of clothes",
+    "segments": [
+      { "text": "fashion", "type": "root", "phon": "ˈfæʃn̩", "meaning": "时尚" }
+    ]
+  },
+  {
+    "word": "fashionable",
+    "valid": true,
+    "phonetic": "/ˈfæʃnəbl̩/",
+    "definition": "时髦的",
+    "definition_en": "popular at a particular time; stylish",
+    "segments": [
+      { "text": "fashion", "type": "root", "phon": "ˈfæʃn̩", "meaning": "时尚" },
+      { "text": "able", "type": "suffix", "phon": "əbl̩", "meaning": "形容词后缀（可…的）" }
+    ]
+  },
+  {
+    "word": "fat",
+    "valid": true,
+    "phonetic": "/fæt/",
+    "definition": "肥胖的；脂肪",
+    "definition_en": "having too much flesh; fatty substance",
+    "segments": [
+      { "text": "fat", "type": "root", "phon": "fæt", "meaning": "肥胖的" }
+    ]
+  },
+  {
+    "word": "father",
+    "valid": true,
+    "phonetic": "/ˈfɑːðə/",
+    "definition": "父亲",
+    "definition_en": "a male parent",
+    "segments": [
+      { "text": "father", "type": "root", "phon": "ˈfɑːðə", "meaning": "父亲" }
+    ]
+  },
+  {
+    "word": "faun",
+    "valid": true,
+    "phonetic": "/fɔːn/",
+    "definition": "（罗马神话）农牧神",
+    "definition_en": "a Roman rural deity, half man half goat",
+    "segments": [
+      { "text": "faun", "type": "root", "phon": "fɔːn", "meaning": "农牧神" }
+    ]
+  },
+  {
+    "word": "fay",
+    "valid": true,
+    "phonetic": "/feɪ/",
+    "definition": "仙女；小精灵",
+    "definition_en": "a fairy",
+    "segments": [
+      { "text": "fay", "type": "root", "phon": "feɪ", "meaning": "仙女" }
+    ]
+  },
+  {
+    "word": "faye",
+    "valid": false,
+    "reason": "专有名词/人名"
+  },
+  {
+    "word": "feat",
+    "valid": true,
+    "phonetic": "/fiːt/",
+    "definition": "功绩；壮举",
+    "definition_en": "an act showing great skill or strength",
+    "segments": [
+      { "text": "feat", "type": "root", "phon": "fiːt", "meaning": "功绩" }
+    ]
+  },
+  {
+    "word": "february",
+    "valid": true,
+    "phonetic": "/ˈfebruəri/",
+    "definition": "二月",
+    "definition_en": "the second month of the year",
+    "segments": [
+      { "text": "february", "type": "root", "phon": "ˈfebruəri", "meaning": "二月" }
+    ]
+  },
+  {
+    "word": "fee",
+    "valid": true,
+    "phonetic": "/fiː/",
+    "definition": "费用；酬金",
+    "definition_en": "a payment for a service",
+    "segments": [
+      { "text": "fee", "type": "root", "phon": "fiː", "meaning": "费用" }
+    ]
+  },
+  {
+    "word": "feel",
+    "valid": true,
+    "phonetic": "/fiːl/",
+    "definition": "感觉；摸",
+    "definition_en": "to experience a sensation",
+    "segments": [
+      { "text": "feel", "type": "root", "phon": "fiːl", "meaning": "感觉" }
+    ]
+  },
+  {
+    "word": "feels",
+    "valid": true,
+    "phonetic": "/fiːlz/",
+    "definition": "感觉（第三人称单数）",
+    "definition_en": "third person singular of feel",
+    "segments": [
+      { "text": "feel", "type": "root", "phon": "fiːl", "meaning": "感觉" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "fell",
+    "valid": true,
+    "phonetic": "/fel/",
+    "definition": "落下（fall的过去式）",
+    "definition_en": "past tense of fall",
+    "segments": [
+      { "text": "fell", "type": "root", "phon": "fel", "meaning": "落下（过去式）" }
+    ]
+  },
+  {
+    "word": "felt",
+    "valid": true,
+    "phonetic": "/felt/",
+    "definition": "感觉（feel的过去式）；毛毡",
+    "definition_en": "past tense of feel; a type of cloth",
+    "segments": [
+      { "text": "felt", "type": "root", "phon": "felt", "meaning": "感觉（过去式）" }
+    ]
+  },
+  {
+    "word": "few",
+    "valid": true,
+    "phonetic": "/fjuː/",
+    "definition": "很少；几个",
+    "definition_en": "a small number of",
+    "segments": [
+      { "text": "few", "type": "root", "phon": "fjuː", "meaning": "很少" }
+    ]
+  },
+  {
+    "word": "fewer",
+    "valid": true,
+    "phonetic": "/ˈfjuːə/",
+    "definition": "更少（few的比较级）",
+    "definition_en": "comparative of few",
+    "segments": [
+      { "text": "few", "type": "root", "phon": "fjuː", "meaning": "很少" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "fewest",
+    "valid": true,
+    "phonetic": "/ˈfjuːɪst/",
+    "definition": "最少（few的最高级）",
+    "definition_en": "superlative of few",
+    "segments": [
+      { "text": "few", "type": "root", "phon": "fjuː", "meaning": "很少" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级" }
+    ]
+  }
+]

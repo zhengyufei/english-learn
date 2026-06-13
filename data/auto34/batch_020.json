@@ -1,0 +1,402 @@
+[
+  {
+    "word": "completeness",
+    "valid": true,
+    "phonetic": "/kəmˈpliːtnəs/",
+    "definition": "完整；完备",
+    "definition_en": "the state of being complete",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；完全" },
+      { "text": "plete", "type": "root", "phon": "ˈpliːt", "meaning": "填满（plere=填）" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "表名词，状态" }
+    ]
+  },
+  {
+    "word": "complicated",
+    "valid": true,
+    "phonetic": "/ˈkɒmplɪkeɪtɪd/",
+    "definition": "复杂的；难懂的",
+    "definition_en": "consisting of many interconnected parts; difficult",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˈkɒm", "meaning": "共同；一起" },
+      { "text": "plic", "type": "root", "phon": "plɪ", "meaning": "折叠（plicare=折）" },
+      { "text": "ate", "type": "suffix", "phon": "keɪt", "meaning": "构成动词" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "complicating",
+    "valid": true,
+    "phonetic": "/ˈkɒmplɪkeɪtɪŋ/",
+    "definition": "使复杂化（进行时）",
+    "definition_en": "making something more complex",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˈkɒm", "meaning": "共同；一起" },
+      { "text": "plic", "type": "root", "phon": "plɪ", "meaning": "折叠（plicare=折）" },
+      { "text": "at", "type": "suffix", "phon": "keɪt", "meaning": "构成动词" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "complications",
+    "valid": true,
+    "phonetic": "/ˌkɒmplɪˈkeɪʃənz/",
+    "definition": "复杂情况；并发症",
+    "definition_en": "complex difficulties; medical complications",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˌkɒm", "meaning": "共同；一起" },
+      { "text": "plic", "type": "root", "phon": "plɪ", "meaning": "折叠（plicare=折）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃən", "meaning": "表名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "component",
+    "valid": true,
+    "phonetic": "/kəmˈpəʊnənt/",
+    "definition": "组成部分；部件",
+    "definition_en": "a part of a larger whole",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "pon", "type": "root", "phon": "ˈpəʊn", "meaning": "放置（ponere=放）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "表名词/形容词" }
+    ]
+  },
+  {
+    "word": "composure",
+    "valid": true,
+    "phonetic": "/kəmˈpəʊʒə/",
+    "definition": "镇定；沉着",
+    "definition_en": "calmness and self-control",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "pos", "type": "root", "phon": "ˈpəʊ", "meaning": "放置（ponere=放）" },
+      { "text": "ure", "type": "suffix", "phon": "ʒə", "meaning": "表名词，状态" }
+    ]
+  },
+  {
+    "word": "comprehend",
+    "valid": true,
+    "phonetic": "/ˌkɒmprɪˈhend/",
+    "definition": "理解；领会",
+    "definition_en": "to understand fully",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˌkɒm", "meaning": "共同；完全" },
+      { "text": "prehend", "type": "root", "phon": "prɪˈhend", "meaning": "抓住（prehendere=抓）" }
+    ]
+  },
+  {
+    "word": "comprehensive",
+    "valid": true,
+    "phonetic": "/ˌkɒmprɪˈhensɪv/",
+    "definition": "全面的；综合的",
+    "definition_en": "complete and including everything",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "ˌkɒm", "meaning": "共同；完全" },
+      { "text": "prehens", "type": "root", "phon": "prɪˈhens", "meaning": "抓住（prehendere=抓）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "表形容词" }
+    ]
+  },
+  {
+    "word": "compulsory",
+    "valid": true,
+    "phonetic": "/kəmˈpʌlsəri/",
+    "definition": "强制的；义务的",
+    "definition_en": "required by law or a rule",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；加强" },
+      { "text": "puls", "type": "root", "phon": "ˈpʌls", "meaning": "推；驱使（pellere=推）" },
+      { "text": "ory", "type": "suffix", "phon": "əri", "meaning": "表形容词" }
+    ]
+  },
+  {
+    "word": "computers",
+    "valid": true,
+    "phonetic": "/kəmˈpjuːtəz/",
+    "definition": "计算机（复数）",
+    "definition_en": "electronic devices for processing data",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "put", "type": "root", "phon": "ˈpjuːt", "meaning": "计算；思考（putare=算）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表施事者/物" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "computing",
+    "valid": true,
+    "phonetic": "/kəmˈpjuːtɪŋ/",
+    "definition": "计算；计算机科学",
+    "definition_en": "the use or operation of computers",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同；一起" },
+      { "text": "put", "type": "root", "phon": "ˈpjuːt", "meaning": "计算；思考（putare=算）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "comrades",
+    "valid": true,
+    "phonetic": "/ˈkɒmreɪdz/",
+    "definition": "同志；伙伴（复数）",
+    "definition_en": "companions or fellow members",
+    "segments": [
+      { "text": "comrade", "type": "root", "phon": "ˈkɒmreɪd", "meaning": "同志；伙伴" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "conceal",
+    "valid": true,
+    "phonetic": "/kənˈsiːl/",
+    "definition": "隐藏；隐瞒",
+    "definition_en": "to hide or keep secret",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；完全" },
+      { "text": "ceal", "type": "root", "phon": "ˈsiːl", "meaning": "藏（celare=藏）" }
+    ]
+  },
+  {
+    "word": "concealed",
+    "valid": true,
+    "phonetic": "/kənˈsiːld/",
+    "definition": "隐藏的；被藏起的",
+    "definition_en": "hidden; kept secret",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；完全" },
+      { "text": "ceal", "type": "root", "phon": "ˈsiːl", "meaning": "藏（celare=藏）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "concealing",
+    "valid": true,
+    "phonetic": "/kənˈsiːlɪŋ/",
+    "definition": "隐藏（进行时）",
+    "definition_en": "hiding or keeping secret",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；完全" },
+      { "text": "ceal", "type": "root", "phon": "ˈsiːl", "meaning": "藏（celare=藏）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "conceited",
+    "valid": true,
+    "phonetic": "/kənˈsiːtɪd/",
+    "definition": "自负的；骄傲的",
+    "definition_en": "having too high an opinion of oneself",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "ceit", "type": "root", "phon": "ˈsiːt", "meaning": "拿；想（capere=拿）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "conceivable",
+    "valid": true,
+    "phonetic": "/kənˈsiːvəbl/",
+    "definition": "可想象的；可能的",
+    "definition_en": "able to be imagined or believed",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "ceiv", "type": "root", "phon": "ˈsiːv", "meaning": "拿；构想（capere=拿）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能够……的" }
+    ]
+  },
+  {
+    "word": "conceive",
+    "valid": true,
+    "phonetic": "/kənˈsiːv/",
+    "definition": "构想；设想；怀孕",
+    "definition_en": "to form an idea; to become pregnant",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "ceive", "type": "root", "phon": "ˈsiːv", "meaning": "拿；构想（capere=拿）" }
+    ]
+  },
+  {
+    "word": "concept",
+    "valid": true,
+    "phonetic": "/ˈkɒnsept/",
+    "definition": "概念；观念",
+    "definition_en": "an abstract idea",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "ˈkɒn", "meaning": "共同；一起" },
+      { "text": "cept", "type": "root", "phon": "sept", "meaning": "拿；抓住（capere=拿）" }
+    ]
+  },
+  {
+    "word": "conception",
+    "valid": true,
+    "phonetic": "/kənˈsepʃən/",
+    "definition": "概念；构想；受孕",
+    "definition_en": "an idea; the act of conceiving",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "cept", "type": "root", "phon": "ˈsep", "meaning": "拿；抓住（capere=拿）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "表名词" }
+    ]
+  },
+  {
+    "word": "concepts",
+    "valid": true,
+    "phonetic": "/ˈkɒnsepts/",
+    "definition": "概念（复数）",
+    "definition_en": "abstract ideas",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "ˈkɒn", "meaning": "共同；一起" },
+      { "text": "cept", "type": "root", "phon": "sept", "meaning": "拿；抓住（capere=拿）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "concerned",
+    "valid": true,
+    "phonetic": "/kənˈsɜːnd/",
+    "definition": "担心的；有关的",
+    "definition_en": "worried; involved or affected",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "cern", "type": "root", "phon": "ˈsɜːn", "meaning": "筛；分辨（cernere=区分）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "concerns",
+    "valid": true,
+    "phonetic": "/kənˈsɜːnz/",
+    "definition": "担忧；关切（复数）",
+    "definition_en": "worries; matters of importance",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "cern", "type": "root", "phon": "ˈsɜːn", "meaning": "筛；分辨（cernere=区分）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "concluded",
+    "valid": true,
+    "phonetic": "/kənˈkluːdɪd/",
+    "definition": "结束；得出结论（过去式）",
+    "definition_en": "ended; reached a decision",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；完全" },
+      { "text": "clud", "type": "root", "phon": "ˈkluːd", "meaning": "关闭（claudere=关）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "concludes",
+    "valid": true,
+    "phonetic": "/kənˈkluːdz/",
+    "definition": "结束；得出结论",
+    "definition_en": "ends; reaches a conclusion",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；完全" },
+      { "text": "clud", "type": "root", "phon": "ˈkluːd", "meaning": "关闭（claudere=关）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "conclusively",
+    "valid": true,
+    "phonetic": "/kənˈkluːsɪvli/",
+    "definition": "决定性地；确凿地",
+    "definition_en": "in a way that ends all doubt",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；完全" },
+      { "text": "clus", "type": "root", "phon": "ˈkluː", "meaning": "关闭（claudere=关）" },
+      { "text": "ive", "type": "suffix", "phon": "sɪv", "meaning": "表形容词" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "concocted",
+    "valid": true,
+    "phonetic": "/kənˈkɒktɪd/",
+    "definition": "调制；编造（过去式）",
+    "definition_en": "made up or mixed together",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "coct", "type": "root", "phon": "ˈkɒkt", "meaning": "煮（coquere=煮）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "concoction",
+    "valid": true,
+    "phonetic": "/kənˈkɒkʃən/",
+    "definition": "调合物；混合物",
+    "definition_en": "a mixture made of various ingredients",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "coct", "type": "root", "phon": "ˈkɒk", "meaning": "煮（coquere=煮）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "表名词" }
+    ]
+  },
+  {
+    "word": "concoctions",
+    "valid": true,
+    "phonetic": "/kənˈkɒkʃənz/",
+    "definition": "调合物（复数）",
+    "definition_en": "mixtures of various ingredients",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "coct", "type": "root", "phon": "ˈkɒk", "meaning": "煮（coquere=煮）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "表名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "conditioned",
+    "valid": true,
+    "phonetic": "/kənˈdɪʃənd/",
+    "definition": "受制约的；适应的",
+    "definition_en": "trained or accustomed to behave in a certain way",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "dit", "type": "root", "phon": "ˈdɪ", "meaning": "说；定（dicere=说）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "表名词" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "conditioning",
+    "valid": true,
+    "phonetic": "/kənˈdɪʃənɪŋ/",
+    "definition": "条件作用；调节",
+    "definition_en": "the process of training or adjusting",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "dit", "type": "root", "phon": "ˈdɪ", "meaning": "说；定（dicere=说）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "表名词" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "conferences",
+    "valid": true,
+    "phonetic": "/ˈkɒnfərənsɪz/",
+    "definition": "会议；研讨会（复数）",
+    "definition_en": "formal meetings for discussion",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "ˈkɒn", "meaning": "共同；一起" },
+      { "text": "fer", "type": "root", "phon": "fər", "meaning": "带；携（ferre=携带）" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "表名词" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "confided",
+    "valid": true,
+    "phonetic": "/kənˈfaɪdɪd/",
+    "definition": "倾诉；吐露（过去式）",
+    "definition_en": "told a secret in trust",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；完全" },
+      { "text": "fid", "type": "root", "phon": "ˈfaɪd", "meaning": "信任（fidere=信任）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

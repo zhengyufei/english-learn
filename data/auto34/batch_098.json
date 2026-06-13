@@ -1,0 +1,359 @@
+[
+  {
+    "word": "slope",
+    "valid": true,
+    "phonetic": "/sləʊp/",
+    "definition": "斜坡；倾斜",
+    "definition_en": "a surface that goes up or down at an angle",
+    "segments": [
+      { "text": "slope", "type": "root", "phon": "sləʊp", "meaning": "斜坡" }
+    ]
+  },
+  {
+    "word": "slowest",
+    "valid": true,
+    "phonetic": "/ˈsləʊɪst/",
+    "definition": "最慢的",
+    "definition_en": "the least fast",
+    "segments": [
+      { "text": "slow", "type": "root", "phon": "sləʊ", "meaning": "慢的" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "slur",
+    "valid": true,
+    "phonetic": "/slɜː/",
+    "definition": "含糊地说；诋毁",
+    "definition_en": "to speak unclearly; a slight on reputation",
+    "segments": [
+      { "text": "slur", "type": "root", "phon": "slɜː", "meaning": "含糊说话；诋毁" }
+    ]
+  },
+  {
+    "word": "smashes",
+    "valid": true,
+    "phonetic": "/ˈsmæʃɪz/",
+    "definition": "打碎；猛击（第三人称单数）",
+    "definition_en": "breaks violently into pieces (he/she/it form)",
+    "segments": [
+      { "text": "smash", "type": "root", "phon": "smæʃ", "meaning": "打碎；猛击" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "smashing",
+    "valid": true,
+    "phonetic": "/ˈsmæʃɪŋ/",
+    "definition": "极好的；打碎（现在分词）",
+    "definition_en": "excellent; breaking violently (present participle)",
+    "segments": [
+      { "text": "smash", "type": "root", "phon": "smæʃ", "meaning": "打碎；猛击" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词" }
+    ]
+  },
+  {
+    "word": "smoker",
+    "valid": true,
+    "phonetic": "/ˈsməʊkə/",
+    "definition": "吸烟者",
+    "definition_en": "a person who smokes",
+    "segments": [
+      { "text": "smok", "type": "root", "phon": "sməʊk", "meaning": "吸烟" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "smokers",
+    "valid": true,
+    "phonetic": "/ˈsməʊkəz/",
+    "definition": "吸烟者（复数）",
+    "definition_en": "people who smoke",
+    "segments": [
+      { "text": "smok", "type": "root", "phon": "sməʊk", "meaning": "吸烟" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "smooth",
+    "valid": true,
+    "phonetic": "/smuːð/",
+    "definition": "光滑的；平稳的",
+    "definition_en": "having an even surface; without problems",
+    "segments": [
+      { "text": "smooth", "type": "root", "phon": "smuːð", "meaning": "光滑的" }
+    ]
+  },
+  {
+    "word": "smuggle",
+    "valid": true,
+    "phonetic": "/ˈsmʌɡl/",
+    "definition": "走私；偷运",
+    "definition_en": "to move goods illegally across borders",
+    "segments": [
+      { "text": "smuggle", "type": "root", "phon": "ˈsmʌɡl", "meaning": "走私" }
+    ]
+  },
+  {
+    "word": "smuggler",
+    "valid": true,
+    "phonetic": "/ˈsmʌɡlə/",
+    "definition": "走私者",
+    "definition_en": "a person who smuggles",
+    "segments": [
+      { "text": "smuggl", "type": "root", "phon": "ˈsmʌɡl", "meaning": "走私" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "smugglers",
+    "valid": true,
+    "phonetic": "/ˈsmʌɡləz/",
+    "definition": "走私者（复数）",
+    "definition_en": "people who smuggle",
+    "segments": [
+      { "text": "smuggl", "type": "root", "phon": "ˈsmʌɡl", "meaning": "走私" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "smuggling",
+    "valid": true,
+    "phonetic": "/ˈsmʌɡlɪŋ/",
+    "definition": "走私（活动）",
+    "definition_en": "the act of smuggling goods",
+    "segments": [
+      { "text": "smuggl", "type": "root", "phon": "ˈsmʌɡl", "meaning": "走私" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "snag",
+    "valid": true,
+    "phonetic": "/snæɡ/",
+    "definition": "障碍；意外问题；钩住",
+    "definition_en": "an unexpected obstacle or problem; to catch",
+    "segments": [
+      { "text": "snag", "type": "root", "phon": "snæɡ", "meaning": "障碍；钩住" }
+    ]
+  },
+  {
+    "word": "snail",
+    "valid": true,
+    "phonetic": "/sneɪl/",
+    "definition": "蜗牛",
+    "definition_en": "a small slow-moving creature with a shell",
+    "segments": [
+      { "text": "snail", "type": "root", "phon": "sneɪl", "meaning": "蜗牛" }
+    ]
+  },
+  {
+    "word": "snails",
+    "valid": true,
+    "phonetic": "/sneɪlz/",
+    "definition": "蜗牛（复数）",
+    "definition_en": "more than one snail",
+    "segments": [
+      { "text": "snail", "type": "root", "phon": "sneɪl", "meaning": "蜗牛" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "snap",
+    "valid": true,
+    "phonetic": "/snæp/",
+    "definition": "啪地折断；猛咬；快照",
+    "definition_en": "to break with a sharp sound; to bite suddenly",
+    "segments": [
+      { "text": "snap", "type": "root", "phon": "snæp", "meaning": "啪地折断；猛咬" }
+    ]
+  },
+  {
+    "word": "snapped",
+    "valid": true,
+    "phonetic": "/snæpt/",
+    "definition": "折断了；猛咬（过去式）",
+    "definition_en": "broke or bit suddenly (past tense)",
+    "segments": [
+      { "text": "snap", "type": "root", "phon": "snæp", "meaning": "啪地折断；猛咬" },
+      { "text": "ped", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "snatches",
+    "valid": true,
+    "phonetic": "/ˈsnætʃɪz/",
+    "definition": "抢夺；攫取（第三人称单数）",
+    "definition_en": "grabs quickly (he/she/it form)",
+    "segments": [
+      { "text": "snatch", "type": "root", "phon": "snætʃ", "meaning": "抢夺；攫取" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "snob",
+    "valid": true,
+    "phonetic": "/snɒb/",
+    "definition": "势利小人",
+    "definition_en": "a person who looks down on others of lower status",
+    "segments": [
+      { "text": "snob", "type": "root", "phon": "snɒb", "meaning": "势利小人" }
+    ]
+  },
+  {
+    "word": "snobbery",
+    "valid": true,
+    "phonetic": "/ˈsnɒbəri/",
+    "definition": "势利；势利的言行",
+    "definition_en": "snobbish behaviour or attitudes",
+    "segments": [
+      { "text": "snob", "type": "root", "phon": "snɒb", "meaning": "势利小人" },
+      { "text": "b", "type": "connector", "phon": "b", "meaning": "重复辅音连接" },
+      { "text": "ery", "type": "suffix", "phon": "əri", "meaning": "性质/行为" }
+    ]
+  },
+  {
+    "word": "snobs",
+    "valid": true,
+    "phonetic": "/snɒbz/",
+    "definition": "势利小人（复数）",
+    "definition_en": "people who are snobs",
+    "segments": [
+      { "text": "snob", "type": "root", "phon": "snɒb", "meaning": "势利小人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "snore",
+    "valid": true,
+    "phonetic": "/snɔː/",
+    "definition": "打鼾",
+    "definition_en": "to breathe noisily while asleep",
+    "segments": [
+      { "text": "snore", "type": "root", "phon": "snɔː", "meaning": "打鼾" }
+    ]
+  },
+  {
+    "word": "snoring",
+    "valid": true,
+    "phonetic": "/ˈsnɔːrɪŋ/",
+    "definition": "打鼾（现在分词/动名词）",
+    "definition_en": "breathing noisily while asleep",
+    "segments": [
+      { "text": "snor", "type": "root", "phon": "snɔːr", "meaning": "打鼾" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "snout",
+    "valid": true,
+    "phonetic": "/snaʊt/",
+    "definition": "（动物的）口鼻部",
+    "definition_en": "the long nose of an animal such as a pig",
+    "segments": [
+      { "text": "snout", "type": "root", "phon": "snaʊt", "meaning": "口鼻部" }
+    ]
+  },
+  {
+    "word": "snowfall",
+    "valid": true,
+    "phonetic": "/ˈsnəʊfɔːl/",
+    "definition": "降雪；降雪量",
+    "definition_en": "the falling of snow; the amount of snow that falls",
+    "segments": [
+      { "text": "snow", "type": "root", "phon": "snəʊ", "meaning": "雪" },
+      { "text": "fall", "type": "root", "phon": "fɔːl", "meaning": "落下" }
+    ]
+  },
+  {
+    "word": "soar",
+    "valid": true,
+    "phonetic": "/sɔː/",
+    "definition": "高飞；猛增",
+    "definition_en": "to fly high; to rise rapidly",
+    "segments": [
+      { "text": "soar", "type": "root", "phon": "sɔː", "meaning": "高飞；猛增" }
+    ]
+  },
+  {
+    "word": "social",
+    "valid": true,
+    "phonetic": "/ˈsəʊʃl/",
+    "definition": "社会的；社交的",
+    "definition_en": "relating to society or to companionship",
+    "segments": [
+      { "text": "soci", "type": "root", "phon": "səʊʃ", "meaning": "社会；伙伴" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "sociologist",
+    "valid": true,
+    "phonetic": "/ˌsəʊsiˈɒlədʒɪst/",
+    "definition": "社会学家",
+    "definition_en": "an expert in the study of society",
+    "segments": [
+      { "text": "soci", "type": "root", "phon": "səʊsi", "meaning": "社会" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "log", "type": "root", "phon": "lɒdʒ", "meaning": "学说；研究" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "……家/者" }
+    ]
+  },
+  {
+    "word": "software",
+    "valid": true,
+    "phonetic": "/ˈsɒftweə/",
+    "definition": "软件",
+    "definition_en": "the programs used by a computer",
+    "segments": [
+      { "text": "soft", "type": "root", "phon": "sɒft", "meaning": "软的" },
+      { "text": "ware", "type": "root", "phon": "weə", "meaning": "制品；货物" }
+    ]
+  },
+  {
+    "word": "soggy",
+    "valid": true,
+    "phonetic": "/ˈsɒɡi/",
+    "definition": "湿透的；浸水的",
+    "definition_en": "wet and soft in an unpleasant way",
+    "segments": [
+      { "text": "sogg", "type": "root", "phon": "sɒɡ", "meaning": "湿透" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "solar",
+    "valid": true,
+    "phonetic": "/ˈsəʊlə/",
+    "definition": "太阳的；太阳能的",
+    "definition_en": "relating to the sun",
+    "segments": [
+      { "text": "sol", "type": "root", "phon": "səʊl", "meaning": "太阳" },
+      { "text": "ar", "type": "suffix", "phon": "ə", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "solely",
+    "valid": true,
+    "phonetic": "/ˈsəʊlli/",
+    "definition": "仅仅；唯一地",
+    "definition_en": "only; entirely",
+    "segments": [
+      { "text": "sole", "type": "root", "phon": "səʊl", "meaning": "唯一的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "solicitor",
+    "valid": true,
+    "phonetic": "/səˈlɪsɪtə/",
+    "definition": "（英）律师；事务律师",
+    "definition_en": "a lawyer who advises clients and prepares documents",
+    "segments": [
+      { "text": "solicit", "type": "root", "phon": "səˈlɪsɪt", "meaning": "恳求；办理事务" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  }
+]

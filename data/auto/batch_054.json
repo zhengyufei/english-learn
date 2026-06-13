@@ -1,0 +1,298 @@
+[
+  {
+    "word": "work",
+    "valid": true,
+    "phonetic": "/wɜːk/",
+    "definition": "工作；劳动；起作用",
+    "definition_en": "to do a job or task; labor",
+    "segments": [
+      { "text": "work", "type": "root", "phon": "wɜːk", "meaning": "工作" }
+    ]
+  },
+  {
+    "word": "worked",
+    "valid": true,
+    "phonetic": "/wɜːkt/",
+    "definition": "工作（过去式）",
+    "definition_en": "did work (past tense)",
+    "segments": [
+      { "text": "work", "type": "root", "phon": "wɜːk", "meaning": "工作" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "working",
+    "valid": true,
+    "phonetic": "/ˈwɜːkɪŋ/",
+    "definition": "工作（进行时）；运转的",
+    "definition_en": "doing work; functioning",
+    "segments": [
+      { "text": "work", "type": "root", "phon": "wɜːk", "meaning": "工作" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "world",
+    "valid": true,
+    "phonetic": "/wɜːld/",
+    "definition": "世界",
+    "definition_en": "the earth; all people and places",
+    "segments": [
+      { "text": "world", "type": "root", "phon": "wɜːld", "meaning": "世界" }
+    ]
+  },
+  {
+    "word": "worried",
+    "valid": true,
+    "phonetic": "/ˈwʌrid/",
+    "definition": "担心的；忧虑的",
+    "definition_en": "anxious; troubled",
+    "segments": [
+      { "text": "worri", "type": "root", "phon": "ˈwʌri", "meaning": "担心" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/形容词" }
+    ]
+  },
+  {
+    "word": "worries",
+    "valid": true,
+    "phonetic": "/ˈwʌriz/",
+    "definition": "担心（第三人称单数）；忧虑（复数）",
+    "definition_en": "worries (third person / plural)",
+    "segments": [
+      { "text": "worri", "type": "root", "phon": "ˈwʌri", "meaning": "担心" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "worry",
+    "valid": true,
+    "phonetic": "/ˈwʌri/",
+    "definition": "担心；忧虑",
+    "definition_en": "to feel anxious",
+    "segments": [
+      { "text": "worry", "type": "root", "phon": "ˈwʌri", "meaning": "担心" }
+    ]
+  },
+  {
+    "word": "worse",
+    "valid": true,
+    "phonetic": "/wɜːs/",
+    "definition": "更糟的（bad的比较级）",
+    "definition_en": "more bad (comparative of bad)",
+    "segments": [
+      { "text": "worse", "type": "root", "phon": "wɜːs", "meaning": "更糟" }
+    ]
+  },
+  {
+    "word": "worst",
+    "valid": true,
+    "phonetic": "/wɜːst/",
+    "definition": "最糟的（bad的最高级）",
+    "definition_en": "most bad (superlative of bad)",
+    "segments": [
+      { "text": "worst", "type": "root", "phon": "wɜːst", "meaning": "最糟" }
+    ]
+  },
+  {
+    "word": "worth",
+    "valid": true,
+    "phonetic": "/wɜːθ/",
+    "definition": "值得；价值",
+    "definition_en": "having value; deserving",
+    "segments": [
+      { "text": "worth", "type": "root", "phon": "wɜːθ", "meaning": "价值" }
+    ]
+  },
+  {
+    "word": "wot",
+    "valid": false,
+    "reason": "OCR/方言拼写，非标准词汇"
+  },
+  {
+    "word": "would",
+    "valid": true,
+    "phonetic": "/wʊd/",
+    "definition": "将会（will的过去式）",
+    "definition_en": "past tense of will; expressing willingness",
+    "segments": [
+      { "text": "would", "type": "root", "phon": "wʊd", "meaning": "将会" }
+    ]
+  },
+  {
+    "word": "write",
+    "valid": true,
+    "phonetic": "/raɪt/",
+    "definition": "写；书写",
+    "definition_en": "to form letters or words",
+    "segments": [
+      { "text": "write", "type": "root", "phon": "raɪt", "meaning": "写" }
+    ]
+  },
+  {
+    "word": "writer",
+    "valid": true,
+    "phonetic": "/ˈraɪtə/",
+    "definition": "作家；作者",
+    "definition_en": "a person who writes",
+    "segments": [
+      { "text": "writ", "type": "root", "phon": "raɪt", "meaning": "写" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "writing",
+    "valid": true,
+    "phonetic": "/ˈraɪtɪŋ/",
+    "definition": "写作；书写；文字",
+    "definition_en": "the act of writing; written words",
+    "segments": [
+      { "text": "writ", "type": "root", "phon": "raɪt", "meaning": "写" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "written",
+    "valid": true,
+    "phonetic": "/ˈrɪtn/",
+    "definition": "写（write的过去分词）",
+    "definition_en": "past participle of write",
+    "segments": [
+      { "text": "writt", "type": "root", "phon": "ˈrɪt", "meaning": "写" },
+      { "text": "en", "type": "suffix", "phon": "n", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "wrong",
+    "valid": true,
+    "phonetic": "/rɒŋ/",
+    "definition": "错误的；不对的",
+    "definition_en": "not correct; incorrect",
+    "segments": [
+      { "text": "wrong", "type": "root", "phon": "rɒŋ", "meaning": "错误" }
+    ]
+  },
+  {
+    "word": "wrote",
+    "valid": true,
+    "phonetic": "/rəʊt/",
+    "definition": "写（write的过去式）",
+    "definition_en": "past tense of write",
+    "segments": [
+      { "text": "wrote", "type": "root", "phon": "rəʊt", "meaning": "写（过去式）" }
+    ]
+  },
+  {
+    "word": "wry",
+    "valid": true,
+    "phonetic": "/raɪ/",
+    "definition": "扭歪的；讥讽的",
+    "definition_en": "twisted; ironically humorous",
+    "segments": [
+      { "text": "wry", "type": "root", "phon": "raɪ", "meaning": "扭歪的；讥讽的" }
+    ]
+  },
+  {
+    "word": "yates",
+    "valid": false,
+    "reason": "专有名词（姓氏）"
+  },
+  {
+    "word": "yaw",
+    "valid": true,
+    "phonetic": "/jɔː/",
+    "definition": "偏航；摇摆",
+    "definition_en": "to deviate from a straight course",
+    "segments": [
+      { "text": "yaw", "type": "root", "phon": "jɔː", "meaning": "偏航" }
+    ]
+  },
+  {
+    "word": "year",
+    "valid": true,
+    "phonetic": "/jɪə/",
+    "definition": "年",
+    "definition_en": "a period of 365 days",
+    "segments": [
+      { "text": "year", "type": "root", "phon": "jɪə", "meaning": "年" }
+    ]
+  },
+  {
+    "word": "years",
+    "valid": true,
+    "phonetic": "/jɪəz/",
+    "definition": "年（复数）",
+    "definition_en": "plural of year",
+    "segments": [
+      { "text": "year", "type": "root", "phon": "jɪə", "meaning": "年" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "yellow",
+    "valid": true,
+    "phonetic": "/ˈjeləʊ/",
+    "definition": "黄色的",
+    "definition_en": "the color of lemons or gold",
+    "segments": [
+      { "text": "yellow", "type": "root", "phon": "ˈjeləʊ", "meaning": "黄色" }
+    ]
+  },
+  {
+    "word": "yer",
+    "valid": false,
+    "reason": "方言/OCR拼写，非标准词汇"
+  },
+  {
+    "word": "yet",
+    "valid": true,
+    "phonetic": "/jet/",
+    "definition": "还；尚；然而",
+    "definition_en": "up to now; still; nevertheless",
+    "segments": [
+      { "text": "yet", "type": "root", "phon": "jet", "meaning": "还；尚" }
+    ]
+  },
+  {
+    "word": "young",
+    "valid": true,
+    "phonetic": "/jʌŋ/",
+    "definition": "年轻的",
+    "definition_en": "in an early stage of life",
+    "segments": [
+      { "text": "young", "type": "root", "phon": "jʌŋ", "meaning": "年轻" }
+    ]
+  },
+  {
+    "word": "younger",
+    "valid": true,
+    "phonetic": "/ˈjʌŋɡə/",
+    "definition": "更年轻的（young的比较级）",
+    "definition_en": "comparative of young",
+    "segments": [
+      { "text": "young", "type": "root", "phon": "jʌŋ", "meaning": "年轻" },
+      { "text": "er", "type": "suffix", "phon": "ɡə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "youngest",
+    "valid": true,
+    "phonetic": "/ˈjʌŋɡɪst/",
+    "definition": "最年轻的（young的最高级）",
+    "definition_en": "superlative of young",
+    "segments": [
+      { "text": "young", "type": "root", "phon": "jʌŋ", "meaning": "年轻" },
+      { "text": "est", "type": "suffix", "phon": "ɡɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "yours",
+    "valid": true,
+    "phonetic": "/jɔːz/",
+    "definition": "你的（东西）；你们的（东西）",
+    "definition_en": "belonging to you (possessive)",
+    "segments": [
+      { "text": "your", "type": "root", "phon": "jɔː", "meaning": "你的" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "所有格" }
+    ]
+  }
+]

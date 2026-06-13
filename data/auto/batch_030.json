@@ -1,0 +1,309 @@
+[
+  {
+    "word": "nearly",
+    "valid": true,
+    "phonetic": "/ˈnɪəli/",
+    "definition": "几乎，差不多",
+    "definition_en": "almost; not quite",
+    "segments": [
+      { "text": "near", "type": "root", "phon": "nɪə", "meaning": "近的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "构成副词" }
+    ]
+  },
+  {
+    "word": "neat",
+    "valid": true,
+    "phonetic": "/niːt/",
+    "definition": "整洁的，干净的",
+    "definition_en": "tidy and clean",
+    "segments": [
+      { "text": "neat", "type": "root", "phon": "niːt", "meaning": "整洁的" }
+    ]
+  },
+  {
+    "word": "necessary",
+    "valid": true,
+    "phonetic": "/ˈnesəsəri/",
+    "definition": "必要的，必需的",
+    "definition_en": "needed; required",
+    "segments": [
+      { "text": "necessary", "type": "root", "phon": "ˈnesəsəri", "meaning": "必要的" }
+    ]
+  },
+  {
+    "word": "need",
+    "valid": true,
+    "phonetic": "/niːd/",
+    "definition": "需要",
+    "definition_en": "to require something",
+    "segments": [
+      { "text": "need", "type": "root", "phon": "niːd", "meaning": "需要" }
+    ]
+  },
+  {
+    "word": "needs",
+    "valid": true,
+    "phonetic": "/niːdz/",
+    "definition": "需要（第三人称单数）",
+    "definition_en": "requires (3rd person singular)",
+    "segments": [
+      { "text": "need", "type": "root", "phon": "niːd", "meaning": "需要" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "neither",
+    "valid": true,
+    "phonetic": "/ˈnaɪðə/",
+    "definition": "两者都不",
+    "definition_en": "not either of two",
+    "segments": [
+      { "text": "neither", "type": "root", "phon": "ˈnaɪðə", "meaning": "两者都不" }
+    ]
+  },
+  {
+    "word": "neva",
+    "valid": false,
+    "reason": "OCR/拼写错误，非标准单词（应为 never）"
+  },
+  {
+    "word": "never",
+    "valid": true,
+    "phonetic": "/ˈnevə/",
+    "definition": "从不，决不",
+    "definition_en": "at no time; not ever",
+    "segments": [
+      { "text": "never", "type": "root", "phon": "ˈnevə", "meaning": "从不" }
+    ]
+  },
+  {
+    "word": "news",
+    "valid": true,
+    "phonetic": "/njuːz/",
+    "definition": "新闻，消息",
+    "definition_en": "new information; reports of events",
+    "segments": [
+      { "text": "news", "type": "root", "phon": "njuːz", "meaning": "新闻" }
+    ]
+  },
+  {
+    "word": "newsagent",
+    "valid": true,
+    "phonetic": "/ˈnjuːzˌeɪdʒənt/",
+    "definition": "报刊经销商，报亭老板",
+    "definition_en": "a person or shop selling newspapers",
+    "segments": [
+      { "text": "news", "type": "root", "phon": "njuːz", "meaning": "新闻；报纸" },
+      { "text": "agent", "type": "root", "phon": "ˈeɪdʒənt", "meaning": "代理商" }
+    ]
+  },
+  {
+    "word": "newspaper",
+    "valid": true,
+    "phonetic": "/ˈnjuːsˌpeɪpə/",
+    "definition": "报纸",
+    "definition_en": "a printed publication of news",
+    "segments": [
+      { "text": "news", "type": "root", "phon": "njuːs", "meaning": "新闻" },
+      { "text": "paper", "type": "root", "phon": "ˈpeɪpə", "meaning": "纸；报" }
+    ]
+  },
+  {
+    "word": "newspapers",
+    "valid": true,
+    "phonetic": "/ˈnjuːsˌpeɪpəz/",
+    "definition": "报纸（复数）",
+    "definition_en": "newspapers (plural)",
+    "segments": [
+      { "text": "news", "type": "root", "phon": "njuːs", "meaning": "新闻" },
+      { "text": "paper", "type": "root", "phon": "ˈpeɪpə", "meaning": "纸；报" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "next",
+    "valid": true,
+    "phonetic": "/nekst/",
+    "definition": "下一个的；接下来",
+    "definition_en": "immediately following",
+    "segments": [
+      { "text": "next", "type": "root", "phon": "nekst", "meaning": "下一个" }
+    ]
+  },
+  {
+    "word": "nice",
+    "valid": true,
+    "phonetic": "/naɪs/",
+    "definition": "好的，令人愉快的",
+    "definition_en": "pleasant; agreeable",
+    "segments": [
+      { "text": "nice", "type": "root", "phon": "naɪs", "meaning": "好的" }
+    ]
+  },
+  {
+    "word": "nicer",
+    "valid": true,
+    "phonetic": "/ˈnaɪsə/",
+    "definition": "更好的（比较级）",
+    "definition_en": "more pleasant (comparative)",
+    "segments": [
+      { "text": "nic", "type": "root", "phon": "naɪs", "meaning": "好的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "night",
+    "valid": true,
+    "phonetic": "/naɪt/",
+    "definition": "夜晚",
+    "definition_en": "the period of darkness",
+    "segments": [
+      { "text": "night", "type": "root", "phon": "naɪt", "meaning": "夜晚" }
+    ]
+  },
+  {
+    "word": "nights",
+    "valid": true,
+    "phonetic": "/naɪts/",
+    "definition": "夜晚（复数）",
+    "definition_en": "nights (plural)",
+    "segments": [
+      { "text": "night", "type": "root", "phon": "naɪt", "meaning": "夜晚" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "nine",
+    "valid": true,
+    "phonetic": "/naɪn/",
+    "definition": "九",
+    "definition_en": "the number 9",
+    "segments": [
+      { "text": "nine", "type": "root", "phon": "naɪn", "meaning": "九" }
+    ]
+  },
+  {
+    "word": "nineteen",
+    "valid": true,
+    "phonetic": "/ˌnaɪnˈtiːn/",
+    "definition": "十九",
+    "definition_en": "the number 19",
+    "segments": [
+      { "text": "nine", "type": "root", "phon": "naɪn", "meaning": "九" },
+      { "text": "teen", "type": "suffix", "phon": "tiːn", "meaning": "十几（十三至十九）" }
+    ]
+  },
+  {
+    "word": "ninety",
+    "valid": true,
+    "phonetic": "/ˈnaɪnti/",
+    "definition": "九十",
+    "definition_en": "the number 90",
+    "segments": [
+      { "text": "nine", "type": "root", "phon": "naɪn", "meaning": "九" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "整十（数词后缀）" }
+    ]
+  },
+  {
+    "word": "no",
+    "valid": true,
+    "phonetic": "/nəʊ/",
+    "definition": "不，没有",
+    "definition_en": "not any; a negative answer",
+    "segments": [
+      { "text": "no", "type": "root", "phon": "nəʊ", "meaning": "不" }
+    ]
+  },
+  {
+    "word": "nobody",
+    "valid": true,
+    "phonetic": "/ˈnəʊbədi/",
+    "definition": "没有人",
+    "definition_en": "no person; no one",
+    "segments": [
+      { "text": "no", "type": "root", "phon": "nəʊ", "meaning": "没有" },
+      { "text": "body", "type": "root", "phon": "bədi", "meaning": "人；身体" }
+    ]
+  },
+  {
+    "word": "noise",
+    "valid": true,
+    "phonetic": "/nɔɪz/",
+    "definition": "噪音，声响",
+    "definition_en": "a loud or unpleasant sound",
+    "segments": [
+      { "text": "noise", "type": "root", "phon": "nɔɪz", "meaning": "噪音" }
+    ]
+  },
+  {
+    "word": "none",
+    "valid": true,
+    "phonetic": "/nʌn/",
+    "definition": "没有一个，毫无",
+    "definition_en": "not any; not one",
+    "segments": [
+      { "text": "none", "type": "root", "phon": "nʌn", "meaning": "没有一个" }
+    ]
+  },
+  {
+    "word": "noon",
+    "valid": true,
+    "phonetic": "/nuːn/",
+    "definition": "正午，中午",
+    "definition_en": "twelve o'clock in the day",
+    "segments": [
+      { "text": "noon", "type": "root", "phon": "nuːn", "meaning": "正午" }
+    ]
+  },
+  {
+    "word": "north",
+    "valid": true,
+    "phonetic": "/nɔːθ/",
+    "definition": "北，北方",
+    "definition_en": "the direction north",
+    "segments": [
+      { "text": "north", "type": "root", "phon": "nɔːθ", "meaning": "北方" }
+    ]
+  },
+  {
+    "word": "not",
+    "valid": true,
+    "phonetic": "/nɒt/",
+    "definition": "不，没有",
+    "definition_en": "used to form a negative",
+    "segments": [
+      { "text": "not", "type": "root", "phon": "nɒt", "meaning": "不" }
+    ]
+  },
+  {
+    "word": "note",
+    "valid": true,
+    "phonetic": "/nəʊt/",
+    "definition": "笔记，便条；注意",
+    "definition_en": "a short written record",
+    "segments": [
+      { "text": "note", "type": "root", "phon": "nəʊt", "meaning": "笔记" }
+    ]
+  },
+  {
+    "word": "nothing",
+    "valid": true,
+    "phonetic": "/ˈnʌθɪŋ/",
+    "definition": "没有东西，无事",
+    "definition_en": "not anything",
+    "segments": [
+      { "text": "no", "type": "root", "phon": "nʌ", "meaning": "没有" },
+      { "text": "thing", "type": "root", "phon": "θɪŋ", "meaning": "东西；事物" }
+    ]
+  },
+  {
+    "word": "november",
+    "valid": true,
+    "phonetic": "/nəʊˈvembə/",
+    "definition": "十一月",
+    "definition_en": "the eleventh month of the year",
+    "segments": [
+      { "text": "november", "type": "root", "phon": "nəʊˈvembə", "meaning": "十一月" }
+    ]
+  }
+]

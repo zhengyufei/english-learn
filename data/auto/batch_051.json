@@ -1,0 +1,307 @@
+[
+  {
+    "word": "vegetables",
+    "valid": true,
+    "phonetic": "/ˈvedʒtəbəlz/",
+    "definition": "蔬菜（复数）",
+    "definition_en": "edible plants (plural)",
+    "segments": [
+      { "text": "vegetable", "type": "root", "phon": "ˈvedʒtəbəl", "meaning": "蔬菜" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "verb",
+    "valid": true,
+    "phonetic": "/vɜːb/",
+    "definition": "动词",
+    "definition_en": "a word expressing action or state",
+    "segments": [
+      { "text": "verb", "type": "root", "phon": "vɜːb", "meaning": "动词" }
+    ]
+  },
+  {
+    "word": "verbs",
+    "valid": true,
+    "phonetic": "/vɜːbz/",
+    "definition": "动词（复数）",
+    "definition_en": "verbs (plural)",
+    "segments": [
+      { "text": "verb", "type": "root", "phon": "vɜːb", "meaning": "动词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "very",
+    "valid": true,
+    "phonetic": "/ˈveri/",
+    "definition": "非常，很",
+    "definition_en": "to a high degree",
+    "segments": [
+      { "text": "very", "type": "root", "phon": "ˈveri", "meaning": "非常" }
+    ]
+  },
+  {
+    "word": "vet",
+    "valid": true,
+    "phonetic": "/vet/",
+    "definition": "兽医",
+    "definition_en": "veterinarian",
+    "segments": [
+      { "text": "vet", "type": "root", "phon": "vet", "meaning": "兽医" }
+    ]
+  },
+  {
+    "word": "view",
+    "valid": true,
+    "phonetic": "/vjuː/",
+    "definition": "景色，看法",
+    "definition_en": "sight or opinion",
+    "segments": [
+      { "text": "view", "type": "root", "phon": "vjuː", "meaning": "景色" }
+    ]
+  },
+  {
+    "word": "village",
+    "valid": true,
+    "phonetic": "/ˈvɪlɪdʒ/",
+    "definition": "村庄",
+    "definition_en": "a small rural settlement",
+    "segments": [
+      { "text": "villag", "type": "root", "phon": "ˈvɪlɪdʒ", "meaning": "村" },
+      { "text": "e", "type": "suffix", "phon": "", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "visit",
+    "valid": true,
+    "phonetic": "/ˈvɪzɪt/",
+    "definition": "拜访，参观",
+    "definition_en": "to go to see",
+    "segments": [
+      { "text": "visit", "type": "root", "phon": "ˈvɪzɪt", "meaning": "拜访" }
+    ]
+  },
+  {
+    "word": "visitor",
+    "valid": true,
+    "phonetic": "/ˈvɪzɪtə/",
+    "definition": "访客",
+    "definition_en": "a person who visits",
+    "segments": [
+      { "text": "visit", "type": "root", "phon": "ˈvɪzɪt", "meaning": "拜访" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "visitors",
+    "valid": true,
+    "phonetic": "/ˈvɪzɪtəz/",
+    "definition": "访客（复数）",
+    "definition_en": "visitors (plural)",
+    "segments": [
+      { "text": "visit", "type": "root", "phon": "ˈvɪzɪt", "meaning": "拜访" },
+      { "text": "or", "type": "suffix", "phon": "tə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "voice",
+    "valid": true,
+    "phonetic": "/vɔɪs/",
+    "definition": "嗓音",
+    "definition_en": "sound made when speaking",
+    "segments": [
+      { "text": "voice", "type": "root", "phon": "vɔɪs", "meaning": "嗓音" }
+    ]
+  },
+  {
+    "word": "wad",
+    "valid": true,
+    "phonetic": "/wɒd/",
+    "definition": "一叠，一团",
+    "definition_en": "a lump or bundle",
+    "segments": [
+      { "text": "wad", "type": "root", "phon": "wɒd", "meaning": "一叠" }
+    ]
+  },
+  {
+    "word": "wain",
+    "valid": false,
+    "reason": "OCR garbage / archaic-rare, not Book 1 vocabulary"
+  },
+  {
+    "word": "wait",
+    "valid": true,
+    "phonetic": "/weɪt/",
+    "definition": "等待",
+    "definition_en": "to stay until something happens",
+    "segments": [
+      { "text": "wait", "type": "root", "phon": "weɪt", "meaning": "等待" }
+    ]
+  },
+  {
+    "word": "waited",
+    "valid": true,
+    "phonetic": "/ˈweɪtɪd/",
+    "definition": "等待（过去式）",
+    "definition_en": "waited (past tense)",
+    "segments": [
+      { "text": "wait", "type": "root", "phon": "weɪt", "meaning": "等待" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "waiting",
+    "valid": true,
+    "phonetic": "/ˈweɪtɪŋ/",
+    "definition": "等待（现在分词）",
+    "definition_en": "waiting (present participle)",
+    "segments": [
+      { "text": "wait", "type": "root", "phon": "weɪt", "meaning": "等待" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "walk",
+    "valid": true,
+    "phonetic": "/wɔːk/",
+    "definition": "走，散步",
+    "definition_en": "to move on foot",
+    "segments": [
+      { "text": "walk", "type": "root", "phon": "wɔːk", "meaning": "走" }
+    ]
+  },
+  {
+    "word": "walked",
+    "valid": true,
+    "phonetic": "/wɔːkt/",
+    "definition": "走（过去式）",
+    "definition_en": "walked (past tense)",
+    "segments": [
+      { "text": "walk", "type": "root", "phon": "wɔːk", "meaning": "走" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "walking",
+    "valid": true,
+    "phonetic": "/ˈwɔːkɪŋ/",
+    "definition": "走（现在分词）",
+    "definition_en": "walking (present participle)",
+    "segments": [
+      { "text": "walk", "type": "root", "phon": "wɔːk", "meaning": "走" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "wall",
+    "valid": true,
+    "phonetic": "/wɔːl/",
+    "definition": "墙",
+    "definition_en": "a vertical structure forming a barrier",
+    "segments": [
+      { "text": "wall", "type": "root", "phon": "wɔːl", "meaning": "墙" }
+    ]
+  },
+  {
+    "word": "wan",
+    "valid": true,
+    "phonetic": "/wɒn/",
+    "definition": "苍白的，憔悴的",
+    "definition_en": "pale, sickly",
+    "segments": [
+      { "text": "wan", "type": "root", "phon": "wɒn", "meaning": "苍白的" }
+    ]
+  },
+  {
+    "word": "wank",
+    "valid": false,
+    "reason": "vulgar slang, not Book 1 vocabulary"
+  },
+  {
+    "word": "want",
+    "valid": true,
+    "phonetic": "/wɒnt/",
+    "definition": "想要",
+    "definition_en": "to wish for",
+    "segments": [
+      { "text": "want", "type": "root", "phon": "wɒnt", "meaning": "想要" }
+    ]
+  },
+  {
+    "word": "wanted",
+    "valid": true,
+    "phonetic": "/ˈwɒntɪd/",
+    "definition": "想要（过去式）",
+    "definition_en": "wanted (past tense)",
+    "segments": [
+      { "text": "want", "type": "root", "phon": "wɒnt", "meaning": "想要" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "wanting",
+    "valid": true,
+    "phonetic": "/ˈwɒntɪŋ/",
+    "definition": "想要（现在分词）",
+    "definition_en": "wanting (present participle)",
+    "segments": [
+      { "text": "want", "type": "root", "phon": "wɒnt", "meaning": "想要" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "wants",
+    "valid": true,
+    "phonetic": "/wɒnts/",
+    "definition": "想要（第三人称单数）",
+    "definition_en": "wants (third person singular)",
+    "segments": [
+      { "text": "want", "type": "root", "phon": "wɒnt", "meaning": "想要" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "wardrobe",
+    "valid": true,
+    "phonetic": "/ˈwɔːdrəʊb/",
+    "definition": "衣柜",
+    "definition_en": "a cupboard for clothes",
+    "segments": [
+      { "text": "ward", "type": "root", "phon": "wɔːd", "meaning": "守护，存放" },
+      { "text": "robe", "type": "root", "phon": "drəʊb", "meaning": "长袍，衣物" }
+    ]
+  },
+  {
+    "word": "warm",
+    "valid": true,
+    "phonetic": "/wɔːm/",
+    "definition": "温暖的",
+    "definition_en": "moderately hot",
+    "segments": [
+      { "text": "warm", "type": "root", "phon": "wɔːm", "meaning": "温暖的" }
+    ]
+  },
+  {
+    "word": "warmly",
+    "valid": true,
+    "phonetic": "/ˈwɔːmli/",
+    "definition": "温暖地，热情地",
+    "definition_en": "in a warm manner",
+    "segments": [
+      { "text": "warm", "type": "root", "phon": "wɔːm", "meaning": "温暖的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "wash",
+    "valid": true,
+    "phonetic": "/wɒʃ/",
+    "definition": "洗",
+    "definition_en": "to clean with water",
+    "segments": [
+      { "text": "wash", "type": "root", "phon": "wɒʃ", "meaning": "洗" }
+    ]
+  }
+]

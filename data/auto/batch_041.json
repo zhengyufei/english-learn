@@ -1,0 +1,303 @@
+[
+  {
+    "word": "shirk",
+    "valid": true,
+    "phonetic": "/ʃɜːk/",
+    "definition": "逃避（责任、工作）",
+    "definition_en": "to avoid a duty or work",
+    "segments": [
+      { "text": "shirk", "type": "root", "phon": "ʃɜːk", "meaning": "逃避" }
+    ]
+  },
+  {
+    "word": "shirt",
+    "valid": true,
+    "phonetic": "/ʃɜːt/",
+    "definition": "衬衫",
+    "definition_en": "a piece of clothing worn on the upper body",
+    "segments": [
+      { "text": "shirt", "type": "root", "phon": "ʃɜːt", "meaning": "衬衫" }
+    ]
+  },
+  {
+    "word": "shirts",
+    "valid": true,
+    "phonetic": "/ʃɜːts/",
+    "definition": "衬衫（复数）",
+    "definition_en": "shirts (plural)",
+    "segments": [
+      { "text": "shirt", "type": "root", "phon": "ʃɜːt", "meaning": "衬衫" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "shoe",
+    "valid": true,
+    "phonetic": "/ʃuː/",
+    "definition": "鞋",
+    "definition_en": "a covering for the foot",
+    "segments": [
+      { "text": "shoe", "type": "root", "phon": "ʃuː", "meaning": "鞋" }
+    ]
+  },
+  {
+    "word": "shoes",
+    "valid": true,
+    "phonetic": "/ʃuːz/",
+    "definition": "鞋（复数）",
+    "definition_en": "shoes (plural)",
+    "segments": [
+      { "text": "shoe", "type": "root", "phon": "ʃuː", "meaning": "鞋" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "shop",
+    "valid": true,
+    "phonetic": "/ʃɒp/",
+    "definition": "商店",
+    "definition_en": "a place where goods are sold",
+    "segments": [
+      { "text": "shop", "type": "root", "phon": "ʃɒp", "meaning": "商店" }
+    ]
+  },
+  {
+    "word": "shopping",
+    "valid": true,
+    "phonetic": "/ˈʃɒpɪŋ/",
+    "definition": "购物",
+    "definition_en": "the act of buying goods",
+    "segments": [
+      { "text": "shopp", "type": "root", "phon": "ʃɒp", "meaning": "购物" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/进行" }
+    ]
+  },
+  {
+    "word": "shops",
+    "valid": true,
+    "phonetic": "/ʃɒps/",
+    "definition": "商店（复数）",
+    "definition_en": "shops (plural)",
+    "segments": [
+      { "text": "shop", "type": "root", "phon": "ʃɒp", "meaning": "商店" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "short",
+    "valid": true,
+    "phonetic": "/ʃɔːt/",
+    "definition": "短的；矮的",
+    "definition_en": "having little length or height",
+    "segments": [
+      { "text": "short", "type": "root", "phon": "ʃɔːt", "meaning": "短的" }
+    ]
+  },
+  {
+    "word": "should",
+    "valid": true,
+    "phonetic": "/ʃʊd/",
+    "definition": "应该",
+    "definition_en": "ought to; expressing obligation",
+    "segments": [
+      { "text": "should", "type": "root", "phon": "ʃʊd", "meaning": "应该" }
+    ]
+  },
+  {
+    "word": "show",
+    "valid": true,
+    "phonetic": "/ʃəʊ/",
+    "definition": "展示；表演",
+    "definition_en": "to display; a performance",
+    "segments": [
+      { "text": "show", "type": "root", "phon": "ʃəʊ", "meaning": "展示" }
+    ]
+  },
+  {
+    "word": "shut",
+    "valid": true,
+    "phonetic": "/ʃʌt/",
+    "definition": "关上",
+    "definition_en": "to close",
+    "segments": [
+      { "text": "shut", "type": "root", "phon": "ʃʌt", "meaning": "关上" }
+    ]
+  },
+  {
+    "word": "shutting",
+    "valid": true,
+    "phonetic": "/ˈʃʌtɪŋ/",
+    "definition": "关闭（进行式）",
+    "definition_en": "closing (present participle)",
+    "segments": [
+      { "text": "shutt", "type": "root", "phon": "ʃʌt", "meaning": "关上" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/动名词" }
+    ]
+  },
+  {
+    "word": "sid",
+    "valid": false,
+    "reason": "proper noun / personal name (Sid)"
+  },
+  {
+    "word": "sig",
+    "valid": false,
+    "reason": "OCR noise / nonsense fragment"
+  },
+  {
+    "word": "sign",
+    "valid": true,
+    "phonetic": "/saɪn/",
+    "definition": "标志；签名",
+    "definition_en": "a mark or symbol; to write one's name",
+    "segments": [
+      { "text": "sign", "type": "root", "phon": "saɪn", "meaning": "标志" }
+    ]
+  },
+  {
+    "word": "silting",
+    "valid": true,
+    "phonetic": "/ˈsɪltɪŋ/",
+    "definition": "淤积（淤泥）",
+    "definition_en": "filling with silt",
+    "segments": [
+      { "text": "silt", "type": "root", "phon": "sɪlt", "meaning": "淤泥" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/动名词" }
+    ]
+  },
+  {
+    "word": "since",
+    "valid": true,
+    "phonetic": "/sɪns/",
+    "definition": "自从；因为",
+    "definition_en": "from a time in the past; because",
+    "segments": [
+      { "text": "since", "type": "root", "phon": "sɪns", "meaning": "自从" }
+    ]
+  },
+  {
+    "word": "sir",
+    "valid": true,
+    "phonetic": "/sɜː/",
+    "definition": "先生（尊称）",
+    "definition_en": "a polite way of addressing a man",
+    "segments": [
+      { "text": "sir", "type": "root", "phon": "sɜː", "meaning": "先生" }
+    ]
+  },
+  {
+    "word": "sister",
+    "valid": true,
+    "phonetic": "/ˈsɪstə/",
+    "definition": "姐妹",
+    "definition_en": "a female sibling",
+    "segments": [
+      { "text": "sister", "type": "root", "phon": "ˈsɪstə", "meaning": "姐妹" }
+    ]
+  },
+  {
+    "word": "sit",
+    "valid": true,
+    "phonetic": "/sɪt/",
+    "definition": "坐",
+    "definition_en": "to be seated",
+    "segments": [
+      { "text": "sit", "type": "root", "phon": "sɪt", "meaning": "坐" }
+    ]
+  },
+  {
+    "word": "sitting",
+    "valid": true,
+    "phonetic": "/ˈsɪtɪŋ/",
+    "definition": "坐着（进行式）",
+    "definition_en": "being seated (present participle)",
+    "segments": [
+      { "text": "sitt", "type": "root", "phon": "sɪt", "meaning": "坐" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/动名词" }
+    ]
+  },
+  {
+    "word": "six",
+    "valid": true,
+    "phonetic": "/sɪks/",
+    "definition": "六",
+    "definition_en": "the number 6",
+    "segments": [
+      { "text": "six", "type": "root", "phon": "sɪks", "meaning": "六" }
+    ]
+  },
+  {
+    "word": "sixteen",
+    "valid": true,
+    "phonetic": "/ˌsɪksˈtiːn/",
+    "definition": "十六",
+    "definition_en": "the number 16",
+    "segments": [
+      { "text": "six", "type": "root", "phon": "sɪks", "meaning": "六" },
+      { "text": "teen", "type": "suffix", "phon": "tiːn", "meaning": "十几（加十）" }
+    ]
+  },
+  {
+    "word": "sixth",
+    "valid": true,
+    "phonetic": "/sɪksθ/",
+    "definition": "第六",
+    "definition_en": "ordinal number for 6",
+    "segments": [
+      { "text": "six", "type": "root", "phon": "sɪks", "meaning": "六" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "sixty",
+    "valid": true,
+    "phonetic": "/ˈsɪksti/",
+    "definition": "六十",
+    "definition_en": "the number 60",
+    "segments": [
+      { "text": "six", "type": "root", "phon": "sɪks", "meaning": "六" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "十的倍数后缀" }
+    ]
+  },
+  {
+    "word": "size",
+    "valid": true,
+    "phonetic": "/saɪz/",
+    "definition": "尺寸；大小",
+    "definition_en": "the dimensions of something",
+    "segments": [
+      { "text": "size", "type": "root", "phon": "saɪz", "meaning": "尺寸" }
+    ]
+  },
+  {
+    "word": "ska",
+    "valid": true,
+    "phonetic": "/skɑː/",
+    "definition": "斯卡音乐（一种音乐风格）",
+    "definition_en": "a style of Jamaican music",
+    "segments": [
+      { "text": "ska", "type": "root", "phon": "skɑː", "meaning": "斯卡音乐" }
+    ]
+  },
+  {
+    "word": "skirt",
+    "valid": true,
+    "phonetic": "/skɜːt/",
+    "definition": "裙子",
+    "definition_en": "a piece of clothing worn from the waist down",
+    "segments": [
+      { "text": "skirt", "type": "root", "phon": "skɜːt", "meaning": "裙子" }
+    ]
+  },
+  {
+    "word": "skirts",
+    "valid": true,
+    "phonetic": "/skɜːts/",
+    "definition": "裙子（复数）",
+    "definition_en": "skirts (plural)",
+    "segments": [
+      { "text": "skirt", "type": "root", "phon": "skɜːt", "meaning": "裙子" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  }
+]

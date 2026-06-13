@@ -1,0 +1,360 @@
+[
+  {
+    "word": "frustration",
+    "valid": true,
+    "phonetic": "/frʌˈstreɪʃən/",
+    "definition": "挫折；沮丧",
+    "definition_en": "the feeling of being upset or annoyed at being unable to change something",
+    "segments": [
+      { "text": "frustrat", "type": "root", "phon": "frʌˈstreɪt", "meaning": "使受挫" },
+      { "text": "ion", "type": "suffix", "phon": "ən", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "fry",
+    "valid": true,
+    "phonetic": "/fraɪ/",
+    "definition": "油炸；煎",
+    "definition_en": "to cook food in hot oil or fat",
+    "segments": [
+      { "text": "fry", "type": "root", "phon": "fraɪ", "meaning": "油炸" }
+    ]
+  },
+  {
+    "word": "frying",
+    "valid": true,
+    "phonetic": "/ˈfraɪɪŋ/",
+    "definition": "油炸（中）",
+    "definition_en": "cooking food in hot oil",
+    "segments": [
+      { "text": "fry", "type": "root", "phon": "fraɪ", "meaning": "油炸" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "fuels",
+    "valid": true,
+    "phonetic": "/ˈfjuːəlz/",
+    "definition": "燃料（复数）；助长",
+    "definition_en": "materials burned to produce energy; supplies/intensifies",
+    "segments": [
+      { "text": "fuel", "type": "root", "phon": "ˈfjuːəl", "meaning": "燃料" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "fumble",
+    "valid": true,
+    "phonetic": "/ˈfʌmbl/",
+    "definition": "笨拙地摸索；漏接",
+    "definition_en": "to handle or grope clumsily",
+    "segments": [
+      { "text": "fumble", "type": "root", "phon": "ˈfʌmbl", "meaning": "笨拙地摸索" }
+    ]
+  },
+  {
+    "word": "fumbling",
+    "valid": true,
+    "phonetic": "/ˈfʌmblɪŋ/",
+    "definition": "笨拙地摸索（中）",
+    "definition_en": "handling or groping clumsily",
+    "segments": [
+      { "text": "fumbl", "type": "root", "phon": "ˈfʌmbl", "meaning": "笨拙地摸索" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "fumes",
+    "valid": true,
+    "phonetic": "/fjuːmz/",
+    "definition": "烟气；有害气体",
+    "definition_en": "gas or smoke that smells strongly or is harmful",
+    "segments": [
+      { "text": "fume", "type": "root", "phon": "fjuːm", "meaning": "烟气" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "function",
+    "valid": true,
+    "phonetic": "/ˈfʌŋkʃən/",
+    "definition": "功能；作用；运转",
+    "definition_en": "the purpose or role of something; to operate",
+    "segments": [
+      { "text": "funct", "type": "root", "phon": "ˈfʌŋkt", "meaning": "执行、运作" },
+      { "text": "ion", "type": "suffix", "phon": "ən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "functions",
+    "valid": true,
+    "phonetic": "/ˈfʌŋkʃənz/",
+    "definition": "功能（复数）；运转",
+    "definition_en": "purposes or roles; operates",
+    "segments": [
+      { "text": "funct", "type": "root", "phon": "ˈfʌŋkt", "meaning": "执行、运作" },
+      { "text": "ion", "type": "suffix", "phon": "ən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "fund",
+    "valid": true,
+    "phonetic": "/fʌnd/",
+    "definition": "基金；资金；提供资金",
+    "definition_en": "a sum of money for a purpose; to finance",
+    "segments": [
+      { "text": "fund", "type": "root", "phon": "fʌnd", "meaning": "基金、资金" }
+    ]
+  },
+  {
+    "word": "fundamental",
+    "valid": true,
+    "phonetic": "/ˌfʌndəˈmentl/",
+    "definition": "基本的；根本的",
+    "definition_en": "forming a necessary base or core; essential",
+    "segments": [
+      { "text": "fundament", "type": "root", "phon": "ˈfʌndəmənt", "meaning": "基础、根基" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，表…的" }
+    ]
+  },
+  {
+    "word": "fundamentally",
+    "valid": true,
+    "phonetic": "/ˌfʌndəˈmentəli/",
+    "definition": "根本上；从根本上说",
+    "definition_en": "in a basic or essential way",
+    "segments": [
+      { "text": "fundament", "type": "root", "phon": "ˈfʌndəmənt", "meaning": "基础、根基" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，表…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "fundamentals",
+    "valid": true,
+    "phonetic": "/ˌfʌndəˈmentlz/",
+    "definition": "基本原理；基础（复数）",
+    "definition_en": "the basic principles or elements of something",
+    "segments": [
+      { "text": "fundament", "type": "root", "phon": "ˈfʌndəmənt", "meaning": "基础、根基" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词/名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "funeral",
+    "valid": true,
+    "phonetic": "/ˈfjuːnərəl/",
+    "definition": "葬礼",
+    "definition_en": "a ceremony held for a dead person",
+    "segments": [
+      { "text": "funer", "type": "root", "phon": "ˈfjuːnər", "meaning": "葬、死亡" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "名词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "furies",
+    "valid": true,
+    "phonetic": "/ˈfjʊəriz/",
+    "definition": "狂怒（复数）；暴怒",
+    "definition_en": "fits of violent anger",
+    "segments": [
+      { "text": "fur", "type": "root", "phon": "fjʊər", "meaning": "狂怒" },
+      { "text": "i", "type": "connector", "phon": "i", "meaning": "y变i的连接" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "furthermore",
+    "valid": true,
+    "phonetic": "/ˌfɜːðəˈmɔː/",
+    "definition": "此外；而且",
+    "definition_en": "in addition; besides",
+    "segments": [
+      { "text": "further", "type": "root", "phon": "ˈfɜːðə", "meaning": "更远的、进一步" },
+      { "text": "more", "type": "root", "phon": "mɔː", "meaning": "更多、再" }
+    ]
+  },
+  {
+    "word": "fuse",
+    "valid": true,
+    "phonetic": "/fjuːz/",
+    "definition": "保险丝；熔合",
+    "definition_en": "a safety device in a circuit; to join by melting",
+    "segments": [
+      { "text": "fuse", "type": "root", "phon": "fjuːz", "meaning": "熔合、保险丝" }
+    ]
+  },
+  {
+    "word": "fused",
+    "valid": true,
+    "phonetic": "/fjuːzd/",
+    "definition": "熔合的；已熔接",
+    "definition_en": "joined together as if by melting",
+    "segments": [
+      { "text": "fuse", "type": "root", "phon": "fjuːz", "meaning": "熔合" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "fussy",
+    "valid": true,
+    "phonetic": "/ˈfʌsi/",
+    "definition": "爱挑剔的；难讨好的",
+    "definition_en": "hard to please; overly concerned with detail",
+    "segments": [
+      { "text": "fuss", "type": "root", "phon": "fʌs", "meaning": "小题大做、忙乱" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀，表…的" }
+    ]
+  },
+  {
+    "word": "futile",
+    "valid": true,
+    "phonetic": "/ˈfjuːtaɪl/",
+    "definition": "徒劳的；无用的",
+    "definition_en": "having no useful result; pointless",
+    "segments": [
+      { "text": "fut", "type": "root", "phon": "fjuːt", "meaning": "倾泻、徒然" },
+      { "text": "ile", "type": "suffix", "phon": "aɪl", "meaning": "形容词后缀，表倾向于…的" }
+    ]
+  },
+  {
+    "word": "gaily",
+    "valid": true,
+    "phonetic": "/ˈɡeɪli/",
+    "definition": "欢快地；鲜艳地",
+    "definition_en": "in a cheerful or brightly colored way",
+    "segments": [
+      { "text": "gai", "type": "root", "phon": "ɡeɪ", "meaning": "欢快的、鲜艳的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "gale",
+    "valid": true,
+    "phonetic": "/ɡeɪl/",
+    "definition": "大风；狂风",
+    "definition_en": "a very strong wind",
+    "segments": [
+      { "text": "gale", "type": "root", "phon": "ɡeɪl", "meaning": "大风" }
+    ]
+  },
+  {
+    "word": "galleon",
+    "valid": true,
+    "phonetic": "/ˈɡæliən/",
+    "definition": "大帆船（古代）",
+    "definition_en": "a large sailing ship used from the 15th to 18th centuries",
+    "segments": [
+      { "text": "galleon", "type": "root", "phon": "ˈɡæliən", "meaning": "大帆船" }
+    ]
+  },
+  {
+    "word": "gallery",
+    "valid": true,
+    "phonetic": "/ˈɡæləri/",
+    "definition": "美术馆；画廊；走廊",
+    "definition_en": "a room or building for displaying art",
+    "segments": [
+      { "text": "galler", "type": "root", "phon": "ˈɡælər", "meaning": "画廊、长廊" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "galley",
+    "valid": true,
+    "phonetic": "/ˈɡæli/",
+    "definition": "船上厨房；古代桨帆船",
+    "definition_en": "a ship's kitchen; an ancient oared ship",
+    "segments": [
+      { "text": "galley", "type": "root", "phon": "ˈɡæli", "meaning": "船上厨房、桨帆船" }
+    ]
+  },
+  {
+    "word": "gangster",
+    "valid": true,
+    "phonetic": "/ˈɡæŋstə/",
+    "definition": "歹徒；匪徒",
+    "definition_en": "a member of a gang of violent criminals",
+    "segments": [
+      { "text": "gang", "type": "root", "phon": "ɡæŋ", "meaning": "帮派、团伙" },
+      { "text": "ster", "type": "suffix", "phon": "stə", "meaning": "名词后缀，表从事…的人" }
+    ]
+  },
+  {
+    "word": "gangsters",
+    "valid": true,
+    "phonetic": "/ˈɡæŋstəz/",
+    "definition": "歹徒（复数）",
+    "definition_en": "members of gangs of violent criminals",
+    "segments": [
+      { "text": "gang", "type": "root", "phon": "ɡæŋ", "meaning": "帮派、团伙" },
+      { "text": "ster", "type": "suffix", "phon": "stə", "meaning": "名词后缀，表从事…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "gap",
+    "valid": true,
+    "phonetic": "/ɡæp/",
+    "definition": "缺口；差距；间隙",
+    "definition_en": "an empty space or break between two things",
+    "segments": [
+      { "text": "gap", "type": "root", "phon": "ɡæp", "meaning": "缺口、间隙" }
+    ]
+  },
+  {
+    "word": "garlic",
+    "valid": true,
+    "phonetic": "/ˈɡɑːlɪk/",
+    "definition": "大蒜",
+    "definition_en": "a strong-smelling bulb used in cooking",
+    "segments": [
+      { "text": "garlic", "type": "root", "phon": "ˈɡɑːlɪk", "meaning": "大蒜" }
+    ]
+  },
+  {
+    "word": "gas",
+    "valid": true,
+    "phonetic": "/ɡæs/",
+    "definition": "气体；煤气；汽油",
+    "definition_en": "a substance like air; fuel gas or gasoline",
+    "segments": [
+      { "text": "gas", "type": "root", "phon": "ɡæs", "meaning": "气体" }
+    ]
+  },
+  {
+    "word": "gases",
+    "valid": true,
+    "phonetic": "/ˈɡæsɪz/",
+    "definition": "气体（复数）",
+    "definition_en": "air-like substances",
+    "segments": [
+      { "text": "gas", "type": "root", "phon": "ɡæs", "meaning": "气体" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "gasped",
+    "valid": true,
+    "phonetic": "/ɡɑːspt/",
+    "definition": "喘息；倒抽一口气",
+    "definition_en": "took in breath suddenly, e.g. from shock",
+    "segments": [
+      { "text": "gasp", "type": "root", "phon": "ɡɑːsp", "meaning": "喘息、倒抽气" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "gateway",
+    "valid": true,
+    "phonetic": "/ˈɡeɪtweɪ/",
+    "definition": "门户；通道；入口",
+    "definition_en": "an opening or means of access",
+    "segments": [
+      { "text": "gate", "type": "root", "phon": "ɡeɪt", "meaning": "门" },
+      { "text": "way", "type": "root", "phon": "weɪ", "meaning": "路、通道" }
+    ]
+  }
+]

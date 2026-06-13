@@ -1,0 +1,383 @@
+[
+  {
+    "word": "stuffed",
+    "valid": true,
+    "phonetic": "/stʌft/",
+    "definition": "塞满的；填满的（stuff的过去式/过去分词）",
+    "definition_en": "filled tightly; crammed",
+    "segments": [
+      { "text": "stuff", "type": "root", "phon": "stʌf", "meaning": "塞满；填料" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "stuffy",
+    "valid": true,
+    "phonetic": "/ˈstʌfi/",
+    "definition": "（空气）闷的，不通风的",
+    "definition_en": "lacking fresh air; poorly ventilated",
+    "segments": [
+      { "text": "stuff", "type": "root", "phon": "stʌf", "meaning": "塞满" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀，具有…性质的" }
+    ]
+  },
+  {
+    "word": "stumble",
+    "valid": true,
+    "phonetic": "/ˈstʌmbl/",
+    "definition": "绊倒；蹒跚",
+    "definition_en": "to trip or lose balance while walking",
+    "segments": [
+      { "text": "stumble", "type": "root", "phon": "ˈstʌmbl", "meaning": "绊倒；蹒跚" }
+    ]
+  },
+  {
+    "word": "stumbled",
+    "valid": true,
+    "phonetic": "/ˈstʌmbld/",
+    "definition": "绊倒了；蹒跚（stumble的过去式）",
+    "definition_en": "tripped or lost balance (past tense)",
+    "segments": [
+      { "text": "stumble", "type": "root", "phon": "ˈstʌmbl", "meaning": "绊倒；蹒跚" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "stung",
+    "valid": true,
+    "phonetic": "/stʌŋ/",
+    "definition": "刺，蜇（sting的过去式/过去分词）",
+    "definition_en": "stung; pricked or wounded (past of sting)",
+    "segments": [
+      { "text": "stung", "type": "root", "phon": "stʌŋ", "meaning": "刺，蜇（sting的过去式）" }
+    ]
+  },
+  {
+    "word": "subdued",
+    "valid": true,
+    "phonetic": "/səbˈdjuːd/",
+    "definition": "压制住的；柔和的；沮丧的",
+    "definition_en": "quiet and restrained; brought under control",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "səb", "meaning": "在下；向下" },
+      { "text": "due", "type": "root", "phon": "ˈdjuː", "meaning": "引导（来自拉丁ducere=引导）" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "subjects",
+    "valid": true,
+    "phonetic": "/ˈsʌbdʒɪkts/",
+    "definition": "主题；科目；臣民（复数）",
+    "definition_en": "topics, school subjects, or citizens (plural)",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "ˈsʌb", "meaning": "在下" },
+      { "text": "ject", "type": "root", "phon": "dʒɪk", "meaning": "投掷（ject=投）" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "submerge",
+    "valid": true,
+    "phonetic": "/səbˈmɜːdʒ/",
+    "definition": "使浸没；潜入水中",
+    "definition_en": "to put or go under water",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "səb", "meaning": "在下" },
+      { "text": "merge", "type": "root", "phon": "ˈmɜːdʒ", "meaning": "浸入（merg=浸）" }
+    ]
+  },
+  {
+    "word": "submerged",
+    "valid": true,
+    "phonetic": "/səbˈmɜːdʒd/",
+    "definition": "浸没的；淹没的（submerge的过去式）",
+    "definition_en": "covered with or sunk under water",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "səb", "meaning": "在下" },
+      { "text": "merge", "type": "root", "phon": "ˈmɜːdʒ", "meaning": "浸入" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "submissive",
+    "valid": true,
+    "phonetic": "/səbˈmɪsɪv/",
+    "definition": "顺从的，服从的",
+    "definition_en": "ready to obey; yielding to authority",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "səb", "meaning": "在下" },
+      { "text": "miss", "type": "root", "phon": "ˈmɪs", "meaning": "送，放（miss/mit=送）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，有…倾向的" }
+    ]
+  },
+  {
+    "word": "submits",
+    "valid": true,
+    "phonetic": "/səbˈmɪts/",
+    "definition": "提交；屈服（第三人称单数）",
+    "definition_en": "presents for approval; yields (3rd person sing.)",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "səb", "meaning": "在下" },
+      { "text": "mit", "type": "root", "phon": "ˈmɪt", "meaning": "送，放（mit=送）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "subservient",
+    "valid": true,
+    "phonetic": "/səbˈsɜːviənt/",
+    "definition": "卑躬屈膝的；从属的",
+    "definition_en": "obsequious; subordinate to another",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "səb", "meaning": "在下" },
+      { "text": "serv", "type": "root", "phon": "ˈsɜːv", "meaning": "服务，服侍（serv=服务）" },
+      { "text": "i", "type": "connector", "phon": "i", "meaning": "连接元音" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀，具有…性质的" }
+    ]
+  },
+  {
+    "word": "substituted",
+    "valid": true,
+    "phonetic": "/ˈsʌbstɪtjuːtɪd/",
+    "definition": "替代；代替（substitute的过去式）",
+    "definition_en": "used or put in place of another",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "ˈsʌb", "meaning": "在下；代替" },
+      { "text": "stitut", "type": "root", "phon": "stɪtjuːt", "meaning": "设立，放置（statu/stitut=立）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "subtle",
+    "valid": true,
+    "phonetic": "/ˈsʌtl/",
+    "definition": "微妙的；细微的；精巧的",
+    "definition_en": "delicate; not obvious",
+    "segments": [
+      { "text": "subtle", "type": "root", "phon": "ˈsʌtl", "meaning": "微妙的；细微的" }
+    ]
+  },
+  {
+    "word": "suburb",
+    "valid": true,
+    "phonetic": "/ˈsʌbɜːb/",
+    "definition": "郊区，近郊",
+    "definition_en": "a residential area on the edge of a city",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "ˈsʌb", "meaning": "在…附近，靠近" },
+      { "text": "urb", "type": "root", "phon": "ɜːb", "meaning": "城市（urb=城）" }
+    ]
+  },
+  {
+    "word": "suburban",
+    "valid": true,
+    "phonetic": "/səˈbɜːbən/",
+    "definition": "郊区的，城郊的",
+    "definition_en": "relating to the suburbs",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "sə", "meaning": "在…附近" },
+      { "text": "urb", "type": "root", "phon": "ˈbɜːb", "meaning": "城市（urb=城）" },
+      { "text": "an", "type": "suffix", "phon": "ən", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "suffering",
+    "valid": true,
+    "phonetic": "/ˈsʌfərɪŋ/",
+    "definition": "痛苦；苦难；遭受（动名词）",
+    "definition_en": "pain or distress; the act of enduring",
+    "segments": [
+      { "text": "suf", "type": "prefix", "phon": "ˈsʌ", "meaning": "在下（sub-在f前同化）" },
+      { "text": "fer", "type": "root", "phon": "fər", "meaning": "承受，携带（fer=带）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "suffice",
+    "valid": true,
+    "phonetic": "/səˈfaɪs/",
+    "definition": "足够，足以满足",
+    "definition_en": "to be enough or adequate",
+    "segments": [
+      { "text": "suf", "type": "prefix", "phon": "sə", "meaning": "在下（sub-同化）" },
+      { "text": "fice", "type": "root", "phon": "ˈfaɪs", "meaning": "做，制造（fic=做）" }
+    ]
+  },
+  {
+    "word": "sufficiently",
+    "valid": true,
+    "phonetic": "/səˈfɪʃntli/",
+    "definition": "充分地，足够地",
+    "definition_en": "to an adequate degree",
+    "segments": [
+      { "text": "suf", "type": "prefix", "phon": "sə", "meaning": "在下（sub-同化）" },
+      { "text": "fici", "type": "root", "phon": "ˈfɪʃ", "meaning": "做，制造（fic=做）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "suggesting",
+    "valid": true,
+    "phonetic": "/səˈdʒestɪŋ/",
+    "definition": "建议；暗示（现在分词）",
+    "definition_en": "proposing or implying (present participle)",
+    "segments": [
+      { "text": "sug", "type": "prefix", "phon": "sə", "meaning": "在下（sub-在g前同化）" },
+      { "text": "gest", "type": "root", "phon": "ˈdʒest", "meaning": "携带，带来（gest=带）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "suggestion",
+    "valid": true,
+    "phonetic": "/səˈdʒestʃən/",
+    "definition": "建议；暗示",
+    "definition_en": "a proposal or hint",
+    "segments": [
+      { "text": "sug", "type": "prefix", "phon": "sə", "meaning": "在下（sub-同化）" },
+      { "text": "gest", "type": "root", "phon": "ˈdʒest", "meaning": "携带，带来（gest=带）" },
+      { "text": "ion", "type": "suffix", "phon": "tʃən", "meaning": "名词后缀，行为/结果" }
+    ]
+  },
+  {
+    "word": "suggestions",
+    "valid": true,
+    "phonetic": "/səˈdʒestʃənz/",
+    "definition": "建议；暗示（复数）",
+    "definition_en": "proposals or hints (plural)",
+    "segments": [
+      { "text": "sug", "type": "prefix", "phon": "sə", "meaning": "在下（sub-同化）" },
+      { "text": "gest", "type": "root", "phon": "ˈdʒest", "meaning": "携带，带来（gest=带）" },
+      { "text": "ion", "type": "suffix", "phon": "tʃən", "meaning": "名词后缀，行为/结果" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "suitably",
+    "valid": true,
+    "phonetic": "/ˈsuːtəbli/",
+    "definition": "适当地，合适地",
+    "definition_en": "in an appropriate manner",
+    "segments": [
+      { "text": "suit", "type": "root", "phon": "ˈsuːt", "meaning": "适合，适应" },
+      { "text": "abl", "type": "suffix", "phon": "əb", "meaning": "形容词后缀，能…的（-able变体）" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "副词后缀，…地（-ly变体）" }
+    ]
+  },
+  {
+    "word": "suitcases",
+    "valid": true,
+    "phonetic": "/ˈsuːtkeɪsɪz/",
+    "definition": "手提箱，行李箱（复数）",
+    "definition_en": "travel cases for clothes (plural)",
+    "segments": [
+      { "text": "suit", "type": "root", "phon": "ˈsuːt", "meaning": "套装，衣物" },
+      { "text": "case", "type": "root", "phon": "keɪs", "meaning": "箱子，盒子" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "summarize",
+    "valid": true,
+    "phonetic": "/ˈsʌməraɪz/",
+    "definition": "概括，总结",
+    "definition_en": "to give a brief statement of the main points",
+    "segments": [
+      { "text": "summar", "type": "root", "phon": "ˈsʌmər", "meaning": "总和，要点（summa=总）" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "动词后缀，使…化" }
+    ]
+  },
+  {
+    "word": "sums",
+    "valid": true,
+    "phonetic": "/sʌmz/",
+    "definition": "总数；金额；算术题（复数）",
+    "definition_en": "totals or amounts (plural)",
+    "segments": [
+      { "text": "sum", "type": "root", "phon": "sʌm", "meaning": "总数，总和" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "sunken",
+    "valid": true,
+    "phonetic": "/ˈsʌŋkən/",
+    "definition": "沉没的；凹陷的",
+    "definition_en": "submerged or hollowed below the surface",
+    "segments": [
+      { "text": "sunk", "type": "root", "phon": "ˈsʌŋk", "meaning": "下沉（sink的过去分词词干）" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "形容词后缀，…的（过去分词式）" }
+    ]
+  },
+  {
+    "word": "suns",
+    "valid": true,
+    "phonetic": "/sʌnz/",
+    "definition": "太阳；恒星（复数）",
+    "definition_en": "stars like the sun (plural)",
+    "segments": [
+      { "text": "sun", "type": "root", "phon": "sʌn", "meaning": "太阳" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "sunset",
+    "valid": true,
+    "phonetic": "/ˈsʌnset/",
+    "definition": "日落，黄昏",
+    "definition_en": "the time when the sun goes down",
+    "segments": [
+      { "text": "sun", "type": "root", "phon": "ˈsʌn", "meaning": "太阳" },
+      { "text": "set", "type": "root", "phon": "set", "meaning": "落下，沉落" }
+    ]
+  },
+  {
+    "word": "super",
+    "valid": true,
+    "phonetic": "/ˈsuːpə/",
+    "definition": "极好的；超级的",
+    "definition_en": "excellent; first-rate",
+    "segments": [
+      { "text": "super", "type": "root", "phon": "ˈsuːpə", "meaning": "超级的，极好的" }
+    ]
+  },
+  {
+    "word": "superimposed",
+    "valid": true,
+    "phonetic": "/ˌsuːpərɪmˈpəʊzd/",
+    "definition": "叠加的，重叠放置的",
+    "definition_en": "placed over something else (past tense)",
+    "segments": [
+      { "text": "super", "type": "prefix", "phon": "ˌsuːpər", "meaning": "在上，超过" },
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内，在上（in-在p前同化）" },
+      { "text": "pos", "type": "root", "phon": "ˈpəʊz", "meaning": "放置（pos=放）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "supernatural",
+    "valid": true,
+    "phonetic": "/ˌsuːpəˈnætʃrəl/",
+    "definition": "超自然的，神奇的",
+    "definition_en": "beyond the natural world; magical",
+    "segments": [
+      { "text": "super", "type": "prefix", "phon": "ˌsuːpə", "meaning": "超过，超出" },
+      { "text": "natur", "type": "root", "phon": "ˈnætʃr", "meaning": "自然（nat=出生/自然）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "superstition",
+    "valid": true,
+    "phonetic": "/ˌsuːpəˈstɪʃn/",
+    "definition": "迷信",
+    "definition_en": "irrational belief in magic or fate",
+    "segments": [
+      { "text": "super", "type": "prefix", "phon": "ˌsuːpə", "meaning": "在上，超过" },
+      { "text": "stit", "type": "root", "phon": "ˈstɪ", "meaning": "站立（st/stit=立）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，行为/状态" }
+    ]
+  }
+]

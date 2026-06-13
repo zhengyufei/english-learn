@@ -1,0 +1,389 @@
+[
+  {
+    "word": "recognizable",
+    "valid": true,
+    "phonetic": "/ˈrekəɡnaɪzəbl/",
+    "definition": "可辨认的，可识别的",
+    "definition_en": "able to be recognized or identified",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "re", "meaning": "再次，重新" },
+      { "text": "cogniz", "type": "root", "phon": "kəɡnaɪz", "meaning": "知道，认识" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能够……的" }
+    ]
+  },
+  {
+    "word": "recollected",
+    "valid": true,
+    "phonetic": "/ˌrekəˈlektɪd/",
+    "definition": "回忆起的，记起的",
+    "definition_en": "remembered or recalled",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "re", "meaning": "再次，重新" },
+      { "text": "col", "type": "prefix", "phon": "kə", "meaning": "一起（com-的变体）" },
+      { "text": "lect", "type": "root", "phon": "lekt", "meaning": "收集，挑选" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "recommending",
+    "valid": true,
+    "phonetic": "/ˌrekəˈmendɪŋ/",
+    "definition": "推荐，建议",
+    "definition_en": "advising or putting forward as suitable",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "re", "meaning": "加强语气" },
+      { "text": "com", "type": "prefix", "phon": "kə", "meaning": "一起，完全" },
+      { "text": "mend", "type": "root", "phon": "mend", "meaning": "委托，托付" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "reconstruct",
+    "valid": true,
+    "phonetic": "/ˌriːkənˈstrʌkt/",
+    "definition": "重建，重新构建",
+    "definition_en": "to build or form again",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "riː", "meaning": "再次，重新" },
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "一起" },
+      { "text": "struct", "type": "root", "phon": "strʌkt", "meaning": "建造" }
+    ]
+  },
+  {
+    "word": "reconstructed",
+    "valid": true,
+    "phonetic": "/ˌriːkənˈstrʌktɪd/",
+    "definition": "重建的，重新构建的",
+    "definition_en": "built or formed again",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "riː", "meaning": "再次，重新" },
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "一起" },
+      { "text": "struct", "type": "root", "phon": "strʌkt", "meaning": "建造" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "recorded",
+    "valid": true,
+    "phonetic": "/rɪˈkɔːdɪd/",
+    "definition": "记录的，录制的",
+    "definition_en": "set down in writing or captured on a medium",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，回" },
+      { "text": "cord", "type": "root", "phon": "kɔːd", "meaning": "心（cor-，铭记于心）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "recording",
+    "valid": true,
+    "phonetic": "/rɪˈkɔːdɪŋ/",
+    "definition": "录音，记录",
+    "definition_en": "the act of capturing sound or data; a record",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，回" },
+      { "text": "cord", "type": "root", "phon": "kɔːd", "meaning": "心（cor-，铭记于心）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "recount",
+    "valid": true,
+    "phonetic": "/rɪˈkaʊnt/",
+    "definition": "叙述，详细讲述",
+    "definition_en": "to tell in detail; to narrate",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "count", "type": "root", "phon": "kaʊnt", "meaning": "计算，讲述" }
+    ]
+  },
+  {
+    "word": "recounted",
+    "valid": true,
+    "phonetic": "/rɪˈkaʊntɪd/",
+    "definition": "叙述了，讲述了",
+    "definition_en": "told or narrated in detail",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "count", "type": "root", "phon": "kaʊnt", "meaning": "计算，讲述" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "recover",
+    "valid": true,
+    "phonetic": "/rɪˈkʌvə/",
+    "definition": "恢复，复原",
+    "definition_en": "to return to a normal state of health or strength",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "cover", "type": "root", "phon": "kʌvə", "meaning": "覆盖，取回" }
+    ]
+  },
+  {
+    "word": "recovering",
+    "valid": true,
+    "phonetic": "/rɪˈkʌvərɪŋ/",
+    "definition": "正在恢复，复原中",
+    "definition_en": "returning to health or a normal state",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "cover", "type": "root", "phon": "kʌvə", "meaning": "覆盖，取回" },
+      { "text": "ing", "type": "suffix", "phon": "rɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "recovers",
+    "valid": true,
+    "phonetic": "/rɪˈkʌvəz/",
+    "definition": "恢复（第三人称单数）",
+    "definition_en": "returns to health or normal state (third person)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "cover", "type": "root", "phon": "kʌvə", "meaning": "覆盖，取回" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "recovery",
+    "valid": true,
+    "phonetic": "/rɪˈkʌvəri/",
+    "definition": "恢复，康复",
+    "definition_en": "the process of returning to health or a normal state",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "cover", "type": "root", "phon": "kʌvə", "meaning": "覆盖，取回" },
+      { "text": "y", "type": "suffix", "phon": "ri", "meaning": "名词后缀（状态/过程）" }
+    ]
+  },
+  {
+    "word": "recruited",
+    "valid": true,
+    "phonetic": "/rɪˈkruːtɪd/",
+    "definition": "招募了，征募了",
+    "definition_en": "enlisted or hired for service",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "cruit", "type": "root", "phon": "kruːt", "meaning": "生长（cresc-，增长）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "recuperation",
+    "valid": true,
+    "phonetic": "/rɪˌkjuːpəˈreɪʃn/",
+    "definition": "康复，复原",
+    "definition_en": "recovery from illness or exertion",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "cuper", "type": "root", "phon": "kjuːpə", "meaning": "取回，获得（cap-，拿取）" },
+      { "text": "ation", "type": "suffix", "phon": "reɪʃn", "meaning": "名词后缀（行为/过程）" }
+    ]
+  },
+  {
+    "word": "recur",
+    "valid": true,
+    "phonetic": "/rɪˈkɜː/",
+    "definition": "再发生，重现",
+    "definition_en": "to occur again or repeatedly",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "cur", "type": "root", "phon": "kɜː", "meaning": "跑（curr-，流动）" }
+    ]
+  },
+  {
+    "word": "reduce",
+    "valid": true,
+    "phonetic": "/rɪˈdjuːs/",
+    "definition": "减少，缩小",
+    "definition_en": "to make smaller in amount or size",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "向后，回" },
+      { "text": "duce", "type": "root", "phon": "djuːs", "meaning": "引导，带领（duc-）" }
+    ]
+  },
+  {
+    "word": "reduces",
+    "valid": true,
+    "phonetic": "/rɪˈdjuːsɪz/",
+    "definition": "减少（第三人称单数）",
+    "definition_en": "makes smaller in amount (third person)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "向后，回" },
+      { "text": "duc", "type": "root", "phon": "djuːs", "meaning": "引导，带领（duc-）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "reducing",
+    "valid": true,
+    "phonetic": "/rɪˈdjuːsɪŋ/",
+    "definition": "正在减少，缩减",
+    "definition_en": "making smaller in amount or size",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "向后，回" },
+      { "text": "duc", "type": "root", "phon": "djuːs", "meaning": "引导，带领（duc-）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "referred",
+    "valid": true,
+    "phonetic": "/rɪˈfɜːd/",
+    "definition": "提及，提到；归因于",
+    "definition_en": "mentioned or directed attention to",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，向后" },
+      { "text": "fer", "type": "root", "phon": "fɜː", "meaning": "携带，带来（fer-）" },
+      { "text": "red", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "refers",
+    "valid": true,
+    "phonetic": "/rɪˈfɜːz/",
+    "definition": "提及，涉及（第三人称单数）",
+    "definition_en": "mentions or directs attention to (third person)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，向后" },
+      { "text": "fer", "type": "root", "phon": "fɜː", "meaning": "携带，带来（fer-）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "refinement",
+    "valid": true,
+    "phonetic": "/rɪˈfaɪnmənt/",
+    "definition": "改进，精炼；优雅",
+    "definition_en": "the process of improving; elegance",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "加强语气" },
+      { "text": "fine", "type": "root", "phon": "faɪn", "meaning": "使精细，使纯净" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（行为/结果）" }
+    ]
+  },
+  {
+    "word": "refinements",
+    "valid": true,
+    "phonetic": "/rɪˈfaɪnmənts/",
+    "definition": "改进之处，精炼（复数）",
+    "definition_en": "improvements or elegant features (plural)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "加强语气" },
+      { "text": "fine", "type": "root", "phon": "faɪn", "meaning": "使精细，使纯净" },
+      { "text": "ment", "type": "suffix", "phon": "mən", "meaning": "名词后缀（行为/结果）" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "reflect",
+    "valid": true,
+    "phonetic": "/rɪˈflekt/",
+    "definition": "反射；反映；思考",
+    "definition_en": "to throw back light; to think carefully",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，向后" },
+      { "text": "flect", "type": "root", "phon": "flekt", "meaning": "弯曲，弯折（flect-）" }
+    ]
+  },
+  {
+    "word": "reflected",
+    "valid": true,
+    "phonetic": "/rɪˈflektɪd/",
+    "definition": "反射的；反映的；思考过的",
+    "definition_en": "thrown back; mirrored; thought about",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，向后" },
+      { "text": "flect", "type": "root", "phon": "flekt", "meaning": "弯曲，弯折（flect-）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "refuted",
+    "valid": true,
+    "phonetic": "/rɪˈfjuːtɪd/",
+    "definition": "驳斥了，反驳了",
+    "definition_en": "proved to be wrong or false",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，反向" },
+      { "text": "fut", "type": "root", "phon": "fjuːt", "meaning": "击打，驳斥（fut-）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "reg",
+    "valid": false,
+    "reason": "缩写/碎片，非独立单词"
+  },
+  {
+    "word": "regain",
+    "valid": true,
+    "phonetic": "/rɪˈɡeɪn/",
+    "definition": "重新获得，恢复",
+    "definition_en": "to get back or recover",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "gain", "type": "root", "phon": "ɡeɪn", "meaning": "获得，得到" }
+    ]
+  },
+  {
+    "word": "regained",
+    "valid": true,
+    "phonetic": "/rɪˈɡeɪnd/",
+    "definition": "重新获得了，恢复了",
+    "definition_en": "got back or recovered",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "gain", "type": "root", "phon": "ɡeɪn", "meaning": "获得，得到" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "regard",
+    "valid": true,
+    "phonetic": "/rɪˈɡɑːd/",
+    "definition": "看待，认为；尊重",
+    "definition_en": "to consider or look upon; esteem",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，回" },
+      { "text": "gard", "type": "root", "phon": "ɡɑːd", "meaning": "看守，注视（guard-）" }
+    ]
+  },
+  {
+    "word": "regiment",
+    "valid": true,
+    "phonetic": "/ˈredʒɪmənt/",
+    "definition": "（军队）团",
+    "definition_en": "a unit of an army",
+    "segments": [
+      { "text": "reg", "type": "root", "phon": "redʒ", "meaning": "统治，管理（reg-）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "regimented",
+    "valid": true,
+    "phonetic": "/ˈredʒɪmentɪd/",
+    "definition": "严格管制的，严密组织的",
+    "definition_en": "strictly organized or controlled",
+    "segments": [
+      { "text": "reg", "type": "root", "phon": "redʒ", "meaning": "统治，管理（reg-）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "ment", "type": "suffix", "phon": "ment", "meaning": "名词/动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "regions",
+    "valid": true,
+    "phonetic": "/ˈriːdʒənz/",
+    "definition": "地区，区域（复数）",
+    "definition_en": "areas or districts (plural)",
+    "segments": [
+      { "text": "reg", "type": "root", "phon": "riːdʒ", "meaning": "统治，区域（reg-）" },
+      { "text": "ion", "type": "suffix", "phon": "ən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

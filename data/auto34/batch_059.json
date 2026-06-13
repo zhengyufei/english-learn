@@ -1,0 +1,354 @@
+[
+  {
+    "word": "keeper",
+    "valid": true,
+    "phonetic": "/ˈkiːpə/",
+    "definition": "看守者；饲养员；管理人",
+    "definition_en": "a person who guards or looks after something",
+    "segments": [
+      { "text": "keep", "type": "root", "phon": "kiːp", "meaning": "保持；看守" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "ken",
+    "valid": true,
+    "phonetic": "/ken/",
+    "definition": "知识范围；视野",
+    "definition_en": "one's range of knowledge or understanding",
+    "segments": [
+      { "text": "ken", "type": "root", "phon": "ken", "meaning": "知识范围；认知" }
+    ]
+  },
+  {
+    "word": "kicking",
+    "valid": true,
+    "phonetic": "/ˈkɪkɪŋ/",
+    "definition": "踢；踢腿",
+    "definition_en": "the act of striking with the foot",
+    "segments": [
+      { "text": "kick", "type": "root", "phon": "kɪk", "meaning": "踢" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "kidnapped",
+    "valid": true,
+    "phonetic": "/ˈkɪdnæpt/",
+    "definition": "绑架（过去式/过去分词）",
+    "definition_en": "abducted and held captive",
+    "segments": [
+      { "text": "kidnap", "type": "root", "phon": "ˈkɪdnæp", "meaning": "绑架" },
+      { "text": "ped", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "kidnapper",
+    "valid": true,
+    "phonetic": "/ˈkɪdnæpə/",
+    "definition": "绑架者",
+    "definition_en": "a person who kidnaps someone",
+    "segments": [
+      { "text": "kidnap", "type": "root", "phon": "ˈkɪdnæp", "meaning": "绑架" },
+      { "text": "per", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "kidnappers",
+    "valid": true,
+    "phonetic": "/ˈkɪdnæpəz/",
+    "definition": "绑架者（复数）",
+    "definition_en": "people who kidnap others",
+    "segments": [
+      { "text": "kidnap", "type": "root", "phon": "ˈkɪdnæp", "meaning": "绑架" },
+      { "text": "per", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "kidnapping",
+    "valid": true,
+    "phonetic": "/ˈkɪdnæpɪŋ/",
+    "definition": "绑架（行为）",
+    "definition_en": "the crime of abducting and holding a person",
+    "segments": [
+      { "text": "kidnap", "type": "root", "phon": "ˈkɪdnæp", "meaning": "绑架" },
+      { "text": "ping", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "kidney",
+    "valid": true,
+    "phonetic": "/ˈkɪdni/",
+    "definition": "肾；肾脏",
+    "definition_en": "either of two organs that filter blood and excrete urine",
+    "segments": [
+      { "text": "kidney", "type": "root", "phon": "ˈkɪdni", "meaning": "肾脏" }
+    ]
+  },
+  {
+    "word": "kindness",
+    "valid": true,
+    "phonetic": "/ˈkaɪndnəs/",
+    "definition": "仁慈；善良；好意",
+    "definition_en": "the quality of being friendly and considerate",
+    "segments": [
+      { "text": "kind", "type": "root", "phon": "kaɪnd", "meaning": "和善的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "……性质/状态" }
+    ]
+  },
+  {
+    "word": "kinds",
+    "valid": true,
+    "phonetic": "/kaɪndz/",
+    "definition": "种类（复数）",
+    "definition_en": "types or sorts of things",
+    "segments": [
+      { "text": "kind", "type": "root", "phon": "kaɪnd", "meaning": "种类" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "kings",
+    "valid": true,
+    "phonetic": "/kɪŋz/",
+    "definition": "国王（复数）",
+    "definition_en": "male rulers of countries",
+    "segments": [
+      { "text": "king", "type": "root", "phon": "kɪŋ", "meaning": "国王" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "kittens",
+    "valid": true,
+    "phonetic": "/ˈkɪtnz/",
+    "definition": "小猫（复数）",
+    "definition_en": "young cats",
+    "segments": [
+      { "text": "kitten", "type": "root", "phon": "ˈkɪtn", "meaning": "小猫" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "klan",
+    "valid": false,
+    "reason": "专有名词（Ku Klux Klan 三K党之缩写），非普通词"
+  },
+  {
+    "word": "knights",
+    "valid": true,
+    "phonetic": "/naɪts/",
+    "definition": "骑士（复数）",
+    "definition_en": "medieval mounted soldiers of noble rank",
+    "segments": [
+      { "text": "knight", "type": "root", "phon": "naɪt", "meaning": "骑士" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "knowing",
+    "valid": true,
+    "phonetic": "/ˈnəʊɪŋ/",
+    "definition": "知道；会意的；精明的",
+    "definition_en": "showing awareness or shrewd understanding",
+    "segments": [
+      { "text": "know", "type": "root", "phon": "nəʊ", "meaning": "知道" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词" }
+    ]
+  },
+  {
+    "word": "labeled",
+    "valid": true,
+    "phonetic": "/ˈleɪbld/",
+    "definition": "贴标签（过去式/过去分词）",
+    "definition_en": "marked with a label",
+    "segments": [
+      { "text": "label", "type": "root", "phon": "ˈleɪbl", "meaning": "标签；贴标签" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "labyrinth",
+    "valid": true,
+    "phonetic": "/ˈlæbərɪnθ/",
+    "definition": "迷宫；曲径",
+    "definition_en": "a complicated network of winding passages",
+    "segments": [
+      { "text": "labyrinth", "type": "root", "phon": "ˈlæbərɪnθ", "meaning": "迷宫" }
+    ]
+  },
+  {
+    "word": "lack",
+    "valid": true,
+    "phonetic": "/læk/",
+    "definition": "缺乏；不足",
+    "definition_en": "the state of being without something",
+    "segments": [
+      { "text": "lack", "type": "root", "phon": "læk", "meaning": "缺乏" }
+    ]
+  },
+  {
+    "word": "lacked",
+    "valid": true,
+    "phonetic": "/lækt/",
+    "definition": "缺乏（过去式/过去分词）",
+    "definition_en": "was without or short of something",
+    "segments": [
+      { "text": "lack", "type": "root", "phon": "læk", "meaning": "缺乏" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "lacks",
+    "valid": true,
+    "phonetic": "/læks/",
+    "definition": "缺乏（第三人称单数）",
+    "definition_en": "is without something",
+    "segments": [
+      { "text": "lack", "type": "root", "phon": "læk", "meaning": "缺乏" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "ladders",
+    "valid": true,
+    "phonetic": "/ˈlædəz/",
+    "definition": "梯子（复数）",
+    "definition_en": "structures with rungs used for climbing",
+    "segments": [
+      { "text": "ladder", "type": "root", "phon": "ˈlædə", "meaning": "梯子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "ladybird",
+    "valid": true,
+    "phonetic": "/ˈleɪdibɜːd/",
+    "definition": "瓢虫",
+    "definition_en": "a small round beetle, usually red with black spots",
+    "segments": [
+      { "text": "lady", "type": "root", "phon": "ˈleɪdi", "meaning": "女士" },
+      { "text": "bird", "type": "root", "phon": "bɜːd", "meaning": "鸟" }
+    ]
+  },
+  {
+    "word": "lakes",
+    "valid": true,
+    "phonetic": "/leɪks/",
+    "definition": "湖（复数）",
+    "definition_en": "large bodies of water surrounded by land",
+    "segments": [
+      { "text": "lake", "type": "root", "phon": "leɪk", "meaning": "湖" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "lamps",
+    "valid": true,
+    "phonetic": "/læmps/",
+    "definition": "灯（复数）",
+    "definition_en": "devices that give light",
+    "segments": [
+      { "text": "lamp", "type": "root", "phon": "læmp", "meaning": "灯" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "landmark",
+    "valid": true,
+    "phonetic": "/ˈlændmɑːk/",
+    "definition": "地标；里程碑",
+    "definition_en": "a prominent feature used as a point of reference",
+    "segments": [
+      { "text": "land", "type": "root", "phon": "lænd", "meaning": "土地" },
+      { "text": "mark", "type": "root", "phon": "mɑːk", "meaning": "标记" }
+    ]
+  },
+  {
+    "word": "landmarks",
+    "valid": true,
+    "phonetic": "/ˈlændmɑːks/",
+    "definition": "地标；里程碑（复数）",
+    "definition_en": "prominent features used as reference points",
+    "segments": [
+      { "text": "land", "type": "root", "phon": "lænd", "meaning": "土地" },
+      { "text": "mark", "type": "root", "phon": "mɑːk", "meaning": "标记" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "landowners",
+    "valid": true,
+    "phonetic": "/ˈlændˌəʊnəz/",
+    "definition": "土地所有者；地主（复数）",
+    "definition_en": "people who own land",
+    "segments": [
+      { "text": "land", "type": "root", "phon": "lænd", "meaning": "土地" },
+      { "text": "own", "type": "root", "phon": "əʊn", "meaning": "拥有" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "landscape",
+    "valid": true,
+    "phonetic": "/ˈlændskeɪp/",
+    "definition": "风景；景观",
+    "definition_en": "all the visible features of an area of land",
+    "segments": [
+      { "text": "land", "type": "root", "phon": "lænd", "meaning": "土地" },
+      { "text": "scape", "type": "suffix", "phon": "skeɪp", "meaning": "景象；范围" }
+    ]
+  },
+  {
+    "word": "lao",
+    "valid": false,
+    "reason": "专有名词（老挝/老挝语，亦人名），非普通英语词"
+  },
+  {
+    "word": "lark",
+    "valid": true,
+    "phonetic": "/lɑːk/",
+    "definition": "云雀；嬉戏",
+    "definition_en": "a small songbird; or a bit of harmless fun",
+    "segments": [
+      { "text": "lark", "type": "root", "phon": "lɑːk", "meaning": "云雀" }
+    ]
+  },
+  {
+    "word": "lashes",
+    "valid": true,
+    "phonetic": "/ˈlæʃɪz/",
+    "definition": "睫毛；鞭打（复数/第三人称单数）",
+    "definition_en": "eyelashes; or strokes of a whip",
+    "segments": [
+      { "text": "lash", "type": "root", "phon": "læʃ", "meaning": "睫毛；鞭打" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "lasting",
+    "valid": true,
+    "phonetic": "/ˈlɑːstɪŋ/",
+    "definition": "持久的；持续的",
+    "definition_en": "continuing for a long time; enduring",
+    "segments": [
+      { "text": "last", "type": "root", "phon": "lɑːst", "meaning": "持续" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词" }
+    ]
+  },
+  {
+    "word": "latitudes",
+    "valid": true,
+    "phonetic": "/ˈlætɪtjuːdz/",
+    "definition": "纬度（复数）；活动范围",
+    "definition_en": "angular distances north or south of the equator",
+    "segments": [
+      { "text": "lat", "type": "root", "phon": "læt", "meaning": "宽阔（拉丁 latus）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "tude", "type": "suffix", "phon": "tjuːd", "meaning": "……性质/状态" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

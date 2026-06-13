@@ -1,0 +1,364 @@
+[
+  {
+    "word": "upward",
+    "valid": true,
+    "phonetic": "/ˈʌpwəd/",
+    "definition": "向上的",
+    "definition_en": "moving or pointing to a higher position",
+    "segments": [
+      { "text": "up", "type": "root", "phon": "ʌp", "meaning": "向上" },
+      { "text": "ward", "type": "suffix", "phon": "wəd", "meaning": "朝……方向" }
+    ]
+  },
+  {
+    "word": "upwards",
+    "valid": true,
+    "phonetic": "/ˈʌpwədz/",
+    "definition": "向上地",
+    "definition_en": "towards a higher place or level",
+    "segments": [
+      { "text": "up", "type": "root", "phon": "ʌp", "meaning": "向上" },
+      { "text": "ward", "type": "suffix", "phon": "wəd", "meaning": "朝……方向" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "urban",
+    "valid": true,
+    "phonetic": "/ˈɜːbən/",
+    "definition": "城市的",
+    "definition_en": "relating to a town or city",
+    "segments": [
+      { "text": "urb", "type": "root", "phon": "ɜːb", "meaning": "城市" },
+      { "text": "an", "type": "suffix", "phon": "ən", "meaning": "……的" }
+    ]
+  },
+  {
+    "word": "user",
+    "valid": true,
+    "phonetic": "/ˈjuːzə/",
+    "definition": "使用者",
+    "definition_en": "a person who uses something",
+    "segments": [
+      { "text": "use", "type": "root", "phon": "juːz", "meaning": "使用" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "utilitarian",
+    "valid": true,
+    "phonetic": "/ˌjuːtɪlɪˈteəriən/",
+    "definition": "实用的；功利主义的",
+    "definition_en": "designed to be useful rather than attractive",
+    "segments": [
+      { "text": "util", "type": "root", "phon": "juːtɪl", "meaning": "用处、有用" },
+      { "text": "itari", "type": "connector", "phon": "ɪteəri", "meaning": "连接成分" },
+      { "text": "an", "type": "suffix", "phon": "ən", "meaning": "……的人/的" }
+    ]
+  },
+  {
+    "word": "utmost",
+    "valid": true,
+    "phonetic": "/ˈʌtməʊst/",
+    "definition": "极度的；最大的",
+    "definition_en": "greatest or most extreme",
+    "segments": [
+      { "text": "ut", "type": "root", "phon": "ʌt", "meaning": "向外、之外（out）" },
+      { "text": "most", "type": "suffix", "phon": "məʊst", "meaning": "最（最高级）" }
+    ]
+  },
+  {
+    "word": "utter",
+    "valid": true,
+    "phonetic": "/ˈʌtə/",
+    "definition": "完全的；说出",
+    "definition_en": "complete; to speak or say",
+    "segments": [
+      { "text": "utter", "type": "root", "phon": "ʌtə", "meaning": "完全的；说出" }
+    ]
+  },
+  {
+    "word": "utterly",
+    "valid": true,
+    "phonetic": "/ˈʌtəli/",
+    "definition": "完全地",
+    "definition_en": "completely; absolutely",
+    "segments": [
+      { "text": "utter", "type": "root", "phon": "ʌtə", "meaning": "完全的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "vacuum",
+    "valid": true,
+    "phonetic": "/ˈvækjuːm/",
+    "definition": "真空",
+    "definition_en": "a space with no matter in it",
+    "segments": [
+      { "text": "vacu", "type": "root", "phon": "vækju", "meaning": "空的" },
+      { "text": "um", "type": "suffix", "phon": "əm", "meaning": "名词后缀（拉丁）" }
+    ]
+  },
+  {
+    "word": "vain",
+    "valid": true,
+    "phonetic": "/veɪn/",
+    "definition": "徒劳的；自负的",
+    "definition_en": "useless; excessively proud of oneself",
+    "segments": [
+      { "text": "vain", "type": "root", "phon": "veɪn", "meaning": "徒劳的；自负的" }
+    ]
+  },
+  {
+    "word": "valiant",
+    "valid": true,
+    "phonetic": "/ˈvæliənt/",
+    "definition": "勇敢的",
+    "definition_en": "very brave or determined",
+    "segments": [
+      { "text": "val", "type": "root", "phon": "væl", "meaning": "强壮、有力（val=强）" },
+      { "text": "iant", "type": "suffix", "phon": "iənt", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "valleys",
+    "valid": true,
+    "phonetic": "/ˈvæliz/",
+    "definition": "山谷（复数）",
+    "definition_en": "low areas of land between hills (plural)",
+    "segments": [
+      { "text": "valley", "type": "root", "phon": "væli", "meaning": "山谷" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "values",
+    "valid": true,
+    "phonetic": "/ˈvæljuːz/",
+    "definition": "价值；价值观（复数）",
+    "definition_en": "worth; principles (plural)",
+    "segments": [
+      { "text": "val", "type": "root", "phon": "væl", "meaning": "值、价值（val=强/值）" },
+      { "text": "ue", "type": "suffix", "phon": "juː", "meaning": "名词成分" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "vanished",
+    "valid": true,
+    "phonetic": "/ˈvænɪʃt/",
+    "definition": "消失了",
+    "definition_en": "disappeared suddenly",
+    "segments": [
+      { "text": "van", "type": "root", "phon": "væn", "meaning": "空、消失（van=空）" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "variable",
+    "valid": true,
+    "phonetic": "/ˈveəriəbl/",
+    "definition": "可变的；变量",
+    "definition_en": "likely to change; a changing quantity",
+    "segments": [
+      { "text": "vari", "type": "root", "phon": "veəri", "meaning": "变化（var=变）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可……的" }
+    ]
+  },
+  {
+    "word": "variant",
+    "valid": true,
+    "phonetic": "/ˈveəriənt/",
+    "definition": "变体；变种",
+    "definition_en": "a form that differs from others",
+    "segments": [
+      { "text": "vari", "type": "root", "phon": "veəri", "meaning": "变化（var=变）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "……的（物/人）" }
+    ]
+  },
+  {
+    "word": "variation",
+    "valid": true,
+    "phonetic": "/ˌveəriˈeɪʃn/",
+    "definition": "变化；变异",
+    "definition_en": "a change or difference in condition",
+    "segments": [
+      { "text": "vari", "type": "root", "phon": "veəri", "meaning": "变化（var=变）" },
+      { "text": "ation", "type": "suffix", "phon": "eɪʃn", "meaning": "……的行为/状态（名词）" }
+    ]
+  },
+  {
+    "word": "varied",
+    "valid": true,
+    "phonetic": "/ˈveərid/",
+    "definition": "各种各样的；变化了的",
+    "definition_en": "of many different kinds; changed",
+    "segments": [
+      { "text": "vari", "type": "root", "phon": "veəri", "meaning": "变化（var=变）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/形容词" }
+    ]
+  },
+  {
+    "word": "varies",
+    "valid": true,
+    "phonetic": "/ˈveəriz/",
+    "definition": "变化（第三人称单数）",
+    "definition_en": "changes (third person singular)",
+    "segments": [
+      { "text": "vari", "type": "root", "phon": "veəri", "meaning": "变化（var=变）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "vary",
+    "valid": true,
+    "phonetic": "/ˈveəri/",
+    "definition": "变化；不同",
+    "definition_en": "to differ or change",
+    "segments": [
+      { "text": "var", "type": "root", "phon": "veə", "meaning": "变化（var=变）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "动词成分" }
+    ]
+  },
+  {
+    "word": "varying",
+    "valid": true,
+    "phonetic": "/ˈveəriɪŋ/",
+    "definition": "不同的；变化中的",
+    "definition_en": "differing; changing",
+    "segments": [
+      { "text": "vary", "type": "root", "phon": "veəri", "meaning": "变化（var=变）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "vases",
+    "valid": true,
+    "phonetic": "/ˈvɑːzɪz/",
+    "definition": "花瓶（复数）",
+    "definition_en": "containers for flowers (plural)",
+    "segments": [
+      { "text": "vase", "type": "root", "phon": "vɑːz", "meaning": "花瓶" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "vast",
+    "valid": true,
+    "phonetic": "/vɑːst/",
+    "definition": "巨大的；辽阔的",
+    "definition_en": "extremely large",
+    "segments": [
+      { "text": "vast", "type": "root", "phon": "vɑːst", "meaning": "巨大的、辽阔的" }
+    ]
+  },
+  {
+    "word": "veered",
+    "valid": true,
+    "phonetic": "/vɪəd/",
+    "definition": "突然转向了",
+    "definition_en": "changed direction suddenly",
+    "segments": [
+      { "text": "veer", "type": "root", "phon": "vɪə", "meaning": "转向" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "vegetarian",
+    "valid": true,
+    "phonetic": "/ˌvedʒɪˈteəriən/",
+    "definition": "素食者",
+    "definition_en": "a person who does not eat meat",
+    "segments": [
+      { "text": "veget", "type": "root", "phon": "vedʒɪt", "meaning": "蔬菜、植物（veget=生长）" },
+      { "text": "ari", "type": "connector", "phon": "eəri", "meaning": "连接成分" },
+      { "text": "an", "type": "suffix", "phon": "ən", "meaning": "……的人" }
+    ]
+  },
+  {
+    "word": "vehicle",
+    "valid": true,
+    "phonetic": "/ˈviːəkl/",
+    "definition": "车辆；交通工具",
+    "definition_en": "a machine for transporting people or goods",
+    "segments": [
+      { "text": "veh", "type": "root", "phon": "viː", "meaning": "运送、携带（veh=运）" },
+      { "text": "icle", "type": "suffix", "phon": "əkl", "meaning": "小型物（名词后缀）" }
+    ]
+  },
+  {
+    "word": "vehicles",
+    "valid": true,
+    "phonetic": "/ˈviːəklz/",
+    "definition": "车辆（复数）",
+    "definition_en": "machines for transport (plural)",
+    "segments": [
+      { "text": "veh", "type": "root", "phon": "viː", "meaning": "运送、携带（veh=运）" },
+      { "text": "icle", "type": "suffix", "phon": "əkl", "meaning": "小型物（名词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "velvet",
+    "valid": true,
+    "phonetic": "/ˈvelvɪt/",
+    "definition": "天鹅绒",
+    "definition_en": "a soft fabric with a thick short pile",
+    "segments": [
+      { "text": "velvet", "type": "root", "phon": "velvɪt", "meaning": "天鹅绒" }
+    ]
+  },
+  {
+    "word": "ven",
+    "valid": false,
+    "reason": "bare affix/root fragment, not a standalone word"
+  },
+  {
+    "word": "venom",
+    "valid": true,
+    "phonetic": "/ˈvenəm/",
+    "definition": "毒液",
+    "definition_en": "poison produced by some animals",
+    "segments": [
+      { "text": "venom", "type": "root", "phon": "venəm", "meaning": "毒液" }
+    ]
+  },
+  {
+    "word": "verify",
+    "valid": true,
+    "phonetic": "/ˈverɪfaɪ/",
+    "definition": "核实；证实",
+    "definition_en": "to check that something is true",
+    "segments": [
+      { "text": "ver", "type": "root", "phon": "ver", "meaning": "真实（ver=真）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "fy", "type": "suffix", "phon": "faɪ", "meaning": "使……（动词）" }
+    ]
+  },
+  {
+    "word": "verifying",
+    "valid": true,
+    "phonetic": "/ˈverɪfaɪɪŋ/",
+    "definition": "核实中；证实",
+    "definition_en": "checking that something is true",
+    "segments": [
+      { "text": "ver", "type": "root", "phon": "ver", "meaning": "真实（ver=真）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "fy", "type": "suffix", "phon": "faɪ", "meaning": "使……（动词）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "veritable",
+    "valid": true,
+    "phonetic": "/ˈverɪtəbl/",
+    "definition": "名副其实的；真正的",
+    "definition_en": "real; rightly so called",
+    "segments": [
+      { "text": "ver", "type": "root", "phon": "ver", "meaning": "真实（ver=真）" },
+      { "text": "it", "type": "connector", "phon": "ɪt", "meaning": "连接成分" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可……的/……的" }
+    ]
+  }
+]

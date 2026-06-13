@@ -1,0 +1,307 @@
+[
+  {
+    "word": "while",
+    "valid": true,
+    "phonetic": "/waɪl/",
+    "definition": "当……的时候；一会儿",
+    "definition_en": "during the time that; a period of time",
+    "segments": [
+      { "text": "while", "type": "root", "phon": "waɪl", "meaning": "当……时；一会儿" }
+    ]
+  },
+  {
+    "word": "whisky",
+    "valid": true,
+    "phonetic": "/ˈwɪski/",
+    "definition": "威士忌酒",
+    "definition_en": "a type of strong alcoholic drink",
+    "segments": [
+      { "text": "whisky", "type": "root", "phon": "ˈwɪski", "meaning": "威士忌酒" }
+    ]
+  },
+  {
+    "word": "white",
+    "valid": true,
+    "phonetic": "/waɪt/",
+    "definition": "白色的；白色",
+    "definition_en": "the color of snow; pale",
+    "segments": [
+      { "text": "white", "type": "root", "phon": "waɪt", "meaning": "白色的" }
+    ]
+  },
+  {
+    "word": "who",
+    "valid": true,
+    "phonetic": "/huː/",
+    "definition": "谁",
+    "definition_en": "what or which person",
+    "segments": [
+      { "text": "who", "type": "root", "phon": "huː", "meaning": "谁" }
+    ]
+  },
+  {
+    "word": "whom",
+    "valid": true,
+    "phonetic": "/huːm/",
+    "definition": "谁（宾格）",
+    "definition_en": "the object form of who",
+    "segments": [
+      { "text": "whom", "type": "root", "phon": "huːm", "meaning": "谁（宾格）" }
+    ]
+  },
+  {
+    "word": "whose",
+    "valid": true,
+    "phonetic": "/huːz/",
+    "definition": "谁的",
+    "definition_en": "belonging to which person",
+    "segments": [
+      { "text": "whose", "type": "root", "phon": "huːz", "meaning": "谁的" }
+    ]
+  },
+  {
+    "word": "why",
+    "valid": true,
+    "phonetic": "/waɪ/",
+    "definition": "为什么",
+    "definition_en": "for what reason",
+    "segments": [
+      { "text": "why", "type": "root", "phon": "waɪ", "meaning": "为什么" }
+    ]
+  },
+  {
+    "word": "wife",
+    "valid": true,
+    "phonetic": "/waɪf/",
+    "definition": "妻子",
+    "definition_en": "a married woman",
+    "segments": [
+      { "text": "wife", "type": "root", "phon": "waɪf", "meaning": "妻子" }
+    ]
+  },
+  {
+    "word": "will",
+    "valid": true,
+    "phonetic": "/wɪl/",
+    "definition": "将要；意志",
+    "definition_en": "shall; future auxiliary; determination",
+    "segments": [
+      { "text": "will", "type": "root", "phon": "wɪl", "meaning": "将要；意志" }
+    ]
+  },
+  {
+    "word": "win",
+    "valid": true,
+    "phonetic": "/wɪn/",
+    "definition": "赢；获胜",
+    "definition_en": "to be successful in a contest",
+    "segments": [
+      { "text": "win", "type": "root", "phon": "wɪn", "meaning": "赢" }
+    ]
+  },
+  {
+    "word": "window",
+    "valid": true,
+    "phonetic": "/ˈwɪndəʊ/",
+    "definition": "窗户",
+    "definition_en": "an opening in a wall with glass",
+    "segments": [
+      { "text": "window", "type": "root", "phon": "ˈwɪndəʊ", "meaning": "窗户" }
+    ]
+  },
+  {
+    "word": "windows",
+    "valid": true,
+    "phonetic": "/ˈwɪndəʊz/",
+    "definition": "窗户（复数）",
+    "definition_en": "more than one window",
+    "segments": [
+      { "text": "window", "type": "root", "phon": "ˈwɪndəʊ", "meaning": "窗户" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "windy",
+    "valid": true,
+    "phonetic": "/ˈwɪndi/",
+    "definition": "刮风的；多风的",
+    "definition_en": "having a lot of wind",
+    "segments": [
+      { "text": "wind", "type": "root", "phon": "wɪnd", "meaning": "风" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀，多……的" }
+    ]
+  },
+  {
+    "word": "wine",
+    "valid": true,
+    "phonetic": "/waɪn/",
+    "definition": "葡萄酒",
+    "definition_en": "an alcoholic drink made from grapes",
+    "segments": [
+      { "text": "wine", "type": "root", "phon": "waɪn", "meaning": "葡萄酒" }
+    ]
+  },
+  {
+    "word": "winner",
+    "valid": true,
+    "phonetic": "/ˈwɪnə/",
+    "definition": "获胜者；赢家",
+    "definition_en": "a person who wins",
+    "segments": [
+      { "text": "winn", "type": "root", "phon": "ˈwɪn", "meaning": "赢（win 重复辅音）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示做……的人" }
+    ]
+  },
+  {
+    "word": "wins",
+    "valid": true,
+    "phonetic": "/wɪnz/",
+    "definition": "赢（第三人称单数）",
+    "definition_en": "third person singular of win",
+    "segments": [
+      { "text": "win", "type": "root", "phon": "wɪn", "meaning": "赢" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "winter",
+    "valid": true,
+    "phonetic": "/ˈwɪntə/",
+    "definition": "冬天",
+    "definition_en": "the coldest season of the year",
+    "segments": [
+      { "text": "winter", "type": "root", "phon": "ˈwɪntə", "meaning": "冬天" }
+    ]
+  },
+  {
+    "word": "wise",
+    "valid": true,
+    "phonetic": "/waɪz/",
+    "definition": "明智的；聪明的",
+    "definition_en": "having good judgment",
+    "segments": [
+      { "text": "wise", "type": "root", "phon": "waɪz", "meaning": "明智的" }
+    ]
+  },
+  {
+    "word": "wit",
+    "valid": true,
+    "phonetic": "/wɪt/",
+    "definition": "智慧；机智",
+    "definition_en": "the ability to think and be clever",
+    "segments": [
+      { "text": "wit", "type": "root", "phon": "wɪt", "meaning": "机智" }
+    ]
+  },
+  {
+    "word": "with",
+    "valid": true,
+    "phonetic": "/wɪð/",
+    "definition": "和……一起；用",
+    "definition_en": "accompanied by; using",
+    "segments": [
+      { "text": "with", "type": "root", "phon": "wɪð", "meaning": "和……一起" }
+    ]
+  },
+  {
+    "word": "woman",
+    "valid": true,
+    "phonetic": "/ˈwʊmən/",
+    "definition": "女人",
+    "definition_en": "an adult female person",
+    "segments": [
+      { "text": "woman", "type": "root", "phon": "ˈwʊmən", "meaning": "女人" }
+    ]
+  },
+  {
+    "word": "women",
+    "valid": true,
+    "phonetic": "/ˈwɪmɪn/",
+    "definition": "女人（复数）",
+    "definition_en": "plural of woman",
+    "segments": [
+      { "text": "women", "type": "root", "phon": "ˈwɪmɪn", "meaning": "女人（复数）" }
+    ]
+  },
+  {
+    "word": "won",
+    "valid": true,
+    "phonetic": "/wʌn/",
+    "definition": "赢（过去式）",
+    "definition_en": "past tense of win",
+    "segments": [
+      { "text": "won", "type": "root", "phon": "wʌn", "meaning": "赢（过去式）" }
+    ]
+  },
+  {
+    "word": "wonder",
+    "valid": true,
+    "phonetic": "/ˈwʌndə/",
+    "definition": "想知道；奇迹",
+    "definition_en": "to want to know; a marvel",
+    "segments": [
+      { "text": "wonder", "type": "root", "phon": "ˈwʌndə", "meaning": "想知道；奇迹" }
+    ]
+  },
+  {
+    "word": "wont",
+    "valid": true,
+    "phonetic": "/wəʊnt/",
+    "definition": "习惯于；惯常的",
+    "definition_en": "accustomed; habit",
+    "segments": [
+      { "text": "wont", "type": "root", "phon": "wəʊnt", "meaning": "习惯于" }
+    ]
+  },
+  {
+    "word": "woo",
+    "valid": true,
+    "phonetic": "/wuː/",
+    "definition": "追求；求爱",
+    "definition_en": "to try to win someone's love",
+    "segments": [
+      { "text": "woo", "type": "root", "phon": "wuː", "meaning": "求爱" }
+    ]
+  },
+  {
+    "word": "wood",
+    "valid": true,
+    "phonetic": "/wʊd/",
+    "definition": "木头；木材",
+    "definition_en": "the hard material from trees",
+    "segments": [
+      { "text": "wood", "type": "root", "phon": "wʊd", "meaning": "木头" }
+    ]
+  },
+  {
+    "word": "woods",
+    "valid": true,
+    "phonetic": "/wʊdz/",
+    "definition": "树林；森林",
+    "definition_en": "a small forest",
+    "segments": [
+      { "text": "wood", "type": "root", "phon": "wʊd", "meaning": "木头；树林" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "word",
+    "valid": true,
+    "phonetic": "/wɜːd/",
+    "definition": "词；单词",
+    "definition_en": "a unit of language",
+    "segments": [
+      { "text": "word", "type": "root", "phon": "wɜːd", "meaning": "词" }
+    ]
+  },
+  {
+    "word": "wore",
+    "valid": true,
+    "phonetic": "/wɔː/",
+    "definition": "穿；戴（过去式）",
+    "definition_en": "past tense of wear",
+    "segments": [
+      { "text": "wore", "type": "root", "phon": "wɔː", "meaning": "穿（过去式）" }
+    ]
+  }
+]

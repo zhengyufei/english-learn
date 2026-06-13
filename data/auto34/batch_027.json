@@ -1,0 +1,384 @@
+[
+  {
+    "word": "decorated",
+    "valid": true,
+    "phonetic": "/ˈdekəreɪtɪd/",
+    "definition": "装饰了的；授勋的",
+    "definition_en": "adorned or made more attractive; awarded a medal",
+    "segments": [
+      { "text": "decor", "type": "root", "phon": "ˈdekə", "meaning": "装饰" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "dedicate",
+    "valid": true,
+    "phonetic": "/ˈdedɪkeɪt/",
+    "definition": "奉献；致力于",
+    "definition_en": "to devote wholly to a purpose or person",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "de", "meaning": "完全地；向下" },
+      { "text": "dic", "type": "root", "phon": "dɪk", "meaning": "说；宣告" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" }
+    ]
+  },
+  {
+    "word": "dedicated",
+    "valid": true,
+    "phonetic": "/ˈdedɪkeɪtɪd/",
+    "definition": "专注的；奉献的",
+    "definition_en": "devoted to a task or purpose",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "de", "meaning": "完全地；向下" },
+      { "text": "dic", "type": "root", "phon": "dɪk", "meaning": "说；宣告" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "deduce",
+    "valid": true,
+    "phonetic": "/dɪˈdjuːs/",
+    "definition": "推断；演绎",
+    "definition_en": "to reach a conclusion by reasoning",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下；从" },
+      { "text": "duce", "type": "root", "phon": "djuːs", "meaning": "引导；带领" }
+    ]
+  },
+  {
+    "word": "deduced",
+    "valid": true,
+    "phonetic": "/dɪˈdjuːst/",
+    "definition": "推断出的",
+    "definition_en": "reached a conclusion by reasoning",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下；从" },
+      { "text": "duc", "type": "root", "phon": "djuːs", "meaning": "引导；带领" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "deemed",
+    "valid": true,
+    "phonetic": "/diːmd/",
+    "definition": "认为；视为",
+    "definition_en": "regarded or considered as",
+    "segments": [
+      { "text": "deem", "type": "root", "phon": "diːm", "meaning": "认为" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "deeper",
+    "valid": true,
+    "phonetic": "/ˈdiːpə/",
+    "definition": "更深的",
+    "definition_en": "more deep",
+    "segments": [
+      { "text": "deep", "type": "root", "phon": "diːp", "meaning": "深的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "deepest",
+    "valid": true,
+    "phonetic": "/ˈdiːpɪst/",
+    "definition": "最深的",
+    "definition_en": "most deep",
+    "segments": [
+      { "text": "deep", "type": "root", "phon": "diːp", "meaning": "深的" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "deer",
+    "valid": true,
+    "phonetic": "/dɪə/",
+    "definition": "鹿",
+    "definition_en": "a hoofed grazing animal",
+    "segments": [
+      { "text": "deer", "type": "root", "phon": "dɪə", "meaning": "鹿" }
+    ]
+  },
+  {
+    "word": "defensive",
+    "valid": true,
+    "phonetic": "/dɪˈfensɪv/",
+    "definition": "防御的；戒备的",
+    "definition_en": "used or intended to protect against attack",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "离开；除去" },
+      { "text": "fens", "type": "root", "phon": "fens", "meaning": "打击；击" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，具有…性质的" }
+    ]
+  },
+  {
+    "word": "defies",
+    "valid": true,
+    "phonetic": "/dɪˈfaɪz/",
+    "definition": "违抗；藐视",
+    "definition_en": "openly resists or refuses to obey",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "离开；否定" },
+      { "text": "fi", "type": "root", "phon": "faɪ", "meaning": "信任；忠诚" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "definition",
+    "valid": true,
+    "phonetic": "/ˌdefɪˈnɪʃn/",
+    "definition": "定义；清晰度",
+    "definition_en": "a statement of the exact meaning of a word",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "ˌde", "meaning": "完全地" },
+      { "text": "fin", "type": "root", "phon": "fɪ", "meaning": "界限；结束" },
+      { "text": "ition", "type": "suffix", "phon": "ˈnɪʃn", "meaning": "名词后缀，行为/状态" }
+    ]
+  },
+  {
+    "word": "degree",
+    "valid": true,
+    "phonetic": "/dɪˈɡriː/",
+    "definition": "程度；度；学位",
+    "definition_en": "the amount, level, or extent of something",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "gree", "type": "root", "phon": "ˈɡriː", "meaning": "步；台阶（来自grad）" }
+    ]
+  },
+  {
+    "word": "degrees",
+    "valid": true,
+    "phonetic": "/dɪˈɡriːz/",
+    "definition": "程度；度（复数）",
+    "definition_en": "units of measurement; levels (plural)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "gree", "type": "root", "phon": "ˈɡriː", "meaning": "步；台阶（来自grad）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "delay",
+    "valid": true,
+    "phonetic": "/dɪˈleɪ/",
+    "definition": "延迟；耽搁",
+    "definition_en": "to make late or postpone",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "加强；离开" },
+      { "text": "lay", "type": "root", "phon": "ˈleɪ", "meaning": "放松；放宽（来自lax）" }
+    ]
+  },
+  {
+    "word": "delayed",
+    "valid": true,
+    "phonetic": "/dɪˈleɪd/",
+    "definition": "延迟的；推迟的",
+    "definition_en": "made late or postponed",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "加强；离开" },
+      { "text": "lay", "type": "root", "phon": "ˈleɪ", "meaning": "放松；放宽（来自lax）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "delays",
+    "valid": true,
+    "phonetic": "/dɪˈleɪz/",
+    "definition": "延迟（复数/第三人称单数）",
+    "definition_en": "postponements; postpones",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "加强；离开" },
+      { "text": "lay", "type": "root", "phon": "ˈleɪ", "meaning": "放松；放宽（来自lax）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "delectable",
+    "valid": true,
+    "phonetic": "/dɪˈlektəbl/",
+    "definition": "美味的；令人愉悦的",
+    "definition_en": "delicious; delightful",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "加强" },
+      { "text": "lect", "type": "root", "phon": "ˈlekt", "meaning": "诱惑；吸引（来自lect/lic）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "形容词后缀，可…的" }
+    ]
+  },
+  {
+    "word": "deliberately",
+    "valid": true,
+    "phonetic": "/dɪˈlɪbərətli/",
+    "definition": "故意地；从容地",
+    "definition_en": "consciously and intentionally",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "加强" },
+      { "text": "liber", "type": "root", "phon": "ˈlɪbər", "meaning": "称量；衡量（来自libra天平）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "delicacy",
+    "valid": true,
+    "phonetic": "/ˈdelɪkəsi/",
+    "definition": "精致；佳肴；微妙",
+    "definition_en": "fineness; a choice food; sensitivity",
+    "segments": [
+      { "text": "delic", "type": "root", "phon": "ˈdelɪk", "meaning": "诱人的；精致的（来自delicate）" },
+      { "text": "acy", "type": "suffix", "phon": "əsi", "meaning": "名词后缀，性质/状态" }
+    ]
+  },
+  {
+    "word": "delicate",
+    "valid": true,
+    "phonetic": "/ˈdelɪkət/",
+    "definition": "精致的；脆弱的；微妙的",
+    "definition_en": "very fine in texture; easily damaged",
+    "segments": [
+      { "text": "delic", "type": "root", "phon": "ˈdelɪk", "meaning": "诱人；精致（来自delicare）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "deliciously",
+    "valid": true,
+    "phonetic": "/dɪˈlɪʃəsli/",
+    "definition": "美味地；令人愉悦地",
+    "definition_en": "in a way that is highly pleasant to taste",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "加强" },
+      { "text": "lici", "type": "root", "phon": "ˈlɪʃ", "meaning": "诱惑；吸引（来自lic）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀，充满…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "delightfully",
+    "valid": true,
+    "phonetic": "/dɪˈlaɪtfəli/",
+    "definition": "令人愉快地；惬意地",
+    "definition_en": "in a way that gives great pleasure",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "加强" },
+      { "text": "light", "type": "root", "phon": "ˈlaɪt", "meaning": "愉悦；吸引（来自lect/licere）" },
+      { "text": "ful", "type": "suffix", "phon": "fə", "meaning": "形容词后缀，充满…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "delinquency",
+    "valid": true,
+    "phonetic": "/dɪˈlɪŋkwənsi/",
+    "definition": "违法行为；失职",
+    "definition_en": "minor crime, especially by young people",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "离开；完全" },
+      { "text": "linqu", "type": "root", "phon": "ˈlɪŋkw", "meaning": "留下；放弃（来自linquere）" },
+      { "text": "ency", "type": "suffix", "phon": "ənsi", "meaning": "名词后缀，状态/性质" }
+    ]
+  },
+  {
+    "word": "delivering",
+    "valid": true,
+    "phonetic": "/dɪˈlɪvərɪŋ/",
+    "definition": "递送；交付（进行时）",
+    "definition_en": "bringing and handing over goods",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "离开；除去" },
+      { "text": "liver", "type": "root", "phon": "ˈlɪvər", "meaning": "自由；释放（来自liber自由的）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "delusion",
+    "valid": true,
+    "phonetic": "/dɪˈluːʒn/",
+    "definition": "妄想；错觉",
+    "definition_en": "a false belief held despite evidence",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "加强；离开" },
+      { "text": "lus", "type": "root", "phon": "ˈluː", "meaning": "玩弄；欺骗（来自lud/lus玩）" },
+      { "text": "ion", "type": "suffix", "phon": "ʒn", "meaning": "名词后缀，行为/状态" }
+    ]
+  },
+  {
+    "word": "demands",
+    "valid": true,
+    "phonetic": "/dɪˈmɑːndz/",
+    "definition": "要求；需求（复数/第三人称单数）",
+    "definition_en": "insistent requests; needs (plural)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "加强；完全" },
+      { "text": "mand", "type": "root", "phon": "ˈmɑːnd", "meaning": "命令；委托（来自mandare）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "democracy",
+    "valid": true,
+    "phonetic": "/dɪˈmɒkrəsi/",
+    "definition": "民主；民主制度",
+    "definition_en": "government by the people, usually via elections",
+    "segments": [
+      { "text": "demo", "type": "root", "phon": "dɪˈmɒ", "meaning": "人民（来自希腊demos）" },
+      { "text": "cracy", "type": "suffix", "phon": "krəsi", "meaning": "统治；政体（来自kratos）" }
+    ]
+  },
+  {
+    "word": "democratic",
+    "valid": true,
+    "phonetic": "/ˌdeməˈkrætɪk/",
+    "definition": "民主的",
+    "definition_en": "relating to or supporting democracy",
+    "segments": [
+      { "text": "demo", "type": "root", "phon": "ˌdemə", "meaning": "人民（来自希腊demos）" },
+      { "text": "crat", "type": "root", "phon": "ˈkræt", "meaning": "统治；权力（来自kratos）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "demons",
+    "valid": true,
+    "phonetic": "/ˈdiːmənz/",
+    "definition": "恶魔；魔鬼（复数）",
+    "definition_en": "evil spirits or devils (plural)",
+    "segments": [
+      { "text": "demon", "type": "root", "phon": "ˈdiːmən", "meaning": "恶魔；精灵（来自daimon）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "demonstrated",
+    "valid": true,
+    "phonetic": "/ˈdemənstreɪtɪd/",
+    "definition": "证明了；演示了",
+    "definition_en": "showed clearly by giving proof or evidence",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "ˈde", "meaning": "完全地" },
+      { "text": "monstr", "type": "root", "phon": "mənstr", "meaning": "显示；指出（来自monstrare）" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "demonstration",
+    "valid": true,
+    "phonetic": "/ˌdemənˈstreɪʃn/",
+    "definition": "演示；示范；示威",
+    "definition_en": "an act of showing or a public protest",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "ˌde", "meaning": "完全地" },
+      { "text": "monstr", "type": "root", "phon": "mən", "meaning": "显示；指出（来自monstrare）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈstreɪʃn", "meaning": "名词后缀，行为/状态" }
+    ]
+  },
+  {
+    "word": "denmark",
+    "valid": false,
+    "reason": "专有名词（国家名）"
+  }
+]

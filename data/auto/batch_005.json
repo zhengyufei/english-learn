@@ -1,0 +1,297 @@
+[
+  {
+    "word": "blouses",
+    "valid": true,
+    "phonetic": "/ˈblaʊzɪz/",
+    "definition": "女衬衫（复数）",
+    "definition_en": "women's loose upper garments (plural)",
+    "segments": [
+      { "text": "blouse", "type": "root", "phon": "blaʊz", "meaning": "女衬衫" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "blu",
+    "valid": false,
+    "reason": "OCR noise / incomplete fragment of 'blue'"
+  },
+  {
+    "word": "blue",
+    "valid": true,
+    "phonetic": "/bluː/",
+    "definition": "蓝色的",
+    "definition_en": "of the color blue",
+    "segments": [
+      { "text": "blue", "type": "root", "phon": "bluː", "meaning": "蓝色的" }
+    ]
+  },
+  {
+    "word": "blunt",
+    "valid": true,
+    "phonetic": "/blʌnt/",
+    "definition": "钝的；直率的",
+    "definition_en": "not sharp; direct in manner",
+    "segments": [
+      { "text": "blunt", "type": "root", "phon": "blʌnt", "meaning": "钝的；直率的" }
+    ]
+  },
+  {
+    "word": "boat",
+    "valid": true,
+    "phonetic": "/bəʊt/",
+    "definition": "船；小船",
+    "definition_en": "a small vessel for travelling on water",
+    "segments": [
+      { "text": "boat", "type": "root", "phon": "bəʊt", "meaning": "船" }
+    ]
+  },
+  {
+    "word": "boats",
+    "valid": true,
+    "phonetic": "/bəʊts/",
+    "definition": "船（复数）",
+    "definition_en": "boats (plural)",
+    "segments": [
+      { "text": "boat", "type": "root", "phon": "bəʊt", "meaning": "船" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "bod",
+    "valid": false,
+    "reason": "OCR noise / informal fragment, not Book 1 vocabulary"
+  },
+  {
+    "word": "boil",
+    "valid": true,
+    "phonetic": "/bɔɪl/",
+    "definition": "煮沸；沸腾",
+    "definition_en": "to heat a liquid until it bubbles",
+    "segments": [
+      { "text": "boil", "type": "root", "phon": "bɔɪl", "meaning": "煮沸" }
+    ]
+  },
+  {
+    "word": "boiled",
+    "valid": true,
+    "phonetic": "/bɔɪld/",
+    "definition": "煮沸的；煮过的",
+    "definition_en": "cooked in boiling water",
+    "segments": [
+      { "text": "boil", "type": "root", "phon": "bɔɪl", "meaning": "煮沸" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "boiling",
+    "valid": true,
+    "phonetic": "/ˈbɔɪlɪŋ/",
+    "definition": "沸腾的；正在沸腾",
+    "definition_en": "reaching or at boiling point",
+    "segments": [
+      { "text": "boil", "type": "root", "phon": "bɔɪl", "meaning": "煮沸" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "bone",
+    "valid": true,
+    "phonetic": "/bəʊn/",
+    "definition": "骨头",
+    "definition_en": "a hard part of the skeleton",
+    "segments": [
+      { "text": "bone", "type": "root", "phon": "bəʊn", "meaning": "骨头" }
+    ]
+  },
+  {
+    "word": "bones",
+    "valid": true,
+    "phonetic": "/bəʊnz/",
+    "definition": "骨头（复数）",
+    "definition_en": "bones (plural)",
+    "segments": [
+      { "text": "bone", "type": "root", "phon": "bəʊn", "meaning": "骨头" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "boo",
+    "valid": true,
+    "phonetic": "/buː/",
+    "definition": "嘘（喝倒彩声）",
+    "definition_en": "a sound made to show disapproval or to startle",
+    "segments": [
+      { "text": "boo", "type": "root", "phon": "buː", "meaning": "嘘声" }
+    ]
+  },
+  {
+    "word": "book",
+    "valid": true,
+    "phonetic": "/bʊk/",
+    "definition": "书；书本",
+    "definition_en": "a set of printed pages bound together",
+    "segments": [
+      { "text": "book", "type": "root", "phon": "bʊk", "meaning": "书" }
+    ]
+  },
+  {
+    "word": "bookcase",
+    "valid": true,
+    "phonetic": "/ˈbʊkkeɪs/",
+    "definition": "书橱；书架",
+    "definition_en": "a piece of furniture with shelves for books",
+    "segments": [
+      { "text": "book", "type": "root", "phon": "bʊk", "meaning": "书" },
+      { "text": "case", "type": "root", "phon": "keɪs", "meaning": "箱；柜" }
+    ]
+  },
+  {
+    "word": "books",
+    "valid": true,
+    "phonetic": "/bʊks/",
+    "definition": "书（复数）",
+    "definition_en": "books (plural)",
+    "segments": [
+      { "text": "book", "type": "root", "phon": "bʊk", "meaning": "书" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "born",
+    "valid": true,
+    "phonetic": "/bɔːn/",
+    "definition": "出生的；天生的",
+    "definition_en": "brought into existence by birth",
+    "segments": [
+      { "text": "born", "type": "root", "phon": "bɔːn", "meaning": "出生的" }
+    ]
+  },
+  {
+    "word": "boss",
+    "valid": true,
+    "phonetic": "/bɒs/",
+    "definition": "老板；上司",
+    "definition_en": "a person in charge of others at work",
+    "segments": [
+      { "text": "boss", "type": "root", "phon": "bɒs", "meaning": "老板" }
+    ]
+  },
+  {
+    "word": "both",
+    "valid": true,
+    "phonetic": "/bəʊθ/",
+    "definition": "两者都",
+    "definition_en": "the two; each of two",
+    "segments": [
+      { "text": "both", "type": "root", "phon": "bəʊθ", "meaning": "两者都" }
+    ]
+  },
+  {
+    "word": "bottle",
+    "valid": true,
+    "phonetic": "/ˈbɒtl/",
+    "definition": "瓶子",
+    "definition_en": "a container for liquids with a narrow neck",
+    "segments": [
+      { "text": "bottle", "type": "root", "phon": "ˈbɒtl", "meaning": "瓶子" }
+    ]
+  },
+  {
+    "word": "bottles",
+    "valid": true,
+    "phonetic": "/ˈbɒtlz/",
+    "definition": "瓶子（复数）",
+    "definition_en": "bottles (plural)",
+    "segments": [
+      { "text": "bottle", "type": "root", "phon": "ˈbɒtl", "meaning": "瓶子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "bought",
+    "valid": true,
+    "phonetic": "/bɔːt/",
+    "definition": "买（buy 的过去式/过去分词）",
+    "definition_en": "past tense and past participle of buy",
+    "segments": [
+      { "text": "bought", "type": "root", "phon": "bɔːt", "meaning": "买（过去式）" }
+    ]
+  },
+  {
+    "word": "box",
+    "valid": true,
+    "phonetic": "/bɒks/",
+    "definition": "盒子；箱子",
+    "definition_en": "a container with flat sides",
+    "segments": [
+      { "text": "box", "type": "root", "phon": "bɒks", "meaning": "盒子" }
+    ]
+  },
+  {
+    "word": "boxes",
+    "valid": true,
+    "phonetic": "/ˈbɒksɪz/",
+    "definition": "盒子（复数）",
+    "definition_en": "boxes (plural)",
+    "segments": [
+      { "text": "box", "type": "root", "phon": "bɒks", "meaning": "盒子" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "boy",
+    "valid": true,
+    "phonetic": "/bɔɪ/",
+    "definition": "男孩",
+    "definition_en": "a male child",
+    "segments": [
+      { "text": "boy", "type": "root", "phon": "bɔɪ", "meaning": "男孩" }
+    ]
+  },
+  {
+    "word": "bra",
+    "valid": true,
+    "phonetic": "/brɑː/",
+    "definition": "胸罩",
+    "definition_en": "a woman's undergarment supporting the breasts",
+    "segments": [
+      { "text": "bra", "type": "root", "phon": "brɑː", "meaning": "胸罩" }
+    ]
+  },
+  {
+    "word": "branch",
+    "valid": true,
+    "phonetic": "/brɑːntʃ/",
+    "definition": "树枝；分支",
+    "definition_en": "a part of a tree growing from the trunk; a division",
+    "segments": [
+      { "text": "branch", "type": "root", "phon": "brɑːntʃ", "meaning": "树枝；分支" }
+    ]
+  },
+  {
+    "word": "braun",
+    "valid": false,
+    "reason": "proper noun / brand or surname"
+  },
+  {
+    "word": "brazilian",
+    "valid": true,
+    "phonetic": "/brəˈzɪliən/",
+    "definition": "巴西的；巴西人",
+    "definition_en": "of Brazil; a person from Brazil",
+    "segments": [
+      { "text": "brazil", "type": "root", "phon": "brəˈzɪl", "meaning": "巴西" },
+      { "text": "ian", "type": "suffix", "phon": "iən", "meaning": "……的人/……的" }
+    ]
+  },
+  {
+    "word": "bread",
+    "valid": true,
+    "phonetic": "/bred/",
+    "definition": "面包",
+    "definition_en": "a baked food made from flour",
+    "segments": [
+      { "text": "bread", "type": "root", "phon": "bred", "meaning": "面包" }
+    ]
+  }
+]

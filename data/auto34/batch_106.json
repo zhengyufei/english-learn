@@ -1,0 +1,373 @@
+[
+  {
+    "word": "technology",
+    "valid": true,
+    "phonetic": "/tekˈnɒlədʒi/",
+    "definition": "技术；科技",
+    "definition_en": "the application of scientific knowledge for practical purposes",
+    "segments": [
+      { "text": "techn", "type": "root", "phon": "tek", "meaning": "技艺，技术" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "logy", "type": "suffix", "phon": "lədʒi", "meaning": "……学，学科" }
+    ]
+  },
+  {
+    "word": "tedium",
+    "valid": true,
+    "phonetic": "/ˈtiːdiəm/",
+    "definition": "单调乏味；沉闷",
+    "definition_en": "the state of being tedious; monotony",
+    "segments": [
+      { "text": "tedi", "type": "root", "phon": "tiːdi", "meaning": "厌烦，乏味" },
+      { "text": "um", "type": "suffix", "phon": "əm", "meaning": "名词后缀（状态）" }
+    ]
+  },
+  {
+    "word": "teenagers",
+    "valid": true,
+    "phonetic": "/ˈtiːneɪdʒəz/",
+    "definition": "青少年（复数）",
+    "definition_en": "people aged between 13 and 19",
+    "segments": [
+      { "text": "teen", "type": "root", "phon": "tiːn", "meaning": "十几岁的" },
+      { "text": "age", "type": "root", "phon": "eɪdʒ", "meaning": "年龄" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "表示人的后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "telescopes",
+    "valid": true,
+    "phonetic": "/ˈtelɪskəʊps/",
+    "definition": "望远镜（复数）",
+    "definition_en": "optical instruments for viewing distant objects",
+    "segments": [
+      { "text": "tele", "type": "prefix", "phon": "telɪ", "meaning": "远的" },
+      { "text": "scope", "type": "root", "phon": "skəʊp", "meaning": "看，观察" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "telescopic",
+    "valid": true,
+    "phonetic": "/ˌtelɪˈskɒpɪk/",
+    "definition": "望远镜的；伸缩的",
+    "definition_en": "relating to a telescope; able to extend or retract",
+    "segments": [
+      { "text": "tele", "type": "prefix", "phon": "telɪ", "meaning": "远的" },
+      { "text": "scop", "type": "root", "phon": "skɒp", "meaning": "看，观察" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "temporary",
+    "valid": true,
+    "phonetic": "/ˈtemprəri/",
+    "definition": "临时的；暂时的",
+    "definition_en": "lasting for only a limited period",
+    "segments": [
+      { "text": "tempor", "type": "root", "phon": "temprə", "meaning": "时间" },
+      { "text": "ary", "type": "suffix", "phon": "ri", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "tempt",
+    "valid": true,
+    "phonetic": "/tempt/",
+    "definition": "引诱；诱惑",
+    "definition_en": "to entice someone to do something",
+    "segments": [
+      { "text": "tempt", "type": "root", "phon": "tempt", "meaning": "尝试，引诱" }
+    ]
+  },
+  {
+    "word": "tempted",
+    "valid": true,
+    "phonetic": "/ˈtemptɪd/",
+    "definition": "受诱惑的；被引诱",
+    "definition_en": "enticed or attracted to do something",
+    "segments": [
+      { "text": "tempt", "type": "root", "phon": "tempt", "meaning": "尝试，引诱" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "tenants",
+    "valid": true,
+    "phonetic": "/ˈtenənts/",
+    "definition": "租户；房客（复数）",
+    "definition_en": "people who rent property from a landlord",
+    "segments": [
+      { "text": "ten", "type": "root", "phon": "ten", "meaning": "持有，占据" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "表示人的后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tended",
+    "valid": true,
+    "phonetic": "/ˈtendɪd/",
+    "definition": "照料；倾向（过去式）",
+    "definition_en": "cared for; had a tendency (past tense)",
+    "segments": [
+      { "text": "tend", "type": "root", "phon": "tend", "meaning": "伸展，倾向，照料" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "tender",
+    "valid": true,
+    "phonetic": "/ˈtendə/",
+    "definition": "温柔的；嫩的",
+    "definition_en": "gentle, soft, or easily damaged",
+    "segments": [
+      { "text": "tender", "type": "root", "phon": "tendə", "meaning": "温柔，柔嫩" }
+    ]
+  },
+  {
+    "word": "tens",
+    "valid": true,
+    "phonetic": "/tenz/",
+    "definition": "十（复数）；几十",
+    "definition_en": "plural of ten; multiples of ten",
+    "segments": [
+      { "text": "ten", "type": "root", "phon": "ten", "meaning": "十" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tense",
+    "valid": true,
+    "phonetic": "/tens/",
+    "definition": "紧张的；时态",
+    "definition_en": "stretched tight; nervous; verb tense",
+    "segments": [
+      { "text": "tense", "type": "root", "phon": "tens", "meaning": "拉紧，紧张" }
+    ]
+  },
+  {
+    "word": "tents",
+    "valid": true,
+    "phonetic": "/tents/",
+    "definition": "帐篷（复数）",
+    "definition_en": "portable shelters made of fabric",
+    "segments": [
+      { "text": "tent", "type": "root", "phon": "tent", "meaning": "帐篷" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "term",
+    "valid": true,
+    "phonetic": "/tɜːm/",
+    "definition": "术语；期限；学期",
+    "definition_en": "a word or phrase; a fixed period of time",
+    "segments": [
+      { "text": "term", "type": "root", "phon": "tɜːm", "meaning": "界限，期限" }
+    ]
+  },
+  {
+    "word": "termites",
+    "valid": true,
+    "phonetic": "/ˈtɜːmaɪts/",
+    "definition": "白蚁（复数）",
+    "definition_en": "wood-eating insects living in colonies",
+    "segments": [
+      { "text": "term", "type": "root", "phon": "tɜːm", "meaning": "木蛀虫（拉丁词根）" },
+      { "text": "ite", "type": "suffix", "phon": "aɪt", "meaning": "表示种类/成员" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tern",
+    "valid": true,
+    "phonetic": "/tɜːn/",
+    "definition": "燕鸥",
+    "definition_en": "a seabird related to gulls",
+    "segments": [
+      { "text": "tern", "type": "root", "phon": "tɜːn", "meaning": "燕鸥" }
+    ]
+  },
+  {
+    "word": "terraces",
+    "valid": true,
+    "phonetic": "/ˈterəsɪz/",
+    "definition": "梯田；露台（复数）",
+    "definition_en": "raised level areas or flat-roofed platforms",
+    "segments": [
+      { "text": "terr", "type": "root", "phon": "ter", "meaning": "土地，地" },
+      { "text": "ace", "type": "suffix", "phon": "əs", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "terrestrial",
+    "valid": true,
+    "phonetic": "/təˈrestriəl/",
+    "definition": "陆地的；地球的",
+    "definition_en": "relating to the earth or to land",
+    "segments": [
+      { "text": "terr", "type": "root", "phon": "tə", "meaning": "土地，地" },
+      { "text": "estr", "type": "root", "phon": "restr", "meaning": "陆地（拉丁词根）" },
+      { "text": "ial", "type": "suffix", "phon": "iəl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "territory",
+    "valid": true,
+    "phonetic": "/ˈterɪtri/",
+    "definition": "领土；地域",
+    "definition_en": "an area of land under the control of a ruler or state",
+    "segments": [
+      { "text": "terr", "type": "root", "phon": "ter", "meaning": "土地，地" },
+      { "text": "itor", "type": "suffix", "phon": "ɪt", "meaning": "名词构成成分" },
+      { "text": "y", "type": "suffix", "phon": "ri", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "testers",
+    "valid": true,
+    "phonetic": "/ˈtestəz/",
+    "definition": "测试者；检验器（复数）",
+    "definition_en": "people or devices that test something",
+    "segments": [
+      { "text": "test", "type": "root", "phon": "test", "meaning": "测试，检验" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人/物的后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tethered",
+    "valid": true,
+    "phonetic": "/ˈteðəd/",
+    "definition": "拴住的；被系住（过去式）",
+    "definition_en": "tied with a rope or chain (past tense)",
+    "segments": [
+      { "text": "tether", "type": "root", "phon": "teðə", "meaning": "拴系，缰绳" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "thanking",
+    "valid": true,
+    "phonetic": "/ˈθæŋkɪŋ/",
+    "definition": "感谢（现在分词）",
+    "definition_en": "expressing gratitude (present participle)",
+    "segments": [
+      { "text": "thank", "type": "root", "phon": "θæŋk", "meaning": "感谢" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "thee",
+    "valid": true,
+    "phonetic": "/ðiː/",
+    "definition": "你（古英语宾格）",
+    "definition_en": "archaic objective form of 'thou' (you)",
+    "segments": [
+      { "text": "thee", "type": "root", "phon": "ðiː", "meaning": "你（古语）" }
+    ]
+  },
+  {
+    "word": "theft",
+    "valid": true,
+    "phonetic": "/θeft/",
+    "definition": "偷窃；盗窃",
+    "definition_en": "the act of stealing",
+    "segments": [
+      { "text": "theft", "type": "root", "phon": "θeft", "meaning": "偷窃" }
+    ]
+  },
+  {
+    "word": "theoretical",
+    "valid": true,
+    "phonetic": "/ˌθɪəˈretɪkl/",
+    "definition": "理论的；理论上的",
+    "definition_en": "concerned with theory rather than practice",
+    "segments": [
+      { "text": "theor", "type": "root", "phon": "θɪə", "meaning": "理论，观察（希腊词根）" },
+      { "text": "et", "type": "root", "phon": "ret", "meaning": "构成成分" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "thereby",
+    "valid": true,
+    "phonetic": "/ˌðeəˈbaɪ/",
+    "definition": "因此；从而",
+    "definition_en": "by that means; as a result of that",
+    "segments": [
+      { "text": "there", "type": "root", "phon": "ðeə", "meaning": "那里" },
+      { "text": "by", "type": "root", "phon": "baɪ", "meaning": "凭借，通过" }
+    ]
+  },
+  {
+    "word": "thermodynamics",
+    "valid": true,
+    "phonetic": "/ˌθɜːməʊdaɪˈnæmɪks/",
+    "definition": "热力学",
+    "definition_en": "the branch of physics dealing with heat and energy",
+    "segments": [
+      { "text": "thermo", "type": "prefix", "phon": "θɜːməʊ", "meaning": "热" },
+      { "text": "dynam", "type": "root", "phon": "daɪnæm", "meaning": "力，动力" },
+      { "text": "ics", "type": "suffix", "phon": "ɪks", "meaning": "……学，学科" }
+    ]
+  },
+  {
+    "word": "thesis",
+    "valid": true,
+    "phonetic": "/ˈθiːsɪs/",
+    "definition": "论文；论点",
+    "definition_en": "a statement or theory put forward; a long essay",
+    "segments": [
+      { "text": "thes", "type": "root", "phon": "θiːs", "meaning": "放置，主张（希腊词根）" },
+      { "text": "is", "type": "suffix", "phon": "ɪs", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "thicknesses",
+    "valid": true,
+    "phonetic": "/ˈθɪknəsɪz/",
+    "definition": "厚度（复数）",
+    "definition_en": "the distances between opposite surfaces (plural)",
+    "segments": [
+      { "text": "thick", "type": "root", "phon": "θɪk", "meaning": "厚的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀（性质）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "thinner",
+    "valid": true,
+    "phonetic": "/ˈθɪnə/",
+    "definition": "更薄的；更瘦的",
+    "definition_en": "comparative of thin; more slender",
+    "segments": [
+      { "text": "thin", "type": "root", "phon": "θɪn", "meaning": "薄的，瘦的" },
+      { "text": "n", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级后缀" }
+    ]
+  },
+  {
+    "word": "thirties",
+    "valid": true,
+    "phonetic": "/ˈθɜːtiz/",
+    "definition": "三十几岁；三十年代",
+    "definition_en": "the numbers or years from 30 to 39",
+    "segments": [
+      { "text": "thirt", "type": "root", "phon": "θɜːt", "meaning": "三十" },
+      { "text": "ies", "type": "suffix", "phon": "iz", "meaning": "名词复数（y变ies）" }
+    ]
+  },
+  {
+    "word": "thither",
+    "valid": true,
+    "phonetic": "/ˈðɪðə/",
+    "definition": "向那里（古语）",
+    "definition_en": "to or towards that place (archaic)",
+    "segments": [
+      { "text": "thither", "type": "root", "phon": "ðɪðə", "meaning": "向那里（古语）" }
+    ]
+  }
+]

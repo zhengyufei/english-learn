@@ -1,0 +1,378 @@
+[
+  {
+    "word": "solids",
+    "valid": true,
+    "phonetic": "/ˈsɒlɪdz/",
+    "definition": "固体（复数）",
+    "definition_en": "solid substances",
+    "segments": [
+      { "text": "solid", "type": "root", "phon": "ˈsɒlɪd", "meaning": "固体；坚固的" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "solitary",
+    "valid": true,
+    "phonetic": "/ˈsɒlɪtri/",
+    "definition": "孤独的；独自的",
+    "definition_en": "done or existing alone",
+    "segments": [
+      { "text": "sol", "type": "root", "phon": "sɒl", "meaning": "单独（拉丁 solus）" },
+      { "text": "it", "type": "connector", "phon": "ɪt", "meaning": "连接成分" },
+      { "text": "ary", "type": "suffix", "phon": "ri", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "solitude",
+    "valid": true,
+    "phonetic": "/ˈsɒlɪtjuːd/",
+    "definition": "独处；孤独",
+    "definition_en": "the state of being alone",
+    "segments": [
+      { "text": "sol", "type": "root", "phon": "sɒl", "meaning": "单独（拉丁 solus）" },
+      { "text": "it", "type": "connector", "phon": "ɪ", "meaning": "连接成分" },
+      { "text": "ude", "type": "suffix", "phon": "tjuːd", "meaning": "名词后缀，状态" }
+    ]
+  },
+  {
+    "word": "solution",
+    "valid": true,
+    "phonetic": "/səˈluːʃn/",
+    "definition": "解决办法；溶液",
+    "definition_en": "an answer to a problem; a liquid mixture",
+    "segments": [
+      { "text": "solut", "type": "root", "phon": "səˈluːt", "meaning": "松开、溶解（拉丁 solvere）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，行为或结果" }
+    ]
+  },
+  {
+    "word": "solutions",
+    "valid": true,
+    "phonetic": "/səˈluːʃnz/",
+    "definition": "解决办法（复数）",
+    "definition_en": "answers to problems; mixtures",
+    "segments": [
+      { "text": "solut", "type": "root", "phon": "səˈluːt", "meaning": "松开、溶解（拉丁 solvere）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，行为或结果" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "soothing",
+    "valid": true,
+    "phonetic": "/ˈsuːðɪŋ/",
+    "definition": "抚慰的；使人镇静的",
+    "definition_en": "having a calming effect",
+    "segments": [
+      { "text": "sooth", "type": "root", "phon": "suːð", "meaning": "安慰、平息" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "sophisticated",
+    "valid": true,
+    "phonetic": "/səˈfɪstɪkeɪtɪd/",
+    "definition": "复杂精密的；老练的",
+    "definition_en": "complex and refined; worldly-wise",
+    "segments": [
+      { "text": "sophist", "type": "root", "phon": "səˈfɪst", "meaning": "智者、诡辩（希腊 sophos 智慧）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "sophistication",
+    "valid": true,
+    "phonetic": "/səˌfɪstɪˈkeɪʃn/",
+    "definition": "精密复杂；老练世故",
+    "definition_en": "complexity; refinement",
+    "segments": [
+      { "text": "sophist", "type": "root", "phon": "səˈfɪst", "meaning": "智者、诡辩（希腊 sophos 智慧）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "at", "type": "suffix", "phon": "ə", "meaning": "动词成分，使…" },
+      { "text": "ion", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "名词后缀，状态" }
+    ]
+  },
+  {
+    "word": "sore",
+    "valid": true,
+    "phonetic": "/sɔː/",
+    "definition": "疼痛的；痛处",
+    "definition_en": "painful; a painful spot",
+    "segments": [
+      { "text": "sore", "type": "root", "phon": "sɔː", "meaning": "疼痛的" }
+    ]
+  },
+  {
+    "word": "sorrows",
+    "valid": true,
+    "phonetic": "/ˈsɒrəʊz/",
+    "definition": "悲伤；忧愁（复数）",
+    "definition_en": "feelings of deep sadness",
+    "segments": [
+      { "text": "sorrow", "type": "root", "phon": "ˈsɒrəʊ", "meaning": "悲伤、忧愁" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "sorted",
+    "valid": true,
+    "phonetic": "/ˈsɔːtɪd/",
+    "definition": "分类的；整理好的",
+    "definition_en": "arranged or organized",
+    "segments": [
+      { "text": "sort", "type": "root", "phon": "sɔːt", "meaning": "分类、种类" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "sorting",
+    "valid": true,
+    "phonetic": "/ˈsɔːtɪŋ/",
+    "definition": "分类；整理",
+    "definition_en": "arranging into groups",
+    "segments": [
+      { "text": "sort", "type": "root", "phon": "sɔːt", "meaning": "分类、种类" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "sorts",
+    "valid": true,
+    "phonetic": "/sɔːts/",
+    "definition": "种类（复数）；分类",
+    "definition_en": "kinds or types",
+    "segments": [
+      { "text": "sort", "type": "root", "phon": "sɔːt", "meaning": "分类、种类" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "sos",
+    "valid": true,
+    "phonetic": "/ˌesəʊˈes/",
+    "definition": "求救信号",
+    "definition_en": "an urgent appeal for help",
+    "segments": [
+      { "text": "sos", "type": "root", "phon": "ˌesəʊˈes", "meaning": "求救信号" }
+    ]
+  },
+  {
+    "word": "sounding",
+    "valid": true,
+    "phonetic": "/ˈsaʊndɪŋ/",
+    "definition": "发声的；测深",
+    "definition_en": "making a sound; measuring depth",
+    "segments": [
+      { "text": "sound", "type": "root", "phon": "saʊnd", "meaning": "声音；测深" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "soundings",
+    "valid": true,
+    "phonetic": "/ˈsaʊndɪŋz/",
+    "definition": "水深测量（复数）",
+    "definition_en": "measurements of water depth",
+    "segments": [
+      { "text": "sound", "type": "root", "phon": "saʊnd", "meaning": "声音；测深" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词后缀，行为" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "sounds",
+    "valid": true,
+    "phonetic": "/saʊndz/",
+    "definition": "声音（复数）；听起来",
+    "definition_en": "noises; seems to be",
+    "segments": [
+      { "text": "sound", "type": "root", "phon": "saʊnd", "meaning": "声音" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "sources",
+    "valid": true,
+    "phonetic": "/ˈsɔːsɪz/",
+    "definition": "来源；出处（复数）",
+    "definition_en": "places where something comes from",
+    "segments": [
+      { "text": "source", "type": "root", "phon": "sɔːs", "meaning": "来源、源头（拉丁 surgere 涌出）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "southern",
+    "valid": true,
+    "phonetic": "/ˈsʌðən/",
+    "definition": "南方的",
+    "definition_en": "of or in the south",
+    "segments": [
+      { "text": "south", "type": "root", "phon": "sʌð", "meaning": "南方" },
+      { "text": "ern", "type": "suffix", "phon": "ən", "meaning": "方位形容词后缀" }
+    ]
+  },
+  {
+    "word": "spaced",
+    "valid": true,
+    "phonetic": "/speɪst/",
+    "definition": "间隔排列的",
+    "definition_en": "set apart at intervals",
+    "segments": [
+      { "text": "space", "type": "root", "phon": "speɪs", "meaning": "空间、间隔" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "spacious",
+    "valid": true,
+    "phonetic": "/ˈspeɪʃəs/",
+    "definition": "宽敞的",
+    "definition_en": "having plenty of room",
+    "segments": [
+      { "text": "spac", "type": "root", "phon": "speɪ", "meaning": "空间（拉丁 spatium）" },
+      { "text": "ious", "type": "suffix", "phon": "ʃəs", "meaning": "形容词后缀，富有…的" }
+    ]
+  },
+  {
+    "word": "span",
+    "valid": true,
+    "phonetic": "/spæn/",
+    "definition": "跨度；跨越",
+    "definition_en": "the extent across; to extend over",
+    "segments": [
+      { "text": "span", "type": "root", "phon": "spæn", "meaning": "跨度、跨越" }
+    ]
+  },
+  {
+    "word": "sparsely",
+    "valid": true,
+    "phonetic": "/ˈspɑːsli/",
+    "definition": "稀疏地",
+    "definition_en": "thinly; not densely",
+    "segments": [
+      { "text": "sparse", "type": "root", "phon": "spɑːs", "meaning": "稀疏的（拉丁 spargere 散布）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "spasm",
+    "valid": true,
+    "phonetic": "/ˈspæzəm/",
+    "definition": "痉挛；抽搐",
+    "definition_en": "a sudden involuntary muscle contraction",
+    "segments": [
+      { "text": "spasm", "type": "root", "phon": "ˈspæzəm", "meaning": "痉挛（希腊 spasmos）" }
+    ]
+  },
+  {
+    "word": "spatial",
+    "valid": true,
+    "phonetic": "/ˈspeɪʃl/",
+    "definition": "空间的",
+    "definition_en": "relating to space",
+    "segments": [
+      { "text": "spati", "type": "root", "phon": "ˈspeɪʃ", "meaning": "空间（拉丁 spatium）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "spawning",
+    "valid": true,
+    "phonetic": "/ˈspɔːnɪŋ/",
+    "definition": "产卵；大量产生",
+    "definition_en": "producing eggs; generating in numbers",
+    "segments": [
+      { "text": "spawn", "type": "root", "phon": "spɔːn", "meaning": "产卵、产生" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "spear",
+    "valid": true,
+    "phonetic": "/spɪə/",
+    "definition": "矛；用矛刺",
+    "definition_en": "a long pointed weapon; to pierce",
+    "segments": [
+      { "text": "spear", "type": "root", "phon": "spɪə", "meaning": "矛、长枪" }
+    ]
+  },
+  {
+    "word": "specialize",
+    "valid": true,
+    "phonetic": "/ˈspeʃəlaɪz/",
+    "definition": "专门从事；专攻",
+    "definition_en": "to concentrate on a particular area",
+    "segments": [
+      { "text": "speci", "type": "root", "phon": "ˈspeʃ", "meaning": "种类、特别（拉丁 species）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "动词后缀，使…化" }
+    ]
+  },
+  {
+    "word": "specialized",
+    "valid": true,
+    "phonetic": "/ˈspeʃəlaɪzd/",
+    "definition": "专门的；专业化的",
+    "definition_en": "concentrated on a specific area",
+    "segments": [
+      { "text": "speci", "type": "root", "phon": "ˈspeʃ", "meaning": "种类、特别（拉丁 species）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "动词后缀，使…化" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "specifically",
+    "valid": true,
+    "phonetic": "/spəˈsɪfɪkli/",
+    "definition": "明确地；特别地",
+    "definition_en": "in a specific or precise way",
+    "segments": [
+      { "text": "speci", "type": "root", "phon": "spəˈsɪ", "meaning": "种类、特别（拉丁 species）" },
+      { "text": "fic", "type": "suffix", "phon": "fɪk", "meaning": "做、使（拉丁 facere），构成形容词" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "specimen",
+    "valid": true,
+    "phonetic": "/ˈspesɪmən/",
+    "definition": "标本；样品",
+    "definition_en": "a sample or example",
+    "segments": [
+      { "text": "spec", "type": "root", "phon": "ˈspes", "meaning": "看（拉丁 specere）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "men", "type": "suffix", "phon": "mən", "meaning": "名词后缀，结果物" }
+    ]
+  },
+  {
+    "word": "specimens",
+    "valid": true,
+    "phonetic": "/ˈspesɪmənz/",
+    "definition": "标本；样品（复数）",
+    "definition_en": "samples or examples",
+    "segments": [
+      { "text": "spec", "type": "root", "phon": "ˈspes", "meaning": "看（拉丁 specere）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "men", "type": "suffix", "phon": "mən", "meaning": "名词后缀，结果物" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "spectators",
+    "valid": true,
+    "phonetic": "/spekˈteɪtəz/",
+    "definition": "观众（复数）",
+    "definition_en": "people who watch an event",
+    "segments": [
+      { "text": "spect", "type": "root", "phon": "spek", "meaning": "看（拉丁 spectare）" },
+      { "text": "at", "type": "connector", "phon": "ˈteɪt", "meaning": "动词成分" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "名词后缀，做…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

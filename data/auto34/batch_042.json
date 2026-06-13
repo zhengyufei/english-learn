@@ -1,0 +1,354 @@
+[
+  {
+    "word": "finances",
+    "valid": true,
+    "phonetic": "/ˈfaɪnænsɪz/",
+    "definition": "财政；资金",
+    "definition_en": "money resources of a person or organization",
+    "segments": [
+      { "text": "finance", "type": "root", "phon": "ˈfaɪnæns", "meaning": "财政；资金" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "financing",
+    "valid": true,
+    "phonetic": "/ˈfaɪnænsɪŋ/",
+    "definition": "融资；提供资金",
+    "definition_en": "the act of providing money for something",
+    "segments": [
+      { "text": "finance", "type": "root", "phon": "ˈfaɪnæns", "meaning": "财政；资金" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/进行" }
+    ]
+  },
+  {
+    "word": "fingerprint",
+    "valid": true,
+    "phonetic": "/ˈfɪŋɡəprɪnt/",
+    "definition": "指纹",
+    "definition_en": "a mark left by the pattern on a fingertip",
+    "segments": [
+      { "text": "finger", "type": "root", "phon": "ˈfɪŋɡə", "meaning": "手指" },
+      { "text": "print", "type": "root", "phon": "prɪnt", "meaning": "印记；印刷" }
+    ]
+  },
+  {
+    "word": "fingerprints",
+    "valid": true,
+    "phonetic": "/ˈfɪŋɡəprɪnts/",
+    "definition": "指纹（复数）",
+    "definition_en": "marks left by fingertip patterns",
+    "segments": [
+      { "text": "finger", "type": "root", "phon": "ˈfɪŋɡə", "meaning": "手指" },
+      { "text": "print", "type": "root", "phon": "prɪnt", "meaning": "印记" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "firefighters",
+    "valid": true,
+    "phonetic": "/ˈfaɪəfaɪtəz/",
+    "definition": "消防员（复数）",
+    "definition_en": "people whose job is to extinguish fires",
+    "segments": [
+      { "text": "fire", "type": "root", "phon": "ˈfaɪə", "meaning": "火" },
+      { "text": "fight", "type": "root", "phon": "faɪt", "meaning": "扑灭；战斗" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fireplace",
+    "valid": true,
+    "phonetic": "/ˈfaɪəpleɪs/",
+    "definition": "壁炉",
+    "definition_en": "a structure for holding a fire in a room",
+    "segments": [
+      { "text": "fire", "type": "root", "phon": "ˈfaɪə", "meaning": "火" },
+      { "text": "place", "type": "root", "phon": "pleɪs", "meaning": "地方" }
+    ]
+  },
+  {
+    "word": "fireplaces",
+    "valid": true,
+    "phonetic": "/ˈfaɪəpleɪsɪz/",
+    "definition": "壁炉（复数）",
+    "definition_en": "structures for holding a fire in a room",
+    "segments": [
+      { "text": "fire", "type": "root", "phon": "ˈfaɪə", "meaning": "火" },
+      { "text": "place", "type": "root", "phon": "pleɪs", "meaning": "地方" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "firmly",
+    "valid": true,
+    "phonetic": "/ˈfɜːmli/",
+    "definition": "坚定地；牢固地",
+    "definition_en": "in a strong and steady way",
+    "segments": [
+      { "text": "firm", "type": "root", "phon": "fɜːm", "meaning": "坚固的；坚定的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "firms",
+    "valid": true,
+    "phonetic": "/fɜːmz/",
+    "definition": "公司（复数）",
+    "definition_en": "business organizations",
+    "segments": [
+      { "text": "firm", "type": "root", "phon": "fɜːm", "meaning": "公司" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "firstly",
+    "valid": true,
+    "phonetic": "/ˈfɜːstli/",
+    "definition": "首先；第一",
+    "definition_en": "used to introduce the first point",
+    "segments": [
+      { "text": "first", "type": "root", "phon": "fɜːst", "meaning": "第一" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "fishes",
+    "valid": true,
+    "phonetic": "/ˈfɪʃɪz/",
+    "definition": "鱼（复数）",
+    "definition_en": "more than one fish (esp. species)",
+    "segments": [
+      { "text": "fish", "type": "root", "phon": "fɪʃ", "meaning": "鱼" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fissure",
+    "valid": true,
+    "phonetic": "/ˈfɪʃə/",
+    "definition": "裂缝；裂隙",
+    "definition_en": "a long narrow crack or opening",
+    "segments": [
+      { "text": "fiss", "type": "root", "phon": "fɪʃ", "meaning": "裂开（fiss=split）" },
+      { "text": "ure", "type": "suffix", "phon": "ə", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "fists",
+    "valid": true,
+    "phonetic": "/fɪsts/",
+    "definition": "拳头（复数）",
+    "definition_en": "tightly closed hands",
+    "segments": [
+      { "text": "fist", "type": "root", "phon": "fɪst", "meaning": "拳头" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fitful",
+    "valid": true,
+    "phonetic": "/ˈfɪtfʊl/",
+    "definition": "断断续续的；不安稳的",
+    "definition_en": "happening in short irregular bursts",
+    "segments": [
+      { "text": "fit", "type": "root", "phon": "fɪt", "meaning": "一阵；发作" },
+      { "text": "ful", "type": "suffix", "phon": "fʊl", "meaning": "充满…的" }
+    ]
+  },
+  {
+    "word": "flags",
+    "valid": true,
+    "phonetic": "/flæɡz/",
+    "definition": "旗帜（复数）",
+    "definition_en": "pieces of cloth used as symbols",
+    "segments": [
+      { "text": "flag", "type": "root", "phon": "flæɡ", "meaning": "旗帜" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "flagship",
+    "valid": true,
+    "phonetic": "/ˈflæɡʃɪp/",
+    "definition": "旗舰；旗舰产品",
+    "definition_en": "the best or most important one in a group",
+    "segments": [
+      { "text": "flag", "type": "root", "phon": "flæɡ", "meaning": "旗帜" },
+      { "text": "ship", "type": "root", "phon": "ʃɪp", "meaning": "船" }
+    ]
+  },
+  {
+    "word": "flare",
+    "valid": true,
+    "phonetic": "/fleə/",
+    "definition": "闪耀；突然燃烧；信号弹",
+    "definition_en": "to burn suddenly with a bright flame",
+    "segments": [
+      { "text": "flare", "type": "root", "phon": "fleə", "meaning": "闪耀；突然燃烧" }
+    ]
+  },
+  {
+    "word": "flash",
+    "valid": true,
+    "phonetic": "/flæʃ/",
+    "definition": "闪光；闪现",
+    "definition_en": "a sudden brief burst of light",
+    "segments": [
+      { "text": "flash", "type": "root", "phon": "flæʃ", "meaning": "闪光" }
+    ]
+  },
+  {
+    "word": "flashed",
+    "valid": true,
+    "phonetic": "/flæʃt/",
+    "definition": "闪光（过去式）",
+    "definition_en": "shone with a sudden bright light",
+    "segments": [
+      { "text": "flash", "type": "root", "phon": "flæʃ", "meaning": "闪光" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "flaw",
+    "valid": true,
+    "phonetic": "/flɔː/",
+    "definition": "缺陷；瑕疵",
+    "definition_en": "a fault or weakness",
+    "segments": [
+      { "text": "flaw", "type": "root", "phon": "flɔː", "meaning": "缺陷；瑕疵" }
+    ]
+  },
+  {
+    "word": "flea",
+    "valid": true,
+    "phonetic": "/fliː/",
+    "definition": "跳蚤",
+    "definition_en": "a small jumping insect that feeds on blood",
+    "segments": [
+      { "text": "flea", "type": "root", "phon": "fliː", "meaning": "跳蚤" }
+    ]
+  },
+  {
+    "word": "fled",
+    "valid": true,
+    "phonetic": "/fled/",
+    "definition": "逃跑（flee的过去式）",
+    "definition_en": "ran away (past tense of flee)",
+    "segments": [
+      { "text": "fled", "type": "root", "phon": "fled", "meaning": "逃跑（过去式）" }
+    ]
+  },
+  {
+    "word": "flee",
+    "valid": true,
+    "phonetic": "/fliː/",
+    "definition": "逃跑；逃离",
+    "definition_en": "to run away from danger",
+    "segments": [
+      { "text": "flee", "type": "root", "phon": "fliː", "meaning": "逃跑" }
+    ]
+  },
+  {
+    "word": "fleet",
+    "valid": true,
+    "phonetic": "/fliːt/",
+    "definition": "舰队；车队",
+    "definition_en": "a group of ships or vehicles",
+    "segments": [
+      { "text": "fleet", "type": "root", "phon": "fliːt", "meaning": "舰队；车队" }
+    ]
+  },
+  {
+    "word": "flicker",
+    "valid": true,
+    "phonetic": "/ˈflɪkə/",
+    "definition": "闪烁；摇曳",
+    "definition_en": "to shine or burn unsteadily",
+    "segments": [
+      { "text": "flicker", "type": "root", "phon": "ˈflɪkə", "meaning": "闪烁；摇曳" }
+    ]
+  },
+  {
+    "word": "flickered",
+    "valid": true,
+    "phonetic": "/ˈflɪkəd/",
+    "definition": "闪烁（过去式）",
+    "definition_en": "shone or burned unsteadily",
+    "segments": [
+      { "text": "flicker", "type": "root", "phon": "ˈflɪkə", "meaning": "闪烁；摇曳" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "flickering",
+    "valid": true,
+    "phonetic": "/ˈflɪkərɪŋ/",
+    "definition": "闪烁的；摇曳的",
+    "definition_en": "shining or burning unsteadily",
+    "segments": [
+      { "text": "flicker", "type": "root", "phon": "ˈflɪkər", "meaning": "闪烁；摇曳" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/形容词" }
+    ]
+  },
+  {
+    "word": "fliers",
+    "valid": true,
+    "phonetic": "/ˈflaɪəz/",
+    "definition": "传单；飞行者（复数）",
+    "definition_en": "leaflets, or people/things that fly",
+    "segments": [
+      { "text": "fli", "type": "root", "phon": "flaɪ", "meaning": "飞" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做…的人/物" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "flint",
+    "valid": true,
+    "phonetic": "/flɪnt/",
+    "definition": "燧石；火石",
+    "definition_en": "a hard grey rock used to make sparks",
+    "segments": [
+      { "text": "flint", "type": "root", "phon": "flɪnt", "meaning": "燧石" }
+    ]
+  },
+  {
+    "word": "flirts",
+    "valid": true,
+    "phonetic": "/flɜːts/",
+    "definition": "调情；卖弄风情",
+    "definition_en": "behaves playfully in a romantic way",
+    "segments": [
+      { "text": "flirt", "type": "root", "phon": "flɜːt", "meaning": "调情" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "flo",
+    "valid": false,
+    "reason": "OCR fragment / not a real word"
+  },
+  {
+    "word": "float",
+    "valid": true,
+    "phonetic": "/fləʊt/",
+    "definition": "漂浮；浮动",
+    "definition_en": "to rest or move on the surface of liquid",
+    "segments": [
+      { "text": "float", "type": "root", "phon": "fləʊt", "meaning": "漂浮" }
+    ]
+  },
+  {
+    "word": "floating",
+    "valid": true,
+    "phonetic": "/ˈfləʊtɪŋ/",
+    "definition": "漂浮的；浮动的",
+    "definition_en": "resting or moving on a liquid surface",
+    "segments": [
+      { "text": "float", "type": "root", "phon": "fləʊt", "meaning": "漂浮" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/形容词" }
+    ]
+  }
+]

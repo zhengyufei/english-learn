@@ -1,0 +1,350 @@
+[
+  {
+    "word": "lavishly",
+    "valid": true,
+    "phonetic": "/ˈlævɪʃli/",
+    "definition": "奢华地；慷慨地",
+    "definition_en": "in a generous or extravagant manner",
+    "segments": [
+      { "text": "lavish", "type": "root", "phon": "ˈlævɪʃ", "meaning": "奢华的；慷慨的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "law",
+    "valid": true,
+    "phonetic": "/lɔː/",
+    "definition": "法律；法规",
+    "definition_en": "a rule or system of rules of a community",
+    "segments": [
+      { "text": "law", "type": "root", "phon": "lɔː", "meaning": "法律" }
+    ]
+  },
+  {
+    "word": "lawn",
+    "valid": true,
+    "phonetic": "/lɔːn/",
+    "definition": "草坪；草地",
+    "definition_en": "an area of mown grass",
+    "segments": [
+      { "text": "lawn", "type": "root", "phon": "lɔːn", "meaning": "草坪" }
+    ]
+  },
+  {
+    "word": "lawyers",
+    "valid": true,
+    "phonetic": "/ˈlɔːjəz/",
+    "definition": "律师（复数）",
+    "definition_en": "persons who practise law",
+    "segments": [
+      { "text": "law", "type": "root", "phon": "lɔː", "meaning": "法律" },
+      { "text": "yer", "type": "suffix", "phon": "jə", "meaning": "从事者" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "leakage",
+    "valid": true,
+    "phonetic": "/ˈliːkɪdʒ/",
+    "definition": "泄漏；渗漏",
+    "definition_en": "the act or an instance of leaking",
+    "segments": [
+      { "text": "leak", "type": "root", "phon": "liːk", "meaning": "泄漏" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "行为/状态名词" }
+    ]
+  },
+  {
+    "word": "leaping",
+    "valid": true,
+    "phonetic": "/ˈliːpɪŋ/",
+    "definition": "跳跃（现在分词）",
+    "definition_en": "jumping or springing",
+    "segments": [
+      { "text": "leap", "type": "root", "phon": "liːp", "meaning": "跳跃" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "learner",
+    "valid": true,
+    "phonetic": "/ˈlɜːnə/",
+    "definition": "学习者；初学者",
+    "definition_en": "a person who is learning",
+    "segments": [
+      { "text": "learn", "type": "root", "phon": "lɜːn", "meaning": "学习" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "从事者" }
+    ]
+  },
+  {
+    "word": "learns",
+    "valid": true,
+    "phonetic": "/lɜːnz/",
+    "definition": "学习（第三人称单数）",
+    "definition_en": "gains knowledge or skill (third person singular)",
+    "segments": [
+      { "text": "learn", "type": "root", "phon": "lɜːn", "meaning": "学习" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "lectures",
+    "valid": true,
+    "phonetic": "/ˈlektʃəz/",
+    "definition": "讲座；演讲（复数）",
+    "definition_en": "educational talks (plural)",
+    "segments": [
+      { "text": "lect", "type": "root", "phon": "lekt", "meaning": "读；选（拉丁词根）" },
+      { "text": "ure", "type": "suffix", "phon": "tʃə", "meaning": "行为/结果名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "leftover",
+    "valid": true,
+    "phonetic": "/ˈleftəʊvə/",
+    "definition": "剩余的；剩饭",
+    "definition_en": "remaining; something remaining",
+    "segments": [
+      { "text": "left", "type": "root", "phon": "left", "meaning": "剩下的" },
+      { "text": "over", "type": "root", "phon": "əʊvə", "meaning": "超过；剩余" }
+    ]
+  },
+  {
+    "word": "legal",
+    "valid": true,
+    "phonetic": "/ˈliːɡl/",
+    "definition": "合法的；法律的",
+    "definition_en": "relating to or permitted by law",
+    "segments": [
+      { "text": "leg", "type": "root", "phon": "liːɡ", "meaning": "法律（拉丁词根lex/leg）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "legendary",
+    "valid": true,
+    "phonetic": "/ˈledʒəndri/",
+    "definition": "传奇的；著名的",
+    "definition_en": "remarkable; described in legends",
+    "segments": [
+      { "text": "legend", "type": "root", "phon": "ˈledʒənd", "meaning": "传说" },
+      { "text": "ary", "type": "suffix", "phon": "ri", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "legends",
+    "valid": true,
+    "phonetic": "/ˈledʒəndz/",
+    "definition": "传说；传奇（复数）",
+    "definition_en": "traditional stories (plural)",
+    "segments": [
+      { "text": "legend", "type": "root", "phon": "ˈledʒənd", "meaning": "传说" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "legible",
+    "valid": true,
+    "phonetic": "/ˈledʒəbl/",
+    "definition": "清晰可辨认的（字迹）",
+    "definition_en": "clear enough to read",
+    "segments": [
+      { "text": "leg", "type": "root", "phon": "ledʒ", "meaning": "读（拉丁词根leg）" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "legitimate",
+    "valid": true,
+    "phonetic": "/lɪˈdʒɪtɪmət/",
+    "definition": "合法的；正当的",
+    "definition_en": "conforming to the law or rules",
+    "segments": [
+      { "text": "legitim", "type": "root", "phon": "lɪˈdʒɪtɪm", "meaning": "合法（拉丁legitimus）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "leisure",
+    "valid": true,
+    "phonetic": "/ˈleʒə/",
+    "definition": "闲暇；空闲",
+    "definition_en": "free time",
+    "segments": [
+      { "text": "leisure", "type": "root", "phon": "ˈleʒə", "meaning": "闲暇" }
+    ]
+  },
+  {
+    "word": "leisurely",
+    "valid": true,
+    "phonetic": "/ˈleʒəli/",
+    "definition": "悠闲地；从容地",
+    "definition_en": "in an unhurried manner",
+    "segments": [
+      { "text": "leisure", "type": "root", "phon": "ˈleʒə", "meaning": "闲暇" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "lek",
+    "valid": false,
+    "reason": "OCR/罕见词，非标准词汇"
+  },
+  {
+    "word": "len",
+    "valid": false,
+    "reason": "拼写碎片，非完整单词"
+  },
+  {
+    "word": "lending",
+    "valid": true,
+    "phonetic": "/ˈlendɪŋ/",
+    "definition": "借出；贷款（现在分词）",
+    "definition_en": "giving something temporarily",
+    "segments": [
+      { "text": "lend", "type": "root", "phon": "lend", "meaning": "借出" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "lengths",
+    "valid": true,
+    "phonetic": "/leŋθs/",
+    "definition": "长度（复数）",
+    "definition_en": "measurements of extent (plural)",
+    "segments": [
+      { "text": "length", "type": "root", "phon": "leŋθ", "meaning": "长度" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "lev",
+    "valid": false,
+    "reason": "拼写碎片，非完整单词"
+  },
+  {
+    "word": "levels",
+    "valid": true,
+    "phonetic": "/ˈlevlz/",
+    "definition": "水平；级别（复数）",
+    "definition_en": "heights or grades (plural)",
+    "segments": [
+      { "text": "level", "type": "root", "phon": "ˈlevl", "meaning": "水平；级别" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "lexical",
+    "valid": true,
+    "phonetic": "/ˈleksɪkl/",
+    "definition": "词汇的；词典的",
+    "definition_en": "relating to words or vocabulary",
+    "segments": [
+      { "text": "lex", "type": "root", "phon": "leks", "meaning": "词；语词（希腊lexis）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "libraries",
+    "valid": true,
+    "phonetic": "/ˈlaɪbrəriz/",
+    "definition": "图书馆（复数）",
+    "definition_en": "collections of books (plural)",
+    "segments": [
+      { "text": "librar", "type": "root", "phon": "ˈlaɪbrər", "meaning": "书（拉丁liber）" },
+      { "text": "ies", "type": "suffix", "phon": "iz", "meaning": "复数（y变i+es）" }
+    ]
+  },
+  {
+    "word": "lifeboats",
+    "valid": true,
+    "phonetic": "/ˈlaɪfbəʊts/",
+    "definition": "救生艇（复数）",
+    "definition_en": "boats for rescuing people at sea (plural)",
+    "segments": [
+      { "text": "life", "type": "root", "phon": "laɪf", "meaning": "生命" },
+      { "text": "boat", "type": "root", "phon": "bəʊt", "meaning": "船" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "lifting",
+    "valid": true,
+    "phonetic": "/ˈlɪftɪŋ/",
+    "definition": "举起；提升（现在分词）",
+    "definition_en": "raising to a higher position",
+    "segments": [
+      { "text": "lift", "type": "root", "phon": "lɪft", "meaning": "举起" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "lightest",
+    "valid": true,
+    "phonetic": "/ˈlaɪtɪst/",
+    "definition": "最轻的；最亮的（最高级）",
+    "definition_en": "having the least weight or most light (superlative)",
+    "segments": [
+      { "text": "light", "type": "root", "phon": "laɪt", "meaning": "轻的；亮的" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "likelihood",
+    "valid": true,
+    "phonetic": "/ˈlaɪklihʊd/",
+    "definition": "可能性",
+    "definition_en": "the state of being probable",
+    "segments": [
+      { "text": "like", "type": "root", "phon": "laɪk", "meaning": "相似；可能" },
+      { "text": "li", "type": "connector", "phon": "li", "meaning": "连接（likely之ly变体）" },
+      { "text": "hood", "type": "suffix", "phon": "hʊd", "meaning": "状态名词后缀" }
+    ]
+  },
+  {
+    "word": "likely",
+    "valid": true,
+    "phonetic": "/ˈlaɪkli/",
+    "definition": "很可能的；有希望的",
+    "definition_en": "probable",
+    "segments": [
+      { "text": "like", "type": "root", "phon": "laɪk", "meaning": "相似；可能" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "likeness",
+    "valid": true,
+    "phonetic": "/ˈlaɪknəs/",
+    "definition": "相似；肖像",
+    "definition_en": "resemblance; a portrait",
+    "segments": [
+      { "text": "like", "type": "root", "phon": "laɪk", "meaning": "相似" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "limestone",
+    "valid": true,
+    "phonetic": "/ˈlaɪmstəʊn/",
+    "definition": "石灰岩",
+    "definition_en": "a sedimentary rock of calcium carbonate",
+    "segments": [
+      { "text": "lime", "type": "root", "phon": "laɪm", "meaning": "石灰" },
+      { "text": "stone", "type": "root", "phon": "stəʊn", "meaning": "石头" }
+    ]
+  },
+  {
+    "word": "limitations",
+    "valid": true,
+    "phonetic": "/ˌlɪmɪˈteɪʃnz/",
+    "definition": "局限；限制（复数）",
+    "definition_en": "restrictions or shortcomings (plural)",
+    "segments": [
+      { "text": "limit", "type": "root", "phon": "ˈlɪmɪt", "meaning": "限制（拉丁limes界限）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "动作/结果名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

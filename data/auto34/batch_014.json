@@ -1,0 +1,363 @@
+[
+  {
+    "word": "campers",
+    "valid": true,
+    "phonetic": "/ˈkæmpəz/",
+    "definition": "露营者；野营车",
+    "definition_en": "people who go camping; camping vehicles",
+    "segments": [
+      { "text": "camp", "type": "root", "phon": "kæmp", "meaning": "营地；露营" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人/物" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "camps",
+    "valid": true,
+    "phonetic": "/kæmps/",
+    "definition": "营地；阵营（复数）",
+    "definition_en": "camps; encampments (plural)",
+    "segments": [
+      { "text": "camp", "type": "root", "phon": "kæmp", "meaning": "营地；露营" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cancel",
+    "valid": true,
+    "phonetic": "/ˈkæns(ə)l/",
+    "definition": "取消；撤销",
+    "definition_en": "to call off; to annul",
+    "segments": [
+      { "text": "cancel", "type": "root", "phon": "ˈkænsl", "meaning": "取消" }
+    ]
+  },
+  {
+    "word": "canned",
+    "valid": true,
+    "phonetic": "/kænd/",
+    "definition": "罐装的；预先录制的",
+    "definition_en": "preserved in cans; pre-recorded",
+    "segments": [
+      { "text": "can", "type": "root", "phon": "kæn", "meaning": "罐头" },
+      { "text": "n", "type": "connector", "phon": "", "meaning": "拼写连接（辅音重写）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "cannon",
+    "valid": true,
+    "phonetic": "/ˈkænən/",
+    "definition": "大炮",
+    "definition_en": "a large heavy gun",
+    "segments": [
+      { "text": "cannon", "type": "root", "phon": "ˈkænən", "meaning": "大炮" }
+    ]
+  },
+  {
+    "word": "cannons",
+    "valid": true,
+    "phonetic": "/ˈkænənz/",
+    "definition": "大炮（复数）",
+    "definition_en": "large heavy guns (plural)",
+    "segments": [
+      { "text": "cannon", "type": "root", "phon": "ˈkænən", "meaning": "大炮" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cans",
+    "valid": true,
+    "phonetic": "/kænz/",
+    "definition": "罐头；金属罐（复数）",
+    "definition_en": "metal containers (plural)",
+    "segments": [
+      { "text": "can", "type": "root", "phon": "kæn", "meaning": "罐头" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "capacity",
+    "valid": true,
+    "phonetic": "/kəˈpæsɪti/",
+    "definition": "容量；能力",
+    "definition_en": "the amount that can be held; ability",
+    "segments": [
+      { "text": "capac", "type": "root", "phon": "kəˈpæs", "meaning": "容纳（capax 能容纳的）" },
+      { "text": "ity", "type": "suffix", "phon": "ɪti", "meaning": "性质/状态（名词）" }
+    ]
+  },
+  {
+    "word": "caprice",
+    "valid": true,
+    "phonetic": "/kəˈpriːs/",
+    "definition": "任性；反复无常",
+    "definition_en": "a sudden change of mood or behaviour",
+    "segments": [
+      { "text": "caprice", "type": "root", "phon": "kəˈpriːs", "meaning": "任性，反复无常" }
+    ]
+  },
+  {
+    "word": "capsize",
+    "valid": true,
+    "phonetic": "/kæpˈsaɪz/",
+    "definition": "（船）倾覆，翻船",
+    "definition_en": "to overturn (a boat)",
+    "segments": [
+      { "text": "capsize", "type": "root", "phon": "kæpˈsaɪz", "meaning": "倾覆，翻船" }
+    ]
+  },
+  {
+    "word": "capsized",
+    "valid": true,
+    "phonetic": "/kæpˈsaɪzd/",
+    "definition": "倾覆了，翻了船",
+    "definition_en": "overturned (of a boat)",
+    "segments": [
+      { "text": "capsize", "type": "root", "phon": "kæpˈsaɪz", "meaning": "倾覆，翻船" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "caption",
+    "valid": true,
+    "phonetic": "/ˈkæpʃ(ə)n/",
+    "definition": "标题；说明文字",
+    "definition_en": "a title or short text describing a picture",
+    "segments": [
+      { "text": "cap", "type": "root", "phon": "kæp", "meaning": "抓取，拿取（capere）" },
+      { "text": "t", "type": "connector", "phon": "", "meaning": "词干连接（动名词干）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "动作/结果（名词）" }
+    ]
+  },
+  {
+    "word": "captive",
+    "valid": true,
+    "phonetic": "/ˈkæptɪv/",
+    "definition": "俘虏；被囚禁的",
+    "definition_en": "a prisoner; held in confinement",
+    "segments": [
+      { "text": "cap", "type": "root", "phon": "kæp", "meaning": "抓取，捕捉（capere）" },
+      { "text": "t", "type": "connector", "phon": "t", "meaning": "词干连接" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "具有……性质的" }
+    ]
+  },
+  {
+    "word": "captives",
+    "valid": true,
+    "phonetic": "/ˈkæptɪvz/",
+    "definition": "俘虏（复数）",
+    "definition_en": "prisoners (plural)",
+    "segments": [
+      { "text": "cap", "type": "root", "phon": "kæp", "meaning": "抓取，捕捉（capere）" },
+      { "text": "t", "type": "connector", "phon": "t", "meaning": "词干连接" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "具有……性质的" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "capture",
+    "valid": true,
+    "phonetic": "/ˈkæptʃə/",
+    "definition": "捕获；夺取",
+    "definition_en": "to catch or take by force",
+    "segments": [
+      { "text": "cap", "type": "root", "phon": "kæp", "meaning": "抓取，捕捉（capere）" },
+      { "text": "ture", "type": "suffix", "phon": "tʃə", "meaning": "动作/结果（名词）" }
+    ]
+  },
+  {
+    "word": "captured",
+    "valid": true,
+    "phonetic": "/ˈkæptʃəd/",
+    "definition": "捕获了；夺取了",
+    "definition_en": "caught or taken by force",
+    "segments": [
+      { "text": "cap", "type": "root", "phon": "kæp", "meaning": "抓取，捕捉（capere）" },
+      { "text": "ture", "type": "suffix", "phon": "tʃə", "meaning": "动作/结果（名词/动词）" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "cardboard",
+    "valid": true,
+    "phonetic": "/ˈkɑːdbɔːd/",
+    "definition": "硬纸板",
+    "definition_en": "stiff thick paper material",
+    "segments": [
+      { "text": "card", "type": "root", "phon": "kɑːd", "meaning": "卡片，硬纸" },
+      { "text": "board", "type": "root", "phon": "bɔːd", "meaning": "板，木板" }
+    ]
+  },
+  {
+    "word": "career",
+    "valid": true,
+    "phonetic": "/kəˈrɪə/",
+    "definition": "职业；事业生涯",
+    "definition_en": "a person's working life or profession",
+    "segments": [
+      { "text": "career", "type": "root", "phon": "kəˈrɪə", "meaning": "职业，生涯" }
+    ]
+  },
+  {
+    "word": "careless",
+    "valid": true,
+    "phonetic": "/ˈkeələs/",
+    "definition": "粗心的；漫不经心的",
+    "definition_en": "not paying enough attention",
+    "segments": [
+      { "text": "care", "type": "root", "phon": "keə", "meaning": "关心，小心" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "没有……的" }
+    ]
+  },
+  {
+    "word": "carelessness",
+    "valid": true,
+    "phonetic": "/ˈkeələsnəs/",
+    "definition": "粗心；疏忽",
+    "definition_en": "lack of care or attention",
+    "segments": [
+      { "text": "care", "type": "root", "phon": "keə", "meaning": "关心，小心" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "没有……的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "性质/状态（名词）" }
+    ]
+  },
+  {
+    "word": "cares",
+    "valid": true,
+    "phonetic": "/keəz/",
+    "definition": "关心，在意（第三人称单数）；忧虑（复数）",
+    "definition_en": "feels concern (3rd person); worries (plural)",
+    "segments": [
+      { "text": "care", "type": "root", "phon": "keə", "meaning": "关心，在意" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "carly",
+    "valid": false,
+    "reason": "专有名词/人名"
+  },
+  {
+    "word": "carnivores",
+    "valid": true,
+    "phonetic": "/ˈkɑːnɪvɔːz/",
+    "definition": "食肉动物（复数）",
+    "definition_en": "meat-eating animals (plural)",
+    "segments": [
+      { "text": "carn", "type": "root", "phon": "kɑːn", "meaning": "肉（caro/carnis）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "vore", "type": "root", "phon": "vɔː", "meaning": "吞食（vorare 吃）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "carpenter",
+    "valid": true,
+    "phonetic": "/ˈkɑːpəntə/",
+    "definition": "木匠",
+    "definition_en": "a person who makes things from wood",
+    "segments": [
+      { "text": "carpent", "type": "root", "phon": "ˈkɑːpənt", "meaning": "造车/木工（carpentum 车）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "carpenters",
+    "valid": true,
+    "phonetic": "/ˈkɑːpəntəz/",
+    "definition": "木匠（复数）",
+    "definition_en": "people who make things from wood (plural)",
+    "segments": [
+      { "text": "carpent", "type": "root", "phon": "ˈkɑːpənt", "meaning": "造车/木工（carpentum 车）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "carrier",
+    "valid": true,
+    "phonetic": "/ˈkæriə/",
+    "definition": "运送者；运输工具；携带者",
+    "definition_en": "a person or thing that carries something",
+    "segments": [
+      { "text": "carri", "type": "root", "phon": "ˈkæri", "meaning": "携带，运送（carry 变体）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人/物" }
+    ]
+  },
+  {
+    "word": "carriers",
+    "valid": true,
+    "phonetic": "/ˈkæriəz/",
+    "definition": "运送者；运输工具（复数）",
+    "definition_en": "people or things that carry something (plural)",
+    "segments": [
+      { "text": "carri", "type": "root", "phon": "ˈkæri", "meaning": "携带，运送（carry 变体）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人/物" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "carrot",
+    "valid": true,
+    "phonetic": "/ˈkærət/",
+    "definition": "胡萝卜",
+    "definition_en": "an orange root vegetable",
+    "segments": [
+      { "text": "carrot", "type": "root", "phon": "ˈkærət", "meaning": "胡萝卜" }
+    ]
+  },
+  {
+    "word": "carve",
+    "valid": true,
+    "phonetic": "/kɑːv/",
+    "definition": "雕刻；切（肉）",
+    "definition_en": "to cut into a shape; to slice meat",
+    "segments": [
+      { "text": "carve", "type": "root", "phon": "kɑːv", "meaning": "雕刻，切割" }
+    ]
+  },
+  {
+    "word": "carved",
+    "valid": true,
+    "phonetic": "/kɑːvd/",
+    "definition": "雕刻了的；刻成的",
+    "definition_en": "cut or shaped by carving",
+    "segments": [
+      { "text": "carve", "type": "root", "phon": "kɑːv", "meaning": "雕刻，切割" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "cascading",
+    "valid": true,
+    "phonetic": "/kæsˈkeɪdɪŋ/",
+    "definition": "倾泻而下的；层叠的",
+    "definition_en": "falling or flowing down like a waterfall",
+    "segments": [
+      { "text": "cascad", "type": "root", "phon": "kæsˈkeɪd", "meaning": "小瀑布，倾泻（cascade 去 e）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "casement",
+    "valid": true,
+    "phonetic": "/ˈkeɪsmənt/",
+    "definition": "竖铰链窗；窗扇",
+    "definition_en": "a window that opens on hinges at the side",
+    "segments": [
+      { "text": "case", "type": "root", "phon": "keɪs", "meaning": "框，外壳" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "物/结果（名词）" }
+    ]
+  },
+  {
+    "word": "cash",
+    "valid": true,
+    "phonetic": "/kæʃ/",
+    "definition": "现金",
+    "definition_en": "money in the form of coins or notes",
+    "segments": [
+      { "text": "cash", "type": "root", "phon": "kæʃ", "meaning": "现金" }
+    ]
+  }
+]

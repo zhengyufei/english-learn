@@ -1,0 +1,302 @@
+[
+  {
+    "word": "key",
+    "valid": true,
+    "phonetic": "/kiː/",
+    "definition": "钥匙；键；关键的",
+    "definition_en": "a small metal instrument for opening locks; a button",
+    "segments": [
+      { "text": "key", "type": "root", "phon": "kiː", "meaning": "钥匙；键" }
+    ]
+  },
+  {
+    "word": "keyboard",
+    "valid": true,
+    "phonetic": "/ˈkiːbɔːd/",
+    "definition": "键盘",
+    "definition_en": "a set of keys on a computer or instrument",
+    "segments": [
+      { "text": "key", "type": "root", "phon": "kiː", "meaning": "键" },
+      { "text": "board", "type": "root", "phon": "bɔːd", "meaning": "板" }
+    ]
+  },
+  {
+    "word": "keys",
+    "valid": true,
+    "phonetic": "/kiːz/",
+    "definition": "钥匙（复数）；键",
+    "definition_en": "plural of key",
+    "segments": [
+      { "text": "key", "type": "root", "phon": "kiː", "meaning": "钥匙；键" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "kind",
+    "valid": true,
+    "phonetic": "/kaɪnd/",
+    "definition": "和蔼的；种类",
+    "definition_en": "friendly and considerate; a type or sort",
+    "segments": [
+      { "text": "kind", "type": "root", "phon": "kaɪnd", "meaning": "和蔼的；种类" }
+    ]
+  },
+  {
+    "word": "kindly",
+    "valid": true,
+    "phonetic": "/ˈkaɪndli/",
+    "definition": "和蔼地；亲切地",
+    "definition_en": "in a kind manner",
+    "segments": [
+      { "text": "kind", "type": "root", "phon": "kaɪnd", "meaning": "和蔼的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "kitchen",
+    "valid": true,
+    "phonetic": "/ˈkɪtʃɪn/",
+    "definition": "厨房",
+    "definition_en": "a room used for cooking",
+    "segments": [
+      { "text": "kitchen", "type": "root", "phon": "ˈkɪtʃɪn", "meaning": "厨房" }
+    ]
+  },
+  {
+    "word": "kitten",
+    "valid": true,
+    "phonetic": "/ˈkɪtn/",
+    "definition": "小猫",
+    "definition_en": "a young cat",
+    "segments": [
+      { "text": "kitten", "type": "root", "phon": "ˈkɪtn", "meaning": "小猫" }
+    ]
+  },
+  {
+    "word": "knife",
+    "valid": true,
+    "phonetic": "/naɪf/",
+    "definition": "刀",
+    "definition_en": "a tool with a blade for cutting",
+    "segments": [
+      { "text": "knife", "type": "root", "phon": "naɪf", "meaning": "刀" }
+    ]
+  },
+  {
+    "word": "knives",
+    "valid": true,
+    "phonetic": "/naɪvz/",
+    "definition": "刀（复数）",
+    "definition_en": "plural of knife",
+    "segments": [
+      { "text": "knive", "type": "root", "phon": "naɪv", "meaning": "刀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "knock",
+    "valid": true,
+    "phonetic": "/nɒk/",
+    "definition": "敲；敲门",
+    "definition_en": "to strike a surface to make a noise",
+    "segments": [
+      { "text": "knock", "type": "root", "phon": "nɒk", "meaning": "敲" }
+    ]
+  },
+  {
+    "word": "knocked",
+    "valid": true,
+    "phonetic": "/nɒkt/",
+    "definition": "敲（过去式）",
+    "definition_en": "past tense of knock",
+    "segments": [
+      { "text": "knock", "type": "root", "phon": "nɒk", "meaning": "敲" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "know",
+    "valid": true,
+    "phonetic": "/nəʊ/",
+    "definition": "知道",
+    "definition_en": "to be aware of through information or experience",
+    "segments": [
+      { "text": "know", "type": "root", "phon": "nəʊ", "meaning": "知道" }
+    ]
+  },
+  {
+    "word": "knows",
+    "valid": true,
+    "phonetic": "/nəʊz/",
+    "definition": "知道（第三人称单数）",
+    "definition_en": "third person singular of know",
+    "segments": [
+      { "text": "know", "type": "root", "phon": "nəʊ", "meaning": "知道" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "label",
+    "valid": true,
+    "phonetic": "/ˈleɪbl/",
+    "definition": "标签",
+    "definition_en": "a tag attached to give information",
+    "segments": [
+      { "text": "label", "type": "root", "phon": "ˈleɪbl", "meaning": "标签" }
+    ]
+  },
+  {
+    "word": "lady",
+    "valid": true,
+    "phonetic": "/ˈleɪdi/",
+    "definition": "女士；夫人",
+    "definition_en": "a polite term for a woman",
+    "segments": [
+      { "text": "lady", "type": "root", "phon": "ˈleɪdi", "meaning": "女士" }
+    ]
+  },
+  {
+    "word": "lain",
+    "valid": true,
+    "phonetic": "/leɪn/",
+    "definition": "躺（lie 的过去分词）",
+    "definition_en": "past participle of lie",
+    "segments": [
+      { "text": "lain", "type": "root", "phon": "leɪn", "meaning": "躺（过去分词）" }
+    ]
+  },
+  {
+    "word": "lam",
+    "valid": false,
+    "reason": "罕用俚语，非新概念词汇，疑似OCR碎片"
+  },
+  {
+    "word": "lamb",
+    "valid": true,
+    "phonetic": "/læm/",
+    "definition": "羔羊；羊肉",
+    "definition_en": "a young sheep",
+    "segments": [
+      { "text": "lamb", "type": "root", "phon": "læm", "meaning": "羔羊" }
+    ]
+  },
+  {
+    "word": "lamp",
+    "valid": true,
+    "phonetic": "/læmp/",
+    "definition": "灯",
+    "definition_en": "a device that gives light",
+    "segments": [
+      { "text": "lamp", "type": "root", "phon": "læmp", "meaning": "灯" }
+    ]
+  },
+  {
+    "word": "language",
+    "valid": true,
+    "phonetic": "/ˈlæŋɡwɪdʒ/",
+    "definition": "语言",
+    "definition_en": "a system of communication used by people",
+    "segments": [
+      { "text": "language", "type": "root", "phon": "ˈlæŋɡwɪdʒ", "meaning": "语言" }
+    ]
+  },
+  {
+    "word": "lar",
+    "valid": false,
+    "reason": "OCR碎片/非独立单词"
+  },
+  {
+    "word": "large",
+    "valid": true,
+    "phonetic": "/lɑːdʒ/",
+    "definition": "大的",
+    "definition_en": "of considerable size",
+    "segments": [
+      { "text": "large", "type": "root", "phon": "lɑːdʒ", "meaning": "大的" }
+    ]
+  },
+  {
+    "word": "larger",
+    "valid": true,
+    "phonetic": "/ˈlɑːdʒə/",
+    "definition": "更大的（比较级）",
+    "definition_en": "comparative of large",
+    "segments": [
+      { "text": "large", "type": "root", "phon": "lɑːdʒ", "meaning": "大的" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "largest",
+    "valid": true,
+    "phonetic": "/ˈlɑːdʒɪst/",
+    "definition": "最大的（最高级）",
+    "definition_en": "superlative of large",
+    "segments": [
+      { "text": "large", "type": "root", "phon": "lɑːdʒ", "meaning": "大的" },
+      { "text": "st", "type": "suffix", "phon": "ɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "last",
+    "valid": true,
+    "phonetic": "/lɑːst/",
+    "definition": "最后的；持续",
+    "definition_en": "coming after all others; to continue",
+    "segments": [
+      { "text": "last", "type": "root", "phon": "lɑːst", "meaning": "最后的" }
+    ]
+  },
+  {
+    "word": "late",
+    "valid": true,
+    "phonetic": "/leɪt/",
+    "definition": "迟的；晚的",
+    "definition_en": "after the expected time",
+    "segments": [
+      { "text": "late", "type": "root", "phon": "leɪt", "meaning": "迟的" }
+    ]
+  },
+  {
+    "word": "later",
+    "valid": true,
+    "phonetic": "/ˈleɪtə/",
+    "definition": "更晚的；后来",
+    "definition_en": "comparative of late; afterwards",
+    "segments": [
+      { "text": "late", "type": "root", "phon": "leɪt", "meaning": "迟的" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "latest",
+    "valid": true,
+    "phonetic": "/ˈleɪtɪst/",
+    "definition": "最新的；最迟的（最高级）",
+    "definition_en": "superlative of late; most recent",
+    "segments": [
+      { "text": "late", "type": "root", "phon": "leɪt", "meaning": "迟的；最新的" },
+      { "text": "st", "type": "suffix", "phon": "ɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "laud",
+    "valid": true,
+    "phonetic": "/lɔːd/",
+    "definition": "称赞；颂扬",
+    "definition_en": "to praise highly",
+    "segments": [
+      { "text": "laud", "type": "root", "phon": "lɔːd", "meaning": "称赞" }
+    ]
+  },
+  {
+    "word": "lazy",
+    "valid": true,
+    "phonetic": "/ˈleɪzi/",
+    "definition": "懒惰的",
+    "definition_en": "unwilling to work or be active",
+    "segments": [
+      { "text": "lazy", "type": "root", "phon": "ˈleɪzi", "meaning": "懒惰的" }
+    ]
+  }
+]

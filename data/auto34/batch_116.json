@@ -1,0 +1,370 @@
+[
+  {
+    "word": "waded",
+    "valid": true,
+    "phonetic": "/ˈweɪdɪd/",
+    "definition": "蹚水（过）",
+    "definition_en": "walked through water",
+    "segments": [
+      { "text": "wad", "type": "root", "phon": "weɪd", "meaning": "蹚（水）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "wading",
+    "valid": true,
+    "phonetic": "/ˈweɪdɪŋ/",
+    "definition": "蹚水（现在分词）",
+    "definition_en": "walking through water",
+    "segments": [
+      { "text": "wad", "type": "root", "phon": "weɪd", "meaning": "蹚（水）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "wage",
+    "valid": true,
+    "phonetic": "/weɪdʒ/",
+    "definition": "工资；发动（战争）",
+    "definition_en": "regular payment for work; to carry on",
+    "segments": [
+      { "text": "wage", "type": "root", "phon": "weɪdʒ", "meaning": "工资；发动" }
+    ]
+  },
+  {
+    "word": "wain",
+    "valid": true,
+    "phonetic": "/weɪn/",
+    "definition": "大马车；运货车",
+    "definition_en": "a large farm wagon",
+    "segments": [
+      { "text": "wain", "type": "root", "phon": "weɪn", "meaning": "大马车" }
+    ]
+  },
+  {
+    "word": "waken",
+    "valid": true,
+    "phonetic": "/ˈweɪkən/",
+    "definition": "唤醒；醒来",
+    "definition_en": "to wake up",
+    "segments": [
+      { "text": "wak", "type": "root", "phon": "weɪk", "meaning": "醒；唤醒" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "使……（动词化）" }
+    ]
+  },
+  {
+    "word": "wandering",
+    "valid": true,
+    "phonetic": "/ˈwɒndərɪŋ/",
+    "definition": "漫游的；徘徊",
+    "definition_en": "moving about without a fixed course",
+    "segments": [
+      { "text": "wander", "type": "root", "phon": "ˈwɒndə", "meaning": "漫游；徘徊" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词" }
+    ]
+  },
+  {
+    "word": "wane",
+    "valid": true,
+    "phonetic": "/weɪn/",
+    "definition": "（月）亏缺；衰退",
+    "definition_en": "to decrease in size or strength",
+    "segments": [
+      { "text": "wane", "type": "root", "phon": "weɪn", "meaning": "衰退；亏缺" }
+    ]
+  },
+  {
+    "word": "waned",
+    "valid": true,
+    "phonetic": "/weɪnd/",
+    "definition": "衰退了；亏缺了",
+    "definition_en": "decreased in size or strength",
+    "segments": [
+      { "text": "wan", "type": "root", "phon": "weɪn", "meaning": "衰退；亏缺" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "ward",
+    "valid": true,
+    "phonetic": "/wɔːd/",
+    "definition": "病房；监护；守卫",
+    "definition_en": "a hospital room; to guard",
+    "segments": [
+      { "text": "ward", "type": "root", "phon": "wɔːd", "meaning": "守卫；病房" }
+    ]
+  },
+  {
+    "word": "wardens",
+    "valid": true,
+    "phonetic": "/ˈwɔːdənz/",
+    "definition": "看守人；管理员（复数）",
+    "definition_en": "people in charge of guarding or managing",
+    "segments": [
+      { "text": "ward", "type": "root", "phon": "wɔːd", "meaning": "守卫" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "人；执行者" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "wares",
+    "valid": true,
+    "phonetic": "/weəz/",
+    "definition": "货物；商品（复数）",
+    "definition_en": "goods for sale",
+    "segments": [
+      { "text": "ware", "type": "root", "phon": "weə", "meaning": "货物；制品" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "warning",
+    "valid": true,
+    "phonetic": "/ˈwɔːnɪŋ/",
+    "definition": "警告；警示",
+    "definition_en": "a statement of danger or caution",
+    "segments": [
+      { "text": "warn", "type": "root", "phon": "wɔːn", "meaning": "警告" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/名词化" }
+    ]
+  },
+  {
+    "word": "warriors",
+    "valid": true,
+    "phonetic": "/ˈwɒriəz/",
+    "definition": "战士；勇士（复数）",
+    "definition_en": "fighters; soldiers",
+    "segments": [
+      { "text": "warri", "type": "root", "phon": "ˈwɒri", "meaning": "战；作战" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "人；执行者" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "wars",
+    "valid": true,
+    "phonetic": "/wɔːz/",
+    "definition": "战争（复数）",
+    "definition_en": "armed conflicts between nations",
+    "segments": [
+      { "text": "war", "type": "root", "phon": "wɔː", "meaning": "战争" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "warship",
+    "valid": true,
+    "phonetic": "/ˈwɔːʃɪp/",
+    "definition": "军舰；战舰",
+    "definition_en": "a ship built for combat",
+    "segments": [
+      { "text": "war", "type": "root", "phon": "wɔː", "meaning": "战争" },
+      { "text": "ship", "type": "root", "phon": "ʃɪp", "meaning": "船" }
+    ]
+  },
+  {
+    "word": "warships",
+    "valid": true,
+    "phonetic": "/ˈwɔːʃɪps/",
+    "definition": "军舰；战舰（复数）",
+    "definition_en": "ships built for combat",
+    "segments": [
+      { "text": "war", "type": "root", "phon": "wɔː", "meaning": "战争" },
+      { "text": "ship", "type": "root", "phon": "ʃɪp", "meaning": "船" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "wary",
+    "valid": true,
+    "phonetic": "/ˈweəri/",
+    "definition": "谨慎的；小心的",
+    "definition_en": "cautious; careful of danger",
+    "segments": [
+      { "text": "war", "type": "root", "phon": "weə", "meaning": "警惕；注意" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词" }
+    ]
+  },
+  {
+    "word": "wastes",
+    "valid": true,
+    "phonetic": "/weɪsts/",
+    "definition": "浪费；废物（复数/第三人称）",
+    "definition_en": "uses carelessly; waste materials",
+    "segments": [
+      { "text": "wast", "type": "root", "phon": "weɪst", "meaning": "浪费；废物" },
+      { "text": "es", "type": "suffix", "phon": "s", "meaning": "复数/第三人称" }
+    ]
+  },
+  {
+    "word": "wasting",
+    "valid": true,
+    "phonetic": "/ˈweɪstɪŋ/",
+    "definition": "浪费（现在分词）",
+    "definition_en": "using carelessly or to no purpose",
+    "segments": [
+      { "text": "wast", "type": "root", "phon": "weɪst", "meaning": "浪费" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "watchdog",
+    "valid": true,
+    "phonetic": "/ˈwɒtʃdɒɡ/",
+    "definition": "看门狗；监察机构",
+    "definition_en": "a dog kept to guard; a monitoring body",
+    "segments": [
+      { "text": "watch", "type": "root", "phon": "wɒtʃ", "meaning": "看守；监视" },
+      { "text": "dog", "type": "root", "phon": "dɒɡ", "meaning": "狗" }
+    ]
+  },
+  {
+    "word": "watchdogs",
+    "valid": true,
+    "phonetic": "/ˈwɒtʃdɒɡz/",
+    "definition": "看门狗；监察机构（复数）",
+    "definition_en": "dogs kept to guard; monitoring bodies",
+    "segments": [
+      { "text": "watch", "type": "root", "phon": "wɒtʃ", "meaning": "看守；监视" },
+      { "text": "dog", "type": "root", "phon": "dɒɡ", "meaning": "狗" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "watchers",
+    "valid": true,
+    "phonetic": "/ˈwɒtʃəz/",
+    "definition": "观察者；注视者（复数）",
+    "definition_en": "people who watch or observe",
+    "segments": [
+      { "text": "watch", "type": "root", "phon": "wɒtʃ", "meaning": "看；注视" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "人；执行者" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "watches",
+    "valid": true,
+    "phonetic": "/ˈwɒtʃɪz/",
+    "definition": "手表；注视（复数/第三人称）",
+    "definition_en": "wristwatches; observes",
+    "segments": [
+      { "text": "watch", "type": "root", "phon": "wɒtʃ", "meaning": "手表；注视" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称" }
+    ]
+  },
+  {
+    "word": "waterfall",
+    "valid": true,
+    "phonetic": "/ˈwɔːtəfɔːl/",
+    "definition": "瀑布",
+    "definition_en": "a stream of water falling from a height",
+    "segments": [
+      { "text": "water", "type": "root", "phon": "ˈwɔːtə", "meaning": "水" },
+      { "text": "fall", "type": "root", "phon": "fɔːl", "meaning": "落下" }
+    ]
+  },
+  {
+    "word": "waterfalls",
+    "valid": true,
+    "phonetic": "/ˈwɔːtəfɔːlz/",
+    "definition": "瀑布（复数）",
+    "definition_en": "streams of water falling from a height",
+    "segments": [
+      { "text": "water", "type": "root", "phon": "ˈwɔːtə", "meaning": "水" },
+      { "text": "fall", "type": "root", "phon": "fɔːl", "meaning": "落下" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "waterlogged",
+    "valid": true,
+    "phonetic": "/ˈwɔːtəlɒɡd/",
+    "definition": "浸满水的；积水的",
+    "definition_en": "saturated or filled with water",
+    "segments": [
+      { "text": "water", "type": "root", "phon": "ˈwɔːtə", "meaning": "水" },
+      { "text": "log", "type": "root", "phon": "lɒɡ", "meaning": "原木；（使）灌满" },
+      { "text": "g", "type": "connector", "phon": "", "meaning": "辅音重复" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "waters",
+    "valid": true,
+    "phonetic": "/ˈwɔːtəz/",
+    "definition": "水域；水（复数）",
+    "definition_en": "an area or expanse of water",
+    "segments": [
+      { "text": "water", "type": "root", "phon": "ˈwɔːtə", "meaning": "水" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "waterspout",
+    "valid": true,
+    "phonetic": "/ˈwɔːtəspaʊt/",
+    "definition": "水龙卷；排水口",
+    "definition_en": "a column of water like a whirlwind over the sea",
+    "segments": [
+      { "text": "water", "type": "root", "phon": "ˈwɔːtə", "meaning": "水" },
+      { "text": "spout", "type": "root", "phon": "spaʊt", "meaning": "喷口；喷出" }
+    ]
+  },
+  {
+    "word": "watertight",
+    "valid": true,
+    "phonetic": "/ˈwɔːtətaɪt/",
+    "definition": "不漏水的；无懈可击的",
+    "definition_en": "not allowing water to pass; flawless",
+    "segments": [
+      { "text": "water", "type": "root", "phon": "ˈwɔːtə", "meaning": "水" },
+      { "text": "tight", "type": "root", "phon": "taɪt", "meaning": "紧的；密封的" }
+    ]
+  },
+  {
+    "word": "wavelength",
+    "valid": true,
+    "phonetic": "/ˈweɪvleŋθ/",
+    "definition": "波长",
+    "definition_en": "the distance between successive wave crests",
+    "segments": [
+      { "text": "wave", "type": "root", "phon": "weɪv", "meaning": "波" },
+      { "text": "length", "type": "root", "phon": "leŋθ", "meaning": "长度" }
+    ]
+  },
+  {
+    "word": "waves",
+    "valid": true,
+    "phonetic": "/weɪvz/",
+    "definition": "波浪；挥动（复数/第三人称）",
+    "definition_en": "moving ridges of water; moves to and fro",
+    "segments": [
+      { "text": "wave", "type": "root", "phon": "weɪv", "meaning": "波浪；挥动" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称" }
+    ]
+  },
+  {
+    "word": "weakened",
+    "valid": true,
+    "phonetic": "/ˈwiːkənd/",
+    "definition": "削弱了；变弱",
+    "definition_en": "made or became weaker",
+    "segments": [
+      { "text": "weak", "type": "root", "phon": "wiːk", "meaning": "虚弱的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "使……（动词化）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "weakness",
+    "valid": true,
+    "phonetic": "/ˈwiːknəs/",
+    "definition": "虚弱；弱点",
+    "definition_en": "the state of being weak; a fault",
+    "segments": [
+      { "text": "weak", "type": "root", "phon": "wiːk", "meaning": "虚弱的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词（状态）" }
+    ]
+  }
+]

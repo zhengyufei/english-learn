@@ -1,0 +1,390 @@
+[
+  {
+    "word": "abandon",
+    "valid": true,
+    "phonetic": "/əˈbændən/",
+    "definition": "抛弃；放弃",
+    "definition_en": "to leave or give up completely",
+    "segments": [
+      { "text": "abandon", "type": "root", "phon": "əˈbændən", "meaning": "抛弃，放弃" }
+    ]
+  },
+  {
+    "word": "abandoning",
+    "valid": true,
+    "phonetic": "/əˈbændənɪŋ/",
+    "definition": "抛弃（正在进行）",
+    "definition_en": "leaving or giving up completely",
+    "segments": [
+      { "text": "abandon", "type": "root", "phon": "əˈbændən", "meaning": "抛弃，放弃" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "abatement",
+    "valid": true,
+    "phonetic": "/əˈbeɪtmənt/",
+    "definition": "减少；减弱",
+    "definition_en": "a reduction or lessening",
+    "segments": [
+      { "text": "abate", "type": "root", "phon": "əˈbeɪt", "meaning": "减弱，减少" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（行为/结果）" }
+    ]
+  },
+  {
+    "word": "aberrant",
+    "valid": true,
+    "phonetic": "/æˈberənt/",
+    "definition": "异常的；脱离常轨的",
+    "definition_en": "deviating from the normal or expected",
+    "segments": [
+      { "text": "ab", "type": "prefix", "phon": "æ", "meaning": "离开，远离" },
+      { "text": "err", "type": "root", "phon": "ˈer", "meaning": "走，漫游（出错）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀（具…性质的）" }
+    ]
+  },
+  {
+    "word": "abject",
+    "valid": true,
+    "phonetic": "/ˈæbdʒekt/",
+    "definition": "凄惨的；卑下的",
+    "definition_en": "extremely bad, hopeless, or degrading",
+    "segments": [
+      { "text": "ab", "type": "prefix", "phon": "æb", "meaning": "离开，向下" },
+      { "text": "ject", "type": "root", "phon": "dʒekt", "meaning": "投掷" }
+    ]
+  },
+  {
+    "word": "ablaze",
+    "valid": true,
+    "phonetic": "/əˈbleɪz/",
+    "definition": "燃烧着的；闪耀的",
+    "definition_en": "burning fiercely; on fire",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "处于…状态" },
+      { "text": "blaze", "type": "root", "phon": "bleɪz", "meaning": "火焰，烈火" }
+    ]
+  },
+  {
+    "word": "abruptly",
+    "valid": true,
+    "phonetic": "/əˈbrʌptli/",
+    "definition": "突然地；唐突地",
+    "definition_en": "suddenly and unexpectedly",
+    "segments": [
+      { "text": "ab", "type": "prefix", "phon": "ə", "meaning": "离开" },
+      { "text": "rupt", "type": "root", "phon": "brʌpt", "meaning": "断裂，破" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀（…地）" }
+    ]
+  },
+  {
+    "word": "absolute",
+    "valid": true,
+    "phonetic": "/ˈæbsəluːt/",
+    "definition": "绝对的；完全的",
+    "definition_en": "complete and total; not qualified",
+    "segments": [
+      { "text": "ab", "type": "prefix", "phon": "æb", "meaning": "离开" },
+      { "text": "solute", "type": "root", "phon": "səluːt", "meaning": "松开，解放" }
+    ]
+  },
+  {
+    "word": "absorb",
+    "valid": true,
+    "phonetic": "/əbˈzɔːb/",
+    "definition": "吸收",
+    "definition_en": "to take in or soak up",
+    "segments": [
+      { "text": "ab", "type": "prefix", "phon": "əb", "meaning": "离开，从…" },
+      { "text": "sorb", "type": "root", "phon": "zɔːb", "meaning": "吸入，吞咽" }
+    ]
+  },
+  {
+    "word": "absorbed",
+    "valid": true,
+    "phonetic": "/əbˈzɔːbd/",
+    "definition": "全神贯注的；被吸收的",
+    "definition_en": "deeply engrossed; taken in",
+    "segments": [
+      { "text": "ab", "type": "prefix", "phon": "əb", "meaning": "离开，从…" },
+      { "text": "sorb", "type": "root", "phon": "zɔːb", "meaning": "吸入，吞咽" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "absorbing",
+    "valid": true,
+    "phonetic": "/əbˈzɔːbɪŋ/",
+    "definition": "引人入胜的；吸收的",
+    "definition_en": "intensely interesting; taking in",
+    "segments": [
+      { "text": "ab", "type": "prefix", "phon": "əb", "meaning": "离开，从…" },
+      { "text": "sorb", "type": "root", "phon": "zɔːb", "meaning": "吸入，吞咽" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "abstract",
+    "valid": true,
+    "phonetic": "/ˈæbstrækt/",
+    "definition": "抽象的；摘要",
+    "definition_en": "existing in thought; not concrete",
+    "segments": [
+      { "text": "abs", "type": "prefix", "phon": "æbs", "meaning": "离开，分离" },
+      { "text": "tract", "type": "root", "phon": "trækt", "meaning": "拉，拖" }
+    ]
+  },
+  {
+    "word": "abstruse",
+    "valid": true,
+    "phonetic": "/əbˈstruːs/",
+    "definition": "深奥难懂的",
+    "definition_en": "difficult to understand; obscure",
+    "segments": [
+      { "text": "abs", "type": "prefix", "phon": "əb", "meaning": "离开，远离" },
+      { "text": "truse", "type": "root", "phon": "struːs", "meaning": "推（藏起来）" }
+    ]
+  },
+  {
+    "word": "absurdly",
+    "valid": true,
+    "phonetic": "/əbˈsɜːdli/",
+    "definition": "荒谬地；可笑地",
+    "definition_en": "in a ridiculous or unreasonable way",
+    "segments": [
+      { "text": "absurd", "type": "root", "phon": "əbˈsɜːd", "meaning": "荒谬的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀（…地）" }
+    ]
+  },
+  {
+    "word": "abuse",
+    "valid": true,
+    "phonetic": "/əˈbjuːs/",
+    "definition": "滥用；虐待",
+    "definition_en": "to use wrongly or treat badly",
+    "segments": [
+      { "text": "ab", "type": "prefix", "phon": "ə", "meaning": "离开，错误地" },
+      { "text": "use", "type": "root", "phon": "bjuːs", "meaning": "使用" }
+    ]
+  },
+  {
+    "word": "abused",
+    "valid": true,
+    "phonetic": "/əˈbjuːzd/",
+    "definition": "被滥用的；被虐待的",
+    "definition_en": "wrongly used or badly treated",
+    "segments": [
+      { "text": "ab", "type": "prefix", "phon": "ə", "meaning": "离开，错误地" },
+      { "text": "use", "type": "root", "phon": "bjuːz", "meaning": "使用" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "academy",
+    "valid": true,
+    "phonetic": "/əˈkædəmi/",
+    "definition": "学院；研究院",
+    "definition_en": "a place of study or learned society",
+    "segments": [
+      { "text": "academy", "type": "root", "phon": "əˈkædəmi", "meaning": "学院，研究院" }
+    ]
+  },
+  {
+    "word": "accelerate",
+    "valid": true,
+    "phonetic": "/əkˈseləreɪt/",
+    "definition": "加速",
+    "definition_en": "to increase in speed",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ək", "meaning": "向，朝（ad-同化）" },
+      { "text": "celer", "type": "root", "phon": "ˈselər", "meaning": "快，迅速" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀（使…）" }
+    ]
+  },
+  {
+    "word": "accelerated",
+    "valid": true,
+    "phonetic": "/əkˈseləreɪtɪd/",
+    "definition": "加速的；加快了的",
+    "definition_en": "increased in speed",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ək", "meaning": "向，朝（ad-同化）" },
+      { "text": "celer", "type": "root", "phon": "ˈselər", "meaning": "快，迅速" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀（使…）" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "accepting",
+    "valid": true,
+    "phonetic": "/əkˈseptɪŋ/",
+    "definition": "接受的；接纳",
+    "definition_en": "willing to receive or tolerate",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ək", "meaning": "向，朝（ad-同化）" },
+      { "text": "cept", "type": "root", "phon": "ˈsept", "meaning": "拿，取" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "access",
+    "valid": true,
+    "phonetic": "/ˈækses/",
+    "definition": "通道；进入（权）",
+    "definition_en": "the means or right to approach or enter",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "æk", "meaning": "向，朝（ad-同化）" },
+      { "text": "cess", "type": "root", "phon": "ses", "meaning": "走，行" }
+    ]
+  },
+  {
+    "word": "accidental",
+    "valid": true,
+    "phonetic": "/ˌæksɪˈdentl/",
+    "definition": "偶然的；意外的",
+    "definition_en": "happening by chance, unintentionally",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "æk", "meaning": "向，朝（ad-同化）" },
+      { "text": "cid", "type": "root", "phon": "sɪ", "meaning": "落下，发生" },
+      { "text": "ent", "type": "suffix", "phon": "den", "meaning": "名词/形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "tl", "meaning": "形容词后缀（…的）" }
+    ]
+  },
+  {
+    "word": "accommodation",
+    "valid": true,
+    "phonetic": "/əˌkɒməˈdeɪʃn/",
+    "definition": "住处；膳宿",
+    "definition_en": "a place to live, work, or stay",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "com", "type": "prefix", "phon": "kɒ", "meaning": "一起，共同" },
+      { "text": "mod", "type": "root", "phon": "mə", "meaning": "尺度，方式（合适）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈdeɪʃn", "meaning": "名词后缀（行为/结果）" }
+    ]
+  },
+  {
+    "word": "accompaniment",
+    "valid": true,
+    "phonetic": "/əˈkʌmpənimənt/",
+    "definition": "伴奏；伴随物",
+    "definition_en": "something that accompanies another",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "compani", "type": "root", "phon": "ˈkʌmpəni", "meaning": "陪伴，同伴" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（行为/结果）" }
+    ]
+  },
+  {
+    "word": "accomplishment",
+    "valid": true,
+    "phonetic": "/əˈkʌmplɪʃmənt/",
+    "definition": "成就；完成",
+    "definition_en": "something successfully achieved",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "compl", "type": "root", "phon": "ˈkʌmpl", "meaning": "填满，完成" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "动词后缀（使…）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（行为/结果）" }
+    ]
+  },
+  {
+    "word": "accomplishments",
+    "valid": true,
+    "phonetic": "/əˈkʌmplɪʃmənts/",
+    "definition": "成就（复数）",
+    "definition_en": "things successfully achieved",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "compl", "type": "root", "phon": "ˈkʌmpl", "meaning": "填满，完成" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "动词后缀（使…）" },
+      { "text": "ment", "type": "suffix", "phon": "mən", "meaning": "名词后缀（行为/结果）" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "accord",
+    "valid": true,
+    "phonetic": "/əˈkɔːd/",
+    "definition": "一致；协议",
+    "definition_en": "agreement or harmony",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "cord", "type": "root", "phon": "ˈkɔːd", "meaning": "心" }
+    ]
+  },
+  {
+    "word": "accordance",
+    "valid": true,
+    "phonetic": "/əˈkɔːdns/",
+    "definition": "一致；符合",
+    "definition_en": "agreement or conformity",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "cord", "type": "root", "phon": "ˈkɔːd", "meaning": "心" },
+      { "text": "ance", "type": "suffix", "phon": "ns", "meaning": "名词后缀（状态/性质）" }
+    ]
+  },
+  {
+    "word": "according",
+    "valid": true,
+    "phonetic": "/əˈkɔːdɪŋ/",
+    "definition": "根据；按照",
+    "definition_en": "in agreement with; as stated by",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "cord", "type": "root", "phon": "ˈkɔːd", "meaning": "心" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/介词构成" }
+    ]
+  },
+  {
+    "word": "accordingly",
+    "valid": true,
+    "phonetic": "/əˈkɔːdɪŋli/",
+    "definition": "因此；相应地",
+    "definition_en": "in a way that is appropriate; therefore",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "cord", "type": "root", "phon": "ˈkɔːd", "meaning": "心" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "分词构成" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀（…地）" }
+    ]
+  },
+  {
+    "word": "accountant",
+    "valid": true,
+    "phonetic": "/əˈkaʊntənt/",
+    "definition": "会计；会计师",
+    "definition_en": "a person who keeps financial accounts",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "count", "type": "root", "phon": "ˈkaʊnt", "meaning": "计算，数" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "名词后缀（做…的人）" }
+    ]
+  },
+  {
+    "word": "accountants",
+    "valid": true,
+    "phonetic": "/əˈkaʊntənts/",
+    "definition": "会计师（复数）",
+    "definition_en": "people who keep financial accounts",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "count", "type": "root", "phon": "ˈkaʊnt", "meaning": "计算，数" },
+      { "text": "ant", "type": "suffix", "phon": "ən", "meaning": "名词后缀（做…的人）" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "accounting",
+    "valid": true,
+    "phonetic": "/əˈkaʊntɪŋ/",
+    "definition": "会计；记账",
+    "definition_en": "the keeping of financial records",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-同化）" },
+      { "text": "count", "type": "root", "phon": "ˈkaʊnt", "meaning": "计算，数" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词后缀" }
+    ]
+  }
+]

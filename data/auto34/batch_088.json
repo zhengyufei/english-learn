@@ -1,0 +1,399 @@
+[
+  {
+    "word": "reopening",
+    "valid": true,
+    "phonetic": "/riːˈəʊpənɪŋ/",
+    "definition": "重新开放；重启",
+    "definition_en": "the act of opening again",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "riː", "meaning": "再次，重新" },
+      { "text": "open", "type": "root", "phon": "ˈəʊpən", "meaning": "打开" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "repayment",
+    "valid": true,
+    "phonetic": "/rɪˈpeɪmənt/",
+    "definition": "偿还；还款",
+    "definition_en": "the act of paying back money",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，返" },
+      { "text": "pay", "type": "root", "phon": "peɪ", "meaning": "支付" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表行为/结果" }
+    ]
+  },
+  {
+    "word": "repeatedly",
+    "valid": true,
+    "phonetic": "/rɪˈpiːtɪdli/",
+    "definition": "反复地；再三地",
+    "definition_en": "again and again; many times",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再，重复" },
+      { "text": "peat", "type": "root", "phon": "piːt", "meaning": "求取，寻求（pet=寻求）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词/形容词" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "repeating",
+    "valid": true,
+    "phonetic": "/rɪˈpiːtɪŋ/",
+    "definition": "重复；反复",
+    "definition_en": "saying or doing again",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再，重复" },
+      { "text": "peat", "type": "root", "phon": "piːt", "meaning": "求取，寻求" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "repel",
+    "valid": true,
+    "phonetic": "/rɪˈpel/",
+    "definition": "击退；排斥；使厌恶",
+    "definition_en": "to drive or force back",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，向后" },
+      { "text": "pel", "type": "root", "phon": "pel", "meaning": "推，驱（pel=驱赶）" }
+    ]
+  },
+  {
+    "word": "repelled",
+    "valid": true,
+    "phonetic": "/rɪˈpeld/",
+    "definition": "击退了；排斥了",
+    "definition_en": "drove back; rejected",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，向后" },
+      { "text": "pel", "type": "root", "phon": "pel", "meaning": "推，驱" },
+      { "text": "led", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "repetitive",
+    "valid": true,
+    "phonetic": "/rɪˈpetətɪv/",
+    "definition": "重复的；反复的",
+    "definition_en": "involving repetition; recurring",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再，重复" },
+      { "text": "pet", "type": "root", "phon": "pet", "meaning": "求取，寻求" },
+      { "text": "it", "type": "connector", "phon": "ɪt", "meaning": "连接成分" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，表倾向" }
+    ]
+  },
+  {
+    "word": "replaced",
+    "valid": true,
+    "phonetic": "/rɪˈpleɪst/",
+    "definition": "取代；替换",
+    "definition_en": "took the place of; substituted",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，重新" },
+      { "text": "place", "type": "root", "phon": "pleɪs", "meaning": "放置，位置" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "replies",
+    "valid": true,
+    "phonetic": "/rɪˈplaɪz/",
+    "definition": "回复；答复",
+    "definition_en": "answers; responses",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，返" },
+      { "text": "pli", "type": "root", "phon": "plaɪ", "meaning": "折叠，折回（ply=折）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "reporting",
+    "valid": true,
+    "phonetic": "/rɪˈpɔːtɪŋ/",
+    "definition": "报道；报告",
+    "definition_en": "giving an account of something",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，返" },
+      { "text": "port", "type": "root", "phon": "pɔːt", "meaning": "携带，运送" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "represent",
+    "valid": true,
+    "phonetic": "/ˌreprɪˈzent/",
+    "definition": "代表；表现；象征",
+    "definition_en": "to act or speak for; to stand for",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌre", "meaning": "再次，重新" },
+      { "text": "present", "type": "root", "phon": "prɪˈzent", "meaning": "呈现，在场" }
+    ]
+  },
+  {
+    "word": "representation",
+    "valid": true,
+    "phonetic": "/ˌreprɪzenˈteɪʃn/",
+    "definition": "代表；表现；描绘",
+    "definition_en": "the act of representing; a depiction",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌre", "meaning": "再次，重新" },
+      { "text": "present", "type": "root", "phon": "prɪzen", "meaning": "呈现，在场" },
+      { "text": "ation", "type": "suffix", "phon": "ˈteɪʃn", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "represented",
+    "valid": true,
+    "phonetic": "/ˌreprɪˈzentɪd/",
+    "definition": "代表了；表现了",
+    "definition_en": "acted for; stood for",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌre", "meaning": "再次，重新" },
+      { "text": "present", "type": "root", "phon": "prɪˈzent", "meaning": "呈现，在场" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "representing",
+    "valid": true,
+    "phonetic": "/ˌreprɪˈzentɪŋ/",
+    "definition": "代表；表现",
+    "definition_en": "acting for; standing for",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌre", "meaning": "再次，重新" },
+      { "text": "present", "type": "root", "phon": "prɪˈzent", "meaning": "呈现，在场" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "represents",
+    "valid": true,
+    "phonetic": "/ˌreprɪˈzents/",
+    "definition": "代表；象征",
+    "definition_en": "stands for; acts for",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌre", "meaning": "再次，重新" },
+      { "text": "present", "type": "root", "phon": "prɪˈzent", "meaning": "呈现，在场" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "reprimand",
+    "valid": true,
+    "phonetic": "/ˈreprɪmɑːnd/",
+    "definition": "训斥；谴责",
+    "definition_en": "a formal expression of disapproval",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˈre", "meaning": "回，向后（加强语气）" },
+      { "text": "prim", "type": "root", "phon": "prɪ", "meaning": "压，按（press=压）" },
+      { "text": "and", "type": "suffix", "phon": "mɑːnd", "meaning": "应受……的（动状词）" }
+    ]
+  },
+  {
+    "word": "reprimanded",
+    "valid": true,
+    "phonetic": "/ˈreprɪmɑːndɪd/",
+    "definition": "训斥了；谴责了",
+    "definition_en": "rebuked formally",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˈre", "meaning": "回，向后（加强语气）" },
+      { "text": "prim", "type": "root", "phon": "prɪ", "meaning": "压，按" },
+      { "text": "and", "type": "connector", "phon": "mɑːnd", "meaning": "词根连接成分" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "reproach",
+    "valid": true,
+    "phonetic": "/rɪˈprəʊtʃ/",
+    "definition": "责备；指责",
+    "definition_en": "to express disapproval or criticism",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，向后" },
+      { "text": "proach", "type": "root", "phon": "ˈprəʊtʃ", "meaning": "靠近（prop=近）" }
+    ]
+  },
+  {
+    "word": "reproached",
+    "valid": true,
+    "phonetic": "/rɪˈprəʊtʃt/",
+    "definition": "责备了；指责了",
+    "definition_en": "criticized; rebuked",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，向后" },
+      { "text": "proach", "type": "root", "phon": "ˈprəʊtʃ", "meaning": "靠近" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "republic",
+    "valid": true,
+    "phonetic": "/rɪˈpʌblɪk/",
+    "definition": "共和国；共和政体",
+    "definition_en": "a state in which power rests with the people",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "属于，关乎（res=事物）" },
+      { "text": "public", "type": "root", "phon": "ˈpʌblɪk", "meaning": "公众的，人民的" }
+    ]
+  },
+  {
+    "word": "repulsive",
+    "valid": true,
+    "phonetic": "/rɪˈpʌlsɪv/",
+    "definition": "令人厌恶的；排斥的",
+    "definition_en": "causing disgust; driving away",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回，向后" },
+      { "text": "puls", "type": "root", "phon": "ˈpʌls", "meaning": "推，驱（puls=推）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，表倾向" }
+    ]
+  },
+  {
+    "word": "reputable",
+    "valid": true,
+    "phonetic": "/ˈrepjʊtəbl/",
+    "definition": "声誉好的；可信赖的",
+    "definition_en": "having a good reputation",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˈre", "meaning": "再三，反复" },
+      { "text": "put", "type": "root", "phon": "pjʊ", "meaning": "思考，认为（put=想）" },
+      { "text": "able", "type": "suffix", "phon": "təbl", "meaning": "形容词后缀，可……的" }
+    ]
+  },
+  {
+    "word": "reputations",
+    "valid": true,
+    "phonetic": "/ˌrepjʊˈteɪʃnz/",
+    "definition": "名誉；声望",
+    "definition_en": "the beliefs held about someone or something",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌre", "meaning": "再三，反复" },
+      { "text": "put", "type": "root", "phon": "pjʊ", "meaning": "思考，认为" },
+      { "text": "ation", "type": "suffix", "phon": "ˈteɪʃn", "meaning": "名词后缀，表状态" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "requested",
+    "valid": true,
+    "phonetic": "/rɪˈkwestɪd/",
+    "definition": "请求；要求",
+    "definition_en": "asked for politely or formally",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，加强" },
+      { "text": "quest", "type": "root", "phon": "ˈkwest", "meaning": "寻求，要求（quest=寻求）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "requesting",
+    "valid": true,
+    "phonetic": "/rɪˈkwestɪŋ/",
+    "definition": "请求；要求",
+    "definition_en": "asking for formally",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，加强" },
+      { "text": "quest", "type": "root", "phon": "ˈkwest", "meaning": "寻求，要求" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "required",
+    "valid": true,
+    "phonetic": "/rɪˈkwaɪəd/",
+    "definition": "需要；要求",
+    "definition_en": "needed; demanded as necessary",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，加强" },
+      { "text": "quir", "type": "root", "phon": "ˈkwaɪə", "meaning": "寻求，要求（quir=寻求）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "requirements",
+    "valid": true,
+    "phonetic": "/rɪˈkwaɪəmənts/",
+    "definition": "要求；必要条件",
+    "definition_en": "things that are needed or demanded",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，加强" },
+      { "text": "quire", "type": "root", "phon": "ˈkwaɪə", "meaning": "寻求，要求" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表行为/结果" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "requisite",
+    "valid": true,
+    "phonetic": "/ˈrekwɪzɪt/",
+    "definition": "必需的；必备的",
+    "definition_en": "required; necessary for a purpose",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˈre", "meaning": "再次，加强" },
+      { "text": "quis", "type": "root", "phon": "kwɪz", "meaning": "寻求，要求（quis=寻求）" },
+      { "text": "ite", "type": "suffix", "phon": "ɪt", "meaning": "形容词后缀，表性质" }
+    ]
+  },
+  {
+    "word": "requisites",
+    "valid": true,
+    "phonetic": "/ˈrekwɪzɪts/",
+    "definition": "必需品；必要条件",
+    "definition_en": "things that are necessary",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˈre", "meaning": "再次，加强" },
+      { "text": "quis", "type": "root", "phon": "kwɪz", "meaning": "寻求，要求" },
+      { "text": "ite", "type": "suffix", "phon": "ɪt", "meaning": "名词后缀，表事物" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "research",
+    "valid": true,
+    "phonetic": "/rɪˈsɜːtʃ/",
+    "definition": "研究；调查",
+    "definition_en": "careful study to discover facts",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，反复" },
+      { "text": "search", "type": "root", "phon": "ˈsɜːtʃ", "meaning": "搜寻，探查" }
+    ]
+  },
+  {
+    "word": "researches",
+    "valid": true,
+    "phonetic": "/rɪˈsɜːtʃɪz/",
+    "definition": "研究；调查（复数）",
+    "definition_en": "studies; investigations",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，反复" },
+      { "text": "search", "type": "root", "phon": "ˈsɜːtʃ", "meaning": "搜寻，探查" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "resemblance",
+    "valid": true,
+    "phonetic": "/rɪˈzembləns/",
+    "definition": "相似；相像",
+    "definition_en": "the state of being similar to something",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "加强语气" },
+      { "text": "sembl", "type": "root", "phon": "ˈzembl", "meaning": "相似，类似（simil=相似）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "resentful",
+    "valid": true,
+    "phonetic": "/rɪˈzentfl/",
+    "definition": "愤恨的；怨恨的",
+    "definition_en": "feeling bitterness or indignation",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次，强烈地" },
+      { "text": "sent", "type": "root", "phon": "ˈzent", "meaning": "感觉，感受（sent=感觉）" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "形容词后缀，充满……的" }
+    ]
+  }
+]

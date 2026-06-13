@@ -1,0 +1,354 @@
+[
+  {
+    "word": "bottling",
+    "valid": true,
+    "phonetic": "/ˈbɒtlɪŋ/",
+    "definition": "装瓶",
+    "definition_en": "putting into bottles",
+    "segments": [
+      { "text": "bottl", "type": "root", "phon": "bɒtl", "meaning": "瓶" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "boulder",
+    "valid": true,
+    "phonetic": "/ˈbəʊldə/",
+    "definition": "巨石；圆石",
+    "definition_en": "a large rounded rock",
+    "segments": [
+      { "text": "boulder", "type": "root", "phon": "bəʊldə", "meaning": "巨石" }
+    ]
+  },
+  {
+    "word": "boulders",
+    "valid": true,
+    "phonetic": "/ˈbəʊldəz/",
+    "definition": "巨石（复数）",
+    "definition_en": "large rounded rocks",
+    "segments": [
+      { "text": "boulder", "type": "root", "phon": "bəʊldə", "meaning": "巨石" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "bounce",
+    "valid": true,
+    "phonetic": "/baʊns/",
+    "definition": "弹跳；反弹",
+    "definition_en": "to spring back after hitting something",
+    "segments": [
+      { "text": "bounce", "type": "root", "phon": "baʊns", "meaning": "弹跳" }
+    ]
+  },
+  {
+    "word": "boundary",
+    "valid": true,
+    "phonetic": "/ˈbaʊndri/",
+    "definition": "边界；界限",
+    "definition_en": "a line marking the limit of an area",
+    "segments": [
+      { "text": "bound", "type": "root", "phon": "baʊnd", "meaning": "界限" },
+      { "text": "ary", "type": "suffix", "phon": "ri", "meaning": "名词后缀（与…有关）" }
+    ]
+  },
+  {
+    "word": "bounded",
+    "valid": true,
+    "phonetic": "/ˈbaʊndɪd/",
+    "definition": "有界的；被限制的",
+    "definition_en": "having limits or boundaries",
+    "segments": [
+      { "text": "bound", "type": "root", "phon": "baʊnd", "meaning": "界限" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "bowl",
+    "valid": true,
+    "phonetic": "/bəʊl/",
+    "definition": "碗",
+    "definition_en": "a round deep dish",
+    "segments": [
+      { "text": "bowl", "type": "root", "phon": "bəʊl", "meaning": "碗" }
+    ]
+  },
+  {
+    "word": "boxers",
+    "valid": true,
+    "phonetic": "/ˈbɒksəz/",
+    "definition": "拳击手（复数）",
+    "definition_en": "people who box; fighters in boxing",
+    "segments": [
+      { "text": "box", "type": "root", "phon": "bɒks", "meaning": "拳击；箱" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "boxing",
+    "valid": true,
+    "phonetic": "/ˈbɒksɪŋ/",
+    "definition": "拳击（运动）",
+    "definition_en": "the sport of fighting with fists",
+    "segments": [
+      { "text": "box", "type": "root", "phon": "bɒks", "meaning": "拳击" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词" }
+    ]
+  },
+  {
+    "word": "boz",
+    "valid": false,
+    "reason": "OCR noise / not a real English word"
+  },
+  {
+    "word": "brain",
+    "valid": true,
+    "phonetic": "/breɪn/",
+    "definition": "大脑",
+    "definition_en": "the organ in the head controlling thought",
+    "segments": [
+      { "text": "brain", "type": "root", "phon": "breɪn", "meaning": "大脑" }
+    ]
+  },
+  {
+    "word": "brains",
+    "valid": true,
+    "phonetic": "/breɪnz/",
+    "definition": "大脑；智力（复数）",
+    "definition_en": "brains; intelligence",
+    "segments": [
+      { "text": "brain", "type": "root", "phon": "breɪn", "meaning": "大脑" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "braked",
+    "valid": true,
+    "phonetic": "/breɪkt/",
+    "definition": "刹车（过去式）",
+    "definition_en": "applied the brakes",
+    "segments": [
+      { "text": "brak", "type": "root", "phon": "breɪk", "meaning": "刹车" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "brand",
+    "valid": true,
+    "phonetic": "/brænd/",
+    "definition": "品牌；商标",
+    "definition_en": "a type of product made by a company",
+    "segments": [
+      { "text": "brand", "type": "root", "phon": "brænd", "meaning": "品牌" }
+    ]
+  },
+  {
+    "word": "bravery",
+    "valid": true,
+    "phonetic": "/ˈbreɪvəri/",
+    "definition": "勇敢",
+    "definition_en": "courage; the quality of being brave",
+    "segments": [
+      { "text": "brave", "type": "root", "phon": "breɪv", "meaning": "勇敢的" },
+      { "text": "ry", "type": "suffix", "phon": "ri", "meaning": "名词后缀（性质/状态）" }
+    ]
+  },
+  {
+    "word": "breaking",
+    "valid": true,
+    "phonetic": "/ˈbreɪkɪŋ/",
+    "definition": "打破；破裂",
+    "definition_en": "separating into pieces",
+    "segments": [
+      { "text": "break", "type": "root", "phon": "breɪk", "meaning": "打破" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "breathes",
+    "valid": true,
+    "phonetic": "/briːðz/",
+    "definition": "呼吸（第三人称单数）",
+    "definition_en": "takes air into and out of the lungs",
+    "segments": [
+      { "text": "breath", "type": "root", "phon": "briːð", "meaning": "呼吸" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "breathtaking",
+    "valid": true,
+    "phonetic": "/ˈbreθteɪkɪŋ/",
+    "definition": "惊人的；令人叹为观止的",
+    "definition_en": "astonishing or awe-inspiring",
+    "segments": [
+      { "text": "breath", "type": "root", "phon": "breθ", "meaning": "呼吸；气息" },
+      { "text": "tak", "type": "root", "phon": "teɪk", "meaning": "夺取" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "breed",
+    "valid": true,
+    "phonetic": "/briːd/",
+    "definition": "繁殖；品种",
+    "definition_en": "to produce young; a variety of animal",
+    "segments": [
+      { "text": "breed", "type": "root", "phon": "briːd", "meaning": "繁殖；品种" }
+    ]
+  },
+  {
+    "word": "breeze",
+    "valid": true,
+    "phonetic": "/briːz/",
+    "definition": "微风",
+    "definition_en": "a gentle wind",
+    "segments": [
+      { "text": "breeze", "type": "root", "phon": "briːz", "meaning": "微风" }
+    ]
+  },
+  {
+    "word": "brick",
+    "valid": true,
+    "phonetic": "/brɪk/",
+    "definition": "砖",
+    "definition_en": "a block of baked clay used in building",
+    "segments": [
+      { "text": "brick", "type": "root", "phon": "brɪk", "meaning": "砖" }
+    ]
+  },
+  {
+    "word": "bricks",
+    "valid": true,
+    "phonetic": "/brɪks/",
+    "definition": "砖（复数）",
+    "definition_en": "blocks of baked clay",
+    "segments": [
+      { "text": "brick", "type": "root", "phon": "brɪk", "meaning": "砖" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "brief",
+    "valid": true,
+    "phonetic": "/briːf/",
+    "definition": "简短的；简要的",
+    "definition_en": "short in duration; concise",
+    "segments": [
+      { "text": "brief", "type": "root", "phon": "briːf", "meaning": "简短" }
+    ]
+  },
+  {
+    "word": "brighter",
+    "valid": true,
+    "phonetic": "/ˈbraɪtə/",
+    "definition": "更明亮的",
+    "definition_en": "more bright",
+    "segments": [
+      { "text": "bright", "type": "root", "phon": "braɪt", "meaning": "明亮的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "brightness",
+    "valid": true,
+    "phonetic": "/ˈbraɪtnəs/",
+    "definition": "亮度；明亮",
+    "definition_en": "the quality of being bright",
+    "segments": [
+      { "text": "bright", "type": "root", "phon": "braɪt", "meaning": "明亮的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀（性质/状态）" }
+    ]
+  },
+  {
+    "word": "brilliantly",
+    "valid": true,
+    "phonetic": "/ˈbrɪliəntli/",
+    "definition": "出色地；灿烂地",
+    "definition_en": "in a brilliant or excellent way",
+    "segments": [
+      { "text": "brilli", "type": "root", "phon": "brɪli", "meaning": "闪耀；杰出" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "brings",
+    "valid": true,
+    "phonetic": "/brɪŋz/",
+    "definition": "带来（第三人称单数）",
+    "definition_en": "carries or takes towards a place",
+    "segments": [
+      { "text": "bring", "type": "root", "phon": "brɪŋ", "meaning": "带来" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "broadcasting",
+    "valid": true,
+    "phonetic": "/ˈbrɔːdkɑːstɪŋ/",
+    "definition": "广播；播送",
+    "definition_en": "transmitting programmes by radio or TV",
+    "segments": [
+      { "text": "broad", "type": "root", "phon": "brɔːd", "meaning": "宽广的" },
+      { "text": "cast", "type": "root", "phon": "kɑːst", "meaning": "投掷；散布" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词" }
+    ]
+  },
+  {
+    "word": "broadcasts",
+    "valid": true,
+    "phonetic": "/ˈbrɔːdkɑːsts/",
+    "definition": "广播（第三人称单数/复数）",
+    "definition_en": "transmits programmes; transmissions",
+    "segments": [
+      { "text": "broad", "type": "root", "phon": "brɔːd", "meaning": "宽广的" },
+      { "text": "cast", "type": "root", "phon": "kɑːst", "meaning": "投掷；散布" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "brokers",
+    "valid": true,
+    "phonetic": "/ˈbrəʊkəz/",
+    "definition": "经纪人（复数）",
+    "definition_en": "people who buy and sell on behalf of others",
+    "segments": [
+      { "text": "broker", "type": "root", "phon": "brəʊkə", "meaning": "经纪人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "bronze",
+    "valid": true,
+    "phonetic": "/brɒnz/",
+    "definition": "青铜",
+    "definition_en": "an alloy of copper and tin",
+    "segments": [
+      { "text": "bronze", "type": "root", "phon": "brɒnz", "meaning": "青铜" }
+    ]
+  },
+  {
+    "word": "brothers",
+    "valid": true,
+    "phonetic": "/ˈbrʌðəz/",
+    "definition": "兄弟（复数）",
+    "definition_en": "male siblings",
+    "segments": [
+      { "text": "brother", "type": "root", "phon": "brʌðə", "meaning": "兄弟" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "brushing",
+    "valid": true,
+    "phonetic": "/ˈbrʌʃɪŋ/",
+    "definition": "刷；擦",
+    "definition_en": "cleaning or touching with a brush",
+    "segments": [
+      { "text": "brush", "type": "root", "phon": "brʌʃ", "meaning": "刷" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  }
+]

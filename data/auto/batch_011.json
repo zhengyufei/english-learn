@@ -1,0 +1,308 @@
+[
+  {
+    "word": "depends",
+    "valid": true,
+    "phonetic": "/dɪˈpɛndz/",
+    "definition": "依靠；取决于",
+    "definition_en": "relies on; is determined by",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下；加强" },
+      { "text": "pend", "type": "root", "phon": "pɛnd", "meaning": "悬挂；依靠" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "deposit",
+    "valid": true,
+    "phonetic": "/dɪˈpɒzɪt/",
+    "definition": "存放；押金；沉积",
+    "definition_en": "to put down; a sum placed in a bank",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "posit", "type": "root", "phon": "pɒzɪt", "meaning": "放置" }
+    ]
+  },
+  {
+    "word": "describe",
+    "valid": true,
+    "phonetic": "/dɪˈskraɪb/",
+    "definition": "描述；描写",
+    "definition_en": "to give an account of something",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下；彻底" },
+      { "text": "scribe", "type": "root", "phon": "skraɪb", "meaning": "写" }
+    ]
+  },
+  {
+    "word": "desk",
+    "valid": true,
+    "phonetic": "/dɛsk/",
+    "definition": "书桌；办公桌",
+    "definition_en": "a piece of furniture for writing",
+    "segments": [
+      { "text": "desk", "type": "root", "phon": "dɛsk", "meaning": "书桌" }
+    ]
+  },
+  {
+    "word": "desks",
+    "valid": true,
+    "phonetic": "/dɛsks/",
+    "definition": "书桌（复数）",
+    "definition_en": "desks (plural)",
+    "segments": [
+      { "text": "desk", "type": "root", "phon": "dɛsk", "meaning": "书桌" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "dictionaries",
+    "valid": true,
+    "phonetic": "/ˈdɪkʃənriz/",
+    "definition": "词典（复数）",
+    "definition_en": "dictionaries (plural)",
+    "segments": [
+      { "text": "diction", "type": "root", "phon": "dɪkʃən", "meaning": "用词；措辞" },
+      { "text": "ar", "type": "suffix", "phon": "ər", "meaning": "与…有关的" },
+      { "text": "ies", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "dictionary",
+    "valid": true,
+    "phonetic": "/ˈdɪkʃənri/",
+    "definition": "词典；字典",
+    "definition_en": "a book that lists words and meanings",
+    "segments": [
+      { "text": "diction", "type": "root", "phon": "dɪkʃən", "meaning": "用词；措辞" },
+      { "text": "ary", "type": "suffix", "phon": "əri", "meaning": "表示物或场所的名词" }
+    ]
+  },
+  {
+    "word": "difficult",
+    "valid": true,
+    "phonetic": "/ˈdɪfɪkəlt/",
+    "definition": "困难的；艰难的",
+    "definition_en": "hard to do or understand",
+    "segments": [
+      { "text": "difficult", "type": "root", "phon": "dɪfɪkəlt", "meaning": "困难的" }
+    ]
+  },
+  {
+    "word": "dina",
+    "valid": false,
+    "reason": "专有名词/人名"
+  },
+  {
+    "word": "dining",
+    "valid": true,
+    "phonetic": "/ˈdaɪnɪŋ/",
+    "definition": "用餐；进餐",
+    "definition_en": "eating dinner",
+    "segments": [
+      { "text": "din", "type": "root", "phon": "daɪn", "meaning": "用餐" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "dinner",
+    "valid": true,
+    "phonetic": "/ˈdɪnə/",
+    "definition": "正餐；晚餐",
+    "definition_en": "the main meal of the day",
+    "segments": [
+      { "text": "dinner", "type": "root", "phon": "dɪnə", "meaning": "正餐" }
+    ]
+  },
+  {
+    "word": "dirty",
+    "valid": true,
+    "phonetic": "/ˈdɜːti/",
+    "definition": "脏的；肮脏的",
+    "definition_en": "not clean",
+    "segments": [
+      { "text": "dirt", "type": "root", "phon": "dɜːt", "meaning": "污垢" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "disappointed",
+    "valid": true,
+    "phonetic": "/ˌdɪsəˈpɔɪntɪd/",
+    "definition": "失望的；沮丧的",
+    "definition_en": "sad because something did not happen",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；相反" },
+      { "text": "appoint", "type": "root", "phon": "əˈpɔɪnt", "meaning": "指定；安排" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "dish",
+    "valid": true,
+    "phonetic": "/dɪʃ/",
+    "definition": "盘；碟；一道菜",
+    "definition_en": "a flat container for food",
+    "segments": [
+      { "text": "dish", "type": "root", "phon": "dɪʃ", "meaning": "盘碟" }
+    ]
+  },
+  {
+    "word": "dishes",
+    "valid": true,
+    "phonetic": "/ˈdɪʃɪz/",
+    "definition": "盘碟（复数）",
+    "definition_en": "dishes (plural)",
+    "segments": [
+      { "text": "dish", "type": "root", "phon": "dɪʃ", "meaning": "盘碟" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "doctor",
+    "valid": true,
+    "phonetic": "/ˈdɒktə/",
+    "definition": "医生；博士",
+    "definition_en": "a person trained to treat illness",
+    "segments": [
+      { "text": "doct", "type": "root", "phon": "dɒkt", "meaning": "教导" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "表示人的名词后缀" }
+    ]
+  },
+  {
+    "word": "doctors",
+    "valid": true,
+    "phonetic": "/ˈdɒktəz/",
+    "definition": "医生（复数）",
+    "definition_en": "doctors (plural)",
+    "segments": [
+      { "text": "doct", "type": "root", "phon": "dɒkt", "meaning": "教导" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "表示人的名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "does",
+    "valid": true,
+    "phonetic": "/dʌz/",
+    "definition": "做（第三人称单数）",
+    "definition_en": "third person singular of do",
+    "segments": [
+      { "text": "do", "type": "root", "phon": "duː", "meaning": "做" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "dog",
+    "valid": true,
+    "phonetic": "/dɒɡ/",
+    "definition": "狗",
+    "definition_en": "a common domestic animal",
+    "segments": [
+      { "text": "dog", "type": "root", "phon": "dɒɡ", "meaning": "狗" }
+    ]
+  },
+  {
+    "word": "dogs",
+    "valid": true,
+    "phonetic": "/dɒɡz/",
+    "definition": "狗（复数）",
+    "definition_en": "dogs (plural)",
+    "segments": [
+      { "text": "dog", "type": "root", "phon": "dɒɡ", "meaning": "狗" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "doing",
+    "valid": true,
+    "phonetic": "/ˈduːɪŋ/",
+    "definition": "做（现在分词）",
+    "definition_en": "present participle of do",
+    "segments": [
+      { "text": "do", "type": "root", "phon": "duː", "meaning": "做" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "don",
+    "valid": false,
+    "reason": "专有名词/人名（也指穿上，但此处多为名字）"
+  },
+  {
+    "word": "done",
+    "valid": true,
+    "phonetic": "/dʌn/",
+    "definition": "做（过去分词）；完成的",
+    "definition_en": "past participle of do; finished",
+    "segments": [
+      { "text": "done", "type": "root", "phon": "dʌn", "meaning": "做完" }
+    ]
+  },
+  {
+    "word": "door",
+    "valid": true,
+    "phonetic": "/dɔː/",
+    "definition": "门",
+    "definition_en": "a movable barrier at an entrance",
+    "segments": [
+      { "text": "door", "type": "root", "phon": "dɔː", "meaning": "门" }
+    ]
+  },
+  {
+    "word": "dosh",
+    "valid": false,
+    "reason": "OCR噪音/非教材词汇"
+  },
+  {
+    "word": "dot",
+    "valid": true,
+    "phonetic": "/dɒt/",
+    "definition": "点；圆点",
+    "definition_en": "a small round mark",
+    "segments": [
+      { "text": "dot", "type": "root", "phon": "dɒt", "meaning": "点" }
+    ]
+  },
+  {
+    "word": "down",
+    "valid": true,
+    "phonetic": "/daʊn/",
+    "definition": "向下；在下面",
+    "definition_en": "toward a lower place",
+    "segments": [
+      { "text": "down", "type": "root", "phon": "daʊn", "meaning": "向下" }
+    ]
+  },
+  {
+    "word": "downstairs",
+    "valid": true,
+    "phonetic": "/ˌdaʊnˈstɛəz/",
+    "definition": "楼下；在楼下",
+    "definition_en": "on or to a lower floor",
+    "segments": [
+      { "text": "down", "type": "root", "phon": "daʊn", "meaning": "向下" },
+      { "text": "stair", "type": "root", "phon": "stɛə", "meaning": "楼梯" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "drank",
+    "valid": true,
+    "phonetic": "/dræŋk/",
+    "definition": "喝（drink的过去式）",
+    "definition_en": "past tense of drink",
+    "segments": [
+      { "text": "drank", "type": "root", "phon": "dræŋk", "meaning": "喝（过去式）" }
+    ]
+  },
+  {
+    "word": "dream",
+    "valid": true,
+    "phonetic": "/driːm/",
+    "definition": "梦；梦想",
+    "definition_en": "images experienced while sleeping; an aspiration",
+    "segments": [
+      { "text": "dream", "type": "root", "phon": "driːm", "meaning": "梦" }
+    ]
+  }
+]

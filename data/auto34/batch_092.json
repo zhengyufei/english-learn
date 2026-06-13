@@ -1,0 +1,339 @@
+[
+  { "word": "saba", "valid": false, "reason": "OCR noise / not an English word" },
+  {
+    "word": "sabre",
+    "valid": true,
+    "phonetic": "/ˈseɪbə/",
+    "definition": "军刀，马刀",
+    "definition_en": "a heavy sword with a curved blade",
+    "segments": [
+      { "text": "sabre", "type": "root", "phon": "ˈseɪbə", "meaning": "军刀" }
+    ]
+  },
+  {
+    "word": "sacrifice",
+    "valid": true,
+    "phonetic": "/ˈsækrɪfaɪs/",
+    "definition": "牺牲；献祭",
+    "definition_en": "to give up something valued for a greater cause",
+    "segments": [
+      { "text": "sacri", "type": "root", "phon": "ˈsækrɪ", "meaning": "神圣的" },
+      { "text": "fice", "type": "root", "phon": "faɪs", "meaning": "做(facere)" }
+    ]
+  },
+  {
+    "word": "safeguard",
+    "valid": true,
+    "phonetic": "/ˈseɪfɡɑːd/",
+    "definition": "保护，保卫；保护措施",
+    "definition_en": "to protect; a measure of protection",
+    "segments": [
+      { "text": "safe", "type": "root", "phon": "seɪf", "meaning": "安全的" },
+      { "text": "guard", "type": "root", "phon": "ɡɑːd", "meaning": "守卫" }
+    ]
+  },
+  {
+    "word": "safekeeping",
+    "valid": true,
+    "phonetic": "/ˌseɪfˈkiːpɪŋ/",
+    "definition": "妥善保管",
+    "definition_en": "protection or care of something",
+    "segments": [
+      { "text": "safe", "type": "root", "phon": "seɪf", "meaning": "安全的" },
+      { "text": "keep", "type": "root", "phon": "kiːp", "meaning": "保管" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词后缀" }
+    ]
+  },
+  {
+    "word": "safely",
+    "valid": true,
+    "phonetic": "/ˈseɪfli/",
+    "definition": "安全地",
+    "definition_en": "in a safe manner",
+    "segments": [
+      { "text": "safe", "type": "root", "phon": "seɪf", "meaning": "安全的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "safer",
+    "valid": true,
+    "phonetic": "/ˈseɪfə/",
+    "definition": "更安全的",
+    "definition_en": "more safe",
+    "segments": [
+      { "text": "safe", "type": "root", "phon": "seɪf", "meaning": "安全的" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "比较级后缀" }
+    ]
+  },
+  {
+    "word": "sagas",
+    "valid": true,
+    "phonetic": "/ˈsɑːɡəz/",
+    "definition": "萨迦；长篇故事(复数)",
+    "definition_en": "long stories of heroic achievement",
+    "segments": [
+      { "text": "saga", "type": "root", "phon": "ˈsɑːɡə", "meaning": "长篇英雄故事" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "sailing",
+    "valid": true,
+    "phonetic": "/ˈseɪlɪŋ/",
+    "definition": "航行；帆船运动",
+    "definition_en": "the activity of travelling by boat with sails",
+    "segments": [
+      { "text": "sail", "type": "root", "phon": "seɪl", "meaning": "航行；帆" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词后缀" }
+    ]
+  },
+  {
+    "word": "sake",
+    "valid": true,
+    "phonetic": "/seɪk/",
+    "definition": "缘故，目的",
+    "definition_en": "purpose or benefit",
+    "segments": [
+      { "text": "sake", "type": "root", "phon": "seɪk", "meaning": "缘故" }
+    ]
+  },
+  {
+    "word": "sal",
+    "valid": false, "reason": "OCR fragment / not a standalone English word"
+  },
+  {
+    "word": "salads",
+    "valid": true,
+    "phonetic": "/ˈsælədz/",
+    "definition": "色拉，沙拉(复数)",
+    "definition_en": "cold dishes of mixed vegetables",
+    "segments": [
+      { "text": "salad", "type": "root", "phon": "ˈsæləd", "meaning": "沙拉" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "saliva",
+    "valid": true,
+    "phonetic": "/səˈlaɪvə/",
+    "definition": "唾液",
+    "definition_en": "the watery liquid produced in the mouth",
+    "segments": [
+      { "text": "saliva", "type": "root", "phon": "səˈlaɪvə", "meaning": "唾液" }
+    ]
+  },
+  {
+    "word": "salmonella",
+    "valid": true,
+    "phonetic": "/ˌsælməˈnelə/",
+    "definition": "沙门氏菌",
+    "definition_en": "a bacterium that causes food poisoning",
+    "segments": [
+      { "text": "salmon", "type": "root", "phon": "ˈsælmən", "meaning": "源自Salmon(人名)" },
+      { "text": "ella", "type": "suffix", "phon": "elə", "meaning": "小指小后缀(菌属)" }
+    ]
+  },
+  {
+    "word": "salvage",
+    "valid": true,
+    "phonetic": "/ˈsælvɪdʒ/",
+    "definition": "抢救，打捞",
+    "definition_en": "to save from loss or destruction",
+    "segments": [
+      { "text": "salv", "type": "root", "phon": "sælv", "meaning": "拯救(salvare)" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "名词后缀(行为/结果)" }
+    ]
+  },
+  {
+    "word": "salvaged",
+    "valid": true,
+    "phonetic": "/ˈsælvɪdʒd/",
+    "definition": "抢救出来的；已打捞",
+    "definition_en": "saved from loss or destruction",
+    "segments": [
+      { "text": "salv", "type": "root", "phon": "sælv", "meaning": "拯救(salvare)" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "名词/动词后缀" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "salvaging",
+    "valid": true,
+    "phonetic": "/ˈsælvɪdʒɪŋ/",
+    "definition": "抢救，打捞(进行)",
+    "definition_en": "saving from loss or destruction",
+    "segments": [
+      { "text": "salv", "type": "root", "phon": "sælv", "meaning": "拯救(salvare)" },
+      { "text": "ag", "type": "suffix", "phon": "ɪdʒ", "meaning": "名词/动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "sample",
+    "valid": true,
+    "phonetic": "/ˈsɑːmpl/",
+    "definition": "样品，样本",
+    "definition_en": "a small part shown as representative of a whole",
+    "segments": [
+      { "text": "sample", "type": "root", "phon": "ˈsɑːmpl", "meaning": "样品" }
+    ]
+  },
+  {
+    "word": "samples",
+    "valid": true,
+    "phonetic": "/ˈsɑːmplz/",
+    "definition": "样品，样本(复数)",
+    "definition_en": "small parts shown as representative of a whole",
+    "segments": [
+      { "text": "sample", "type": "root", "phon": "ˈsɑːmpl", "meaning": "样品" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "sands",
+    "valid": true,
+    "phonetic": "/sændz/",
+    "definition": "沙；沙滩(复数)",
+    "definition_en": "areas of sand; grains of sand",
+    "segments": [
+      { "text": "sand", "type": "root", "phon": "sænd", "meaning": "沙" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "sandy",
+    "valid": true,
+    "phonetic": "/ˈsændi/",
+    "definition": "多沙的；沙色的",
+    "definition_en": "covered with or resembling sand",
+    "segments": [
+      { "text": "sand", "type": "root", "phon": "sænd", "meaning": "沙" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀(多…的)" }
+    ]
+  },
+  {
+    "word": "sane",
+    "valid": true,
+    "phonetic": "/seɪn/",
+    "definition": "神志正常的，明智的",
+    "definition_en": "mentally healthy; sensible",
+    "segments": [
+      { "text": "sane", "type": "root", "phon": "seɪn", "meaning": "健全的(sanus)" }
+    ]
+  },
+  {
+    "word": "sanguine",
+    "valid": true,
+    "phonetic": "/ˈsæŋɡwɪn/",
+    "definition": "乐观的；红润的",
+    "definition_en": "optimistic; ruddy in complexion",
+    "segments": [
+      { "text": "sangu", "type": "root", "phon": "ˈsæŋɡw", "meaning": "血(sanguis)" },
+      { "text": "ine", "type": "suffix", "phon": "ɪn", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "sanitation",
+    "valid": true,
+    "phonetic": "/ˌsænɪˈteɪʃn/",
+    "definition": "公共卫生，卫生设施",
+    "definition_en": "conditions relating to public health and cleanliness",
+    "segments": [
+      { "text": "sanit", "type": "root", "phon": "ˈsænɪt", "meaning": "健康，卫生(sanitas)" },
+      { "text": "ation", "type": "suffix", "phon": "eɪʃn", "meaning": "名词后缀(行为/状态)" }
+    ]
+  },
+  {
+    "word": "sap",
+    "valid": true,
+    "phonetic": "/sæp/",
+    "definition": "树液；使衰竭",
+    "definition_en": "the fluid in a plant; to drain strength",
+    "segments": [
+      { "text": "sap", "type": "root", "phon": "sæp", "meaning": "树液" }
+    ]
+  },
+  {
+    "word": "sarcastically",
+    "valid": true,
+    "phonetic": "/sɑːˈkæstɪkli/",
+    "definition": "讽刺地，挖苦地",
+    "definition_en": "in a mocking or ironic manner",
+    "segments": [
+      { "text": "sarcast", "type": "root", "phon": "sɑːˈkæst", "meaning": "讽刺(sarkazein 撕裂)" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "sardine",
+    "valid": true,
+    "phonetic": "/sɑːˈdiːn/",
+    "definition": "沙丁鱼",
+    "definition_en": "a small edible sea fish",
+    "segments": [
+      { "text": "sardine", "type": "root", "phon": "sɑːˈdiːn", "meaning": "沙丁鱼" }
+    ]
+  },
+  {
+    "word": "sardines",
+    "valid": true,
+    "phonetic": "/sɑːˈdiːnz/",
+    "definition": "沙丁鱼(复数)",
+    "definition_en": "small edible sea fish",
+    "segments": [
+      { "text": "sardine", "type": "root", "phon": "sɑːˈdiːn", "meaning": "沙丁鱼" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "satellites",
+    "valid": true,
+    "phonetic": "/ˈsætəlaɪts/",
+    "definition": "卫星(复数)",
+    "definition_en": "objects orbiting a planet",
+    "segments": [
+      { "text": "satellite", "type": "root", "phon": "ˈsætəlaɪt", "meaning": "卫星(satelles 随从)" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "saucepan",
+    "valid": true,
+    "phonetic": "/ˈsɔːspən/",
+    "definition": "(长柄)炖锅，平底锅",
+    "definition_en": "a deep cooking pan with a handle",
+    "segments": [
+      { "text": "sauce", "type": "root", "phon": "sɔːs", "meaning": "调味汁" },
+      { "text": "pan", "type": "root", "phon": "pən", "meaning": "锅" }
+    ]
+  },
+  {
+    "word": "sauerkraut",
+    "valid": true,
+    "phonetic": "/ˈsaʊəkraʊt/",
+    "definition": "德国酸菜，泡菜",
+    "definition_en": "chopped pickled cabbage",
+    "segments": [
+      { "text": "sauer", "type": "root", "phon": "ˈsaʊə", "meaning": "酸的(德语)" },
+      { "text": "kraut", "type": "root", "phon": "kraʊt", "meaning": "菜(德语)" }
+    ]
+  },
+  {
+    "word": "saul",
+    "valid": false, "reason": "proper noun / personal name"
+  },
+  {
+    "word": "savage",
+    "valid": true,
+    "phonetic": "/ˈsævɪdʒ/",
+    "definition": "野蛮的，凶猛的",
+    "definition_en": "fierce, violent, or uncivilized",
+    "segments": [
+      { "text": "sav", "type": "root", "phon": "sæv", "meaning": "森林的(silva)" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "形容词/名词后缀" }
+    ]
+  }
+]

@@ -1,0 +1,297 @@
+[
+  {
+    "word": "lean",
+    "valid": true,
+    "phonetic": "/liːn/",
+    "definition": "倚靠；瘦的",
+    "definition_en": "to incline or rest against; thin",
+    "segments": [
+      { "text": "lean", "type": "root", "phon": "liːn", "meaning": "倚靠；瘦的" }
+    ]
+  },
+  {
+    "word": "least",
+    "valid": true,
+    "phonetic": "/liːst/",
+    "definition": "最少的；最小的",
+    "definition_en": "smallest in amount or degree",
+    "segments": [
+      { "text": "least", "type": "root", "phon": "liːst", "meaning": "最少的" }
+    ]
+  },
+  {
+    "word": "leave",
+    "valid": true,
+    "phonetic": "/liːv/",
+    "definition": "离开；留下",
+    "definition_en": "to go away from; to let remain",
+    "segments": [
+      { "text": "leave", "type": "root", "phon": "liːv", "meaning": "离开" }
+    ]
+  },
+  {
+    "word": "leaves",
+    "valid": true,
+    "phonetic": "/liːvz/",
+    "definition": "叶子（复数）；离开（第三人称单数）",
+    "definition_en": "plural of leaf; third-person singular of leave",
+    "segments": [
+      { "text": "leave", "type": "root", "phon": "liːv", "meaning": "叶；离开" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "leaving",
+    "valid": true,
+    "phonetic": "/ˈliːvɪŋ/",
+    "definition": "离开（现在分词）",
+    "definition_en": "present participle of leave",
+    "segments": [
+      { "text": "leav", "type": "root", "phon": "liːv", "meaning": "离开" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "left",
+    "valid": true,
+    "phonetic": "/left/",
+    "definition": "左边的；离开（过去式）",
+    "definition_en": "on the left side; past tense of leave",
+    "segments": [
+      { "text": "left", "type": "root", "phon": "left", "meaning": "左边的" }
+    ]
+  },
+  {
+    "word": "lefty",
+    "valid": true,
+    "phonetic": "/ˈlefti/",
+    "definition": "左撇子",
+    "definition_en": "a left-handed person",
+    "segments": [
+      { "text": "left", "type": "root", "phon": "left", "meaning": "左" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀（人/物）" }
+    ]
+  },
+  {
+    "word": "lemonade",
+    "valid": true,
+    "phonetic": "/ˌleməˈneɪd/",
+    "definition": "柠檬水",
+    "definition_en": "a drink made from lemons",
+    "segments": [
+      { "text": "lemon", "type": "root", "phon": "ˈlemən", "meaning": "柠檬" },
+      { "text": "ade", "type": "suffix", "phon": "eɪd", "meaning": "饮料" }
+    ]
+  },
+  {
+    "word": "les",
+    "valid": false,
+    "reason": "OCR fragment / not a standalone English word"
+  },
+  {
+    "word": "less",
+    "valid": true,
+    "phonetic": "/les/",
+    "definition": "更少的",
+    "definition_en": "a smaller amount of",
+    "segments": [
+      { "text": "less", "type": "root", "phon": "les", "meaning": "更少的" }
+    ]
+  },
+  {
+    "word": "let",
+    "valid": true,
+    "phonetic": "/let/",
+    "definition": "让；允许",
+    "definition_en": "to allow",
+    "segments": [
+      { "text": "let", "type": "root", "phon": "let", "meaning": "让" }
+    ]
+  },
+  {
+    "word": "letter",
+    "valid": true,
+    "phonetic": "/ˈletə/",
+    "definition": "字母；信",
+    "definition_en": "a written message; an alphabet character",
+    "segments": [
+      { "text": "letter", "type": "root", "phon": "ˈletə", "meaning": "字母；信" }
+    ]
+  },
+  {
+    "word": "letters",
+    "valid": true,
+    "phonetic": "/ˈletəz/",
+    "definition": "字母；信（复数）",
+    "definition_en": "plural of letter",
+    "segments": [
+      { "text": "letter", "type": "root", "phon": "ˈletə", "meaning": "字母；信" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "lettuce",
+    "valid": true,
+    "phonetic": "/ˈletɪs/",
+    "definition": "生菜；莴苣",
+    "definition_en": "a leafy salad vegetable",
+    "segments": [
+      { "text": "lettuce", "type": "root", "phon": "ˈletɪs", "meaning": "生菜" }
+    ]
+  },
+  {
+    "word": "ley",
+    "valid": false,
+    "reason": "OCR fragment / not standard NCE vocabulary"
+  },
+  {
+    "word": "library",
+    "valid": true,
+    "phonetic": "/ˈlaɪbrəri/",
+    "definition": "图书馆",
+    "definition_en": "a place where books are kept",
+    "segments": [
+      { "text": "library", "type": "root", "phon": "ˈlaɪbrəri", "meaning": "图书馆" }
+    ]
+  },
+  {
+    "word": "licence",
+    "valid": true,
+    "phonetic": "/ˈlaɪsəns/",
+    "definition": "执照；许可证",
+    "definition_en": "an official permit",
+    "segments": [
+      { "text": "licence", "type": "root", "phon": "ˈlaɪsəns", "meaning": "执照" }
+    ]
+  },
+  {
+    "word": "lift",
+    "valid": true,
+    "phonetic": "/lɪft/",
+    "definition": "举起；电梯",
+    "definition_en": "to raise; an elevator",
+    "segments": [
+      { "text": "lift", "type": "root", "phon": "lɪft", "meaning": "举起；电梯" }
+    ]
+  },
+  {
+    "word": "light",
+    "valid": true,
+    "phonetic": "/laɪt/",
+    "definition": "光；灯；轻的",
+    "definition_en": "brightness; a lamp; not heavy",
+    "segments": [
+      { "text": "light", "type": "root", "phon": "laɪt", "meaning": "光；灯" }
+    ]
+  },
+  {
+    "word": "lights",
+    "valid": true,
+    "phonetic": "/laɪts/",
+    "definition": "灯；光（复数）",
+    "definition_en": "plural of light",
+    "segments": [
+      { "text": "light", "type": "root", "phon": "laɪt", "meaning": "灯；光" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "like",
+    "valid": true,
+    "phonetic": "/laɪk/",
+    "definition": "喜欢；像",
+    "definition_en": "to enjoy; similar to",
+    "segments": [
+      { "text": "like", "type": "root", "phon": "laɪk", "meaning": "喜欢；像" }
+    ]
+  },
+  {
+    "word": "likes",
+    "valid": true,
+    "phonetic": "/laɪks/",
+    "definition": "喜欢（第三人称单数）",
+    "definition_en": "third-person singular of like",
+    "segments": [
+      { "text": "like", "type": "root", "phon": "laɪk", "meaning": "喜欢" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "limit",
+    "valid": true,
+    "phonetic": "/ˈlɪmɪt/",
+    "definition": "限制；限度",
+    "definition_en": "a boundary or maximum amount",
+    "segments": [
+      { "text": "limit", "type": "root", "phon": "ˈlɪmɪt", "meaning": "限制" }
+    ]
+  },
+  {
+    "word": "lin",
+    "valid": false,
+    "reason": "OCR fragment / proper noun, not standalone English word"
+  },
+  {
+    "word": "line",
+    "valid": true,
+    "phonetic": "/laɪn/",
+    "definition": "线；排",
+    "definition_en": "a long mark; a row",
+    "segments": [
+      { "text": "line", "type": "root", "phon": "laɪn", "meaning": "线" }
+    ]
+  },
+  {
+    "word": "list",
+    "valid": true,
+    "phonetic": "/lɪst/",
+    "definition": "清单；列表",
+    "definition_en": "a series of items written down",
+    "segments": [
+      { "text": "list", "type": "root", "phon": "lɪst", "meaning": "清单" }
+    ]
+  },
+  {
+    "word": "listened",
+    "valid": true,
+    "phonetic": "/ˈlɪsənd/",
+    "definition": "听（过去式）",
+    "definition_en": "past tense of listen",
+    "segments": [
+      { "text": "listen", "type": "root", "phon": "ˈlɪsən", "meaning": "听" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "listening",
+    "valid": true,
+    "phonetic": "/ˈlɪsənɪŋ/",
+    "definition": "听（现在分词）",
+    "definition_en": "present participle of listen",
+    "segments": [
+      { "text": "listen", "type": "root", "phon": "ˈlɪsən", "meaning": "听" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "listens",
+    "valid": true,
+    "phonetic": "/ˈlɪsənz/",
+    "definition": "听（第三人称单数）",
+    "definition_en": "third-person singular of listen",
+    "segments": [
+      { "text": "listen", "type": "root", "phon": "ˈlɪsən", "meaning": "听" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "litter",
+    "valid": true,
+    "phonetic": "/ˈlɪtə/",
+    "definition": "垃圾；乱扔的废物",
+    "definition_en": "rubbish left lying around",
+    "segments": [
+      { "text": "litter", "type": "root", "phon": "ˈlɪtə", "meaning": "垃圾" }
+    ]
+  }
+]

@@ -1,0 +1,393 @@
+[
+  {
+    "word": "resenting",
+    "valid": true,
+    "phonetic": "/rɪˈzentɪŋ/",
+    "definition": "怨恨；对……感到愤慨",
+    "definition_en": "feeling bitterness or indignation at",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次、强烈地" },
+      { "text": "sent", "type": "root", "phon": "zent", "meaning": "感觉" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行式" }
+    ]
+  },
+  {
+    "word": "reserves",
+    "valid": true,
+    "phonetic": "/rɪˈzɜːvz/",
+    "definition": "储备；保留；预备役（第三人称单数/复数）",
+    "definition_en": "stores kept for later use; reserves (verb/noun plural)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、再" },
+      { "text": "serv", "type": "root", "phon": "zɜːv", "meaning": "保存、守护" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "reservoir",
+    "valid": true,
+    "phonetic": "/ˈrezəvwɑː/",
+    "definition": "水库；蓄水池；储藏",
+    "definition_en": "a large natural or artificial lake used to store water",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "re", "meaning": "回、再" },
+      { "text": "serv", "type": "root", "phon": "zə", "meaning": "保存、守护" },
+      { "text": "oir", "type": "suffix", "phon": "vwɑː", "meaning": "存放之处（法语后缀）" }
+    ]
+  },
+  {
+    "word": "reset",
+    "valid": true,
+    "phonetic": "/ˌriːˈset/",
+    "definition": "重置；重新设定",
+    "definition_en": "to set again or differently",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "riː", "meaning": "重新、再" },
+      { "text": "set", "type": "root", "phon": "set", "meaning": "设置、放置" }
+    ]
+  },
+  {
+    "word": "resistance",
+    "valid": true,
+    "phonetic": "/rɪˈzɪstəns/",
+    "definition": "抵抗；反抗；电阻",
+    "definition_en": "the act of resisting or opposing",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "反、对抗" },
+      { "text": "sist", "type": "root", "phon": "ˈzɪst", "meaning": "站立" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀（状态、行为）" }
+    ]
+  },
+  {
+    "word": "resisting",
+    "valid": true,
+    "phonetic": "/rɪˈzɪstɪŋ/",
+    "definition": "抵抗；抗拒",
+    "definition_en": "withstanding or opposing",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "反、对抗" },
+      { "text": "sist", "type": "root", "phon": "ˈzɪst", "meaning": "站立" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行式" }
+    ]
+  },
+  {
+    "word": "resolution",
+    "valid": true,
+    "phonetic": "/ˌrezəˈluːʃn/",
+    "definition": "决心；决议；解决；分辨率",
+    "definition_en": "a firm decision; the act of solving",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "re", "meaning": "再、强调" },
+      { "text": "solu", "type": "root", "phon": "zəˈluː", "meaning": "松开、解开" },
+      { "text": "tion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀（行为、结果）" }
+    ]
+  },
+  {
+    "word": "resolutions",
+    "valid": true,
+    "phonetic": "/ˌrezəˈluːʃnz/",
+    "definition": "决心；决议（复数）",
+    "definition_en": "firm decisions; resolutions (plural)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "re", "meaning": "再、强调" },
+      { "text": "solu", "type": "root", "phon": "zəˈluː", "meaning": "松开、解开" },
+      { "text": "tion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "resolve",
+    "valid": true,
+    "phonetic": "/rɪˈzɒlv/",
+    "definition": "解决；决心；分解",
+    "definition_en": "to settle or find a solution to",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再、强调" },
+      { "text": "solve", "type": "root", "phon": "ˈzɒlv", "meaning": "松开、解开" }
+    ]
+  },
+  {
+    "word": "resolved",
+    "valid": true,
+    "phonetic": "/rɪˈzɒlvd/",
+    "definition": "已解决的；下定决心的",
+    "definition_en": "settled or determined",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再、强调" },
+      { "text": "solve", "type": "root", "phon": "ˈzɒlv", "meaning": "松开、解开" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "resort",
+    "valid": true,
+    "phonetic": "/rɪˈzɔːt/",
+    "definition": "度假胜地；求助；诉诸",
+    "definition_en": "a holiday destination; to turn to for help",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再、回" },
+      { "text": "sort", "type": "root", "phon": "ˈzɔːt", "meaning": "外出、走（源自sortir）" }
+    ]
+  },
+  {
+    "word": "resorts",
+    "valid": true,
+    "phonetic": "/rɪˈzɔːts/",
+    "definition": "度假胜地；诉诸（复数/第三人称单数）",
+    "definition_en": "holiday destinations; resorts (plural/verb)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再、回" },
+      { "text": "sort", "type": "root", "phon": "ˈzɔːt", "meaning": "外出、走" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "resourceful",
+    "valid": true,
+    "phonetic": "/rɪˈzɔːsfl/",
+    "definition": "足智多谋的；机智的",
+    "definition_en": "able to deal skilfully with difficulties",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再、回" },
+      { "text": "source", "type": "root", "phon": "ˈzɔːs", "meaning": "源头、资源" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "充满……的" }
+    ]
+  },
+  {
+    "word": "resources",
+    "valid": true,
+    "phonetic": "/rɪˈzɔːsɪz/",
+    "definition": "资源；财力（复数）",
+    "definition_en": "supplies of materials, money, or assets",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再、回" },
+      { "text": "source", "type": "root", "phon": "ˈzɔːs", "meaning": "源头、资源" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "respect",
+    "valid": true,
+    "phonetic": "/rɪˈspekt/",
+    "definition": "尊敬；尊重；方面",
+    "definition_en": "to admire or hold in high regard",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、再" },
+      { "text": "spect", "type": "root", "phon": "ˈspekt", "meaning": "看" }
+    ]
+  },
+  {
+    "word": "respectable",
+    "valid": true,
+    "phonetic": "/rɪˈspektəbl/",
+    "definition": "体面的；可敬的；像样的",
+    "definition_en": "regarded as proper or worthy of respect",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、再" },
+      { "text": "spect", "type": "root", "phon": "ˈspekt", "meaning": "看" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可……的" }
+    ]
+  },
+  {
+    "word": "respected",
+    "valid": true,
+    "phonetic": "/rɪˈspektɪd/",
+    "definition": "受尊敬的；尊重（过去式）",
+    "definition_en": "admired or held in esteem",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、再" },
+      { "text": "spect", "type": "root", "phon": "ˈspekt", "meaning": "看" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "respecting",
+    "valid": true,
+    "phonetic": "/rɪˈspektɪŋ/",
+    "definition": "尊重；关于",
+    "definition_en": "showing respect for; concerning",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、再" },
+      { "text": "spect", "type": "root", "phon": "ˈspekt", "meaning": "看" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行式" }
+    ]
+  },
+  {
+    "word": "respectively",
+    "valid": true,
+    "phonetic": "/rɪˈspektɪvli/",
+    "definition": "分别地；各自地",
+    "definition_en": "separately, in the order already mentioned",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、再" },
+      { "text": "spect", "type": "root", "phon": "ˈspekt", "meaning": "看" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "respects",
+    "valid": true,
+    "phonetic": "/rɪˈspekts/",
+    "definition": "尊重；敬意；方面（复数/第三人称单数）",
+    "definition_en": "regards; aspects; respects (plural/verb)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、再" },
+      { "text": "spect", "type": "root", "phon": "ˈspekt", "meaning": "看" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "response",
+    "valid": true,
+    "phonetic": "/rɪˈspɒns/",
+    "definition": "回答；反应；回应",
+    "definition_en": "an answer or reaction",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、再" },
+      { "text": "spons", "type": "root", "phon": "ˈspɒns", "meaning": "承诺、回应（spond）" },
+      { "text": "e", "type": "suffix", "phon": "", "meaning": "构词尾字母" }
+    ]
+  },
+  {
+    "word": "responsibilities",
+    "valid": true,
+    "phonetic": "/rɪˌspɒnsəˈbɪlətiz/",
+    "definition": "责任；职责（复数）",
+    "definition_en": "duties or obligations (plural)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、再" },
+      { "text": "spons", "type": "root", "phon": "ˌspɒns", "meaning": "承诺、回应" },
+      { "text": "ibil", "type": "suffix", "phon": "əˈbɪl", "meaning": "可……的（-ible变体）" },
+      { "text": "iti", "type": "suffix", "phon": "ət", "meaning": "名词后缀（-ity变体）" },
+      { "text": "es", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "responsibility",
+    "valid": true,
+    "phonetic": "/rɪˌspɒnsəˈbɪləti/",
+    "definition": "责任；职责",
+    "definition_en": "the state of being responsible; a duty",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、再" },
+      { "text": "spons", "type": "root", "phon": "ˌspɒns", "meaning": "承诺、回应" },
+      { "text": "ibil", "type": "suffix", "phon": "əˈbɪl", "meaning": "可……的（-ible变体）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀（性质、状态）" }
+    ]
+  },
+  {
+    "word": "restaurants",
+    "valid": true,
+    "phonetic": "/ˈrestrɒnts/",
+    "definition": "餐馆；饭店（复数）",
+    "definition_en": "places where meals are served to customers (plural)",
+    "segments": [
+      { "text": "restaurant", "type": "root", "phon": "ˈrestrɒnt", "meaning": "餐馆（源自法语，恢复元气之处）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "rested",
+    "valid": true,
+    "phonetic": "/ˈrestɪd/",
+    "definition": "休息（过去式）；安放",
+    "definition_en": "ceased work or activity in order to relax (past)",
+    "segments": [
+      { "text": "rest", "type": "root", "phon": "ˈrest", "meaning": "休息、停留" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "restrict",
+    "valid": true,
+    "phonetic": "/rɪˈstrɪkt/",
+    "definition": "限制；约束",
+    "definition_en": "to limit or keep within bounds",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、向后" },
+      { "text": "strict", "type": "root", "phon": "ˈstrɪkt", "meaning": "拉紧、束缚（string/strict）" }
+    ]
+  },
+  {
+    "word": "restricted",
+    "valid": true,
+    "phonetic": "/rɪˈstrɪktɪd/",
+    "definition": "受限制的；限定的",
+    "definition_en": "limited or confined",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、向后" },
+      { "text": "strict", "type": "root", "phon": "ˈstrɪkt", "meaning": "拉紧、束缚" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "retarded",
+    "valid": true,
+    "phonetic": "/rɪˈtɑːdɪd/",
+    "definition": "迟缓的；发育迟滞的；延缓",
+    "definition_en": "slowed or delayed in development",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "向后、再" },
+      { "text": "tard", "type": "root", "phon": "ˈtɑːd", "meaning": "慢、迟（tardus）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "retort",
+    "valid": true,
+    "phonetic": "/rɪˈtɔːt/",
+    "definition": "反驳；回嘴；蒸馏瓶",
+    "definition_en": "to reply sharply; a sharp reply",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回、反" },
+      { "text": "tort", "type": "root", "phon": "ˈtɔːt", "meaning": "扭转、扭曲" }
+    ]
+  },
+  {
+    "word": "retrace",
+    "valid": true,
+    "phonetic": "/rɪˈtreɪs/",
+    "definition": "折回；追溯；重描",
+    "definition_en": "to go back over the same route or steps",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再、回" },
+      { "text": "trace", "type": "root", "phon": "ˈtreɪs", "meaning": "追踪、痕迹" }
+    ]
+  },
+  {
+    "word": "retreat",
+    "valid": true,
+    "phonetic": "/rɪˈtriːt/",
+    "definition": "撤退；退避；静养处",
+    "definition_en": "to withdraw or move back; a withdrawal",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "向后、回" },
+      { "text": "treat", "type": "root", "phon": "ˈtriːt", "meaning": "拉、抽（trahere）" }
+    ]
+  },
+  {
+    "word": "retreating",
+    "valid": true,
+    "phonetic": "/rɪˈtriːtɪŋ/",
+    "definition": "撤退；退却",
+    "definition_en": "withdrawing or moving back",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "向后、回" },
+      { "text": "treat", "type": "root", "phon": "ˈtriːt", "meaning": "拉、抽" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行式" }
+    ]
+  },
+  {
+    "word": "returning",
+    "valid": true,
+    "phonetic": "/rɪˈtɜːnɪŋ/",
+    "definition": "返回；归还",
+    "definition_en": "coming or going back",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再、回" },
+      { "text": "turn", "type": "root", "phon": "ˈtɜːn", "meaning": "转、转动" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行式" }
+    ]
+  }
+]

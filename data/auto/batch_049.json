@@ -1,0 +1,301 @@
+[
+  {
+    "word": "tooth",
+    "valid": true,
+    "phonetic": "/tuːθ/",
+    "definition": "牙齿",
+    "definition_en": "a hard structure in the jaw used for biting",
+    "segments": [
+      { "text": "tooth", "type": "root", "phon": "tuːθ", "meaning": "牙齿" }
+    ]
+  },
+  {
+    "word": "toothache",
+    "valid": true,
+    "phonetic": "/ˈtuːθeɪk/",
+    "definition": "牙痛",
+    "definition_en": "a pain in a tooth",
+    "segments": [
+      { "text": "tooth", "type": "root", "phon": "tuːθ", "meaning": "牙齿" },
+      { "text": "ache", "type": "root", "phon": "eɪk", "meaning": "疼痛" }
+    ]
+  },
+  {
+    "word": "top",
+    "valid": true,
+    "phonetic": "/tɒp/",
+    "definition": "顶部",
+    "definition_en": "the highest part of something",
+    "segments": [
+      { "text": "top", "type": "root", "phon": "tɒp", "meaning": "顶部" }
+    ]
+  },
+  {
+    "word": "tor",
+    "valid": false,
+    "reason": "OCR noise / fragment, not Book 1 vocabulary"
+  },
+  {
+    "word": "torch",
+    "valid": true,
+    "phonetic": "/tɔːtʃ/",
+    "definition": "手电筒；火炬",
+    "definition_en": "a portable light or flaming stick",
+    "segments": [
+      { "text": "torch", "type": "root", "phon": "tɔːtʃ", "meaning": "手电筒；火炬" }
+    ]
+  },
+  {
+    "word": "tot",
+    "valid": false,
+    "reason": "OCR noise / fragment, not Book 1 vocabulary"
+  },
+  {
+    "word": "tourist",
+    "valid": true,
+    "phonetic": "/ˈtʊərɪst/",
+    "definition": "游客",
+    "definition_en": "a person who travels for pleasure",
+    "segments": [
+      { "text": "tour", "type": "root", "phon": "tʊə", "meaning": "旅行；游览" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "从事…的人" }
+    ]
+  },
+  {
+    "word": "tourists",
+    "valid": true,
+    "phonetic": "/ˈtʊərɪsts/",
+    "definition": "游客（复数）",
+    "definition_en": "people who travel for pleasure",
+    "segments": [
+      { "text": "tour", "type": "root", "phon": "tʊə", "meaning": "旅行；游览" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "从事…的人" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "town",
+    "valid": true,
+    "phonetic": "/taʊn/",
+    "definition": "城镇",
+    "definition_en": "a populated area smaller than a city",
+    "segments": [
+      { "text": "town", "type": "root", "phon": "taʊn", "meaning": "城镇" }
+    ]
+  },
+  {
+    "word": "track",
+    "valid": true,
+    "phonetic": "/træk/",
+    "definition": "轨道；小路",
+    "definition_en": "a path or rail line",
+    "segments": [
+      { "text": "track", "type": "root", "phon": "træk", "meaning": "轨道；小路" }
+    ]
+  },
+  {
+    "word": "train",
+    "valid": true,
+    "phonetic": "/treɪn/",
+    "definition": "火车；训练",
+    "definition_en": "a railway vehicle; to instruct",
+    "segments": [
+      { "text": "train", "type": "root", "phon": "treɪn", "meaning": "火车；训练" }
+    ]
+  },
+  {
+    "word": "tramp",
+    "valid": true,
+    "phonetic": "/træmp/",
+    "definition": "流浪汉；步行",
+    "definition_en": "a homeless wanderer; to walk heavily",
+    "segments": [
+      { "text": "tramp", "type": "root", "phon": "træmp", "meaning": "流浪汉；步行" }
+    ]
+  },
+  {
+    "word": "travel",
+    "valid": true,
+    "phonetic": "/ˈtrævl/",
+    "definition": "旅行",
+    "definition_en": "to go from one place to another",
+    "segments": [
+      { "text": "travel", "type": "root", "phon": "ˈtrævl", "meaning": "旅行" }
+    ]
+  },
+  {
+    "word": "travelled",
+    "valid": true,
+    "phonetic": "/ˈtrævld/",
+    "definition": "旅行（过去式）",
+    "definition_en": "went from one place to another (past)",
+    "segments": [
+      { "text": "travell", "type": "root", "phon": "ˈtrævl", "meaning": "旅行" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "tree",
+    "valid": true,
+    "phonetic": "/triː/",
+    "definition": "树",
+    "definition_en": "a tall woody plant",
+    "segments": [
+      { "text": "tree", "type": "root", "phon": "triː", "meaning": "树" }
+    ]
+  },
+  {
+    "word": "trees",
+    "valid": true,
+    "phonetic": "/triːz/",
+    "definition": "树（复数）",
+    "definition_en": "tall woody plants",
+    "segments": [
+      { "text": "tree", "type": "root", "phon": "triː", "meaning": "树" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tried",
+    "valid": true,
+    "phonetic": "/traɪd/",
+    "definition": "尝试（过去式）",
+    "definition_en": "attempted (past tense of try)",
+    "segments": [
+      { "text": "tri", "type": "root", "phon": "traɪ", "meaning": "尝试" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "trip",
+    "valid": true,
+    "phonetic": "/trɪp/",
+    "definition": "旅行；绊倒",
+    "definition_en": "a journey; to stumble",
+    "segments": [
+      { "text": "trip", "type": "root", "phon": "trɪp", "meaning": "旅行；绊倒" }
+    ]
+  },
+  {
+    "word": "trousers",
+    "valid": true,
+    "phonetic": "/ˈtraʊzəz/",
+    "definition": "裤子",
+    "definition_en": "a garment covering the legs",
+    "segments": [
+      { "text": "trouser", "type": "root", "phon": "ˈtraʊzə", "meaning": "裤子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "true",
+    "valid": true,
+    "phonetic": "/truː/",
+    "definition": "真实的",
+    "definition_en": "in accordance with fact",
+    "segments": [
+      { "text": "true", "type": "root", "phon": "truː", "meaning": "真实的" }
+    ]
+  },
+  {
+    "word": "truth",
+    "valid": true,
+    "phonetic": "/truːθ/",
+    "definition": "真相；真理",
+    "definition_en": "the state of being true; a fact",
+    "segments": [
+      { "text": "tru", "type": "root", "phon": "truː", "meaning": "真实的" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "构成抽象名词" }
+    ]
+  },
+  {
+    "word": "try",
+    "valid": true,
+    "phonetic": "/traɪ/",
+    "definition": "尝试",
+    "definition_en": "to attempt to do something",
+    "segments": [
+      { "text": "try", "type": "root", "phon": "traɪ", "meaning": "尝试" }
+    ]
+  },
+  {
+    "word": "trying",
+    "valid": true,
+    "phonetic": "/ˈtraɪɪŋ/",
+    "definition": "尝试（现在分词）",
+    "definition_en": "attempting (present participle)",
+    "segments": [
+      { "text": "try", "type": "root", "phon": "traɪ", "meaning": "尝试" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "tuesday",
+    "valid": true,
+    "phonetic": "/ˈtjuːzdeɪ/",
+    "definition": "星期二",
+    "definition_en": "the third day of the week",
+    "segments": [
+      { "text": "tues", "type": "root", "phon": "ˈtjuːz", "meaning": "战神提尔（源自Tiw）" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "日；天" }
+    ]
+  },
+  {
+    "word": "turn",
+    "valid": true,
+    "phonetic": "/tɜːn/",
+    "definition": "转动；轮到",
+    "definition_en": "to rotate or change direction",
+    "segments": [
+      { "text": "turn", "type": "root", "phon": "tɜːn", "meaning": "转动；轮到" }
+    ]
+  },
+  {
+    "word": "turned",
+    "valid": true,
+    "phonetic": "/tɜːnd/",
+    "definition": "转动（过去式）",
+    "definition_en": "rotated or changed direction (past)",
+    "segments": [
+      { "text": "turn", "type": "root", "phon": "tɜːn", "meaning": "转动" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "turning",
+    "valid": true,
+    "phonetic": "/ˈtɜːnɪŋ/",
+    "definition": "转动（现在分词）；拐弯处",
+    "definition_en": "rotating; a place where a road turns",
+    "segments": [
+      { "text": "turn", "type": "root", "phon": "tɜːn", "meaning": "转动" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "twa",
+    "valid": false,
+    "reason": "OCR noise / nonsense, not a standard English word"
+  },
+  {
+    "word": "twelfth",
+    "valid": true,
+    "phonetic": "/twelfθ/",
+    "definition": "第十二",
+    "definition_en": "ordinal number twelve",
+    "segments": [
+      { "text": "twelf", "type": "root", "phon": "twelf", "meaning": "十二" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "twelve",
+    "valid": true,
+    "phonetic": "/twelv/",
+    "definition": "十二",
+    "definition_en": "the number 12",
+    "segments": [
+      { "text": "twelve", "type": "root", "phon": "twelv", "meaning": "十二" }
+    ]
+  }
+]

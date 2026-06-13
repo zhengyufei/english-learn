@@ -1,0 +1,283 @@
+[
+  { "word": "ria", "valid": false, "reason": "proper noun / name, not Book 1 vocabulary" },
+  {
+    "word": "rich",
+    "valid": true,
+    "phonetic": "/rɪtʃ/",
+    "definition": "富有的；丰富的",
+    "definition_en": "having a lot of money; abundant",
+    "segments": [
+      { "text": "rich", "type": "root", "phon": "rɪtʃ", "meaning": "富有的" }
+    ]
+  },
+  {
+    "word": "ride",
+    "valid": true,
+    "phonetic": "/raɪd/",
+    "definition": "骑；乘坐",
+    "definition_en": "to sit on and travel on a horse or vehicle",
+    "segments": [
+      { "text": "ride", "type": "root", "phon": "raɪd", "meaning": "骑；乘" }
+    ]
+  },
+  {
+    "word": "right",
+    "valid": true,
+    "phonetic": "/raɪt/",
+    "definition": "对的；右边的；权利",
+    "definition_en": "correct; the right side",
+    "segments": [
+      { "text": "right", "type": "root", "phon": "raɪt", "meaning": "对的；右" }
+    ]
+  },
+  {
+    "word": "ring",
+    "valid": true,
+    "phonetic": "/rɪŋ/",
+    "definition": "戒指；铃声；打电话",
+    "definition_en": "a circular band; to make a bell sound",
+    "segments": [
+      { "text": "ring", "type": "root", "phon": "rɪŋ", "meaning": "环；响" }
+    ]
+  },
+  {
+    "word": "ripe",
+    "valid": true,
+    "phonetic": "/raɪp/",
+    "definition": "成熟的",
+    "definition_en": "fully grown and ready to eat",
+    "segments": [
+      { "text": "ripe", "type": "root", "phon": "raɪp", "meaning": "成熟的" }
+    ]
+  },
+  {
+    "word": "rise",
+    "valid": true,
+    "phonetic": "/raɪz/",
+    "definition": "上升；升起",
+    "definition_en": "to move upward",
+    "segments": [
+      { "text": "rise", "type": "root", "phon": "raɪz", "meaning": "升起" }
+    ]
+  },
+  {
+    "word": "risen",
+    "valid": true,
+    "phonetic": "/ˈrɪzən/",
+    "definition": "升起（rise的过去分词）",
+    "definition_en": "past participle of rise",
+    "segments": [
+      { "text": "ris", "type": "root", "phon": "rɪz", "meaning": "升起" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "rises",
+    "valid": true,
+    "phonetic": "/ˈraɪzɪz/",
+    "definition": "上升（rise的第三人称单数）",
+    "definition_en": "third person singular of rise",
+    "segments": [
+      { "text": "rise", "type": "root", "phon": "raɪz", "meaning": "升起" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "rising",
+    "valid": true,
+    "phonetic": "/ˈraɪzɪŋ/",
+    "definition": "上升的；正在升起",
+    "definition_en": "going up; present participle of rise",
+    "segments": [
+      { "text": "ris", "type": "root", "phon": "raɪz", "meaning": "升起" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  { "word": "rita", "valid": false, "reason": "proper noun / personal name" },
+  {
+    "word": "rite",
+    "valid": true,
+    "phonetic": "/raɪt/",
+    "definition": "仪式；典礼",
+    "definition_en": "a religious or ceremonial act",
+    "segments": [
+      { "text": "rite", "type": "root", "phon": "raɪt", "meaning": "仪式" }
+    ]
+  },
+  {
+    "word": "riven",
+    "valid": true,
+    "phonetic": "/ˈrɪvən/",
+    "definition": "撕裂的；分裂的",
+    "definition_en": "split or torn apart",
+    "segments": [
+      { "text": "riv", "type": "root", "phon": "rɪv", "meaning": "撕裂" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "river",
+    "valid": true,
+    "phonetic": "/ˈrɪvə/",
+    "definition": "河流",
+    "definition_en": "a large natural stream of water",
+    "segments": [
+      { "text": "river", "type": "root", "phon": "ˈrɪvə", "meaning": "河流" }
+    ]
+  },
+  {
+    "word": "road",
+    "valid": true,
+    "phonetic": "/rəʊd/",
+    "definition": "道路；公路",
+    "definition_en": "a way for vehicles to travel on",
+    "segments": [
+      { "text": "road", "type": "root", "phon": "rəʊd", "meaning": "道路" }
+    ]
+  },
+  {
+    "word": "roast",
+    "valid": true,
+    "phonetic": "/rəʊst/",
+    "definition": "烤；烘烤",
+    "definition_en": "to cook food in an oven or over a fire",
+    "segments": [
+      { "text": "roast", "type": "root", "phon": "rəʊst", "meaning": "烤" }
+    ]
+  },
+  {
+    "word": "roe",
+    "valid": true,
+    "phonetic": "/rəʊ/",
+    "definition": "鱼卵；狍",
+    "definition_en": "fish eggs; a small deer",
+    "segments": [
+      { "text": "roe", "type": "root", "phon": "rəʊ", "meaning": "鱼卵" }
+    ]
+  },
+  { "word": "rom", "valid": false, "reason": "OCR fragment / not a standalone Book 1 word" },
+  {
+    "word": "room",
+    "valid": true,
+    "phonetic": "/ruːm/",
+    "definition": "房间",
+    "definition_en": "a space within a building",
+    "segments": [
+      { "text": "room", "type": "root", "phon": "ruːm", "meaning": "房间" }
+    ]
+  },
+  {
+    "word": "rooms",
+    "valid": true,
+    "phonetic": "/ruːmz/",
+    "definition": "房间（复数）",
+    "definition_en": "plural of room",
+    "segments": [
+      { "text": "room", "type": "root", "phon": "ruːm", "meaning": "房间" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "rose",
+    "valid": true,
+    "phonetic": "/rəʊz/",
+    "definition": "玫瑰；升起（rise的过去式）",
+    "definition_en": "a flower; past tense of rise",
+    "segments": [
+      { "text": "rose", "type": "root", "phon": "rəʊz", "meaning": "玫瑰" }
+    ]
+  },
+  {
+    "word": "round",
+    "valid": true,
+    "phonetic": "/raʊnd/",
+    "definition": "圆的；周围",
+    "definition_en": "circular; around",
+    "segments": [
+      { "text": "round", "type": "root", "phon": "raʊnd", "meaning": "圆的" }
+    ]
+  },
+  {
+    "word": "rubbish",
+    "valid": true,
+    "phonetic": "/ˈrʌbɪʃ/",
+    "definition": "垃圾；废物",
+    "definition_en": "waste material; garbage",
+    "segments": [
+      { "text": "rubbish", "type": "root", "phon": "ˈrʌbɪʃ", "meaning": "垃圾" }
+    ]
+  },
+  {
+    "word": "run",
+    "valid": true,
+    "phonetic": "/rʌn/",
+    "definition": "跑；奔跑",
+    "definition_en": "to move quickly on foot",
+    "segments": [
+      { "text": "run", "type": "root", "phon": "rʌn", "meaning": "跑" }
+    ]
+  },
+  {
+    "word": "rung",
+    "valid": true,
+    "phonetic": "/rʌŋ/",
+    "definition": "梯级；rung（ring的过去分词）",
+    "definition_en": "a step of a ladder; past participle of ring",
+    "segments": [
+      { "text": "rung", "type": "root", "phon": "rʌŋ", "meaning": "梯级" }
+    ]
+  },
+  {
+    "word": "running",
+    "valid": true,
+    "phonetic": "/ˈrʌnɪŋ/",
+    "definition": "跑步；正在跑",
+    "definition_en": "the act of running; present participle of run",
+    "segments": [
+      { "text": "runn", "type": "root", "phon": "rʌn", "meaning": "跑" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "russian",
+    "valid": true,
+    "phonetic": "/ˈrʌʃən/",
+    "definition": "俄国的；俄语；俄国人",
+    "definition_en": "of Russia; the Russian language or people",
+    "segments": [
+      { "text": "russ", "type": "root", "phon": "rʌʃ", "meaning": "俄罗斯" },
+      { "text": "ian", "type": "suffix", "phon": "ən", "meaning": "……的/……人（形容词/名词后缀）" }
+    ]
+  },
+  {
+    "word": "rusty",
+    "valid": true,
+    "phonetic": "/ˈrʌsti/",
+    "definition": "生锈的",
+    "definition_en": "covered with rust",
+    "segments": [
+      { "text": "rust", "type": "root", "phon": "rʌst", "meaning": "锈" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "sad",
+    "valid": true,
+    "phonetic": "/sæd/",
+    "definition": "悲伤的；难过的",
+    "definition_en": "unhappy; feeling sorrow",
+    "segments": [
+      { "text": "sad", "type": "root", "phon": "sæd", "meaning": "悲伤的" }
+    ]
+  },
+  {
+    "word": "said",
+    "valid": true,
+    "phonetic": "/sed/",
+    "definition": "说（say的过去式和过去分词）",
+    "definition_en": "past tense and past participle of say",
+    "segments": [
+      { "text": "said", "type": "root", "phon": "sed", "meaning": "说（过去式）" }
+    ]
+  }
+]

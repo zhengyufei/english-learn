@@ -1,0 +1,471 @@
+[
+  {
+    "word": "administrative",
+    "phonetic": "/ədˈmɪnɪstrətɪv/",
+    "definition": "管理的；行政的",
+    "definition_en": "relating to the running of a business or organization",
+    "segments": [
+      { "text": "administr", "type": "root", "phon": "ədˈmɪnɪstr", "meaning": "管理" },
+      { "text": "at", "type": "suffix", "phon": "ət", "meaning": "动词/形容词后缀" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "具有…性质的" }
+    ]
+  },
+  {
+    "word": "agitated",
+    "phonetic": "/ˈædʒɪteɪtɪd/",
+    "definition": "焦虑的；激动不安的",
+    "definition_en": "feeling or showing anxiety and nervous worry",
+    "segments": [
+      { "text": "agit", "type": "root", "phon": "ˈædʒɪt", "meaning": "搅动；激动" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "使…的动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "agonizing",
+    "phonetic": "/ˈæɡənaɪzɪŋ/",
+    "definition": "极痛苦的；令人焦虑的",
+    "definition_en": "causing great physical or mental pain",
+    "segments": [
+      { "text": "agon", "type": "root", "phon": "ˈæɡən", "meaning": "痛苦；挣扎" },
+      { "text": "iz", "type": "suffix", "phon": "aɪz", "meaning": "使…的动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "ancestors",
+    "phonetic": "/ˈænsestəz/",
+    "definition": "祖先；祖宗",
+    "definition_en": "people from whom one is descended",
+    "segments": [
+      { "text": "ancestor", "type": "root", "phon": "ˈænsestə", "meaning": "祖先" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "basically",
+    "phonetic": "/ˈbeɪsɪkli/",
+    "definition": "基本上；根本上",
+    "definition_en": "in the most essential respects; fundamentally",
+    "segments": [
+      { "text": "basic", "type": "root", "phon": "ˈbeɪsɪk", "meaning": "基本的" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "basics",
+    "phonetic": "/ˈbeɪsɪks/",
+    "definition": "基础；要点",
+    "definition_en": "the essential facts or principles of a subject",
+    "segments": [
+      { "text": "basic", "type": "root", "phon": "ˈbeɪsɪk", "meaning": "基本的" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "beggars",
+    "phonetic": "/ˈbeɡəz/",
+    "definition": "乞丐",
+    "definition_en": "people who live by asking for money or food",
+    "segments": [
+      { "text": "beggar", "type": "root", "phon": "ˈbeɡə", "meaning": "乞丐" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "deviations",
+    "phonetic": "/ˌdiːviˈeɪʃənz/",
+    "definition": "偏离；偏差",
+    "definition_en": "departures from a standard or norm",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "diː", "meaning": "离开" },
+      { "text": "vi", "type": "root", "phon": "vi", "meaning": "道路" },
+      { "text": "at", "type": "suffix", "phon": "eɪ", "meaning": "动词后缀" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "dictated",
+    "phonetic": "/dɪkˈteɪtɪd/",
+    "definition": "口授；命令；支配",
+    "definition_en": "said or read aloud to be written down; ordered authoritatively",
+    "segments": [
+      { "text": "dict", "type": "root", "phon": "dɪkt", "meaning": "说；言" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "dilapidated",
+    "phonetic": "/dɪˈlæpɪdeɪtɪd/",
+    "definition": "破旧的；荒废的",
+    "definition_en": "in a state of disrepair or ruin",
+    "segments": [
+      { "text": "dilapidat", "type": "root", "phon": "dɪˈlæpɪdeɪt", "meaning": "使破败" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "discipline",
+    "phonetic": "/ˈdɪsəplɪn/",
+    "definition": "纪律；训练；学科",
+    "definition_en": "the practice of training people to obey rules",
+    "segments": [
+      { "text": "discipline", "type": "root", "phon": "ˈdɪsəplɪn", "meaning": "纪律；训练" }
+    ]
+  },
+  {
+    "word": "disciplined",
+    "phonetic": "/ˈdɪsəplɪnd/",
+    "definition": "守纪律的；受过训练的",
+    "definition_en": "behaving in a controlled and orderly way",
+    "segments": [
+      { "text": "discipline", "type": "root", "phon": "ˈdɪsəplɪn", "meaning": "纪律；训练" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "disguising",
+    "phonetic": "/dɪsˈɡaɪzɪŋ/",
+    "definition": "伪装；掩饰",
+    "definition_en": "changing appearance to conceal identity",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "相反；否定" },
+      { "text": "guis", "type": "root", "phon": "ˈɡaɪz", "meaning": "外观；样子" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "distress",
+    "phonetic": "/dɪˈstres/",
+    "definition": "痛苦；忧虑；危难",
+    "definition_en": "extreme anxiety, sorrow, or pain",
+    "segments": [
+      { "text": "distress", "type": "root", "phon": "dɪˈstres", "meaning": "痛苦；危难" }
+    ]
+  },
+  {
+    "word": "distressed",
+    "phonetic": "/dɪˈstrest/",
+    "definition": "痛苦的；忧虑的",
+    "definition_en": "suffering from anxiety, sorrow, or pain",
+    "segments": [
+      { "text": "distress", "type": "root", "phon": "dɪˈstres", "meaning": "痛苦；危难" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "elbow",
+    "phonetic": "/ˈelbəʊ/",
+    "definition": "肘部；弯头",
+    "definition_en": "the joint between the forearm and the upper arm",
+    "segments": [
+      { "text": "elbow", "type": "root", "phon": "ˈelbəʊ", "meaning": "肘" }
+    ]
+  },
+  {
+    "word": "encouraging",
+    "phonetic": "/ɪnˈkʌrɪdʒɪŋ/",
+    "definition": "鼓舞的；令人鼓舞的",
+    "definition_en": "giving someone support, confidence, or hope",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使…" },
+      { "text": "courag", "type": "root", "phon": "ˈkʌrɪdʒ", "meaning": "勇气" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "existence",
+    "phonetic": "/ɪɡˈzɪstəns/",
+    "definition": "存在；生存",
+    "definition_en": "the fact or state of living or being",
+    "segments": [
+      { "text": "exist", "type": "root", "phon": "ɪɡˈzɪst", "meaning": "存在" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "existent",
+    "phonetic": "/ɪɡˈzɪstənt/",
+    "definition": "存在的；现存的",
+    "definition_en": "having existence; existing",
+    "segments": [
+      { "text": "exist", "type": "root", "phon": "ɪɡˈzɪst", "meaning": "存在" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "existential",
+    "phonetic": "/ˌeɡzɪˈstenʃ(ə)l/",
+    "definition": "存在的；存在主义的",
+    "definition_en": "relating to existence or existentialism",
+    "segments": [
+      { "text": "exist", "type": "root", "phon": "eɡˈzɪst", "meaning": "存在" },
+      { "text": "ent", "type": "suffix", "phon": "ent", "meaning": "形容词后缀" },
+      { "text": "ial", "type": "suffix", "phon": "ʃəl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "existing",
+    "phonetic": "/ɪɡˈzɪstɪŋ/",
+    "definition": "现有的；现存的",
+    "definition_en": "found or present now; current",
+    "segments": [
+      { "text": "exist", "type": "root", "phon": "ɪɡˈzɪst", "meaning": "存在" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "exists",
+    "phonetic": "/ɪɡˈzɪsts/",
+    "definition": "存在；生存",
+    "definition_en": "has objective reality or being",
+    "segments": [
+      { "text": "exist", "type": "root", "phon": "ɪɡˈzɪst", "meaning": "存在" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "financing",
+    "phonetic": "/ˈfaɪnænsɪŋ/",
+    "definition": "融资；筹资",
+    "definition_en": "providing funding for a project or purchase",
+    "segments": [
+      { "text": "financ", "type": "root", "phon": "ˈfaɪnæns", "meaning": "财务；资金" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/名词后缀" }
+    ]
+  },
+  {
+    "word": "forcibly",
+    "phonetic": "/ˈfɔːsəbli/",
+    "definition": "强行地；用武力地",
+    "definition_en": "using force or violence",
+    "segments": [
+      { "text": "forc", "type": "root", "phon": "ˈfɔːs", "meaning": "力量" },
+      { "text": "ibl", "type": "suffix", "phon": "əb", "meaning": "能够…的" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "impossibilities",
+    "phonetic": "/ɪmˌpɒsəˈbɪlətiz/",
+    "definition": "不可能的事",
+    "definition_en": "things that cannot exist or be done",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "不；非" },
+      { "text": "possibil", "type": "root", "phon": "ˌpɒsəˈbɪl", "meaning": "可能" },
+      { "text": "iti", "type": "suffix", "phon": "ət", "meaning": "名词后缀" },
+      { "text": "es", "type": "suffix", "phon": "iz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "individual",
+    "phonetic": "/ˌɪndɪˈvɪdʒuəl/",
+    "definition": "个人；个体的",
+    "definition_en": "a single person or thing; single and separate",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ˌɪn", "meaning": "不；否定" },
+      { "text": "divid", "type": "root", "phon": "ˈdɪvɪd", "meaning": "分开" },
+      { "text": "ual", "type": "suffix", "phon": "juəl", "meaning": "形容词/名词后缀" }
+    ]
+  },
+  {
+    "word": "individuality",
+    "phonetic": "/ˌɪndɪˌvɪdʒuˈæləti/",
+    "definition": "个性；个体特征",
+    "definition_en": "the quality that makes someone distinct from others",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ˌɪn", "meaning": "不；否定" },
+      { "text": "divid", "type": "root", "phon": "ˈdɪvɪd", "meaning": "分开" },
+      { "text": "ual", "type": "suffix", "phon": "juəl", "meaning": "形容词后缀" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "individuals",
+    "phonetic": "/ˌɪndɪˈvɪdʒuəlz/",
+    "definition": "个人；个体（复数）",
+    "definition_en": "single persons or things",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ˌɪn", "meaning": "不；否定" },
+      { "text": "divid", "type": "root", "phon": "ˈdɪvɪd", "meaning": "分开" },
+      { "text": "ual", "type": "suffix", "phon": "juəl", "meaning": "形容词/名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "invariably",
+    "phonetic": "/ɪnˈveəriəbli/",
+    "definition": "总是；始终如一地",
+    "definition_en": "in every case or on every occasion; always",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不；否定" },
+      { "text": "vari", "type": "root", "phon": "ˈveəri", "meaning": "变化" },
+      { "text": "abl", "type": "suffix", "phon": "əb", "meaning": "能够…的" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "irritating",
+    "phonetic": "/ˈɪrɪteɪtɪŋ/",
+    "definition": "恼人的；刺激的",
+    "definition_en": "causing annoyance or mild anger",
+    "segments": [
+      { "text": "irritat", "type": "root", "phon": "ˈɪrɪteɪt", "meaning": "激怒；刺激" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "liners",
+    "phonetic": "/ˈlaɪnəz/",
+    "definition": "班轮；衬里；划线笔",
+    "definition_en": "large passenger ships, or things used as a lining",
+    "segments": [
+      { "text": "lin", "type": "root", "phon": "ˈlaɪn", "meaning": "线；排列" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人或物的后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "messenger",
+    "phonetic": "/ˈmesɪndʒə/",
+    "definition": "信使；送信人",
+    "definition_en": "a person who carries a message or runs errands",
+    "segments": [
+      { "text": "messeng", "type": "root", "phon": "ˈmesɪndʒ", "meaning": "信息；传递" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人的后缀" }
+    ]
+  },
+  {
+    "word": "mining",
+    "phonetic": "/ˈmaɪnɪŋ/",
+    "definition": "采矿；开采",
+    "definition_en": "the extraction of minerals from the earth",
+    "segments": [
+      { "text": "min", "type": "root", "phon": "ˈmaɪn", "meaning": "采矿；矿" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/名词后缀" }
+    ]
+  },
+  {
+    "word": "outsider",
+    "phonetic": "/aʊtˈsaɪdə/",
+    "definition": "局外人；外来者",
+    "definition_en": "a person not belonging to a group",
+    "segments": [
+      { "text": "outside", "type": "root", "phon": "aʊtˈsaɪd", "meaning": "外部；外面" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "表示人的后缀" }
+    ]
+  },
+  {
+    "word": "perceptibly",
+    "phonetic": "/pəˈseptəbli/",
+    "definition": "可察觉地；明显地",
+    "definition_en": "in a way that can be noticed or perceived",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "pə", "meaning": "完全；贯穿" },
+      { "text": "cept", "type": "root", "phon": "ˈsept", "meaning": "拿；取（感知）" },
+      { "text": "ibl", "type": "suffix", "phon": "əb", "meaning": "能够…的" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "perseverance",
+    "phonetic": "/ˌpɜːsɪˈvɪərəns/",
+    "definition": "毅力；坚持不懈",
+    "definition_en": "persistence in doing something despite difficulty",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "ˌpɜː", "meaning": "完全；贯穿" },
+      { "text": "sever", "type": "root", "phon": "sɪˈvɪər", "meaning": "严格；坚持" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "rumbling",
+    "phonetic": "/ˈrʌmblɪŋ/",
+    "definition": "隆隆声；轰鸣",
+    "definition_en": "a continuous deep, resonant sound",
+    "segments": [
+      { "text": "rumbl", "type": "root", "phon": "ˈrʌmbl", "meaning": "隆隆作响" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/名词后缀" }
+    ]
+  },
+  {
+    "word": "uncompleted",
+    "phonetic": "/ˌʌnkəmˈpliːtɪd/",
+    "definition": "未完成的",
+    "definition_en": "not finished",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ˌʌn", "meaning": "不；非" },
+      { "text": "complet", "type": "root", "phon": "kəmˈpliːt", "meaning": "完成" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "uncomplicated",
+    "phonetic": "/ʌnˈkɒmplɪkeɪtɪd/",
+    "definition": "简单的；不复杂的",
+    "definition_en": "simple or straightforward",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "complicat", "type": "root", "phon": "ˈkɒmplɪkeɪt", "meaning": "使复杂" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "undeniable",
+    "phonetic": "/ˌʌndɪˈnaɪəbl/",
+    "definition": "不可否认的；无可争辩的",
+    "definition_en": "unable to be denied or disputed",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ˌʌn", "meaning": "不；非" },
+      { "text": "deni", "type": "root", "phon": "dɪˈnaɪ", "meaning": "否认" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能够…的" }
+    ]
+  },
+  {
+    "word": "undertaking",
+    "phonetic": "/ˌʌndəˈteɪkɪŋ/",
+    "definition": "任务；事业；承诺",
+    "definition_en": "a task or project that is taken on",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下" },
+      { "text": "tak", "type": "root", "phon": "ˈteɪk", "meaning": "拿；承担" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/名词后缀" }
+    ]
+  },
+  {
+    "word": "undertakings",
+    "phonetic": "/ˌʌndəˈteɪkɪŋz/",
+    "definition": "任务；事业（复数）",
+    "definition_en": "tasks or projects that are taken on",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下" },
+      { "text": "tak", "type": "root", "phon": "ˈteɪk", "meaning": "拿；承担" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "undulating",
+    "phonetic": "/ˈʌndjʊleɪtɪŋ/",
+    "definition": "起伏的；波动的",
+    "definition_en": "having a wavy form or surface; moving in waves",
+    "segments": [
+      { "text": "undul", "type": "root", "phon": "ˈʌndjʊl", "meaning": "波动；起伏" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "wherever",
+    "phonetic": "/weərˈevə/",
+    "definition": "无论哪里；在任何地方",
+    "definition_en": "in or to whatever place",
+    "segments": [
+      { "text": "wher", "type": "root", "phon": "weər", "meaning": "哪里" },
+      { "text": "ever", "type": "root", "phon": "ˈevə", "meaning": "任何时候；究竟" }
+    ]
+  }
+]

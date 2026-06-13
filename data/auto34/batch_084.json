@@ -1,0 +1,365 @@
+[
+  {
+    "word": "quality",
+    "valid": true,
+    "phonetic": "/ˈkwɒlɪti/",
+    "definition": "质量；品质",
+    "definition_en": "the standard or degree of excellence of something",
+    "segments": [
+      { "text": "qual", "type": "root", "phon": "ˈkwɒl", "meaning": "性质，怎样的（拉丁 qualis）" },
+      { "text": "ity", "type": "suffix", "phon": "ɪti", "meaning": "名词后缀，表性质状态" }
+    ]
+  },
+  {
+    "word": "quarrelling",
+    "valid": true,
+    "phonetic": "/ˈkwɒrəlɪŋ/",
+    "definition": "争吵",
+    "definition_en": "having an angry argument or disagreement",
+    "segments": [
+      { "text": "quarrel", "type": "root", "phon": "ˈkwɒrəl", "meaning": "争吵" },
+      { "text": "l", "type": "connector", "phon": "l", "meaning": "重复辅音（拼写连接）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "queen",
+    "valid": true,
+    "phonetic": "/kwiːn/",
+    "definition": "女王；王后",
+    "definition_en": "a female ruler or the wife of a king",
+    "segments": [
+      { "text": "queen", "type": "root", "phon": "kwiːn", "meaning": "女王，王后" }
+    ]
+  },
+  {
+    "word": "query",
+    "valid": true,
+    "phonetic": "/ˈkwɪəri/",
+    "definition": "疑问；询问",
+    "definition_en": "a question, especially one expressing doubt",
+    "segments": [
+      { "text": "quer", "type": "root", "phon": "ˈkwɪər", "meaning": "问，寻求（拉丁 quaerere）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "quicken",
+    "valid": true,
+    "phonetic": "/ˈkwɪkən/",
+    "definition": "加快",
+    "definition_en": "to make or become faster",
+    "segments": [
+      { "text": "quick", "type": "root", "phon": "ˈkwɪk", "meaning": "快的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "动词后缀，使……" }
+    ]
+  },
+  {
+    "word": "quickened",
+    "valid": true,
+    "phonetic": "/ˈkwɪkənd/",
+    "definition": "加快了",
+    "definition_en": "made or became faster (past tense)",
+    "segments": [
+      { "text": "quick", "type": "root", "phon": "ˈkwɪk", "meaning": "快的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "动词后缀，使……" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "quicker",
+    "valid": true,
+    "phonetic": "/ˈkwɪkə/",
+    "definition": "更快的",
+    "definition_en": "faster; more rapid",
+    "segments": [
+      { "text": "quick", "type": "root", "phon": "ˈkwɪk", "meaning": "快的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级后缀" }
+    ]
+  },
+  {
+    "word": "quieter",
+    "valid": true,
+    "phonetic": "/ˈkwaɪətə/",
+    "definition": "更安静的",
+    "definition_en": "more quiet; making less noise",
+    "segments": [
+      { "text": "quiet", "type": "root", "phon": "ˈkwaɪət", "meaning": "安静的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级后缀" }
+    ]
+  },
+  {
+    "word": "rabbit",
+    "valid": true,
+    "phonetic": "/ˈræbɪt/",
+    "definition": "兔子",
+    "definition_en": "a small mammal with long ears",
+    "segments": [
+      { "text": "rabbit", "type": "root", "phon": "ˈræbɪt", "meaning": "兔子" }
+    ]
+  },
+  {
+    "word": "rabbits",
+    "valid": true,
+    "phonetic": "/ˈræbɪts/",
+    "definition": "兔子（复数）",
+    "definition_en": "more than one rabbit",
+    "segments": [
+      { "text": "rabbit", "type": "root", "phon": "ˈræbɪt", "meaning": "兔子" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "radar",
+    "valid": true,
+    "phonetic": "/ˈreɪdɑː/",
+    "definition": "雷达",
+    "definition_en": "a system for detecting objects using radio waves",
+    "segments": [
+      { "text": "radar", "type": "root", "phon": "ˈreɪdɑː", "meaning": "雷达（首字母缩略词）" }
+    ]
+  },
+  {
+    "word": "radiance",
+    "valid": true,
+    "phonetic": "/ˈreɪdiəns/",
+    "definition": "光辉；容光焕发",
+    "definition_en": "great brightness or glowing light",
+    "segments": [
+      { "text": "radi", "type": "root", "phon": "ˈreɪdi", "meaning": "光线，辐射（拉丁 radius）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "radiant",
+    "valid": true,
+    "phonetic": "/ˈreɪdiənt/",
+    "definition": "光芒四射的；容光焕发的",
+    "definition_en": "shining brightly; sending out light",
+    "segments": [
+      { "text": "radi", "type": "root", "phon": "ˈreɪdi", "meaning": "光线，辐射（拉丁 radius）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀，表性质" }
+    ]
+  },
+  {
+    "word": "radically",
+    "valid": true,
+    "phonetic": "/ˈrædɪkli/",
+    "definition": "根本上；彻底地",
+    "definition_en": "in a fundamental or thorough way",
+    "segments": [
+      { "text": "radic", "type": "root", "phon": "ˈrædɪk", "meaning": "根（拉丁 radix）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "radios",
+    "valid": true,
+    "phonetic": "/ˈreɪdiəʊz/",
+    "definition": "收音机（复数）",
+    "definition_en": "devices for receiving radio broadcasts (plural)",
+    "segments": [
+      { "text": "radi", "type": "root", "phon": "ˈreɪdi", "meaning": "辐射，无线电（拉丁 radius）" },
+      { "text": "o", "type": "suffix", "phon": "əʊ", "meaning": "名词构词成分" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "rag",
+    "valid": true,
+    "phonetic": "/ræɡ/",
+    "definition": "破布；抹布",
+    "definition_en": "a piece of old, torn cloth",
+    "segments": [
+      { "text": "rag", "type": "root", "phon": "ræɡ", "meaning": "破布" }
+    ]
+  },
+  {
+    "word": "rags",
+    "valid": true,
+    "phonetic": "/ræɡz/",
+    "definition": "破布；破衣服（复数）",
+    "definition_en": "pieces of old, torn cloth (plural)",
+    "segments": [
+      { "text": "rag", "type": "root", "phon": "ræɡ", "meaning": "破布" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "raiding",
+    "valid": true,
+    "phonetic": "/ˈreɪdɪŋ/",
+    "definition": "突袭；劫掠",
+    "definition_en": "making a sudden attack on a place",
+    "segments": [
+      { "text": "raid", "type": "root", "phon": "reɪd", "meaning": "突袭，袭击" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "raids",
+    "valid": true,
+    "phonetic": "/reɪdz/",
+    "definition": "突袭（复数）",
+    "definition_en": "sudden attacks (plural)",
+    "segments": [
+      { "text": "raid", "type": "root", "phon": "reɪd", "meaning": "突袭，袭击" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "rails",
+    "valid": true,
+    "phonetic": "/reɪlz/",
+    "definition": "栏杆；铁轨（复数）",
+    "definition_en": "bars or tracks (plural)",
+    "segments": [
+      { "text": "rail", "type": "root", "phon": "reɪl", "meaning": "栏杆，轨道" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "rainbow",
+    "valid": true,
+    "phonetic": "/ˈreɪnbəʊ/",
+    "definition": "彩虹",
+    "definition_en": "an arch of colours in the sky after rain",
+    "segments": [
+      { "text": "rain", "type": "root", "phon": "reɪn", "meaning": "雨" },
+      { "text": "bow", "type": "root", "phon": "bəʊ", "meaning": "弓，弧形" }
+    ]
+  },
+  {
+    "word": "rainfall",
+    "valid": true,
+    "phonetic": "/ˈreɪnfɔːl/",
+    "definition": "降雨量",
+    "definition_en": "the amount of rain that falls",
+    "segments": [
+      { "text": "rain", "type": "root", "phon": "reɪn", "meaning": "雨" },
+      { "text": "fall", "type": "root", "phon": "fɔːl", "meaning": "落下" }
+    ]
+  },
+  {
+    "word": "rainwater",
+    "valid": true,
+    "phonetic": "/ˈreɪnwɔːtə/",
+    "definition": "雨水",
+    "definition_en": "water that has fallen as rain",
+    "segments": [
+      { "text": "rain", "type": "root", "phon": "reɪn", "meaning": "雨" },
+      { "text": "water", "type": "root", "phon": "wɔːtə", "meaning": "水" }
+    ]
+  },
+  {
+    "word": "raising",
+    "valid": true,
+    "phonetic": "/ˈreɪzɪŋ/",
+    "definition": "举起；提高；抚养",
+    "definition_en": "lifting up or increasing",
+    "segments": [
+      { "text": "rais", "type": "root", "phon": "reɪz", "meaning": "举起，提高" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "rambler",
+    "valid": true,
+    "phonetic": "/ˈræmblə/",
+    "definition": "漫步者；散步者",
+    "definition_en": "a person who walks for pleasure in the countryside",
+    "segments": [
+      { "text": "rambl", "type": "root", "phon": "ˈræmbl", "meaning": "漫步，闲逛" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表人" }
+    ]
+  },
+  {
+    "word": "rambling",
+    "valid": true,
+    "phonetic": "/ˈræmblɪŋ/",
+    "definition": "漫步的；散漫的",
+    "definition_en": "wandering; spreading in an irregular way",
+    "segments": [
+      { "text": "rambl", "type": "root", "phon": "ˈræmbl", "meaning": "漫步，闲逛" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "ranged",
+    "valid": true,
+    "phonetic": "/reɪndʒd/",
+    "definition": "排列；变动范围（过去式）",
+    "definition_en": "arranged or varied between limits (past tense)",
+    "segments": [
+      { "text": "rang", "type": "root", "phon": "reɪndʒ", "meaning": "排列，范围" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "ranging",
+    "valid": true,
+    "phonetic": "/ˈreɪndʒɪŋ/",
+    "definition": "范围从……到……；排列",
+    "definition_en": "varying between limits; arranging",
+    "segments": [
+      { "text": "rang", "type": "root", "phon": "ˈreɪndʒ", "meaning": "排列，范围" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "ransacked",
+    "valid": true,
+    "phonetic": "/ˈrænsækt/",
+    "definition": "洗劫；翻遍（过去式）",
+    "definition_en": "searched or robbed thoroughly (past tense)",
+    "segments": [
+      { "text": "ransack", "type": "root", "phon": "ˈrænsæk", "meaning": "洗劫，搜遍（古北欧语）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "ransom",
+    "valid": true,
+    "phonetic": "/ˈrænsəm/",
+    "definition": "赎金",
+    "definition_en": "money paid to free a captured person",
+    "segments": [
+      { "text": "ransom", "type": "root", "phon": "ˈrænsəm", "meaning": "赎金（源自拉丁 redemptio）" }
+    ]
+  },
+  {
+    "word": "rapture",
+    "valid": true,
+    "phonetic": "/ˈræptʃə/",
+    "definition": "狂喜；着迷",
+    "definition_en": "a feeling of intense pleasure or joy",
+    "segments": [
+      { "text": "rapt", "type": "root", "phon": "ˈræpt", "meaning": "夺取，攫住（拉丁 rapere）" },
+      { "text": "ure", "type": "suffix", "phon": "ʃə", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "raptures",
+    "valid": true,
+    "phonetic": "/ˈræptʃəz/",
+    "definition": "狂喜（复数）",
+    "definition_en": "feelings of intense joy (plural)",
+    "segments": [
+      { "text": "rapt", "type": "root", "phon": "ˈræpt", "meaning": "夺取，攫住（拉丁 rapere）" },
+      { "text": "ure", "type": "suffix", "phon": "ʃə", "meaning": "名词后缀，表状态" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "rarity",
+    "valid": true,
+    "phonetic": "/ˈreərɪti/",
+    "definition": "稀有；珍品",
+    "definition_en": "the state of being rare; something uncommon",
+    "segments": [
+      { "text": "rar", "type": "root", "phon": "ˈreər", "meaning": "稀有的（拉丁 rarus）" },
+      { "text": "ity", "type": "suffix", "phon": "ɪti", "meaning": "名词后缀，表性质状态" }
+    ]
+  }
+]

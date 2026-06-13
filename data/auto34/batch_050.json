@@ -1,0 +1,355 @@
+[
+  {
+    "word": "historian",
+    "valid": true,
+    "phonetic": "/hɪˈstɔːriən/",
+    "definition": "历史学家",
+    "definition_en": "an expert in or student of history",
+    "segments": [
+      { "text": "histor", "type": "root", "phon": "hɪˈstɔːr", "meaning": "历史" },
+      { "text": "ian", "type": "suffix", "phon": "iən", "meaning": "从事…的人" }
+    ]
+  },
+  {
+    "word": "historians",
+    "valid": true,
+    "phonetic": "/hɪˈstɔːriənz/",
+    "definition": "历史学家（复数）",
+    "definition_en": "experts in or students of history",
+    "segments": [
+      { "text": "histor", "type": "root", "phon": "hɪˈstɔːr", "meaning": "历史" },
+      { "text": "ian", "type": "suffix", "phon": "iən", "meaning": "从事…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hoard",
+    "valid": true,
+    "phonetic": "/hɔːd/",
+    "definition": "贮藏；积存",
+    "definition_en": "a store of valuable things; to accumulate and hide",
+    "segments": [
+      { "text": "hoard", "type": "root", "phon": "hɔːd", "meaning": "贮藏" }
+    ]
+  },
+  {
+    "word": "hoarded",
+    "valid": true,
+    "phonetic": "/ˈhɔːdɪd/",
+    "definition": "贮藏；积存（过去式）",
+    "definition_en": "accumulated and hid (past tense)",
+    "segments": [
+      { "text": "hoard", "type": "root", "phon": "hɔːd", "meaning": "贮藏" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "hoarding",
+    "valid": true,
+    "phonetic": "/ˈhɔːdɪŋ/",
+    "definition": "贮藏；大型广告牌",
+    "definition_en": "the act of hoarding; a large advertising board",
+    "segments": [
+      { "text": "hoard", "type": "root", "phon": "hɔːd", "meaning": "贮藏" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "hoax",
+    "valid": true,
+    "phonetic": "/həʊks/",
+    "definition": "骗局；恶作剧",
+    "definition_en": "a humorous or malicious deception",
+    "segments": [
+      { "text": "hoax", "type": "root", "phon": "həʊks", "meaning": "骗局" }
+    ]
+  },
+  {
+    "word": "hobble",
+    "valid": true,
+    "phonetic": "/ˈhɒbl/",
+    "definition": "蹒跚；跛行",
+    "definition_en": "to walk awkwardly or with difficulty",
+    "segments": [
+      { "text": "hobble", "type": "root", "phon": "ˈhɒbl", "meaning": "蹒跚" }
+    ]
+  },
+  {
+    "word": "holing",
+    "valid": true,
+    "phonetic": "/ˈhəʊlɪŋ/",
+    "definition": "打洞；穿孔",
+    "definition_en": "making a hole in something",
+    "segments": [
+      { "text": "hol", "type": "root", "phon": "həʊl", "meaning": "洞" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "hollow",
+    "valid": true,
+    "phonetic": "/ˈhɒləʊ/",
+    "definition": "空心的；空洞",
+    "definition_en": "having an empty space inside; not solid",
+    "segments": [
+      { "text": "hollow", "type": "root", "phon": "ˈhɒləʊ", "meaning": "空心的" }
+    ]
+  },
+  {
+    "word": "holly",
+    "valid": true,
+    "phonetic": "/ˈhɒli/",
+    "definition": "冬青树",
+    "definition_en": "an evergreen shrub with prickly leaves and red berries",
+    "segments": [
+      { "text": "holly", "type": "root", "phon": "ˈhɒli", "meaning": "冬青" }
+    ]
+  },
+  {
+    "word": "holm",
+    "valid": true,
+    "phonetic": "/həʊm/",
+    "definition": "河边低地；冬青栎",
+    "definition_en": "a small island or flat land by a river; the holm oak",
+    "segments": [
+      { "text": "holm", "type": "root", "phon": "həʊm", "meaning": "河边低地" }
+    ]
+  },
+  {
+    "word": "holy",
+    "valid": true,
+    "phonetic": "/ˈhəʊli/",
+    "definition": "神圣的",
+    "definition_en": "dedicated to God or a religious purpose; sacred",
+    "segments": [
+      { "text": "holy", "type": "root", "phon": "ˈhəʊli", "meaning": "神圣的" }
+    ]
+  },
+  {
+    "word": "honestly",
+    "valid": true,
+    "phonetic": "/ˈɒnɪstli/",
+    "definition": "诚实地；说实话",
+    "definition_en": "in a truthful or sincere way",
+    "segments": [
+      { "text": "honest", "type": "root", "phon": "ˈɒnɪst", "meaning": "诚实的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词" }
+    ]
+  },
+  {
+    "word": "hopeful",
+    "valid": true,
+    "phonetic": "/ˈhəʊpfl/",
+    "definition": "充满希望的",
+    "definition_en": "feeling or inspiring optimism about a future event",
+    "segments": [
+      { "text": "hope", "type": "root", "phon": "həʊp", "meaning": "希望" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "充满…的" }
+    ]
+  },
+  {
+    "word": "horde",
+    "valid": true,
+    "phonetic": "/hɔːd/",
+    "definition": "一大群；游牧部落",
+    "definition_en": "a large group of people; a nomadic tribe",
+    "segments": [
+      { "text": "horde", "type": "root", "phon": "hɔːd", "meaning": "一大群" }
+    ]
+  },
+  {
+    "word": "hordes",
+    "valid": true,
+    "phonetic": "/hɔːdz/",
+    "definition": "一大群（复数）",
+    "definition_en": "large groups of people",
+    "segments": [
+      { "text": "horde", "type": "root", "phon": "hɔːd", "meaning": "一大群" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "horizon",
+    "valid": true,
+    "phonetic": "/həˈraɪzn/",
+    "definition": "地平线；眼界",
+    "definition_en": "the line where the earth's surface and the sky appear to meet",
+    "segments": [
+      { "text": "horizon", "type": "root", "phon": "həˈraɪzn", "meaning": "地平线" }
+    ]
+  },
+  {
+    "word": "horizontal",
+    "valid": true,
+    "phonetic": "/ˌhɒrɪˈzɒntl/",
+    "definition": "水平的",
+    "definition_en": "parallel to the horizon; level",
+    "segments": [
+      { "text": "horizont", "type": "root", "phon": "ˌhɒrɪˈzɒnt", "meaning": "地平线" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "horn",
+    "valid": true,
+    "phonetic": "/hɔːn/",
+    "definition": "角；号角",
+    "definition_en": "a hard pointed growth on an animal's head; a wind instrument",
+    "segments": [
+      { "text": "horn", "type": "root", "phon": "hɔːn", "meaning": "角" }
+    ]
+  },
+  {
+    "word": "horseback",
+    "valid": true,
+    "phonetic": "/ˈhɔːsbæk/",
+    "definition": "马背",
+    "definition_en": "the back of a horse, used for riding",
+    "segments": [
+      { "text": "horse", "type": "root", "phon": "hɔːs", "meaning": "马" },
+      { "text": "back", "type": "root", "phon": "bæk", "meaning": "背" }
+    ]
+  },
+  {
+    "word": "horses",
+    "valid": true,
+    "phonetic": "/ˈhɔːsɪz/",
+    "definition": "马（复数）",
+    "definition_en": "large four-legged animals used for riding (plural)",
+    "segments": [
+      { "text": "horse", "type": "root", "phon": "hɔːs", "meaning": "马" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hospitable",
+    "valid": true,
+    "phonetic": "/hɒˈspɪtəbl/",
+    "definition": "好客的",
+    "definition_en": "friendly and welcoming to guests or strangers",
+    "segments": [
+      { "text": "hospit", "type": "root", "phon": "hɒˈspɪt", "meaning": "招待；客人" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "hospitality",
+    "valid": true,
+    "phonetic": "/ˌhɒspɪˈtæləti/",
+    "definition": "好客；款待",
+    "definition_en": "the friendly and generous reception of guests",
+    "segments": [
+      { "text": "hospit", "type": "root", "phon": "ˌhɒspɪ", "meaning": "招待；客人" },
+      { "text": "al", "type": "suffix", "phon": "ˈtæl", "meaning": "…的" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "性质（名词）" }
+    ]
+  },
+  {
+    "word": "hospitals",
+    "valid": true,
+    "phonetic": "/ˈhɒspɪtlz/",
+    "definition": "医院（复数）",
+    "definition_en": "institutions for treating the sick (plural)",
+    "segments": [
+      { "text": "hospit", "type": "root", "phon": "ˈhɒspɪ", "meaning": "招待；客人" },
+      { "text": "al", "type": "suffix", "phon": "tl", "meaning": "场所（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hostage",
+    "valid": true,
+    "phonetic": "/ˈhɒstɪdʒ/",
+    "definition": "人质",
+    "definition_en": "a person held captive to force fulfilment of conditions",
+    "segments": [
+      { "text": "host", "type": "root", "phon": "hɒst", "meaning": "客人；扣押" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "状态（名词）" }
+    ]
+  },
+  {
+    "word": "hostile",
+    "valid": true,
+    "phonetic": "/ˈhɒstaɪl/",
+    "definition": "敌对的；不友好的",
+    "definition_en": "unfriendly; antagonistic",
+    "segments": [
+      { "text": "host", "type": "root", "phon": "hɒst", "meaning": "敌人" },
+      { "text": "ile", "type": "suffix", "phon": "aɪl", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "hourly",
+    "valid": true,
+    "phonetic": "/ˈaʊəli/",
+    "definition": "每小时的；每小时一次地",
+    "definition_en": "happening or done every hour",
+    "segments": [
+      { "text": "hour", "type": "root", "phon": "ˈaʊə", "meaning": "小时" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "每…地" }
+    ]
+  },
+  {
+    "word": "housed",
+    "valid": true,
+    "phonetic": "/haʊzd/",
+    "definition": "容纳；安置（过去式）",
+    "definition_en": "provided with shelter or accommodation (past tense)",
+    "segments": [
+      { "text": "house", "type": "root", "phon": "haʊz", "meaning": "房屋；安置" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "hovercraft",
+    "valid": true,
+    "phonetic": "/ˈhɒvəkrɑːft/",
+    "definition": "气垫船",
+    "definition_en": "a vehicle that travels over land or water on a cushion of air",
+    "segments": [
+      { "text": "hover", "type": "root", "phon": "ˈhɒvə", "meaning": "悬浮" },
+      { "text": "craft", "type": "root", "phon": "krɑːft", "meaning": "船；运载工具" }
+    ]
+  },
+  {
+    "word": "hub",
+    "valid": true,
+    "phonetic": "/hʌb/",
+    "definition": "中心；枢纽；轮毂",
+    "definition_en": "the central part of a wheel; a centre of activity",
+    "segments": [
+      { "text": "hub", "type": "root", "phon": "hʌb", "meaning": "枢纽" }
+    ]
+  },
+  {
+    "word": "hull",
+    "valid": true,
+    "phonetic": "/hʌl/",
+    "definition": "船体；外壳",
+    "definition_en": "the main body of a ship; the outer covering of a seed",
+    "segments": [
+      { "text": "hull", "type": "root", "phon": "hʌl", "meaning": "船体" }
+    ]
+  },
+  {
+    "word": "human",
+    "valid": true,
+    "phonetic": "/ˈhjuːmən/",
+    "definition": "人的；人类",
+    "definition_en": "relating to people; a person",
+    "segments": [
+      { "text": "human", "type": "root", "phon": "ˈhjuːmən", "meaning": "人" }
+    ]
+  },
+  {
+    "word": "humanity",
+    "valid": true,
+    "phonetic": "/hjuːˈmænəti/",
+    "definition": "人类；人性；仁慈",
+    "definition_en": "human beings collectively; the quality of being humane",
+    "segments": [
+      { "text": "human", "type": "root", "phon": "hjuːˈmæn", "meaning": "人" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "性质（名词）" }
+    ]
+  }
+]

@@ -1,0 +1,304 @@
+[
+  {
+    "word": "phoned",
+    "valid": true,
+    "phonetic": "/fəʊnd/",
+    "definition": "打电话（过去式）",
+    "definition_en": "called by telephone (past tense)",
+    "segments": [
+      { "text": "phone", "type": "root", "phon": "fəʊn", "meaning": "电话；打电话" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "photograph",
+    "valid": true,
+    "phonetic": "/ˈfəʊtəɡrɑːf/",
+    "definition": "照片",
+    "definition_en": "a photograph; a picture made with a camera",
+    "segments": [
+      { "text": "photo", "type": "root", "phon": "ˈfəʊtə", "meaning": "光" },
+      { "text": "graph", "type": "root", "phon": "ɡrɑːf", "meaning": "写；记录" }
+    ]
+  },
+  {
+    "word": "phrase",
+    "valid": true,
+    "phonetic": "/freɪz/",
+    "definition": "短语；词组",
+    "definition_en": "a group of words",
+    "segments": [
+      { "text": "phrase", "type": "root", "phon": "freɪz", "meaning": "短语" }
+    ]
+  },
+  {
+    "word": "phrasebook",
+    "valid": true,
+    "phonetic": "/ˈfreɪzbʊk/",
+    "definition": "短语手册；常用语手册",
+    "definition_en": "a book of common phrases for travelers",
+    "segments": [
+      { "text": "phrase", "type": "root", "phon": "freɪz", "meaning": "短语" },
+      { "text": "book", "type": "root", "phon": "bʊk", "meaning": "书" }
+    ]
+  },
+  {
+    "word": "picture",
+    "valid": true,
+    "phonetic": "/ˈpɪktʃə/",
+    "definition": "图画；照片",
+    "definition_en": "a picture or image",
+    "segments": [
+      { "text": "picture", "type": "root", "phon": "ˈpɪktʃə", "meaning": "图画" }
+    ]
+  },
+  {
+    "word": "pictures",
+    "valid": true,
+    "phonetic": "/ˈpɪktʃəz/",
+    "definition": "图画（复数）",
+    "definition_en": "pictures (plural)",
+    "segments": [
+      { "text": "picture", "type": "root", "phon": "ˈpɪktʃə", "meaning": "图画" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pie",
+    "valid": true,
+    "phonetic": "/paɪ/",
+    "definition": "馅饼；派",
+    "definition_en": "a baked pie",
+    "segments": [
+      { "text": "pie", "type": "root", "phon": "paɪ", "meaning": "馅饼" }
+    ]
+  },
+  {
+    "word": "piece",
+    "valid": true,
+    "phonetic": "/piːs/",
+    "definition": "一块；一片",
+    "definition_en": "a piece or part",
+    "segments": [
+      { "text": "piece", "type": "root", "phon": "piːs", "meaning": "一块" }
+    ]
+  },
+  {
+    "word": "pieces",
+    "valid": true,
+    "phonetic": "/ˈpiːsɪz/",
+    "definition": "块；片（复数）",
+    "definition_en": "pieces (plural)",
+    "segments": [
+      { "text": "piece", "type": "root", "phon": "piːs", "meaning": "一块" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pilot",
+    "valid": true,
+    "phonetic": "/ˈpaɪlət/",
+    "definition": "飞行员",
+    "definition_en": "a pilot",
+    "segments": [
+      { "text": "pilot", "type": "root", "phon": "ˈpaɪlət", "meaning": "飞行员" }
+    ]
+  },
+  {
+    "word": "pink",
+    "valid": true,
+    "phonetic": "/pɪŋk/",
+    "definition": "粉红色的",
+    "definition_en": "pink color",
+    "segments": [
+      { "text": "pink", "type": "root", "phon": "pɪŋk", "meaning": "粉红色" }
+    ]
+  },
+  {
+    "word": "pis",
+    "valid": false,
+    "reason": "OCR noise / not a standalone English word"
+  },
+  {
+    "word": "pit",
+    "valid": true,
+    "phonetic": "/pɪt/",
+    "definition": "坑；矿井",
+    "definition_en": "a pit or hole",
+    "segments": [
+      { "text": "pit", "type": "root", "phon": "pɪt", "meaning": "坑" }
+    ]
+  },
+  {
+    "word": "pity",
+    "valid": true,
+    "phonetic": "/ˈpɪti/",
+    "definition": "怜悯；遗憾",
+    "definition_en": "pity; a regrettable thing",
+    "segments": [
+      { "text": "pity", "type": "root", "phon": "ˈpɪti", "meaning": "怜悯" }
+    ]
+  },
+  {
+    "word": "place",
+    "valid": true,
+    "phonetic": "/pleɪs/",
+    "definition": "地方；放置",
+    "definition_en": "a place; to put",
+    "segments": [
+      { "text": "place", "type": "root", "phon": "pleɪs", "meaning": "地方" }
+    ]
+  },
+  {
+    "word": "placed",
+    "valid": true,
+    "phonetic": "/pleɪst/",
+    "definition": "放置（过去式）",
+    "definition_en": "placed (past tense)",
+    "segments": [
+      { "text": "place", "type": "root", "phon": "pleɪs", "meaning": "放置" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "plate",
+    "valid": true,
+    "phonetic": "/pleɪt/",
+    "definition": "盘子",
+    "definition_en": "a plate",
+    "segments": [
+      { "text": "plate", "type": "root", "phon": "pleɪt", "meaning": "盘子" }
+    ]
+  },
+  {
+    "word": "plates",
+    "valid": true,
+    "phonetic": "/pleɪts/",
+    "definition": "盘子（复数）",
+    "definition_en": "plates (plural)",
+    "segments": [
+      { "text": "plate", "type": "root", "phon": "pleɪt", "meaning": "盘子" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "platform",
+    "valid": true,
+    "phonetic": "/ˈplætfɔːm/",
+    "definition": "站台；平台",
+    "definition_en": "a platform",
+    "segments": [
+      { "text": "platform", "type": "root", "phon": "ˈplætfɔːm", "meaning": "站台；平台" }
+    ]
+  },
+  {
+    "word": "play",
+    "valid": true,
+    "phonetic": "/pleɪ/",
+    "definition": "玩；演奏；戏剧",
+    "definition_en": "to play; a play",
+    "segments": [
+      { "text": "play", "type": "root", "phon": "pleɪ", "meaning": "玩；演奏" }
+    ]
+  },
+  {
+    "word": "playing",
+    "valid": true,
+    "phonetic": "/ˈpleɪɪŋ/",
+    "definition": "玩；演奏（现在分词）",
+    "definition_en": "playing (present participle)",
+    "segments": [
+      { "text": "play", "type": "root", "phon": "pleɪ", "meaning": "玩；演奏" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "pleasant",
+    "valid": true,
+    "phonetic": "/ˈplezənt/",
+    "definition": "令人愉快的",
+    "definition_en": "pleasant; agreeable",
+    "segments": [
+      { "text": "pleas", "type": "root", "phon": "plez", "meaning": "使高兴" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "pleasantly",
+    "valid": true,
+    "phonetic": "/ˈplezəntli/",
+    "definition": "愉快地",
+    "definition_en": "pleasantly",
+    "segments": [
+      { "text": "pleas", "type": "root", "phon": "plez", "meaning": "使高兴" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "please",
+    "valid": true,
+    "phonetic": "/pliːz/",
+    "definition": "请；使高兴",
+    "definition_en": "please; to make happy",
+    "segments": [
+      { "text": "please", "type": "root", "phon": "pliːz", "meaning": "请；使高兴" }
+    ]
+  },
+  {
+    "word": "pleased",
+    "valid": true,
+    "phonetic": "/pliːzd/",
+    "definition": "高兴的；满意的",
+    "definition_en": "pleased; satisfied",
+    "segments": [
+      { "text": "please", "type": "root", "phon": "pliːz", "meaning": "使高兴" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "plenty",
+    "valid": true,
+    "phonetic": "/ˈplenti/",
+    "definition": "大量；充足",
+    "definition_en": "plenty; a large amount",
+    "segments": [
+      { "text": "plenty", "type": "root", "phon": "ˈplenti", "meaning": "大量" }
+    ]
+  },
+  {
+    "word": "ploy",
+    "valid": true,
+    "phonetic": "/plɔɪ/",
+    "definition": "策略；手段",
+    "definition_en": "a ploy; a tactic",
+    "segments": [
+      { "text": "ploy", "type": "root", "phon": "plɔɪ", "meaning": "策略" }
+    ]
+  },
+  {
+    "word": "pocket",
+    "valid": true,
+    "phonetic": "/ˈpɒkɪt/",
+    "definition": "口袋",
+    "definition_en": "a pocket",
+    "segments": [
+      { "text": "pocket", "type": "root", "phon": "ˈpɒkɪt", "meaning": "口袋" }
+    ]
+  },
+  {
+    "word": "poe",
+    "valid": false,
+    "reason": "proper noun / personal name (Poe)"
+  },
+  {
+    "word": "police",
+    "valid": true,
+    "phonetic": "/pəˈliːs/",
+    "definition": "警察",
+    "definition_en": "the police",
+    "segments": [
+      { "text": "police", "type": "root", "phon": "pəˈliːs", "meaning": "警察" }
+    ]
+  }
+]

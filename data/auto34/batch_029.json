@@ -1,0 +1,391 @@
+[
+  {
+    "word": "determines",
+    "valid": true,
+    "phonetic": "/dɪˈtɜːmɪnz/",
+    "definition": "决定；确定",
+    "definition_en": "decides or fixes something",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "完全地（强调）" },
+      { "text": "termin", "type": "root", "phon": "ˈtɜːmɪn", "meaning": "界限；终点" },
+      { "text": "e", "type": "connector", "phon": "", "meaning": "连接字母" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "detestable",
+    "valid": true,
+    "phonetic": "/dɪˈtestəbl/",
+    "definition": "可憎的；讨厌的",
+    "definition_en": "deserving intense dislike",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下；强调" },
+      { "text": "test", "type": "root", "phon": "ˈtest", "meaning": "见证（拉丁 testari 作证）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "deva",
+    "valid": true,
+    "phonetic": "/ˈdeɪvə/",
+    "definition": "提婆；天神（印度教神祇）",
+    "definition_en": "a deity in Hinduism",
+    "segments": [
+      { "text": "deva", "type": "root", "phon": "ˈdeɪvə", "meaning": "天神（梵语）" }
+    ]
+  },
+  {
+    "word": "devastation",
+    "valid": true,
+    "phonetic": "/ˌdevəˈsteɪʃn/",
+    "definition": "毁坏；蹂躏",
+    "definition_en": "great destruction or damage",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "de", "meaning": "完全地（强调）" },
+      { "text": "vast", "type": "root", "phon": "vəs", "meaning": "空荡；荒芜（拉丁 vastus）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈteɪʃn", "meaning": "…的行为/状态（名词）" }
+    ]
+  },
+  {
+    "word": "development",
+    "valid": true,
+    "phonetic": "/dɪˈveləpmənt/",
+    "definition": "发展；开发",
+    "definition_en": "the process of growing or developing",
+    "segments": [
+      { "text": "develop", "type": "root", "phon": "dɪˈveləp", "meaning": "发展；展开" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "…的行为/结果（名词）" }
+    ]
+  },
+  {
+    "word": "developments",
+    "valid": true,
+    "phonetic": "/dɪˈveləpmənts/",
+    "definition": "发展（复数）；进展",
+    "definition_en": "developments; new events or stages",
+    "segments": [
+      { "text": "develop", "type": "root", "phon": "dɪˈveləp", "meaning": "发展；展开" },
+      { "text": "ment", "type": "suffix", "phon": "mən", "meaning": "…的行为/结果（名词）" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "deviations",
+    "valid": true,
+    "phonetic": "/ˌdiːviˈeɪʃnz/",
+    "definition": "偏离；偏差（复数）",
+    "definition_en": "departures from a standard or norm",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "diː", "meaning": "离开" },
+      { "text": "via", "type": "root", "phon": "vi", "meaning": "道路（拉丁 via）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "…的行为/状态（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "device",
+    "valid": true,
+    "phonetic": "/dɪˈvaɪs/",
+    "definition": "装置；设备",
+    "definition_en": "a piece of equipment for a purpose",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "分开" },
+      { "text": "vice", "type": "root", "phon": "ˈvaɪs", "meaning": "分割；设计（拉丁 divisus）" }
+    ]
+  },
+  {
+    "word": "devices",
+    "valid": true,
+    "phonetic": "/dɪˈvaɪsɪz/",
+    "definition": "装置；设备（复数）",
+    "definition_en": "pieces of equipment",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "分开" },
+      { "text": "vice", "type": "root", "phon": "ˈvaɪs", "meaning": "分割；设计（拉丁 divisus）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "devil",
+    "valid": true,
+    "phonetic": "/ˈdevl/",
+    "definition": "魔鬼；恶魔",
+    "definition_en": "an evil spirit; the Devil",
+    "segments": [
+      { "text": "devil", "type": "root", "phon": "ˈdevl", "meaning": "魔鬼" }
+    ]
+  },
+  {
+    "word": "devils",
+    "valid": true,
+    "phonetic": "/ˈdevlz/",
+    "definition": "魔鬼（复数）",
+    "definition_en": "evil spirits; devils",
+    "segments": [
+      { "text": "devil", "type": "root", "phon": "ˈdevl", "meaning": "魔鬼" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "devise",
+    "valid": true,
+    "phonetic": "/dɪˈvaɪz/",
+    "definition": "设计；想出",
+    "definition_en": "to plan or invent by careful thought",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "分开" },
+      { "text": "vise", "type": "root", "phon": "ˈvaɪz", "meaning": "分割；安排（拉丁 divisus）" }
+    ]
+  },
+  {
+    "word": "devised",
+    "valid": true,
+    "phonetic": "/dɪˈvaɪzd/",
+    "definition": "设计；想出（过去式）",
+    "definition_en": "planned or invented",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "分开" },
+      { "text": "vise", "type": "root", "phon": "ˈvaɪz", "meaning": "分割；安排（拉丁 divisus）" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "devotion",
+    "valid": true,
+    "phonetic": "/dɪˈvəʊʃn/",
+    "definition": "热爱；忠诚；虔诚",
+    "definition_en": "great love, loyalty or dedication",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "完全地" },
+      { "text": "vot", "type": "root", "phon": "ˈvəʊ", "meaning": "誓愿（拉丁 vovere 发誓）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "…的状态（名词）" }
+    ]
+  },
+  {
+    "word": "devour",
+    "valid": true,
+    "phonetic": "/dɪˈvaʊə/",
+    "definition": "吞食；狼吞虎咽",
+    "definition_en": "to eat hungrily and quickly",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "完全地" },
+      { "text": "vour", "type": "root", "phon": "ˈvaʊə", "meaning": "吞咽（拉丁 vorare）" }
+    ]
+  },
+  {
+    "word": "devoured",
+    "valid": true,
+    "phonetic": "/dɪˈvaʊəd/",
+    "definition": "吞食（过去式）",
+    "definition_en": "ate hungrily and quickly",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "完全地" },
+      { "text": "vour", "type": "root", "phon": "ˈvaʊə", "meaning": "吞咽（拉丁 vorare）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "devouring",
+    "valid": true,
+    "phonetic": "/dɪˈvaʊərɪŋ/",
+    "definition": "吞食（现在分词）",
+    "definition_en": "eating hungrily and quickly",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "完全地" },
+      { "text": "vour", "type": "root", "phon": "ˈvaʊər", "meaning": "吞咽（拉丁 vorare）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "diagnose",
+    "valid": true,
+    "phonetic": "/ˈdaɪəɡnəʊz/",
+    "definition": "诊断",
+    "definition_en": "to identify an illness or problem",
+    "segments": [
+      { "text": "dia", "type": "prefix", "phon": "ˈdaɪə", "meaning": "贯穿；彻底（希腊 dia）" },
+      { "text": "gnose", "type": "root", "phon": "ɡnəʊz", "meaning": "知道；认识（希腊 gnosis）" }
+    ]
+  },
+  {
+    "word": "diagnosis",
+    "valid": true,
+    "phonetic": "/ˌdaɪəɡˈnəʊsɪs/",
+    "definition": "诊断（结果）",
+    "definition_en": "identification of an illness",
+    "segments": [
+      { "text": "dia", "type": "prefix", "phon": "ˌdaɪə", "meaning": "贯穿；彻底（希腊 dia）" },
+      { "text": "gnos", "type": "root", "phon": "ɡˈnəʊ", "meaning": "知道；认识（希腊 gnosis）" },
+      { "text": "is", "type": "suffix", "phon": "sɪs", "meaning": "…的状态/过程（名词）" }
+    ]
+  },
+  {
+    "word": "dialysis",
+    "valid": true,
+    "phonetic": "/daɪˈælɪsɪs/",
+    "definition": "透析（血液净化）",
+    "definition_en": "purification of blood by a machine",
+    "segments": [
+      { "text": "dia", "type": "prefix", "phon": "daɪ", "meaning": "分开；贯穿（希腊 dia）" },
+      { "text": "lys", "type": "root", "phon": "ˈælɪ", "meaning": "松开；分解（希腊 lysis）" },
+      { "text": "is", "type": "suffix", "phon": "sɪs", "meaning": "…的过程（名词）" }
+    ]
+  },
+  {
+    "word": "diameter",
+    "valid": true,
+    "phonetic": "/daɪˈæmɪtə/",
+    "definition": "直径",
+    "definition_en": "a straight line through the centre of a circle",
+    "segments": [
+      { "text": "dia", "type": "prefix", "phon": "daɪ", "meaning": "贯穿（希腊 dia）" },
+      { "text": "meter", "type": "root", "phon": "ˈæmɪtə", "meaning": "测量；尺度（希腊 metron）" }
+    ]
+  },
+  {
+    "word": "dictated",
+    "valid": true,
+    "phonetic": "/dɪkˈteɪtɪd/",
+    "definition": "口授；命令（过去式）",
+    "definition_en": "stated aloud to be written; commanded",
+    "segments": [
+      { "text": "dict", "type": "root", "phon": "dɪk", "meaning": "说（拉丁 dicere）" },
+      { "text": "ate", "type": "suffix", "phon": "ˈteɪt", "meaning": "使…（动词）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "differences",
+    "valid": true,
+    "phonetic": "/ˈdɪfrənsɪz/",
+    "definition": "差异；区别（复数）",
+    "definition_en": "ways in which things are not the same",
+    "segments": [
+      { "text": "dif", "type": "prefix", "phon": "ˈdɪf", "meaning": "分开（dis- 的变体）" },
+      { "text": "fer", "type": "root", "phon": "rə", "meaning": "携带；带（拉丁 ferre）" },
+      { "text": "ence", "type": "suffix", "phon": "ns", "meaning": "…的状态/性质（名词）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "differentiates",
+    "valid": true,
+    "phonetic": "/ˌdɪfəˈrenʃieɪts/",
+    "definition": "区分；辨别",
+    "definition_en": "recognizes or shows a difference",
+    "segments": [
+      { "text": "dif", "type": "prefix", "phon": "ˌdɪf", "meaning": "分开（dis- 的变体）" },
+      { "text": "fer", "type": "root", "phon": "ə", "meaning": "携带；带（拉丁 ferre）" },
+      { "text": "ent", "type": "suffix", "phon": "ren", "meaning": "…的（形容词）" },
+      { "text": "iate", "type": "suffix", "phon": "ʃieɪt", "meaning": "使…（动词）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "differs",
+    "valid": true,
+    "phonetic": "/ˈdɪfəz/",
+    "definition": "不同；相异",
+    "definition_en": "is different from something",
+    "segments": [
+      { "text": "dif", "type": "prefix", "phon": "ˈdɪf", "meaning": "分开（dis- 的变体）" },
+      { "text": "fer", "type": "root", "phon": "ə", "meaning": "携带；带（拉丁 ferre）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "digestive",
+    "valid": true,
+    "phonetic": "/daɪˈdʒestɪv/",
+    "definition": "消化的",
+    "definition_en": "relating to the digestion of food",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "daɪ", "meaning": "分开；离（dis- 的变体）" },
+      { "text": "gest", "type": "root", "phon": "ˈdʒest", "meaning": "携带；运送（拉丁 gerere）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "有…性质的（形容词）" }
+    ]
+  },
+  {
+    "word": "dignity",
+    "valid": true,
+    "phonetic": "/ˈdɪɡnəti/",
+    "definition": "尊严；庄严",
+    "definition_en": "the quality of being worthy of respect",
+    "segments": [
+      { "text": "dign", "type": "root", "phon": "ˈdɪɡn", "meaning": "值得；高贵（拉丁 dignus）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "…的性质/状态（名词）" }
+    ]
+  },
+  {
+    "word": "dilapidated",
+    "valid": true,
+    "phonetic": "/dɪˈlæpɪdeɪtɪd/",
+    "definition": "破旧的；倒塌的",
+    "definition_en": "in a state of disrepair or ruin",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "dɪ", "meaning": "分开；散（dis- 的变体）" },
+      { "text": "lapid", "type": "root", "phon": "ˈlæpɪd", "meaning": "石头（拉丁 lapis）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "使…（动词）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词（形容词）" }
+    ]
+  },
+  {
+    "word": "dim",
+    "valid": true,
+    "phonetic": "/dɪm/",
+    "definition": "昏暗的；模糊的",
+    "definition_en": "not bright; faintly lit",
+    "segments": [
+      { "text": "dim", "type": "root", "phon": "dɪm", "meaning": "昏暗" }
+    ]
+  },
+  {
+    "word": "dimensional",
+    "valid": true,
+    "phonetic": "/daɪˈmenʃənl/",
+    "definition": "维度的；尺寸的",
+    "definition_en": "relating to dimensions",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "daɪ", "meaning": "分开；离（dis- 的变体）" },
+      { "text": "mens", "type": "root", "phon": "ˈmenʃ", "meaning": "测量（拉丁 metiri）" },
+      { "text": "ion", "type": "suffix", "phon": "ə", "meaning": "…的状态（名词）" },
+      { "text": "al", "type": "suffix", "phon": "nl", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "dimensions",
+    "valid": true,
+    "phonetic": "/daɪˈmenʃnz/",
+    "definition": "尺寸；维度（复数）",
+    "definition_en": "measurements such as length, width, height",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "daɪ", "meaning": "分开；离（dis- 的变体）" },
+      { "text": "mens", "type": "root", "phon": "ˈmenʃ", "meaning": "测量（拉丁 metiri）" },
+      { "text": "ion", "type": "suffix", "phon": "n", "meaning": "…的状态（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "diminish",
+    "valid": true,
+    "phonetic": "/dɪˈmɪnɪʃ/",
+    "definition": "减少；削弱",
+    "definition_en": "to make or become smaller or less",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "dɪ", "meaning": "向下；离（拉丁 de-/dis-）" },
+      { "text": "minish", "type": "root", "phon": "ˈmɪnɪʃ", "meaning": "变小（拉丁 minuere 减小）" }
+    ]
+  },
+  {
+    "word": "diminished",
+    "valid": true,
+    "phonetic": "/dɪˈmɪnɪʃt/",
+    "definition": "减少；削弱（过去式）",
+    "definition_en": "made or became smaller or less",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "dɪ", "meaning": "向下；离（拉丁 de-/dis-）" },
+      { "text": "minish", "type": "root", "phon": "ˈmɪnɪʃ", "meaning": "变小（拉丁 minuere 减小）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

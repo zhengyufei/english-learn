@@ -1,0 +1,296 @@
+[
+  { "word": "malta", "valid": false, "reason": "专有名词（国家名马耳他）" },
+  {
+    "word": "mam",
+    "valid": true,
+    "phonetic": "/mæm/",
+    "definition": "妈妈（方言/非正式）",
+    "definition_en": "mother (informal)",
+    "segments": [
+      { "text": "mam", "type": "root", "phon": "mæm", "meaning": "妈妈" }
+    ]
+  },
+  {
+    "word": "man",
+    "valid": true,
+    "phonetic": "/mæn/",
+    "definition": "男人；人",
+    "definition_en": "adult male human",
+    "segments": [
+      { "text": "man", "type": "root", "phon": "mæn", "meaning": "男人" }
+    ]
+  },
+  {
+    "word": "manager",
+    "valid": true,
+    "phonetic": "/ˈmænɪdʒə/",
+    "definition": "经理；管理者",
+    "definition_en": "a person who manages",
+    "segments": [
+      { "text": "manag", "type": "root", "phon": "ˈmænɪdʒ", "meaning": "管理" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  { "word": "mani", "valid": false, "reason": "OCR碎片/非独立单词" },
+  {
+    "word": "many",
+    "valid": true,
+    "phonetic": "/ˈmeni/",
+    "definition": "许多的",
+    "definition_en": "a large number of",
+    "segments": [
+      { "text": "many", "type": "root", "phon": "ˈmeni", "meaning": "许多" }
+    ]
+  },
+  {
+    "word": "mar",
+    "valid": true,
+    "phonetic": "/mɑː/",
+    "definition": "损坏；破坏",
+    "definition_en": "to damage or spoil",
+    "segments": [
+      { "text": "mar", "type": "root", "phon": "mɑː", "meaning": "损坏" }
+    ]
+  },
+  {
+    "word": "march",
+    "valid": true,
+    "phonetic": "/mɑːtʃ/",
+    "definition": "行进；三月",
+    "definition_en": "to walk in a military manner; March (month)",
+    "segments": [
+      { "text": "march", "type": "root", "phon": "mɑːtʃ", "meaning": "行进" }
+    ]
+  },
+  {
+    "word": "mark",
+    "valid": true,
+    "phonetic": "/mɑːk/",
+    "definition": "标记；记号",
+    "definition_en": "a sign or symbol",
+    "segments": [
+      { "text": "mark", "type": "root", "phon": "mɑːk", "meaning": "标记" }
+    ]
+  },
+  {
+    "word": "married",
+    "valid": true,
+    "phonetic": "/ˈmærid/",
+    "definition": "已婚的；结了婚的",
+    "definition_en": "having a spouse",
+    "segments": [
+      { "text": "marri", "type": "root", "phon": "ˈmæri", "meaning": "结婚" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "mast",
+    "valid": true,
+    "phonetic": "/mɑːst/",
+    "definition": "桅杆",
+    "definition_en": "a tall pole on a ship",
+    "segments": [
+      { "text": "mast", "type": "root", "phon": "mɑːst", "meaning": "桅杆" }
+    ]
+  },
+  {
+    "word": "match",
+    "valid": true,
+    "phonetic": "/mætʃ/",
+    "definition": "火柴；比赛；匹配",
+    "definition_en": "a contest; a small stick for making fire",
+    "segments": [
+      { "text": "match", "type": "root", "phon": "mætʃ", "meaning": "火柴；比赛" }
+    ]
+  },
+  {
+    "word": "matches",
+    "valid": true,
+    "phonetic": "/ˈmætʃɪz/",
+    "definition": "火柴（复数）；比赛（复数）",
+    "definition_en": "plural of match",
+    "segments": [
+      { "text": "match", "type": "root", "phon": "mætʃ", "meaning": "火柴；比赛" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "mathematics",
+    "valid": true,
+    "phonetic": "/ˌmæθəˈmætɪks/",
+    "definition": "数学",
+    "definition_en": "the study of numbers and shapes",
+    "segments": [
+      { "text": "mathemat", "type": "root", "phon": "ˌmæθəˈmæt", "meaning": "数学；学习" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词/学科）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "学科名词" }
+    ]
+  },
+  {
+    "word": "matter",
+    "valid": true,
+    "phonetic": "/ˈmætə/",
+    "definition": "事情；物质；要紧",
+    "definition_en": "a subject or substance; to be important",
+    "segments": [
+      { "text": "matter", "type": "root", "phon": "ˈmætə", "meaning": "事情；物质" }
+    ]
+  },
+  {
+    "word": "may",
+    "valid": true,
+    "phonetic": "/meɪ/",
+    "definition": "可以；可能；五月",
+    "definition_en": "to be allowed or possible; May (month)",
+    "segments": [
+      { "text": "may", "type": "root", "phon": "meɪ", "meaning": "可以；可能" }
+    ]
+  },
+  {
+    "word": "meal",
+    "valid": true,
+    "phonetic": "/miːl/",
+    "definition": "一餐；膳食",
+    "definition_en": "food eaten at one time",
+    "segments": [
+      { "text": "meal", "type": "root", "phon": "miːl", "meaning": "一餐" }
+    ]
+  },
+  {
+    "word": "mean",
+    "valid": true,
+    "phonetic": "/miːn/",
+    "definition": "意思是；意味着；吝啬的",
+    "definition_en": "to signify; unkind",
+    "segments": [
+      { "text": "mean", "type": "root", "phon": "miːn", "meaning": "意思是" }
+    ]
+  },
+  {
+    "word": "means",
+    "valid": true,
+    "phonetic": "/miːnz/",
+    "definition": "方法；手段；意味着（第三人称）",
+    "definition_en": "method; signifies",
+    "segments": [
+      { "text": "mean", "type": "root", "phon": "miːn", "meaning": "意思是；手段" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "meant",
+    "valid": true,
+    "phonetic": "/ment/",
+    "definition": "意味着（mean的过去式）",
+    "definition_en": "past tense of mean",
+    "segments": [
+      { "text": "mean", "type": "root", "phon": "miːn", "meaning": "意思是" },
+      { "text": "t", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "measles",
+    "valid": true,
+    "phonetic": "/ˈmiːzlz/",
+    "definition": "麻疹",
+    "definition_en": "an infectious disease causing red spots",
+    "segments": [
+      { "text": "measles", "type": "root", "phon": "ˈmiːzlz", "meaning": "麻疹" }
+    ]
+  },
+  {
+    "word": "measure",
+    "valid": true,
+    "phonetic": "/ˈmeʒə/",
+    "definition": "测量；措施",
+    "definition_en": "to find size or amount",
+    "segments": [
+      { "text": "measure", "type": "root", "phon": "ˈmeʒə", "meaning": "测量" }
+    ]
+  },
+  {
+    "word": "meat",
+    "valid": true,
+    "phonetic": "/miːt/",
+    "definition": "肉",
+    "definition_en": "animal flesh as food",
+    "segments": [
+      { "text": "meat", "type": "root", "phon": "miːt", "meaning": "肉" }
+    ]
+  },
+  {
+    "word": "mechanic",
+    "valid": true,
+    "phonetic": "/mɪˈkænɪk/",
+    "definition": "机械工；机修工",
+    "definition_en": "a person who repairs machines",
+    "segments": [
+      { "text": "mechan", "type": "root", "phon": "mɪˈkæn", "meaning": "机械" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的人/与……有关的" }
+    ]
+  },
+  {
+    "word": "mechanics",
+    "valid": true,
+    "phonetic": "/mɪˈkænɪks/",
+    "definition": "力学；机械学",
+    "definition_en": "the study of motion and forces",
+    "segments": [
+      { "text": "mechan", "type": "root", "phon": "mɪˈkæn", "meaning": "机械" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "与……有关的" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "学科名词" }
+    ]
+  },
+  {
+    "word": "medicine",
+    "valid": true,
+    "phonetic": "/ˈmedsn/",
+    "definition": "药；医学",
+    "definition_en": "a drug; the science of healing",
+    "segments": [
+      { "text": "medic", "type": "root", "phon": "ˈmedɪk", "meaning": "医治；治疗" },
+      { "text": "ine", "type": "suffix", "phon": "ɪn", "meaning": "名词后缀（物质/事物）" }
+    ]
+  },
+  {
+    "word": "meet",
+    "valid": true,
+    "phonetic": "/miːt/",
+    "definition": "遇见；会面",
+    "definition_en": "to come together with someone",
+    "segments": [
+      { "text": "meet", "type": "root", "phon": "miːt", "meaning": "遇见" }
+    ]
+  },
+  {
+    "word": "meets",
+    "valid": true,
+    "phonetic": "/miːts/",
+    "definition": "遇见（第三人称单数）",
+    "definition_en": "third person singular of meet",
+    "segments": [
+      { "text": "meet", "type": "root", "phon": "miːt", "meaning": "遇见" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "mega",
+    "valid": true,
+    "phonetic": "/ˈmeɡə/",
+    "definition": "巨大的；百万",
+    "definition_en": "very large; one million",
+    "segments": [
+      { "text": "mega", "type": "root", "phon": "ˈmeɡə", "meaning": "巨大；百万" }
+    ]
+  },
+  {
+    "word": "member",
+    "valid": true,
+    "phonetic": "/ˈmembə/",
+    "definition": "成员；会员",
+    "definition_en": "a person belonging to a group",
+    "segments": [
+      { "text": "member", "type": "root", "phon": "ˈmembə", "meaning": "成员" }
+    ]
+  }
+]

@@ -1,0 +1,401 @@
+[
+  {
+    "word": "events",
+    "valid": true,
+    "phonetic": "/ɪˈvents/",
+    "definition": "事件；活动（复数）",
+    "definition_en": "things that happen (plural)",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "向外（ex-变体）" },
+      { "text": "vent", "type": "root", "phon": "vent", "meaning": "来（来到、发生）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "eventual",
+    "valid": true,
+    "phonetic": "/ɪˈventʃuəl/",
+    "definition": "最终的；结果发生的",
+    "definition_en": "happening at the end of a process",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "向外（ex-变体）" },
+      { "text": "vent", "type": "root", "phon": "vent", "meaning": "来（发生）" },
+      { "text": "ual", "type": "suffix", "phon": "ʃuəl", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "everyday",
+    "valid": true,
+    "phonetic": "/ˈevrideɪ/",
+    "definition": "日常的；每天的",
+    "definition_en": "ordinary; happening daily",
+    "segments": [
+      { "text": "every", "type": "root", "phon": "ˈevri", "meaning": "每一" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "天" }
+    ]
+  },
+  {
+    "word": "evident",
+    "valid": true,
+    "phonetic": "/ˈevɪdənt/",
+    "definition": "明显的；显而易见的",
+    "definition_en": "clear; obvious",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ˈe", "meaning": "向外（ex-变体）" },
+      { "text": "vid", "type": "root", "phon": "vɪd", "meaning": "看（vid=看）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "evidently",
+    "valid": true,
+    "phonetic": "/ˈevɪdəntli/",
+    "definition": "显然地；明显地",
+    "definition_en": "clearly; obviously",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ˈe", "meaning": "向外（ex-变体）" },
+      { "text": "vid", "type": "root", "phon": "vɪd", "meaning": "看（vid=看）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "……的（形容词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "evolution",
+    "valid": true,
+    "phonetic": "/ˌiːvəˈluːʃn/",
+    "definition": "进化；演变",
+    "definition_en": "the process of gradual development",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ˌiː", "meaning": "向外（ex-变体）" },
+      { "text": "volu", "type": "root", "phon": "vəˈluː", "meaning": "卷、转（volv=转）" },
+      { "text": "tion", "type": "suffix", "phon": "ʃn", "meaning": "……（名词）" }
+    ]
+  },
+  {
+    "word": "evolve",
+    "valid": true,
+    "phonetic": "/ɪˈvɒlv/",
+    "definition": "进化；逐渐发展",
+    "definition_en": "to develop gradually",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "向外（ex-变体）" },
+      { "text": "volve", "type": "root", "phon": "ˈvɒlv", "meaning": "卷、转（volv=转）" }
+    ]
+  },
+  {
+    "word": "evolved",
+    "valid": true,
+    "phonetic": "/ɪˈvɒlvd/",
+    "definition": "进化了的；已演变",
+    "definition_en": "developed gradually (past)",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "向外（ex-变体）" },
+      { "text": "volv", "type": "root", "phon": "ˈvɒlv", "meaning": "卷、转（volv=转）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "examines",
+    "valid": true,
+    "phonetic": "/ɪɡˈzæmɪnz/",
+    "definition": "检查；审查（第三人称单数）",
+    "definition_en": "inspects closely (3rd person)",
+    "segments": [
+      { "text": "examine", "type": "root", "phon": "ɪɡˈzæmɪn", "meaning": "检查、审查" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "exceed",
+    "valid": true,
+    "phonetic": "/ɪkˈsiːd/",
+    "definition": "超过；超出",
+    "definition_en": "to go beyond a limit",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外、超出" },
+      { "text": "ceed", "type": "root", "phon": "ˈsiːd", "meaning": "走、行进（cess/ceed=走）" }
+    ]
+  },
+  {
+    "word": "exception",
+    "valid": true,
+    "phonetic": "/ɪkˈsepʃn/",
+    "definition": "例外",
+    "definition_en": "a case that does not follow the rule",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外、出" },
+      { "text": "cept", "type": "root", "phon": "ˈsep", "meaning": "拿、取（cept=拿）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "……（名词）" }
+    ]
+  },
+  {
+    "word": "exceptionally",
+    "valid": true,
+    "phonetic": "/ɪkˈsepʃənəli/",
+    "definition": "异常地；特别地",
+    "definition_en": "unusually; remarkably",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外、出" },
+      { "text": "cept", "type": "root", "phon": "ˈsep", "meaning": "拿、取（cept=拿）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "……（名词）" },
+      { "text": "al", "type": "suffix", "phon": "ə", "meaning": "……的（形容词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "excessively",
+    "valid": true,
+    "phonetic": "/ɪkˈsesɪvli/",
+    "definition": "过度地；过分地",
+    "definition_en": "too much; to an extreme degree",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外、超出" },
+      { "text": "cess", "type": "root", "phon": "ˈses", "meaning": "走、行进（cess=走）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "……的（形容词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "exchanges",
+    "valid": true,
+    "phonetic": "/ɪksˈtʃeɪndʒɪz/",
+    "definition": "交换；兑换（复数/三单）",
+    "definition_en": "swaps or trades (plural/3rd person)",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪks", "meaning": "向外、互相" },
+      { "text": "change", "type": "root", "phon": "ˈtʃeɪndʒ", "meaning": "改变、变换" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "exclusive",
+    "valid": true,
+    "phonetic": "/ɪkˈskluːsɪv/",
+    "definition": "独有的；排他的",
+    "definition_en": "limited to one group; not shared",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外、出" },
+      { "text": "clus", "type": "root", "phon": "ˈskluː", "meaning": "关闭（clud/clus=关）" },
+      { "text": "ive", "type": "suffix", "phon": "sɪv", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "exclusively",
+    "valid": true,
+    "phonetic": "/ɪkˈskluːsɪvli/",
+    "definition": "专门地；唯一地",
+    "definition_en": "only; solely",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外、出" },
+      { "text": "clus", "type": "root", "phon": "ˈskluː", "meaning": "关闭（clud/clus=关）" },
+      { "text": "ive", "type": "suffix", "phon": "sɪv", "meaning": "……的（形容词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "exempt",
+    "valid": true,
+    "phonetic": "/ɪɡˈzempt/",
+    "definition": "免除的；豁免",
+    "definition_en": "free from an obligation",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、出" },
+      { "text": "empt", "type": "root", "phon": "ˈzempt", "meaning": "取、拿（empt=取）" }
+    ]
+  },
+  {
+    "word": "exercised",
+    "valid": true,
+    "phonetic": "/ˈeksəsaɪzd/",
+    "definition": "锻炼；运用了（过去式）",
+    "definition_en": "used or trained (past)",
+    "segments": [
+      { "text": "exercise", "type": "root", "phon": "ˈeksəsaɪz", "meaning": "锻炼、运用" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "exert",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɜːt/",
+    "definition": "施加；运用（力量等）",
+    "definition_en": "to apply effort or force",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、出" },
+      { "text": "ert", "type": "root", "phon": "ˈzɜːt", "meaning": "推动、连接（ser/ert=连）" }
+    ]
+  },
+  {
+    "word": "exerts",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɜːts/",
+    "definition": "施加；运用（第三人称单数）",
+    "definition_en": "applies effort or force (3rd person)",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、出" },
+      { "text": "ert", "type": "root", "phon": "ˈzɜːt", "meaning": "推动、连接（ser/ert=连）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "exhaust",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɔːst/",
+    "definition": "使精疲力竭；耗尽",
+    "definition_en": "to tire out completely; to use up",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、彻底" },
+      { "text": "haust", "type": "root", "phon": "ˈzɔːst", "meaning": "汲取、抽干（haust=汲）" }
+    ]
+  },
+  {
+    "word": "exhausting",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɔːstɪŋ/",
+    "definition": "使人精疲力竭的",
+    "definition_en": "making one very tired",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、彻底" },
+      { "text": "haust", "type": "root", "phon": "ˈzɔːst", "meaning": "汲取、抽干（haust=汲）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "……的（现在分词）" }
+    ]
+  },
+  {
+    "word": "exhaustion",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɔːstʃən/",
+    "definition": "精疲力竭；耗尽",
+    "definition_en": "extreme tiredness",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、彻底" },
+      { "text": "haust", "type": "root", "phon": "ˈzɔːst", "meaning": "汲取、抽干（haust=汲）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "……（名词）" }
+    ]
+  },
+  {
+    "word": "exhibit",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɪbɪt/",
+    "definition": "展出；展示",
+    "definition_en": "to show or display publicly",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、出" },
+      { "text": "hib", "type": "root", "phon": "ˈzɪb", "meaning": "持有、拿（hab/hib=持）" },
+      { "text": "it", "type": "suffix", "phon": "ɪt", "meaning": "（构成动词）" }
+    ]
+  },
+  {
+    "word": "exhibited",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɪbɪtɪd/",
+    "definition": "展出了（过去式）",
+    "definition_en": "showed or displayed (past)",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、出" },
+      { "text": "hib", "type": "root", "phon": "ˈzɪb", "meaning": "持有、拿（hab/hib=持）" },
+      { "text": "it", "type": "suffix", "phon": "ɪt", "meaning": "（构成动词）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "exhibiting",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɪbɪtɪŋ/",
+    "definition": "正在展出（现在分词）",
+    "definition_en": "showing or displaying (present participle)",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、出" },
+      { "text": "hib", "type": "root", "phon": "ˈzɪb", "meaning": "持有、拿（hab/hib=持）" },
+      { "text": "it", "type": "suffix", "phon": "ɪt", "meaning": "（构成动词）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "……（现在分词）" }
+    ]
+  },
+  {
+    "word": "exhibitions",
+    "valid": true,
+    "phonetic": "/ˌeksɪˈbɪʃnz/",
+    "definition": "展览；展览会（复数）",
+    "definition_en": "public displays of objects (plural)",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ˌeks", "meaning": "向外、出" },
+      { "text": "hib", "type": "root", "phon": "ɪ", "meaning": "持有、拿（hab/hib=持）" },
+      { "text": "it", "type": "suffix", "phon": "", "meaning": "（构成动词）" },
+      { "text": "ion", "type": "suffix", "phon": "ˈbɪʃn", "meaning": "……（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "exhilarating",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɪləreɪtɪŋ/",
+    "definition": "令人振奋的；使人兴奋的",
+    "definition_en": "making one feel very happy and excited",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、彻底（加强）" },
+      { "text": "hilar", "type": "root", "phon": "ˈzɪlə", "meaning": "高兴、欢乐（hilar=快乐）" },
+      { "text": "at", "type": "suffix", "phon": "reɪt", "meaning": "（构成动词）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "……的（现在分词）" }
+    ]
+  },
+  {
+    "word": "existence",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɪstəns/",
+    "definition": "存在；生存",
+    "definition_en": "the state of being or living",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、出" },
+      { "text": "sist", "type": "root", "phon": "ˈzɪst", "meaning": "站立（sist=立）" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "……（名词，状态）" }
+    ]
+  },
+  {
+    "word": "existent",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɪstənt/",
+    "definition": "存在的；现存的",
+    "definition_en": "existing; present",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、出" },
+      { "text": "sist", "type": "root", "phon": "ˈzɪst", "meaning": "站立（sist=立）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "existential",
+    "valid": true,
+    "phonetic": "/ˌeɡzɪˈstenʃl/",
+    "definition": "存在的；生存的；存在主义的",
+    "definition_en": "relating to existence",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ˌeɡz", "meaning": "向外、出" },
+      { "text": "sist", "type": "root", "phon": "ɪˈst", "meaning": "站立（sist=立）" },
+      { "text": "ent", "type": "suffix", "phon": "en", "meaning": "……的（形容词）" },
+      { "text": "ial", "type": "suffix", "phon": "ʃl", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "existing",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɪstɪŋ/",
+    "definition": "现有的；现存的",
+    "definition_en": "present; currently in use",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、出" },
+      { "text": "sist", "type": "root", "phon": "ˈzɪst", "meaning": "站立（sist=立）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "……的（现在分词）" }
+    ]
+  },
+  {
+    "word": "exists",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɪsts/",
+    "definition": "存在（第三人称单数）",
+    "definition_en": "is present or real (3rd person)",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪɡ", "meaning": "向外、出" },
+      { "text": "sist", "type": "root", "phon": "ˈzɪst", "meaning": "站立（sist=立）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  }
+]

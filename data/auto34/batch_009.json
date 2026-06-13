@@ -1,0 +1,364 @@
+[
+  {
+    "word": "banal",
+    "valid": true,
+    "phonetic": "/bəˈnɑːl/",
+    "definition": "平庸的；陈腐的",
+    "definition_en": "lacking originality; commonplace",
+    "segments": [
+      { "text": "banal", "type": "root", "phon": "bəˈnɑːl", "meaning": "平庸的；陈腐的" }
+    ]
+  },
+  {
+    "word": "band",
+    "valid": true,
+    "phonetic": "/bænd/",
+    "definition": "乐队；带子；一群",
+    "definition_en": "a group of musicians; a strip or loop",
+    "segments": [
+      { "text": "band", "type": "root", "phon": "bænd", "meaning": "乐队；带子" }
+    ]
+  },
+  {
+    "word": "bang",
+    "valid": true,
+    "phonetic": "/bæŋ/",
+    "definition": "猛击；巨响",
+    "definition_en": "a sudden loud noise; to strike loudly",
+    "segments": [
+      { "text": "bang", "type": "root", "phon": "bæŋ", "meaning": "猛击；巨响" }
+    ]
+  },
+  {
+    "word": "banging",
+    "valid": true,
+    "phonetic": "/ˈbæŋɪŋ/",
+    "definition": "猛击；发出巨响",
+    "definition_en": "striking loudly; making loud noises",
+    "segments": [
+      { "text": "bang", "type": "root", "phon": "bæŋ", "meaning": "猛击；巨响" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "banishing",
+    "valid": true,
+    "phonetic": "/ˈbænɪʃɪŋ/",
+    "definition": "驱逐；放逐",
+    "definition_en": "sending away; expelling",
+    "segments": [
+      { "text": "banish", "type": "root", "phon": "ˈbænɪʃ", "meaning": "驱逐；放逐" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "banker",
+    "valid": true,
+    "phonetic": "/ˈbæŋkə/",
+    "definition": "银行家",
+    "definition_en": "a person who manages a bank",
+    "segments": [
+      { "text": "bank", "type": "root", "phon": "bæŋk", "meaning": "银行" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "bankers",
+    "valid": true,
+    "phonetic": "/ˈbæŋkəz/",
+    "definition": "银行家（复数）",
+    "definition_en": "people who manage banks",
+    "segments": [
+      { "text": "bank", "type": "root", "phon": "bæŋk", "meaning": "银行" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "barbarian",
+    "valid": true,
+    "phonetic": "/bɑːˈbeəriən/",
+    "definition": "野蛮人；未开化的人",
+    "definition_en": "an uncivilized or savage person",
+    "segments": [
+      { "text": "barbar", "type": "root", "phon": "bɑːˈbeər", "meaning": "野蛮的（拟声词根）" },
+      { "text": "ian", "type": "suffix", "phon": "iən", "meaning": "……的人" }
+    ]
+  },
+  {
+    "word": "barely",
+    "valid": true,
+    "phonetic": "/ˈbeəli/",
+    "definition": "几乎不；仅仅",
+    "definition_en": "only just; scarcely",
+    "segments": [
+      { "text": "bare", "type": "root", "phon": "beə", "meaning": "光秃的；仅有的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "bargain",
+    "valid": true,
+    "phonetic": "/ˈbɑːɡɪn/",
+    "definition": "讨价还价；划算的买卖",
+    "definition_en": "to negotiate; a good deal",
+    "segments": [
+      { "text": "bargain", "type": "root", "phon": "ˈbɑːɡɪn", "meaning": "讨价还价；廉价品" }
+    ]
+  },
+  {
+    "word": "bargaining",
+    "valid": true,
+    "phonetic": "/ˈbɑːɡɪnɪŋ/",
+    "definition": "讨价还价；谈判",
+    "definition_en": "negotiating over terms or price",
+    "segments": [
+      { "text": "bargain", "type": "root", "phon": "ˈbɑːɡɪn", "meaning": "讨价还价" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "barn",
+    "valid": true,
+    "phonetic": "/bɑːn/",
+    "definition": "谷仓；牲口棚",
+    "definition_en": "a large farm building for storage or animals",
+    "segments": [
+      { "text": "barn", "type": "root", "phon": "bɑːn", "meaning": "谷仓" }
+    ]
+  },
+  {
+    "word": "barren",
+    "valid": true,
+    "phonetic": "/ˈbærən/",
+    "definition": "贫瘠的；不育的",
+    "definition_en": "unable to produce vegetation or offspring",
+    "segments": [
+      { "text": "barren", "type": "root", "phon": "ˈbærən", "meaning": "贫瘠的" }
+    ]
+  },
+  {
+    "word": "baseball",
+    "valid": true,
+    "phonetic": "/ˈbeɪsbɔːl/",
+    "definition": "棒球",
+    "definition_en": "a ball game played with a bat and bases",
+    "segments": [
+      { "text": "base", "type": "root", "phon": "beɪs", "meaning": "垒；基地" },
+      { "text": "ball", "type": "root", "phon": "bɔːl", "meaning": "球" }
+    ]
+  },
+  {
+    "word": "bases",
+    "valid": true,
+    "phonetic": "/ˈbeɪsɪz/",
+    "definition": "基础；基地（复数）",
+    "definition_en": "plural of base or basis",
+    "segments": [
+      { "text": "base", "type": "root", "phon": "beɪs", "meaning": "基础；基地" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "basically",
+    "valid": true,
+    "phonetic": "/ˈbeɪsɪkli/",
+    "definition": "基本上；从根本上说",
+    "definition_en": "in the most essential respects; fundamentally",
+    "segments": [
+      { "text": "base", "type": "root", "phon": "beɪs", "meaning": "基础" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "basics",
+    "valid": true,
+    "phonetic": "/ˈbeɪsɪks/",
+    "definition": "基础知识；要素",
+    "definition_en": "fundamental facts or principles",
+    "segments": [
+      { "text": "base", "type": "root", "phon": "beɪs", "meaning": "基础" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "basis",
+    "valid": true,
+    "phonetic": "/ˈbeɪsɪs/",
+    "definition": "基础；根据",
+    "definition_en": "the foundation or underlying support",
+    "segments": [
+      { "text": "basis", "type": "root", "phon": "ˈbeɪsɪs", "meaning": "基础；根据" }
+    ]
+  },
+  {
+    "word": "bats",
+    "valid": true,
+    "phonetic": "/bæts/",
+    "definition": "球棒；蝙蝠（复数）",
+    "definition_en": "plural of bat (the animal or the club)",
+    "segments": [
+      { "text": "bat", "type": "root", "phon": "bæt", "meaning": "球棒；蝙蝠" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "battlefield",
+    "valid": true,
+    "phonetic": "/ˈbætlfiːld/",
+    "definition": "战场",
+    "definition_en": "the place where a battle is fought",
+    "segments": [
+      { "text": "battle", "type": "root", "phon": "ˈbætl", "meaning": "战斗" },
+      { "text": "field", "type": "root", "phon": "fiːld", "meaning": "田野；场地" }
+    ]
+  },
+  {
+    "word": "beach",
+    "valid": true,
+    "phonetic": "/biːtʃ/",
+    "definition": "海滩；沙滩",
+    "definition_en": "a sandy or pebbly shore by the sea",
+    "segments": [
+      { "text": "beach", "type": "root", "phon": "biːtʃ", "meaning": "海滩" }
+    ]
+  },
+  {
+    "word": "bearing",
+    "valid": true,
+    "phonetic": "/ˈbeərɪŋ/",
+    "definition": "举止；关系；承载",
+    "definition_en": "the manner of carrying oneself; relevance",
+    "segments": [
+      { "text": "bear", "type": "root", "phon": "beə", "meaning": "承受；携带" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词／名词后缀" }
+    ]
+  },
+  {
+    "word": "bears",
+    "valid": true,
+    "phonetic": "/beəz/",
+    "definition": "熊（复数）；承受",
+    "definition_en": "plural of bear; carries or endures",
+    "segments": [
+      { "text": "bear", "type": "root", "phon": "beə", "meaning": "熊；承受" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数／第三人称单数" }
+    ]
+  },
+  {
+    "word": "beast",
+    "valid": true,
+    "phonetic": "/biːst/",
+    "definition": "野兽；畜生",
+    "definition_en": "an animal, especially a large or wild one",
+    "segments": [
+      { "text": "beast", "type": "root", "phon": "biːst", "meaning": "野兽" }
+    ]
+  },
+  {
+    "word": "beasts",
+    "valid": true,
+    "phonetic": "/biːsts/",
+    "definition": "野兽（复数）",
+    "definition_en": "plural of beast; wild animals",
+    "segments": [
+      { "text": "beast", "type": "root", "phon": "biːst", "meaning": "野兽" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "beating",
+    "valid": true,
+    "phonetic": "/ˈbiːtɪŋ/",
+    "definition": "敲打；殴打；跳动",
+    "definition_en": "striking repeatedly; throbbing",
+    "segments": [
+      { "text": "beat", "type": "root", "phon": "biːt", "meaning": "敲打；跳动" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "beavers",
+    "valid": true,
+    "phonetic": "/ˈbiːvəz/",
+    "definition": "海狸（复数）",
+    "definition_en": "plural of beaver, a dam-building rodent",
+    "segments": [
+      { "text": "beaver", "type": "root", "phon": "ˈbiːvə", "meaning": "海狸" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "becomes",
+    "valid": true,
+    "phonetic": "/bɪˈkʌmz/",
+    "definition": "变成；成为",
+    "definition_en": "comes to be; turns into",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "使……（前缀）" },
+      { "text": "come", "type": "root", "phon": "kʌm", "meaning": "来；到来" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "becoming",
+    "valid": true,
+    "phonetic": "/bɪˈkʌmɪŋ/",
+    "definition": "变成；适合的",
+    "definition_en": "coming to be; suitable, attractive",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "使……（前缀）" },
+      { "text": "com", "type": "root", "phon": "kʌm", "meaning": "来" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "bedraggled",
+    "valid": true,
+    "phonetic": "/bɪˈdræɡld/",
+    "definition": "湿淋淋的；邋遢的",
+    "definition_en": "wet, dirty, and untidy",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "使……（前缀）" },
+      { "text": "draggle", "type": "root", "phon": "ˈdræɡl", "meaning": "拖湿；弄脏" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "beekeepers",
+    "valid": true,
+    "phonetic": "/ˈbiːkiːpəz/",
+    "definition": "养蜂人（复数）",
+    "definition_en": "people who keep bees",
+    "segments": [
+      { "text": "bee", "type": "root", "phon": "biː", "meaning": "蜜蜂" },
+      { "text": "keep", "type": "root", "phon": "kiːp", "meaning": "饲养；保持" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "beetle",
+    "valid": true,
+    "phonetic": "/ˈbiːtl/",
+    "definition": "甲虫",
+    "definition_en": "an insect with hard wing cases",
+    "segments": [
+      { "text": "beetle", "type": "root", "phon": "ˈbiːtl", "meaning": "甲虫" }
+    ]
+  },
+  {
+    "word": "befell",
+    "valid": true,
+    "phonetic": "/bɪˈfel/",
+    "definition": "降临；发生于（befall的过去式）",
+    "definition_en": "happened to (past tense of befall)",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "使……（前缀）" },
+      { "text": "fell", "type": "root", "phon": "fel", "meaning": "落下；发生（fall的变体）" }
+    ]
+  }
+]

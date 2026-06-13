@@ -1,0 +1,364 @@
+[
+  {
+    "word": "necessity",
+    "valid": true,
+    "phonetic": "/nɪˈsesɪti/",
+    "definition": "必要性；必需品",
+    "definition_en": "the state of being required; something essential",
+    "segments": [
+      { "text": "necess", "type": "root", "phon": "nɪˈses", "meaning": "必要的（拉丁 necesse）" },
+      { "text": "ity", "type": "suffix", "phon": "ɪti", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "necklace",
+    "valid": true,
+    "phonetic": "/ˈnekləs/",
+    "definition": "项链",
+    "definition_en": "a piece of jewelry worn around the neck",
+    "segments": [
+      { "text": "neck", "type": "root", "phon": "nek", "meaning": "脖子" },
+      { "text": "lace", "type": "root", "phon": "ləs", "meaning": "带子；系绳" }
+    ]
+  },
+  {
+    "word": "necklaces",
+    "valid": true,
+    "phonetic": "/ˈnekləsɪz/",
+    "definition": "项链（复数）",
+    "definition_en": "more than one necklace",
+    "segments": [
+      { "text": "neck", "type": "root", "phon": "nek", "meaning": "脖子" },
+      { "text": "lace", "type": "root", "phon": "ləs", "meaning": "带子；系绳" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "needless",
+    "valid": true,
+    "phonetic": "/ˈniːdləs/",
+    "definition": "不必要的；多余的",
+    "definition_en": "unnecessary",
+    "segments": [
+      { "text": "need", "type": "root", "phon": "niːd", "meaning": "需要" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "无……的（否定后缀）" }
+    ]
+  },
+  {
+    "word": "neglect",
+    "valid": true,
+    "phonetic": "/nɪˈɡlekt/",
+    "definition": "忽视；疏忽",
+    "definition_en": "to fail to care for or attend to",
+    "segments": [
+      { "text": "neg", "type": "prefix", "phon": "nɪ", "meaning": "否定；不" },
+      { "text": "lect", "type": "root", "phon": "ɡlekt", "meaning": "选取；收集（拉丁 legere）" }
+    ]
+  },
+  {
+    "word": "neglected",
+    "valid": true,
+    "phonetic": "/nɪˈɡlektɪd/",
+    "definition": "被忽视的；被疏忽的",
+    "definition_en": "not given proper care or attention",
+    "segments": [
+      { "text": "neg", "type": "prefix", "phon": "nɪ", "meaning": "否定；不" },
+      { "text": "lect", "type": "root", "phon": "ɡlekt", "meaning": "选取；收集（拉丁 legere）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式／过去分词后缀" }
+    ]
+  },
+  {
+    "word": "negligence",
+    "valid": true,
+    "phonetic": "/ˈneɡlɪdʒəns/",
+    "definition": "疏忽；玩忽职守",
+    "definition_en": "failure to take proper care",
+    "segments": [
+      { "text": "neg", "type": "prefix", "phon": "ne", "meaning": "否定；不" },
+      { "text": "lig", "type": "root", "phon": "ɡlɪ", "meaning": "选取；收集（拉丁 legere）" },
+      { "text": "ence", "type": "suffix", "phon": "dʒəns", "meaning": "名词后缀，表性质或状态" }
+    ]
+  },
+  {
+    "word": "negligent",
+    "valid": true,
+    "phonetic": "/ˈneɡlɪdʒənt/",
+    "definition": "疏忽的；玩忽职守的",
+    "definition_en": "failing to take proper care",
+    "segments": [
+      { "text": "neg", "type": "prefix", "phon": "ne", "meaning": "否定；不" },
+      { "text": "lig", "type": "root", "phon": "ɡlɪ", "meaning": "选取；收集（拉丁 legere）" },
+      { "text": "ent", "type": "suffix", "phon": "dʒənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "negligible",
+    "valid": true,
+    "phonetic": "/ˈneɡlɪdʒəbl/",
+    "definition": "微不足道的；可忽略的",
+    "definition_en": "so small as to be not worth considering",
+    "segments": [
+      { "text": "neg", "type": "prefix", "phon": "ne", "meaning": "否定；不" },
+      { "text": "lig", "type": "root", "phon": "ɡlɪ", "meaning": "选取；收集（拉丁 legere）" },
+      { "text": "ible", "type": "suffix", "phon": "dʒəbl", "meaning": "可……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "negotiators",
+    "valid": true,
+    "phonetic": "/nɪˈɡəʊʃieɪtəz/",
+    "definition": "谈判者（复数）",
+    "definition_en": "people who conduct negotiations",
+    "segments": [
+      { "text": "negoti", "type": "root", "phon": "nɪˈɡəʊʃi", "meaning": "交易；谈判（拉丁 negotium 事务）" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，表使……" },
+      { "text": "or", "type": "suffix", "phon": "tə", "meaning": "表施动者的名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "neigh",
+    "valid": true,
+    "phonetic": "/neɪ/",
+    "definition": "（马）嘶鸣",
+    "definition_en": "the long high-pitched cry of a horse",
+    "segments": [
+      { "text": "neigh", "type": "root", "phon": "neɪ", "meaning": "马嘶（拟声）" }
+    ]
+  },
+  {
+    "word": "nervously",
+    "valid": true,
+    "phonetic": "/ˈnɜːvəsli/",
+    "definition": "紧张地；不安地",
+    "definition_en": "in an anxious or worried manner",
+    "segments": [
+      { "text": "nerv", "type": "root", "phon": "nɜːv", "meaning": "神经（拉丁 nervus）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀，富有……的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "ness",
+    "valid": false,
+    "reason": "孤立后缀片段，非独立单词"
+  },
+  {
+    "word": "nesting",
+    "valid": true,
+    "phonetic": "/ˈnestɪŋ/",
+    "definition": "筑巢；嵌套",
+    "definition_en": "building or settling in a nest",
+    "segments": [
+      { "text": "nest", "type": "root", "phon": "nest", "meaning": "巢；窝" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词／动名词后缀" }
+    ]
+  },
+  {
+    "word": "net",
+    "valid": true,
+    "phonetic": "/net/",
+    "definition": "网；网络",
+    "definition_en": "an openwork fabric of knotted threads; a network",
+    "segments": [
+      { "text": "net", "type": "root", "phon": "net", "meaning": "网" }
+    ]
+  },
+  {
+    "word": "nets",
+    "valid": true,
+    "phonetic": "/nets/",
+    "definition": "网（复数）",
+    "definition_en": "more than one net",
+    "segments": [
+      { "text": "net", "type": "root", "phon": "net", "meaning": "网" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "network",
+    "valid": true,
+    "phonetic": "/ˈnetwɜːk/",
+    "definition": "网络；网状系统",
+    "definition_en": "an interconnected system or group",
+    "segments": [
+      { "text": "net", "type": "root", "phon": "net", "meaning": "网" },
+      { "text": "work", "type": "root", "phon": "wɜːk", "meaning": "工作；制品" }
+    ]
+  },
+  {
+    "word": "networks",
+    "valid": true,
+    "phonetic": "/ˈnetwɜːks/",
+    "definition": "网络（复数）",
+    "definition_en": "more than one network",
+    "segments": [
+      { "text": "net", "type": "root", "phon": "net", "meaning": "网" },
+      { "text": "work", "type": "root", "phon": "wɜːk", "meaning": "工作；制品" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "newcomer",
+    "valid": true,
+    "phonetic": "/ˈnjuːkʌmə/",
+    "definition": "新来者；新手",
+    "definition_en": "a person who has recently arrived",
+    "segments": [
+      { "text": "new", "type": "root", "phon": "njuː", "meaning": "新的" },
+      { "text": "com", "type": "root", "phon": "kʌm", "meaning": "来" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表施动者的名词后缀" }
+    ]
+  },
+  {
+    "word": "newcomers",
+    "valid": true,
+    "phonetic": "/ˈnjuːkʌməz/",
+    "definition": "新来者（复数）",
+    "definition_en": "people who have recently arrived",
+    "segments": [
+      { "text": "new", "type": "root", "phon": "njuː", "meaning": "新的" },
+      { "text": "com", "type": "root", "phon": "kʌm", "meaning": "来" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表施动者的名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "newer",
+    "valid": true,
+    "phonetic": "/ˈnjuːə/",
+    "definition": "更新的",
+    "definition_en": "more new; more recent",
+    "segments": [
+      { "text": "new", "type": "root", "phon": "njuː", "meaning": "新的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级后缀" }
+    ]
+  },
+  {
+    "word": "newlyweds",
+    "valid": true,
+    "phonetic": "/ˈnjuːliwedz/",
+    "definition": "新婚夫妇",
+    "definition_en": "a recently married couple",
+    "segments": [
+      { "text": "new", "type": "root", "phon": "njuː", "meaning": "新的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" },
+      { "text": "wed", "type": "root", "phon": "wed", "meaning": "结婚" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "newsletter",
+    "valid": true,
+    "phonetic": "/ˈnjuːzletə/",
+    "definition": "时事通讯；简报",
+    "definition_en": "a regularly distributed bulletin of news",
+    "segments": [
+      { "text": "news", "type": "root", "phon": "njuːz", "meaning": "新闻" },
+      { "text": "letter", "type": "root", "phon": "letə", "meaning": "信件" }
+    ]
+  },
+  {
+    "word": "nightly",
+    "valid": true,
+    "phonetic": "/ˈnaɪtli/",
+    "definition": "每夜的；夜间的",
+    "definition_en": "happening every night",
+    "segments": [
+      { "text": "night", "type": "root", "phon": "naɪt", "meaning": "夜晚" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "形容词／副词后缀" }
+    ]
+  },
+  {
+    "word": "nightmare",
+    "valid": true,
+    "phonetic": "/ˈnaɪtmeə/",
+    "definition": "噩梦；可怕的经历",
+    "definition_en": "a frightening dream; a terrible experience",
+    "segments": [
+      { "text": "night", "type": "root", "phon": "naɪt", "meaning": "夜晚" },
+      { "text": "mare", "type": "root", "phon": "meə", "meaning": "梦魇（古英语 mære）" }
+    ]
+  },
+  {
+    "word": "ninth",
+    "valid": true,
+    "phonetic": "/naɪnθ/",
+    "definition": "第九的",
+    "definition_en": "ordinal number nine",
+    "segments": [
+      { "text": "nin", "type": "root", "phon": "naɪn", "meaning": "九" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "nite",
+    "valid": true,
+    "phonetic": "/naɪt/",
+    "definition": "夜晚（night 的非正式拼写）",
+    "definition_en": "informal spelling of night",
+    "segments": [
+      { "text": "nite", "type": "root", "phon": "naɪt", "meaning": "夜晚（night 的变体）" }
+    ]
+  },
+  {
+    "word": "nobleman",
+    "valid": true,
+    "phonetic": "/ˈnəʊblmən/",
+    "definition": "贵族；贵族男子",
+    "definition_en": "a man of noble rank",
+    "segments": [
+      { "text": "noble", "type": "root", "phon": "nəʊbl", "meaning": "高贵的；贵族的" },
+      { "text": "man", "type": "root", "phon": "mən", "meaning": "男人" }
+    ]
+  },
+  {
+    "word": "nomad",
+    "valid": true,
+    "phonetic": "/ˈnəʊmæd/",
+    "definition": "游牧民；流浪者",
+    "definition_en": "a member of a people who move from place to place",
+    "segments": [
+      { "text": "nomad", "type": "root", "phon": "nəʊmæd", "meaning": "游牧者（希腊 nomas）" }
+    ]
+  },
+  {
+    "word": "nomadic",
+    "valid": true,
+    "phonetic": "/nəʊˈmædɪk/",
+    "definition": "游牧的；流浪的",
+    "definition_en": "living the life of a nomad; wandering",
+    "segments": [
+      { "text": "nomad", "type": "root", "phon": "nəʊˈmæd", "meaning": "游牧者（希腊 nomas）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "nomads",
+    "valid": true,
+    "phonetic": "/ˈnəʊmædz/",
+    "definition": "游牧民（复数）",
+    "definition_en": "people who move from place to place",
+    "segments": [
+      { "text": "nomad", "type": "root", "phon": "nəʊmæd", "meaning": "游牧者（希腊 nomas）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "non",
+    "valid": false,
+    "reason": "孤立前缀片段，非独立单词"
+  },
+  {
+    "word": "nonexistent",
+    "valid": true,
+    "phonetic": "/ˌnɒnɪɡˈzɪstənt/",
+    "definition": "不存在的",
+    "definition_en": "not existing; not real",
+    "segments": [
+      { "text": "non", "type": "prefix", "phon": "nɒn", "meaning": "非；不" },
+      { "text": "exist", "type": "root", "phon": "ɪɡˈzɪst", "meaning": "存在" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" }
+    ]
+  }
+]

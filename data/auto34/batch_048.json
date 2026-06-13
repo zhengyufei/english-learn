@@ -1,0 +1,363 @@
+[
+  {
+    "word": "grieve",
+    "valid": true,
+    "phonetic": "/ɡriːv/",
+    "definition": "悲伤；哀悼",
+    "definition_en": "to feel deep sorrow, especially over a death",
+    "segments": [
+      { "text": "grieve", "type": "root", "phon": "ɡriːv", "meaning": "悲伤" }
+    ]
+  },
+  {
+    "word": "grimly",
+    "valid": true,
+    "phonetic": "/ˈɡrɪmli/",
+    "definition": "冷酷地；严峻地",
+    "definition_en": "in a grim, stern manner",
+    "segments": [
+      { "text": "grim", "type": "root", "phon": "ɡrɪm", "meaning": "冷酷的；严峻的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "（副词后缀）……地" }
+    ]
+  },
+  {
+    "word": "grind",
+    "valid": true,
+    "phonetic": "/ɡraɪnd/",
+    "definition": "磨碎；碾磨",
+    "definition_en": "to crush or reduce to powder by friction",
+    "segments": [
+      { "text": "grind", "type": "root", "phon": "ɡraɪnd", "meaning": "磨碎" }
+    ]
+  },
+  {
+    "word": "grinder",
+    "valid": true,
+    "phonetic": "/ˈɡraɪndə/",
+    "definition": "研磨机；磨工",
+    "definition_en": "a machine or person that grinds",
+    "segments": [
+      { "text": "grind", "type": "root", "phon": "ɡraɪnd", "meaning": "磨碎" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "（名词后缀）做……的人/物" }
+    ]
+  },
+  {
+    "word": "grinding",
+    "valid": true,
+    "phonetic": "/ˈɡraɪndɪŋ/",
+    "definition": "磨碎的；令人难熬的",
+    "definition_en": "the act of grinding; oppressive",
+    "segments": [
+      { "text": "grind", "type": "root", "phon": "ɡraɪnd", "meaning": "磨碎" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "（现在分词/动名词后缀）" }
+    ]
+  },
+  {
+    "word": "grip",
+    "valid": true,
+    "phonetic": "/ɡrɪp/",
+    "definition": "紧握；抓牢",
+    "definition_en": "to hold firmly",
+    "segments": [
+      { "text": "grip", "type": "root", "phon": "ɡrɪp", "meaning": "紧握" }
+    ]
+  },
+  {
+    "word": "grossly",
+    "valid": true,
+    "phonetic": "/ˈɡrəʊsli/",
+    "definition": "极其；严重地",
+    "definition_en": "to a great or excessive degree",
+    "segments": [
+      { "text": "gross", "type": "root", "phon": "ɡrəʊs", "meaning": "粗鄙的；严重的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "（副词后缀）……地" }
+    ]
+  },
+  {
+    "word": "growth",
+    "valid": true,
+    "phonetic": "/ɡrəʊθ/",
+    "definition": "增长；生长",
+    "definition_en": "the process of growing",
+    "segments": [
+      { "text": "grow", "type": "root", "phon": "ɡrəʊ", "meaning": "生长" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "（名词后缀）表状态/过程" }
+    ]
+  },
+  {
+    "word": "grudge",
+    "valid": true,
+    "phonetic": "/ɡrʌdʒ/",
+    "definition": "怨恨；嫌隙",
+    "definition_en": "a persistent feeling of resentment",
+    "segments": [
+      { "text": "grudge", "type": "root", "phon": "ɡrʌdʒ", "meaning": "怨恨" }
+    ]
+  },
+  {
+    "word": "guessed",
+    "valid": true,
+    "phonetic": "/ɡest/",
+    "definition": "猜测（过去式）",
+    "definition_en": "estimated or surmised (past tense)",
+    "segments": [
+      { "text": "guess", "type": "root", "phon": "ɡes", "meaning": "猜测" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "（过去式后缀）" }
+    ]
+  },
+  {
+    "word": "guestroom",
+    "valid": true,
+    "phonetic": "/ˈɡestruːm/",
+    "definition": "客房",
+    "definition_en": "a bedroom for guests",
+    "segments": [
+      { "text": "guest", "type": "root", "phon": "ɡest", "meaning": "客人" },
+      { "text": "room", "type": "root", "phon": "ruːm", "meaning": "房间" }
+    ]
+  },
+  {
+    "word": "gunners",
+    "valid": true,
+    "phonetic": "/ˈɡʌnəz/",
+    "definition": "炮手；枪手（复数）",
+    "definition_en": "soldiers who operate guns (plural)",
+    "segments": [
+      { "text": "gun", "type": "root", "phon": "ɡʌn", "meaning": "枪；炮" },
+      { "text": "n", "type": "connector", "phon": "n", "meaning": "（重复辅音连接）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "（名词后缀）做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "（复数后缀）" }
+    ]
+  },
+  {
+    "word": "habitation",
+    "valid": true,
+    "phonetic": "/ˌhæbɪˈteɪʃn/",
+    "definition": "居住；住所",
+    "definition_en": "the state of living in a place; a dwelling",
+    "segments": [
+      { "text": "habit", "type": "root", "phon": "hæbɪt", "meaning": "居住（拉丁词根 habitare 居住）" },
+      { "text": "ation", "type": "suffix", "phon": "eɪʃn", "meaning": "（名词后缀）表行为/状态" }
+    ]
+  },
+  {
+    "word": "habits",
+    "valid": true,
+    "phonetic": "/ˈhæbɪts/",
+    "definition": "习惯（复数）",
+    "definition_en": "settled tendencies of behaviour (plural)",
+    "segments": [
+      { "text": "habit", "type": "root", "phon": "hæbɪt", "meaning": "习惯" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "（复数后缀）" }
+    ]
+  },
+  {
+    "word": "halfway",
+    "valid": true,
+    "phonetic": "/ˌhɑːfˈweɪ/",
+    "definition": "中途；半路",
+    "definition_en": "at or to a point midway",
+    "segments": [
+      { "text": "half", "type": "root", "phon": "hɑːf", "meaning": "一半" },
+      { "text": "way", "type": "root", "phon": "weɪ", "meaning": "路；途" }
+    ]
+  },
+  {
+    "word": "halted",
+    "valid": true,
+    "phonetic": "/ˈhɔːltɪd/",
+    "definition": "停止（过去式）",
+    "definition_en": "stopped (past tense)",
+    "segments": [
+      { "text": "halt", "type": "root", "phon": "hɔːlt", "meaning": "停止" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "（过去式后缀）" }
+    ]
+  },
+  {
+    "word": "hammered",
+    "valid": true,
+    "phonetic": "/ˈhæməd/",
+    "definition": "锤打（过去式）",
+    "definition_en": "struck with a hammer (past tense)",
+    "segments": [
+      { "text": "hammer", "type": "root", "phon": "hæmə", "meaning": "锤子；锤打" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "（过去式后缀）" }
+    ]
+  },
+  {
+    "word": "handmade",
+    "valid": true,
+    "phonetic": "/ˌhændˈmeɪd/",
+    "definition": "手工制作的",
+    "definition_en": "made by hand rather than machine",
+    "segments": [
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "手" },
+      { "text": "made", "type": "root", "phon": "meɪd", "meaning": "制作（make 的过去分词）" }
+    ]
+  },
+  {
+    "word": "handy",
+    "valid": true,
+    "phonetic": "/ˈhændi/",
+    "definition": "方便的；手巧的",
+    "definition_en": "convenient or skilful with the hands",
+    "segments": [
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "手" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "（形容词后缀）……的" }
+    ]
+  },
+  {
+    "word": "handyman",
+    "valid": true,
+    "phonetic": "/ˈhændimæn/",
+    "definition": "杂工；勤杂工",
+    "definition_en": "a person skilled at odd jobs and repairs",
+    "segments": [
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "手" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "（形容词后缀）……的" },
+      { "text": "man", "type": "root", "phon": "mæn", "meaning": "人；男人" }
+    ]
+  },
+  {
+    "word": "happiness",
+    "valid": true,
+    "phonetic": "/ˈhæpinəs/",
+    "definition": "幸福；快乐",
+    "definition_en": "the state of being happy",
+    "segments": [
+      { "text": "happi", "type": "root", "phon": "hæpi", "meaning": "幸福的（happy 变体）" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "（名词后缀）表状态/性质" }
+    ]
+  },
+  {
+    "word": "hardened",
+    "valid": true,
+    "phonetic": "/ˈhɑːdnd/",
+    "definition": "变硬的；铁石心肠的（过去式/分词）",
+    "definition_en": "made hard or callous (past tense)",
+    "segments": [
+      { "text": "hard", "type": "root", "phon": "hɑːd", "meaning": "硬的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "（动词后缀）使变成" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "（过去式后缀）" }
+    ]
+  },
+  {
+    "word": "harmless",
+    "valid": true,
+    "phonetic": "/ˈhɑːmləs/",
+    "definition": "无害的",
+    "definition_en": "causing no harm",
+    "segments": [
+      { "text": "harm", "type": "root", "phon": "hɑːm", "meaning": "伤害" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "（形容词后缀）没有……的" }
+    ]
+  },
+  {
+    "word": "harness",
+    "valid": true,
+    "phonetic": "/ˈhɑːnɪs/",
+    "definition": "马具；利用",
+    "definition_en": "equipment for a draught animal; to utilise",
+    "segments": [
+      { "text": "harness", "type": "root", "phon": "hɑːnɪs", "meaning": "马具；利用" }
+    ]
+  },
+  {
+    "word": "harp",
+    "valid": true,
+    "phonetic": "/hɑːp/",
+    "definition": "竖琴",
+    "definition_en": "a stringed musical instrument",
+    "segments": [
+      { "text": "harp", "type": "root", "phon": "hɑːp", "meaning": "竖琴" }
+    ]
+  },
+  {
+    "word": "harried",
+    "valid": true,
+    "phonetic": "/ˈhærid/",
+    "definition": "烦扰的；被催逼的（过去式/分词）",
+    "definition_en": "harassed or troubled (past tense)",
+    "segments": [
+      { "text": "harri", "type": "root", "phon": "hæri", "meaning": "烦扰（harry 变体）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "（过去式后缀）" }
+    ]
+  },
+  {
+    "word": "harsh",
+    "valid": true,
+    "phonetic": "/hɑːʃ/",
+    "definition": "严厉的；刺耳的",
+    "definition_en": "severe or unpleasantly rough",
+    "segments": [
+      { "text": "harsh", "type": "root", "phon": "hɑːʃ", "meaning": "严厉的" }
+    ]
+  },
+  {
+    "word": "hastened",
+    "valid": true,
+    "phonetic": "/ˈheɪsnd/",
+    "definition": "加速；赶紧（过去式）",
+    "definition_en": "moved or acted quickly (past tense)",
+    "segments": [
+      { "text": "hast", "type": "root", "phon": "heɪs", "meaning": "匆忙（haste）" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "（动词后缀）使……" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "（过去式后缀）" }
+    ]
+  },
+  {
+    "word": "hasty",
+    "valid": true,
+    "phonetic": "/ˈheɪsti/",
+    "definition": "匆忙的；草率的",
+    "definition_en": "done with excessive speed",
+    "segments": [
+      { "text": "hast", "type": "root", "phon": "heɪs", "meaning": "匆忙（haste）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "（形容词后缀）……的" }
+    ]
+  },
+  {
+    "word": "hatched",
+    "valid": true,
+    "phonetic": "/hætʃt/",
+    "definition": "孵化；策划（过去式）",
+    "definition_en": "emerged from an egg; devised (past tense)",
+    "segments": [
+      { "text": "hatch", "type": "root", "phon": "hætʃ", "meaning": "孵化" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "（过去式后缀）" }
+    ]
+  },
+  {
+    "word": "hated",
+    "valid": true,
+    "phonetic": "/ˈheɪtɪd/",
+    "definition": "憎恨（过去式）",
+    "definition_en": "disliked intensely (past tense)",
+    "segments": [
+      { "text": "hat", "type": "root", "phon": "heɪt", "meaning": "憎恨（hate）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "（过去式后缀）" }
+    ]
+  },
+  {
+    "word": "hatred",
+    "valid": true,
+    "phonetic": "/ˈheɪtrɪd/",
+    "definition": "憎恨；仇恨",
+    "definition_en": "intense dislike or hostility",
+    "segments": [
+      { "text": "hat", "type": "root", "phon": "heɪt", "meaning": "憎恨（hate）" },
+      { "text": "red", "type": "suffix", "phon": "rɪd", "meaning": "（名词后缀）表状态" }
+    ]
+  },
+  {
+    "word": "hauled",
+    "valid": true,
+    "phonetic": "/hɔːld/",
+    "definition": "拖；拉（过去式）",
+    "definition_en": "pulled or dragged with effort (past tense)",
+    "segments": [
+      { "text": "haul", "type": "root", "phon": "hɔːl", "meaning": "拖；拉" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "（过去式后缀）" }
+    ]
+  }
+]

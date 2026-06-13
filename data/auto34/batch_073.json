@@ -1,0 +1,374 @@
+[
+  {
+    "word": "overcoat",
+    "valid": true,
+    "phonetic": "/ˈəʊvəkəʊt/",
+    "definition": "大衣；外套",
+    "definition_en": "a long warm coat worn over other clothes",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˈəʊvə", "meaning": "在上；外层" },
+      { "text": "coat", "type": "root", "phon": "kəʊt", "meaning": "外套" }
+    ]
+  },
+  {
+    "word": "overcome",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈkʌm/",
+    "definition": "克服；战胜",
+    "definition_en": "to succeed in dealing with or controlling a problem",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "超过；压倒" },
+      { "text": "come", "type": "root", "phon": "kʌm", "meaning": "来；到达" }
+    ]
+  },
+  {
+    "word": "overdrawn",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈdrɔːn/",
+    "definition": "透支的",
+    "definition_en": "having taken more money out of a bank account than it holds",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "超过" },
+      { "text": "draw", "type": "root", "phon": "drɔː", "meaning": "提取；拉" },
+      { "text": "n", "type": "suffix", "phon": "n", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "overflow",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈfləʊ/",
+    "definition": "溢出；泛滥",
+    "definition_en": "to flow over the edge of a container or limit",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "超过；越过" },
+      { "text": "flow", "type": "root", "phon": "fləʊ", "meaning": "流动" }
+    ]
+  },
+  {
+    "word": "overheard",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈhɜːd/",
+    "definition": "无意中听到",
+    "definition_en": "heard what others were saying without their knowledge",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "无意间；越过" },
+      { "text": "heard", "type": "root", "phon": "hɜːd", "meaning": "听到（hear过去式）" }
+    ]
+  },
+  {
+    "word": "overland",
+    "valid": true,
+    "phonetic": "/ˈəʊvəlænd/",
+    "definition": "经由陆路的；陆路地",
+    "definition_en": "across land rather than by sea or air",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˈəʊvə", "meaning": "越过；经过" },
+      { "text": "land", "type": "root", "phon": "lænd", "meaning": "陆地" }
+    ]
+  },
+  {
+    "word": "overlook",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈlʊk/",
+    "definition": "忽略；俯瞰",
+    "definition_en": "to fail to notice; or to have a view over from above",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "在上；越过" },
+      { "text": "look", "type": "root", "phon": "lʊk", "meaning": "看" }
+    ]
+  },
+  {
+    "word": "overlooked",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈlʊkt/",
+    "definition": "被忽略的；俯瞰了",
+    "definition_en": "failed to notice or consider",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "在上；越过" },
+      { "text": "look", "type": "root", "phon": "lʊk", "meaning": "看" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "overnight",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈnaɪt/",
+    "definition": "通宵；一夜之间",
+    "definition_en": "for or during the night; suddenly",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "在…期间；越过" },
+      { "text": "night", "type": "root", "phon": "naɪt", "meaning": "夜晚" }
+    ]
+  },
+  {
+    "word": "overpopulated",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈpɒpjuleɪtɪd/",
+    "definition": "人口过多的",
+    "definition_en": "having too many people living in an area",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "过度" },
+      { "text": "popul", "type": "root", "phon": "ˈpɒpju", "meaning": "人民（populus）" },
+      { "text": "ate", "type": "suffix", "phon": "leɪt", "meaning": "构成动词" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "overran",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈræn/",
+    "definition": "侵占；超过（overrun过去式）",
+    "definition_en": "spread over and occupied; exceeded a limit (past of overrun)",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "越过；超过" },
+      { "text": "ran", "type": "root", "phon": "ræn", "meaning": "跑（run过去式）" }
+    ]
+  },
+  {
+    "word": "overthrow",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈθrəʊ/",
+    "definition": "推翻；颠覆",
+    "definition_en": "to remove a leader or government from power by force",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "翻转；越过" },
+      { "text": "throw", "type": "root", "phon": "θrəʊ", "meaning": "投；扔" }
+    ]
+  },
+  {
+    "word": "overtime",
+    "valid": true,
+    "phonetic": "/ˈəʊvətaɪm/",
+    "definition": "加班；加班时间",
+    "definition_en": "time worked in addition to normal working hours",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˈəʊvə", "meaning": "超过；额外" },
+      { "text": "time", "type": "root", "phon": "taɪm", "meaning": "时间" }
+    ]
+  },
+  {
+    "word": "overwhelm",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈwelm/",
+    "definition": "压倒；淹没",
+    "definition_en": "to overpower or affect someone completely",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "压倒；过度" },
+      { "text": "whelm", "type": "root", "phon": "welm", "meaning": "淹没；覆盖" }
+    ]
+  },
+  {
+    "word": "overwhelming",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈwelmɪŋ/",
+    "definition": "压倒性的；势不可挡的",
+    "definition_en": "very great or strong; difficult to resist",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "压倒；过度" },
+      { "text": "whelm", "type": "root", "phon": "welm", "meaning": "淹没；覆盖" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "构成形容词/现在分词" }
+    ]
+  },
+  {
+    "word": "overwhelmingly",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈwelmɪŋli/",
+    "definition": "压倒性地；势不可挡地",
+    "definition_en": "to a very great degree",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "压倒；过度" },
+      { "text": "whelm", "type": "root", "phon": "welm", "meaning": "淹没；覆盖" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "构成形容词" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "构成副词" }
+    ]
+  },
+  {
+    "word": "overworked",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈwɜːkt/",
+    "definition": "工作过度的；劳累过度的",
+    "definition_en": "made to work too hard",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "过度" },
+      { "text": "work", "type": "root", "phon": "wɜːk", "meaning": "工作" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "owed",
+    "valid": true,
+    "phonetic": "/əʊd/",
+    "definition": "欠（owe的过去式）",
+    "definition_en": "had a duty to pay money or gratitude (past of owe)",
+    "segments": [
+      { "text": "owe", "type": "root", "phon": "əʊ", "meaning": "欠" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "owes",
+    "valid": true,
+    "phonetic": "/əʊz/",
+    "definition": "欠（owe的第三人称单数）",
+    "definition_en": "has a duty to pay (third person singular of owe)",
+    "segments": [
+      { "text": "owe", "type": "root", "phon": "əʊ", "meaning": "欠" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "owing",
+    "valid": true,
+    "phonetic": "/ˈəʊɪŋ/",
+    "definition": "欠着的；由于",
+    "definition_en": "still to be paid; owing to means because of",
+    "segments": [
+      { "text": "ow", "type": "root", "phon": "əʊ", "meaning": "欠（owe）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "ownership",
+    "valid": true,
+    "phonetic": "/ˈəʊnəʃɪp/",
+    "definition": "所有权；归属",
+    "definition_en": "the state of owning something",
+    "segments": [
+      { "text": "own", "type": "root", "phon": "əʊn", "meaning": "拥有" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人" },
+      { "text": "ship", "type": "suffix", "phon": "ʃɪp", "meaning": "表示身份/状态" }
+    ]
+  },
+  {
+    "word": "oxygen",
+    "valid": true,
+    "phonetic": "/ˈɒksɪdʒən/",
+    "definition": "氧；氧气",
+    "definition_en": "a gas essential for life and combustion",
+    "segments": [
+      { "text": "oxy", "type": "root", "phon": "ˈɒksɪ", "meaning": "酸；尖锐（oxys）" },
+      { "text": "gen", "type": "root", "phon": "dʒən", "meaning": "产生（genes）" }
+    ]
+  },
+  {
+    "word": "pace",
+    "valid": true,
+    "phonetic": "/peɪs/",
+    "definition": "步速；步伐",
+    "definition_en": "the speed at which someone walks or things happen",
+    "segments": [
+      { "text": "pace", "type": "root", "phon": "peɪs", "meaning": "步伐；速度" }
+    ]
+  },
+  {
+    "word": "paces",
+    "valid": true,
+    "phonetic": "/ˈpeɪsɪz/",
+    "definition": "步伐；踱步",
+    "definition_en": "steps; or walks back and forth (third person/plural)",
+    "segments": [
+      { "text": "pace", "type": "root", "phon": "peɪs", "meaning": "步伐；速度" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "pacific",
+    "valid": true,
+    "phonetic": "/pəˈsɪfɪk/",
+    "definition": "和平的；平静的",
+    "definition_en": "peaceful in character or intent",
+    "segments": [
+      { "text": "paci", "type": "root", "phon": "pə", "meaning": "和平（pax）" },
+      { "text": "fic", "type": "suffix", "phon": "ˈsɪfɪk", "meaning": "使…的（facere制造）" }
+    ]
+  },
+  {
+    "word": "pacts",
+    "valid": true,
+    "phonetic": "/pækts/",
+    "definition": "协定；公约（复数）",
+    "definition_en": "formal agreements between parties",
+    "segments": [
+      { "text": "pact", "type": "root", "phon": "pækt", "meaning": "协定（pactum）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pagan",
+    "valid": true,
+    "phonetic": "/ˈpeɪɡən/",
+    "definition": "异教徒；异教的",
+    "definition_en": "a person holding religious beliefs other than the main world religions",
+    "segments": [
+      { "text": "pagan", "type": "root", "phon": "ˈpeɪɡən", "meaning": "异教徒（paganus乡下人）" }
+    ]
+  },
+  {
+    "word": "painful",
+    "valid": true,
+    "phonetic": "/ˈpeɪnfl/",
+    "definition": "痛苦的；疼痛的",
+    "definition_en": "causing pain or distress",
+    "segments": [
+      { "text": "pain", "type": "root", "phon": "peɪn", "meaning": "疼痛" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "充满…的" }
+    ]
+  },
+  {
+    "word": "painlessly",
+    "valid": true,
+    "phonetic": "/ˈpeɪnləsli/",
+    "definition": "无痛地；轻松地",
+    "definition_en": "without pain or difficulty",
+    "segments": [
+      { "text": "pain", "type": "root", "phon": "peɪn", "meaning": "疼痛" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "无…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "构成副词" }
+    ]
+  },
+  {
+    "word": "panicking",
+    "valid": true,
+    "phonetic": "/ˈpænɪkɪŋ/",
+    "definition": "惊慌；恐慌",
+    "definition_en": "suddenly feeling or causing great fear",
+    "segments": [
+      { "text": "panic", "type": "root", "phon": "ˈpænɪk", "meaning": "恐慌" },
+      { "text": "k", "type": "connector", "phon": "k", "meaning": "拼写连接字母" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "paradise",
+    "valid": true,
+    "phonetic": "/ˈpærədaɪs/",
+    "definition": "天堂；乐园",
+    "definition_en": "a place or state of perfect happiness",
+    "segments": [
+      { "text": "paradise", "type": "root", "phon": "ˈpærədaɪs", "meaning": "天堂；乐园" }
+    ]
+  },
+  {
+    "word": "paradox",
+    "valid": true,
+    "phonetic": "/ˈpærədɒks/",
+    "definition": "悖论；自相矛盾的事",
+    "definition_en": "a statement that seems contradictory but may be true",
+    "segments": [
+      { "text": "para", "type": "prefix", "phon": "ˈpærə", "meaning": "相反；超越" },
+      { "text": "dox", "type": "root", "phon": "dɒks", "meaning": "意见；观点（doxa）" }
+    ]
+  },
+  {
+    "word": "parasites",
+    "valid": true,
+    "phonetic": "/ˈpærəsaɪts/",
+    "definition": "寄生虫；寄生物（复数）",
+    "definition_en": "organisms that live on or in a host",
+    "segments": [
+      { "text": "para", "type": "prefix", "phon": "ˈpærə", "meaning": "旁边；靠近" },
+      { "text": "site", "type": "root", "phon": "saɪt", "meaning": "食物（sitos谷物）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  }
+]

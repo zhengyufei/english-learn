@@ -1,0 +1,402 @@
+[
+  {
+    "word": "intoxicated",
+    "valid": true,
+    "phonetic": "/ɪnˈtɒksɪkeɪtɪd/",
+    "definition": "醉的；陶醉的",
+    "definition_en": "drunk; greatly excited or elated",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入；使" },
+      { "text": "toxic", "type": "root", "phon": "ˈtɒksɪk", "meaning": "毒" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "intrigued",
+    "valid": true,
+    "phonetic": "/ɪnˈtriːɡd/",
+    "definition": "被激起兴趣的；好奇的",
+    "definition_en": "curious; fascinated",
+    "segments": [
+      { "text": "intrigue", "type": "root", "phon": "ɪnˈtriːɡ", "meaning": "激起好奇；密谋" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "introduction",
+    "valid": true,
+    "phonetic": "/ˌɪntrəˈdʌkʃn/",
+    "definition": "介绍；引入；导言",
+    "definition_en": "the act of introducing; a preliminary section",
+    "segments": [
+      { "text": "intro", "type": "prefix", "phon": "ˌɪntrə", "meaning": "向内" },
+      { "text": "duc", "type": "root", "phon": "ˈdʌk", "meaning": "引导（duct=引导）" },
+      { "text": "tion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "introductions",
+    "valid": true,
+    "phonetic": "/ˌɪntrəˈdʌkʃnz/",
+    "definition": "介绍（复数）；引言",
+    "definition_en": "introductions (plural)",
+    "segments": [
+      { "text": "intro", "type": "prefix", "phon": "ˌɪntrə", "meaning": "向内" },
+      { "text": "duc", "type": "root", "phon": "ˈdʌk", "meaning": "引导（duct=引导）" },
+      { "text": "tion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "intruder",
+    "valid": true,
+    "phonetic": "/ɪnˈtruːdə/",
+    "definition": "入侵者；闯入者",
+    "definition_en": "a person who intrudes",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入" },
+      { "text": "trud", "type": "root", "phon": "ˈtruːd", "meaning": "推；伸（trud=推）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "施动者后缀" }
+    ]
+  },
+  {
+    "word": "intruders",
+    "valid": true,
+    "phonetic": "/ɪnˈtruːdəz/",
+    "definition": "入侵者（复数）",
+    "definition_en": "intruders (plural)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入" },
+      { "text": "trud", "type": "root", "phon": "ˈtruːd", "meaning": "推；伸（trud=推）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "施动者后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "invade",
+    "valid": true,
+    "phonetic": "/ɪnˈveɪd/",
+    "definition": "侵略；侵入",
+    "definition_en": "to enter forcefully as an enemy",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入" },
+      { "text": "vade", "type": "root", "phon": "ˈveɪd", "meaning": "走；行（vad=走）" }
+    ]
+  },
+  {
+    "word": "invades",
+    "valid": true,
+    "phonetic": "/ɪnˈveɪdz/",
+    "definition": "侵略；侵入（第三人称单数）",
+    "definition_en": "invades (third person singular)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入" },
+      { "text": "vade", "type": "root", "phon": "ˈveɪd", "meaning": "走；行（vad=走）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "invalid",
+    "valid": true,
+    "phonetic": "/ɪnˈvælɪd/",
+    "definition": "无效的；站不住脚的",
+    "definition_en": "not valid; having no force",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "否定，不" },
+      { "text": "valid", "type": "root", "phon": "ˈvælɪd", "meaning": "有效的（val=强壮）" }
+    ]
+  },
+  {
+    "word": "invariably",
+    "valid": true,
+    "phonetic": "/ɪnˈveəriəbli/",
+    "definition": "总是；始终如一地",
+    "definition_en": "always; without exception",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "否定，不" },
+      { "text": "vari", "type": "root", "phon": "ˈveəri", "meaning": "变化（var=变）" },
+      { "text": "able", "type": "suffix", "phon": "əb", "meaning": "可…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "inventing",
+    "valid": true,
+    "phonetic": "/ɪnˈventɪŋ/",
+    "definition": "发明（现在分词）",
+    "definition_en": "inventing (present participle)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "上；进入" },
+      { "text": "vent", "type": "root", "phon": "ˈvent", "meaning": "来（ven=来）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "invention",
+    "valid": true,
+    "phonetic": "/ɪnˈvenʃn/",
+    "definition": "发明；创造",
+    "definition_en": "something invented; the act of inventing",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "上；进入" },
+      { "text": "vent", "type": "root", "phon": "ˈvent", "meaning": "来（ven=来）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "inventions",
+    "valid": true,
+    "phonetic": "/ɪnˈvenʃnz/",
+    "definition": "发明（复数）",
+    "definition_en": "inventions (plural)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "上；进入" },
+      { "text": "vent", "type": "root", "phon": "ˈvent", "meaning": "来（ven=来）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "inventive",
+    "valid": true,
+    "phonetic": "/ɪnˈventɪv/",
+    "definition": "有创造力的；善于发明的",
+    "definition_en": "creative; able to invent",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "上；进入" },
+      { "text": "vent", "type": "root", "phon": "ˈvent", "meaning": "来（ven=来）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "有…性质的" }
+    ]
+  },
+  {
+    "word": "inventors",
+    "valid": true,
+    "phonetic": "/ɪnˈventəz/",
+    "definition": "发明家（复数）",
+    "definition_en": "inventors (plural)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "上；进入" },
+      { "text": "vent", "type": "root", "phon": "ˈvent", "meaning": "来（ven=来）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "施动者后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "investigates",
+    "valid": true,
+    "phonetic": "/ɪnˈvestɪɡeɪts/",
+    "definition": "调查（第三人称单数）",
+    "definition_en": "investigates (third person singular)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入；在内" },
+      { "text": "vestig", "type": "root", "phon": "ˈvestɪɡ", "meaning": "足迹；追踪（vestig=足迹）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "investigation",
+    "valid": true,
+    "phonetic": "/ɪnˌvestɪˈɡeɪʃn/",
+    "definition": "调查；研究",
+    "definition_en": "the act of investigating",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入；在内" },
+      { "text": "vestig", "type": "root", "phon": "ˌvestɪ", "meaning": "足迹；追踪（vestig=足迹）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈɡeɪʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "investment",
+    "valid": true,
+    "phonetic": "/ɪnˈvestmənt/",
+    "definition": "投资",
+    "definition_en": "the action of investing money",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入" },
+      { "text": "vest", "type": "root", "phon": "ˈvest", "meaning": "衣服；投入（vest=穿衣）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "investments",
+    "valid": true,
+    "phonetic": "/ɪnˈvestmənts/",
+    "definition": "投资（复数）",
+    "definition_en": "investments (plural)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入" },
+      { "text": "vest", "type": "root", "phon": "ˈvest", "meaning": "衣服；投入（vest=穿衣）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "investor",
+    "valid": true,
+    "phonetic": "/ɪnˈvestə/",
+    "definition": "投资者",
+    "definition_en": "a person who invests money",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入" },
+      { "text": "vest", "type": "root", "phon": "ˈvest", "meaning": "衣服；投入（vest=穿衣）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "施动者后缀" }
+    ]
+  },
+  {
+    "word": "inveterate",
+    "valid": true,
+    "phonetic": "/ɪnˈvetərət/",
+    "definition": "根深蒂固的；积习难改的",
+    "definition_en": "habitual; long-established",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在内；使" },
+      { "text": "veter", "type": "root", "phon": "ˈvetər", "meaning": "老的；陈年（veter=老）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "invisible",
+    "valid": true,
+    "phonetic": "/ɪnˈvɪzəbl/",
+    "definition": "看不见的；无形的",
+    "definition_en": "unable to be seen",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "否定，不" },
+      { "text": "vis", "type": "root", "phon": "ˈvɪz", "meaning": "看（vis=看）" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "invoke",
+    "valid": true,
+    "phonetic": "/ɪnˈvəʊk/",
+    "definition": "援引；祈求；唤起",
+    "definition_en": "to call upon; to appeal to",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向；对" },
+      { "text": "voke", "type": "root", "phon": "ˈvəʊk", "meaning": "叫；声（voc=叫）" }
+    ]
+  },
+  {
+    "word": "involves",
+    "valid": true,
+    "phonetic": "/ɪnˈvɒlvz/",
+    "definition": "涉及；包含（第三人称单数）",
+    "definition_en": "involves (third person singular)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入；在内" },
+      { "text": "volve", "type": "root", "phon": "ˈvɒlv", "meaning": "卷；转（volv=卷）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "ironically",
+    "valid": true,
+    "phonetic": "/aɪˈrɒnɪkli/",
+    "definition": "讽刺地；具有讽刺意味的是",
+    "definition_en": "in an ironic manner",
+    "segments": [
+      { "text": "iron", "type": "root", "phon": "aɪˈrɒn", "meaning": "讽刺（iron=讽刺）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "ə", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "irrational",
+    "valid": true,
+    "phonetic": "/ɪˈræʃənl/",
+    "definition": "不理智的；无理性的",
+    "definition_en": "not logical or reasonable",
+    "segments": [
+      { "text": "ir", "type": "prefix", "phon": "ɪ", "meaning": "否定，不" },
+      { "text": "ration", "type": "root", "phon": "ˈræʃən", "meaning": "理性；计算（rat=计算）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "irregular",
+    "valid": true,
+    "phonetic": "/ɪˈreɡjələ/",
+    "definition": "不规则的；不规律的",
+    "definition_en": "not regular; uneven",
+    "segments": [
+      { "text": "ir", "type": "prefix", "phon": "ɪ", "meaning": "否定，不" },
+      { "text": "regul", "type": "root", "phon": "ˈreɡjə", "meaning": "规则（reg=规则）" },
+      { "text": "ar", "type": "suffix", "phon": "lə", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "irregularities",
+    "valid": true,
+    "phonetic": "/ɪˌreɡjəˈlærətiz/",
+    "definition": "不规则；违规之处（复数）",
+    "definition_en": "irregularities (plural)",
+    "segments": [
+      { "text": "ir", "type": "prefix", "phon": "ɪ", "meaning": "否定，不" },
+      { "text": "regul", "type": "root", "phon": "ˌreɡjə", "meaning": "规则（reg=规则）" },
+      { "text": "ar", "type": "suffix", "phon": "ˈlær", "meaning": "形容词后缀" },
+      { "text": "iti", "type": "suffix", "phon": "ət", "meaning": "名词后缀（-ity）" },
+      { "text": "es", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "irresistible",
+    "valid": true,
+    "phonetic": "/ˌɪrɪˈzɪstəbl/",
+    "definition": "不可抗拒的；难以抵挡的",
+    "definition_en": "too attractive or powerful to resist",
+    "segments": [
+      { "text": "ir", "type": "prefix", "phon": "ˌɪ", "meaning": "否定，不" },
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "反；回" },
+      { "text": "sist", "type": "root", "phon": "ˈzɪst", "meaning": "站立；抵抗（sist=站）" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "irritating",
+    "valid": true,
+    "phonetic": "/ˈɪrɪteɪtɪŋ/",
+    "definition": "恼人的；使人烦躁的",
+    "definition_en": "causing annoyance",
+    "segments": [
+      { "text": "irrit", "type": "root", "phon": "ˈɪrɪt", "meaning": "激怒（irrit=激怒）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "irritation",
+    "valid": true,
+    "phonetic": "/ˌɪrɪˈteɪʃn/",
+    "definition": "恼怒；刺激；发炎",
+    "definition_en": "the state of being irritated",
+    "segments": [
+      { "text": "irrit", "type": "root", "phon": "ˌɪrɪ", "meaning": "激怒（irrit=激怒）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈteɪʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "islands",
+    "valid": true,
+    "phonetic": "/ˈaɪləndz/",
+    "definition": "岛屿（复数）",
+    "definition_en": "islands (plural)",
+    "segments": [
+      { "text": "island", "type": "root", "phon": "ˈaɪlənd", "meaning": "岛屿" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "item",
+    "valid": true,
+    "phonetic": "/ˈaɪtəm/",
+    "definition": "项目；条款；物品",
+    "definition_en": "a single article or unit",
+    "segments": [
+      { "text": "item", "type": "root", "phon": "ˈaɪtəm", "meaning": "项目；物品" }
+    ]
+  }
+]

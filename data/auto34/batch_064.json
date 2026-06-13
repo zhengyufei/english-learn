@@ -1,0 +1,367 @@
+[
+  {
+    "word": "marquis",
+    "valid": true,
+    "phonetic": "/ˈmɑːkwɪs/",
+    "definition": "侯爵",
+    "definition_en": "a nobleman ranking below a duke",
+    "segments": [
+      { "text": "marquis", "type": "root", "phon": "ˈmɑːkwɪs", "meaning": "侯爵" }
+    ]
+  },
+  {
+    "word": "marriages",
+    "valid": true,
+    "phonetic": "/ˈmærɪdʒɪz/",
+    "definition": "婚姻；结婚（复数）",
+    "definition_en": "the legal unions of couples (plural)",
+    "segments": [
+      { "text": "marri", "type": "root", "phon": "ˈmærɪ", "meaning": "结婚" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "状态、行为（名词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "mass",
+    "valid": true,
+    "phonetic": "/mæs/",
+    "definition": "大量；质量；群众",
+    "definition_en": "a large body or quantity of matter",
+    "segments": [
+      { "text": "mass", "type": "root", "phon": "mæs", "meaning": "大量、质量" }
+    ]
+  },
+  {
+    "word": "masses",
+    "valid": true,
+    "phonetic": "/ˈmæsɪz/",
+    "definition": "大量；群众（复数）",
+    "definition_en": "large quantities; the common people",
+    "segments": [
+      { "text": "mass", "type": "root", "phon": "mæs", "meaning": "大量、质量" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "master",
+    "valid": true,
+    "phonetic": "/ˈmɑːstə/",
+    "definition": "主人；大师；掌握",
+    "definition_en": "a person with control or great skill",
+    "segments": [
+      { "text": "master", "type": "root", "phon": "ˈmɑːstə", "meaning": "主人、大师" }
+    ]
+  },
+  {
+    "word": "mastering",
+    "valid": true,
+    "phonetic": "/ˈmɑːstərɪŋ/",
+    "definition": "精通；掌握（现在分词）",
+    "definition_en": "acquiring complete skill in (something)",
+    "segments": [
+      { "text": "master", "type": "root", "phon": "ˈmɑːstə", "meaning": "主人、掌握" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词、动名词" }
+    ]
+  },
+  {
+    "word": "masterpiece",
+    "valid": true,
+    "phonetic": "/ˈmɑːstəpiːs/",
+    "definition": "杰作；名作",
+    "definition_en": "a work of outstanding skill or artistry",
+    "segments": [
+      { "text": "master", "type": "root", "phon": "ˈmɑːstə", "meaning": "大师、精湛" },
+      { "text": "piece", "type": "root", "phon": "piːs", "meaning": "作品、件" }
+    ]
+  },
+  {
+    "word": "mattered",
+    "valid": true,
+    "phonetic": "/ˈmætəd/",
+    "definition": "要紧；有关系（过去式）",
+    "definition_en": "was of importance (past tense)",
+    "segments": [
+      { "text": "matter", "type": "root", "phon": "ˈmætə", "meaning": "事情、要紧" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "maturity",
+    "valid": true,
+    "phonetic": "/məˈtʃʊərɪti/",
+    "definition": "成熟；成熟期",
+    "definition_en": "the state of being fully developed",
+    "segments": [
+      { "text": "matur", "type": "root", "phon": "məˈtʃʊər", "meaning": "成熟" },
+      { "text": "ity", "type": "suffix", "phon": "ɪti", "meaning": "性质、状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "maximum",
+    "valid": true,
+    "phonetic": "/ˈmæksɪməm/",
+    "definition": "最大量；最高限度",
+    "definition_en": "the greatest amount or degree possible",
+    "segments": [
+      { "text": "maxim", "type": "root", "phon": "ˈmæksɪm", "meaning": "最大" },
+      { "text": "um", "type": "suffix", "phon": "əm", "meaning": "拉丁名词后缀" }
+    ]
+  },
+  {
+    "word": "maybe",
+    "valid": true,
+    "phonetic": "/ˈmeɪbi/",
+    "definition": "也许；大概",
+    "definition_en": "perhaps; possibly",
+    "segments": [
+      { "text": "may", "type": "root", "phon": "meɪ", "meaning": "可能" },
+      { "text": "be", "type": "root", "phon": "bi", "meaning": "是、存在" }
+    ]
+  },
+  {
+    "word": "meadow",
+    "valid": true,
+    "phonetic": "/ˈmedəʊ/",
+    "definition": "草地；牧场",
+    "definition_en": "a field of grass, esp. for hay",
+    "segments": [
+      { "text": "meadow", "type": "root", "phon": "ˈmedəʊ", "meaning": "草地" }
+    ]
+  },
+  {
+    "word": "meadows",
+    "valid": true,
+    "phonetic": "/ˈmedəʊz/",
+    "definition": "草地；牧场（复数）",
+    "definition_en": "fields of grass (plural)",
+    "segments": [
+      { "text": "meadow", "type": "root", "phon": "ˈmedəʊ", "meaning": "草地" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "meaningless",
+    "valid": true,
+    "phonetic": "/ˈmiːnɪŋləs/",
+    "definition": "无意义的；毫无意义的",
+    "definition_en": "having no meaning or significance",
+    "segments": [
+      { "text": "mean", "type": "root", "phon": "miːn", "meaning": "意指、意思" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词、名词化" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "无……的" }
+    ]
+  },
+  {
+    "word": "measured",
+    "valid": true,
+    "phonetic": "/ˈmeʒəd/",
+    "definition": "测量（过去式）；慎重的",
+    "definition_en": "ascertained the size of (past tense)",
+    "segments": [
+      { "text": "measur", "type": "root", "phon": "ˈmeʒə", "meaning": "测量" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式、过去分词" }
+    ]
+  },
+  {
+    "word": "measurement",
+    "valid": true,
+    "phonetic": "/ˈmeʒəmənt/",
+    "definition": "测量；尺寸",
+    "definition_en": "the act or result of measuring",
+    "segments": [
+      { "text": "measure", "type": "root", "phon": "ˈmeʒə", "meaning": "测量" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "行为、结果（名词后缀）" }
+    ]
+  },
+  {
+    "word": "measurements",
+    "valid": true,
+    "phonetic": "/ˈmeʒəmənts/",
+    "definition": "测量；尺寸（复数）",
+    "definition_en": "the dimensions obtained by measuring (plural)",
+    "segments": [
+      { "text": "measure", "type": "root", "phon": "ˈmeʒə", "meaning": "测量" },
+      { "text": "ment", "type": "suffix", "phon": "mən", "meaning": "行为、结果（名词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "measuring",
+    "valid": true,
+    "phonetic": "/ˈmeʒərɪŋ/",
+    "definition": "测量（现在分词）",
+    "definition_en": "ascertaining the size of (present participle)",
+    "segments": [
+      { "text": "measur", "type": "root", "phon": "ˈmeʒər", "meaning": "测量" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词、动名词" }
+    ]
+  },
+  {
+    "word": "mechanical",
+    "valid": true,
+    "phonetic": "/məˈkænɪkl/",
+    "definition": "机械的；呆板的",
+    "definition_en": "relating to or operated by machinery",
+    "segments": [
+      { "text": "mechan", "type": "root", "phon": "məˈkæn", "meaning": "机械、机器" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词后缀）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "medical",
+    "valid": true,
+    "phonetic": "/ˈmedɪkl/",
+    "definition": "医学的；医疗的",
+    "definition_en": "relating to medicine or healing",
+    "segments": [
+      { "text": "medic", "type": "root", "phon": "ˈmedɪk", "meaning": "医治、医学" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "medicines",
+    "valid": true,
+    "phonetic": "/ˈmedsɪnz/",
+    "definition": "药；药物（复数）",
+    "definition_en": "drugs used to treat illness (plural)",
+    "segments": [
+      { "text": "medic", "type": "root", "phon": "ˈmeds", "meaning": "医治、医学" },
+      { "text": "ine", "type": "suffix", "phon": "ɪn", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "medium",
+    "valid": true,
+    "phonetic": "/ˈmiːdiəm/",
+    "definition": "媒介；中等的",
+    "definition_en": "a means of communication; middle in size",
+    "segments": [
+      { "text": "medi", "type": "root", "phon": "ˈmiːdi", "meaning": "中间" },
+      { "text": "um", "type": "suffix", "phon": "əm", "meaning": "拉丁名词后缀" }
+    ]
+  },
+  {
+    "word": "members",
+    "valid": true,
+    "phonetic": "/ˈmembəz/",
+    "definition": "成员；会员（复数）",
+    "definition_en": "individuals belonging to a group (plural)",
+    "segments": [
+      { "text": "member", "type": "root", "phon": "ˈmembə", "meaning": "成员、肢体" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "memory",
+    "valid": true,
+    "phonetic": "/ˈmeməri/",
+    "definition": "记忆；回忆",
+    "definition_en": "the faculty of remembering",
+    "segments": [
+      { "text": "memor", "type": "root", "phon": "ˈmemər", "meaning": "记忆" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "mental",
+    "valid": true,
+    "phonetic": "/ˈmentl/",
+    "definition": "精神的；智力的",
+    "definition_en": "relating to the mind",
+    "segments": [
+      { "text": "ment", "type": "root", "phon": "ˈment", "meaning": "心智、精神" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "mentality",
+    "valid": true,
+    "phonetic": "/menˈtæləti/",
+    "definition": "心态；思维方式",
+    "definition_en": "a characteristic way of thinking",
+    "segments": [
+      { "text": "ment", "type": "root", "phon": "men", "meaning": "心智、精神" },
+      { "text": "al", "type": "suffix", "phon": "ˈtæl", "meaning": "……的（形容词后缀）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "性质、状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "mentally",
+    "valid": true,
+    "phonetic": "/ˈmentəli/",
+    "definition": "精神上地；心理上地",
+    "definition_en": "in the mind; with regard to the mind",
+    "segments": [
+      { "text": "ment", "type": "root", "phon": "ˈment", "meaning": "心智、精神" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "……的（形容词后缀）" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "merchandise",
+    "valid": true,
+    "phonetic": "/ˈmɜːtʃəndaɪz/",
+    "definition": "商品；货物",
+    "definition_en": "goods to be bought and sold",
+    "segments": [
+      { "text": "merchand", "type": "root", "phon": "ˈmɜːtʃənd", "meaning": "买卖、商" },
+      { "text": "ise", "type": "suffix", "phon": "aɪz", "meaning": "名词、动词后缀" }
+    ]
+  },
+  {
+    "word": "mere",
+    "valid": true,
+    "phonetic": "/mɪə/",
+    "definition": "仅仅的；纯粹的",
+    "definition_en": "nothing more than; only",
+    "segments": [
+      { "text": "mere", "type": "root", "phon": "mɪə", "meaning": "仅仅、纯粹" }
+    ]
+  },
+  {
+    "word": "merely",
+    "valid": true,
+    "phonetic": "/ˈmɪəli/",
+    "definition": "仅仅；只不过",
+    "definition_en": "just; only",
+    "segments": [
+      { "text": "mere", "type": "root", "phon": "ˈmɪə", "meaning": "仅仅、纯粹" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "merged",
+    "valid": true,
+    "phonetic": "/mɜːdʒd/",
+    "definition": "合并；融合（过去式）",
+    "definition_en": "combined into one (past tense)",
+    "segments": [
+      { "text": "merg", "type": "root", "phon": "mɜːdʒ", "meaning": "合并、融合" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式、过去分词" }
+    ]
+  },
+  {
+    "word": "merit",
+    "valid": true,
+    "phonetic": "/ˈmerɪt/",
+    "definition": "优点；功绩；值得",
+    "definition_en": "the quality of being good; to deserve",
+    "segments": [
+      { "text": "merit", "type": "root", "phon": "ˈmerɪt", "meaning": "优点、应得" }
+    ]
+  },
+  {
+    "word": "mermaids",
+    "valid": true,
+    "phonetic": "/ˈmɜːmeɪdz/",
+    "definition": "美人鱼（复数）",
+    "definition_en": "mythical sea creatures, half woman half fish (plural)",
+    "segments": [
+      { "text": "mer", "type": "root", "phon": "mɜː", "meaning": "海" },
+      { "text": "maid", "type": "root", "phon": "meɪd", "meaning": "少女" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

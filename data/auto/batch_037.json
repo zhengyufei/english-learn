@@ -1,0 +1,334 @@
+[
+  {
+    "word": "reel",
+    "valid": true,
+    "phonetic": "/riːl/",
+    "definition": "卷轴；卷线轮；蹒跚",
+    "definition_en": "a cylinder for winding thread or film; to stagger",
+    "segments": [
+      { "text": "reel", "type": "root", "phon": "riːl", "meaning": "卷轴；蹒跚" }
+    ]
+  },
+  {
+    "word": "refrigerator",
+    "valid": true,
+    "phonetic": "/rɪˈfrɪdʒəreɪtə/",
+    "definition": "冰箱",
+    "definition_en": "a fridge; appliance for keeping food cold",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "frigerat", "type": "root", "phon": "ˈfrɪdʒəreɪt", "meaning": "使变冷（拉丁词根 frigus 冷）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "表示物/施事者（名词后缀）" }
+    ]
+  },
+  {
+    "word": "refrigerators",
+    "valid": true,
+    "phonetic": "/rɪˈfrɪdʒəreɪtəz/",
+    "definition": "冰箱（复数）",
+    "definition_en": "fridges (plural)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "frigerat", "type": "root", "phon": "ˈfrɪdʒəreɪt", "meaning": "使变冷（拉丁词根 frigus 冷）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "表示物/施事者（名词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "regards",
+    "valid": true,
+    "phonetic": "/rɪˈɡɑːdz/",
+    "definition": "问候；致意；关注",
+    "definition_en": "good wishes; to consider",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "gard", "type": "root", "phon": "ˈɡɑːd", "meaning": "看；注视（词根）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "regularly",
+    "valid": true,
+    "phonetic": "/ˈreɡjələli/",
+    "definition": "定期地；有规律地",
+    "definition_en": "at regular intervals; usually",
+    "segments": [
+      { "text": "regular", "type": "root", "phon": "ˈreɡjələ", "meaning": "规则的；定期的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "rein",
+    "valid": true,
+    "phonetic": "/reɪn/",
+    "definition": "缰绳；控制",
+    "definition_en": "a strap to control a horse; to control",
+    "segments": [
+      { "text": "rein", "type": "root", "phon": "reɪn", "meaning": "缰绳" }
+    ]
+  },
+  {
+    "word": "reis",
+    "valid": false,
+    "reason": "OCR 噪声/非标准英语词"
+  },
+  {
+    "word": "remain",
+    "valid": true,
+    "phonetic": "/rɪˈmeɪn/",
+    "definition": "保持；剩下；停留",
+    "definition_en": "to stay; to be left over",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "main", "type": "root", "phon": "ˈmeɪn", "meaning": "停留（拉丁词根 manere 停留）" }
+    ]
+  },
+  {
+    "word": "remember",
+    "valid": true,
+    "phonetic": "/rɪˈmembə/",
+    "definition": "记得；记住",
+    "definition_en": "to recall; to keep in mind",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "member", "type": "root", "phon": "ˈmembə", "meaning": "记忆（拉丁词根 memor 记得）" }
+    ]
+  },
+  {
+    "word": "remembered",
+    "valid": true,
+    "phonetic": "/rɪˈmembəd/",
+    "definition": "记得（过去式/过去分词）",
+    "definition_en": "recalled (past tense)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "member", "type": "root", "phon": "ˈmembə", "meaning": "记忆（拉丁词根 memor 记得）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "remembers",
+    "valid": true,
+    "phonetic": "/rɪˈmembəz/",
+    "definition": "记得（第三人称单数）",
+    "definition_en": "recalls (3rd person singular)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "member", "type": "root", "phon": "ˈmembə", "meaning": "记忆（拉丁词根 memor 记得）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "renee",
+    "valid": false,
+    "reason": "专有名词/人名"
+  },
+  {
+    "word": "rep",
+    "valid": true,
+    "phonetic": "/rep/",
+    "definition": "代表（销售代表）；一组重复动作",
+    "definition_en": "a representative; a repetition",
+    "segments": [
+      { "text": "rep", "type": "root", "phon": "rep", "meaning": "代表（representative 缩略）" }
+    ]
+  },
+  {
+    "word": "repair",
+    "valid": true,
+    "phonetic": "/rɪˈpeə/",
+    "definition": "修理；修复",
+    "definition_en": "to fix; to mend",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "pair", "type": "root", "phon": "ˈpeə", "meaning": "准备/整理（拉丁词根 parare）" }
+    ]
+  },
+  {
+    "word": "repaired",
+    "valid": true,
+    "phonetic": "/rɪˈpeəd/",
+    "definition": "修理（过去式/过去分词）",
+    "definition_en": "fixed (past tense)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "pair", "type": "root", "phon": "ˈpeə", "meaning": "准备/整理（拉丁词根 parare）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "repairing",
+    "valid": true,
+    "phonetic": "/rɪˈpeərɪŋ/",
+    "definition": "修理（现在分词）",
+    "definition_en": "fixing (present participle)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "pair", "type": "root", "phon": "ˈpeə", "meaning": "准备/整理（拉丁词根 parare）" },
+      { "text": "ing", "type": "suffix", "phon": "rɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "repairs",
+    "valid": true,
+    "phonetic": "/rɪˈpeəz/",
+    "definition": "修理（复数/第三人称单数）",
+    "definition_en": "fixes (plural/3rd person)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；回（前缀）" },
+      { "text": "pair", "type": "root", "phon": "ˈpeə", "meaning": "准备/整理（拉丁词根 parare）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "report",
+    "valid": true,
+    "phonetic": "/rɪˈpɔːt/",
+    "definition": "报告；报道",
+    "definition_en": "an account; to give information",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back（前缀）" },
+      { "text": "port", "type": "root", "phon": "ˈpɔːt", "meaning": "携带（拉丁词根 portare）" }
+    ]
+  },
+  {
+    "word": "reporter",
+    "valid": true,
+    "phonetic": "/rɪˈpɔːtə/",
+    "definition": "记者；报道者",
+    "definition_en": "a journalist",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back（前缀）" },
+      { "text": "port", "type": "root", "phon": "ˈpɔːt", "meaning": "携带（拉丁词根 portare）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人（施事者后缀）" }
+    ]
+  },
+  {
+    "word": "reporters",
+    "valid": true,
+    "phonetic": "/rɪˈpɔːtəz/",
+    "definition": "记者（复数）",
+    "definition_en": "journalists (plural)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back（前缀）" },
+      { "text": "port", "type": "root", "phon": "ˈpɔːt", "meaning": "携带（拉丁词根 portare）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人（施事者后缀）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "representatives",
+    "valid": true,
+    "phonetic": "/ˌreprɪˈzentətɪvz/",
+    "definition": "代表（复数）",
+    "definition_en": "representatives (plural)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌre", "meaning": "再次；回（前缀）" },
+      { "text": "present", "type": "root", "phon": "prɪˈzent", "meaning": "呈现；出席（词根）" },
+      { "text": "ative", "type": "suffix", "phon": "ətɪv", "meaning": "表示具…性质/人（名词/形容词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "reps",
+    "valid": true,
+    "phonetic": "/reps/",
+    "definition": "代表/重复动作（复数）",
+    "definition_en": "representatives or repetitions (plural)",
+    "segments": [
+      { "text": "rep", "type": "root", "phon": "rep", "meaning": "代表（representative 缩略）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "responses",
+    "valid": true,
+    "phonetic": "/rɪˈspɒnsɪz/",
+    "definition": "回答；反应（复数）",
+    "definition_en": "replies; reactions (plural)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back（前缀）" },
+      { "text": "spons", "type": "root", "phon": "ˈspɒns", "meaning": "承诺/回应（拉丁词根 spondere）" },
+      { "text": "e", "type": "suffix", "phon": "", "meaning": "构词词尾（不发音）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "rest",
+    "valid": true,
+    "phonetic": "/rest/",
+    "definition": "休息；其余",
+    "definition_en": "to relax; the remainder",
+    "segments": [
+      { "text": "rest", "type": "root", "phon": "rest", "meaning": "休息；其余" }
+    ]
+  },
+  {
+    "word": "restaurant",
+    "valid": true,
+    "phonetic": "/ˈrestrɒnt/",
+    "definition": "餐馆；饭店",
+    "definition_en": "a place to eat meals",
+    "segments": [
+      { "text": "restaurant", "type": "root", "phon": "ˈrestrɒnt", "meaning": "餐馆（源自法语 restaurer 恢复）" }
+    ]
+  },
+  {
+    "word": "retire",
+    "valid": true,
+    "phonetic": "/rɪˈtaɪə/",
+    "definition": "退休；退下",
+    "definition_en": "to stop working; to withdraw",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back（前缀）" },
+      { "text": "tire", "type": "root", "phon": "ˈtaɪə", "meaning": "拉/退（源自法语 tirer 拉）" }
+    ]
+  },
+  {
+    "word": "retired",
+    "valid": true,
+    "phonetic": "/rɪˈtaɪəd/",
+    "definition": "退休的（过去式/过去分词）",
+    "definition_en": "no longer working (past tense)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back（前缀）" },
+      { "text": "tire", "type": "root", "phon": "ˈtaɪə", "meaning": "拉/退（源自法语 tirer 拉）" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "retiring",
+    "valid": true,
+    "phonetic": "/rɪˈtaɪərɪŋ/",
+    "definition": "退休（现在分词）；腼腆的",
+    "definition_en": "retiring (present participle); shy",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back（前缀）" },
+      { "text": "tir", "type": "root", "phon": "ˈtaɪ", "meaning": "拉/退（源自法语 tirer 拉）" },
+      { "text": "ing", "type": "suffix", "phon": "ərɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "return",
+    "valid": true,
+    "phonetic": "/rɪˈtɜːn/",
+    "definition": "返回；归还",
+    "definition_en": "to come back; to give back",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back（前缀）" },
+      { "text": "turn", "type": "root", "phon": "ˈtɜːn", "meaning": "转；转动（词根）" }
+    ]
+  },
+  {
+    "word": "returned",
+    "valid": true,
+    "phonetic": "/rɪˈtɜːnd/",
+    "definition": "返回（过去式/过去分词）",
+    "definition_en": "came back (past tense)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back（前缀）" },
+      { "text": "turn", "type": "root", "phon": "ˈtɜːn", "meaning": "转；转动（词根）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

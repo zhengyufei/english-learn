@@ -1,0 +1,362 @@
+[
+  {
+    "word": "loneliness",
+    "valid": true,
+    "phonetic": "/ˈləʊnlinəs/",
+    "definition": "孤独；寂寞",
+    "definition_en": "the state of being alone and feeling sad about it",
+    "segments": [
+      { "text": "lone", "type": "root", "phon": "ləʊn", "meaning": "孤单的" },
+      { "text": "li", "type": "suffix", "phon": "li", "meaning": "形容词后缀(lonely中的-ly)" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "longing",
+    "valid": true,
+    "phonetic": "/ˈlɒŋɪŋ/",
+    "definition": "渴望；热望",
+    "definition_en": "a strong feeling of wanting something",
+    "segments": [
+      { "text": "long", "type": "root", "phon": "lɒŋ", "meaning": "渴望(动词)" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词后缀，表动作或状态" }
+    ]
+  },
+  {
+    "word": "longitudinal",
+    "valid": true,
+    "phonetic": "/ˌlɒŋɡɪˈtjuːdɪnəl/",
+    "definition": "纵向的；经度的",
+    "definition_en": "running lengthwise; relating to longitude",
+    "segments": [
+      { "text": "longi", "type": "root", "phon": "lɒŋɡɪ", "meaning": "长的(拉丁longus)" },
+      { "text": "tud", "type": "root", "phon": "tjuːd", "meaning": "表状态(拉丁-tudo)" },
+      { "text": "in", "type": "connector", "phon": "ɪn", "meaning": "连接成分" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "lookout",
+    "valid": true,
+    "phonetic": "/ˈlʊkaʊt/",
+    "definition": "瞭望；警戒；瞭望者",
+    "definition_en": "a place for watching or a person who keeps watch",
+    "segments": [
+      { "text": "look", "type": "root", "phon": "lʊk", "meaning": "看" },
+      { "text": "out", "type": "root", "phon": "aʊt", "meaning": "向外" }
+    ]
+  },
+  {
+    "word": "loom",
+    "valid": true,
+    "phonetic": "/luːm/",
+    "definition": "隐约浮现；织布机",
+    "definition_en": "to appear as a large unclear shape; a weaving machine",
+    "segments": [
+      { "text": "loom", "type": "root", "phon": "luːm", "meaning": "隐约浮现；织布机" }
+    ]
+  },
+  {
+    "word": "loomed",
+    "valid": true,
+    "phonetic": "/luːmd/",
+    "definition": "隐约浮现(过去式)",
+    "definition_en": "appeared as a large unclear shape (past tense)",
+    "segments": [
+      { "text": "loom", "type": "root", "phon": "luːm", "meaning": "隐约浮现" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "lord",
+    "valid": true,
+    "phonetic": "/lɔːd/",
+    "definition": "君主；贵族；上帝",
+    "definition_en": "a ruler, noble, or master",
+    "segments": [
+      { "text": "lord", "type": "root", "phon": "lɔːd", "meaning": "君主；贵族" }
+    ]
+  },
+  {
+    "word": "lorries",
+    "valid": true,
+    "phonetic": "/ˈlɒriz/",
+    "definition": "卡车(复数)",
+    "definition_en": "large vehicles for carrying goods (plural)",
+    "segments": [
+      { "text": "lorri", "type": "root", "phon": "lɒri", "meaning": "卡车(lorry)" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "losses",
+    "valid": true,
+    "phonetic": "/ˈlɒsɪz/",
+    "definition": "损失(复数)",
+    "definition_en": "the states of having lost something (plural)",
+    "segments": [
+      { "text": "loss", "type": "root", "phon": "lɒs", "meaning": "损失" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "lovable",
+    "valid": true,
+    "phonetic": "/ˈlʌvəbl/",
+    "definition": "可爱的；惹人喜爱的",
+    "definition_en": "easy to love",
+    "segments": [
+      { "text": "lov", "type": "root", "phon": "lʌv", "meaning": "爱" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "形容词后缀，表能够的" }
+    ]
+  },
+  {
+    "word": "lowest",
+    "valid": true,
+    "phonetic": "/ˈləʊɪst/",
+    "definition": "最低的",
+    "definition_en": "the most low",
+    "segments": [
+      { "text": "low", "type": "root", "phon": "ləʊ", "meaning": "低的" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级后缀" }
+    ]
+  },
+  {
+    "word": "lowly",
+    "valid": true,
+    "phonetic": "/ˈləʊli/",
+    "definition": "卑微的；地位低的",
+    "definition_en": "low in rank or status; humble",
+    "segments": [
+      { "text": "low", "type": "root", "phon": "ləʊ", "meaning": "低的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "loyal",
+    "valid": true,
+    "phonetic": "/ˈlɔɪəl/",
+    "definition": "忠诚的",
+    "definition_en": "faithful and devoted",
+    "segments": [
+      { "text": "loyal", "type": "root", "phon": "lɔɪəl", "meaning": "忠诚的" }
+    ]
+  },
+  {
+    "word": "lull",
+    "valid": true,
+    "phonetic": "/lʌl/",
+    "definition": "使平静；暂歇",
+    "definition_en": "to calm; a temporary pause in activity",
+    "segments": [
+      { "text": "lull", "type": "root", "phon": "lʌl", "meaning": "使平静；暂歇" }
+    ]
+  },
+  {
+    "word": "lulls",
+    "valid": true,
+    "phonetic": "/lʌlz/",
+    "definition": "使平静(第三人称单数)；暂歇(复数)",
+    "definition_en": "calms; temporary pauses (plural/3rd person)",
+    "segments": [
+      { "text": "lull", "type": "root", "phon": "lʌl", "meaning": "使平静；暂歇" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "lunar",
+    "valid": true,
+    "phonetic": "/ˈluːnə/",
+    "definition": "月球的；月亮的",
+    "definition_en": "relating to the moon",
+    "segments": [
+      { "text": "lun", "type": "root", "phon": "luːn", "meaning": "月亮(拉丁luna)" },
+      { "text": "ar", "type": "suffix", "phon": "ə", "meaning": "形容词后缀，表关于…的" }
+    ]
+  },
+  {
+    "word": "lunches",
+    "valid": true,
+    "phonetic": "/ˈlʌntʃɪz/",
+    "definition": "午餐(复数)",
+    "definition_en": "midday meals (plural)",
+    "segments": [
+      { "text": "lunch", "type": "root", "phon": "lʌntʃ", "meaning": "午餐" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "lure",
+    "valid": true,
+    "phonetic": "/ljʊə/",
+    "definition": "引诱；诱饵",
+    "definition_en": "to tempt or attract; a bait",
+    "segments": [
+      { "text": "lure", "type": "root", "phon": "ljʊə", "meaning": "引诱；诱饵" }
+    ]
+  },
+  {
+    "word": "lures",
+    "valid": true,
+    "phonetic": "/ljʊəz/",
+    "definition": "引诱(第三人称单数)；诱饵(复数)",
+    "definition_en": "tempts; baits (plural/3rd person)",
+    "segments": [
+      { "text": "lure", "type": "root", "phon": "ljʊə", "meaning": "引诱；诱饵" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "lurk",
+    "valid": true,
+    "phonetic": "/lɜːk/",
+    "definition": "潜伏；埋伏",
+    "definition_en": "to wait hidden, especially with bad intent",
+    "segments": [
+      { "text": "lurk", "type": "root", "phon": "lɜːk", "meaning": "潜伏" }
+    ]
+  },
+  {
+    "word": "lurking",
+    "valid": true,
+    "phonetic": "/ˈlɜːkɪŋ/",
+    "definition": "潜伏(现在分词)",
+    "definition_en": "waiting hidden (present participle)",
+    "segments": [
+      { "text": "lurk", "type": "root", "phon": "lɜːk", "meaning": "潜伏" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "luscious",
+    "valid": true,
+    "phonetic": "/ˈlʌʃəs/",
+    "definition": "甘美的；美味的；诱人的",
+    "definition_en": "having a rich, sweet taste; very attractive",
+    "segments": [
+      { "text": "lusci", "type": "root", "phon": "lʌʃ", "meaning": "甘美的" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀，表充满…的" }
+    ]
+  },
+  {
+    "word": "luxury",
+    "valid": true,
+    "phonetic": "/ˈlʌkʃəri/",
+    "definition": "奢侈；豪华",
+    "definition_en": "great comfort and expensive living",
+    "segments": [
+      { "text": "luxur", "type": "root", "phon": "lʌkʃər", "meaning": "奢华(拉丁luxuria)" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "madden",
+    "valid": true,
+    "phonetic": "/ˈmædn/",
+    "definition": "使发狂；激怒",
+    "definition_en": "to make very angry or insane",
+    "segments": [
+      { "text": "mad", "type": "root", "phon": "mæd", "meaning": "疯狂的；愤怒的" },
+      { "text": "den", "type": "suffix", "phon": "dn", "meaning": "动词后缀，表使…变得" }
+    ]
+  },
+  {
+    "word": "magnetized",
+    "valid": true,
+    "phonetic": "/ˈmæɡnɪtaɪzd/",
+    "definition": "磁化的；被吸引的(过去式)",
+    "definition_en": "made magnetic; strongly attracted (past tense)",
+    "segments": [
+      { "text": "magnet", "type": "root", "phon": "mæɡnɪt", "meaning": "磁铁" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "动词后缀，表使…化" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "magnitude",
+    "valid": true,
+    "phonetic": "/ˈmæɡnɪtjuːd/",
+    "definition": "大小；重要性；震级",
+    "definition_en": "great size or importance",
+    "segments": [
+      { "text": "magn", "type": "root", "phon": "mæɡn", "meaning": "大的(拉丁magnus)" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "tude", "type": "suffix", "phon": "tjuːd", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "magpie",
+    "valid": true,
+    "phonetic": "/ˈmæɡpaɪ/",
+    "definition": "喜鹊",
+    "definition_en": "a black-and-white bird known for collecting objects",
+    "segments": [
+      { "text": "magpie", "type": "root", "phon": "mæɡpaɪ", "meaning": "喜鹊" }
+    ]
+  },
+  {
+    "word": "mahout",
+    "valid": true,
+    "phonetic": "/məˈhaʊt/",
+    "definition": "驯象人；象夫",
+    "definition_en": "a person who drives and keeps an elephant",
+    "segments": [
+      { "text": "mahout", "type": "root", "phon": "məhaʊt", "meaning": "驯象人" }
+    ]
+  },
+  {
+    "word": "maiden",
+    "valid": true,
+    "phonetic": "/ˈmeɪdn/",
+    "definition": "少女；首次的",
+    "definition_en": "a young unmarried woman; first of its kind",
+    "segments": [
+      { "text": "maid", "type": "root", "phon": "meɪd", "meaning": "少女" },
+      { "text": "en", "type": "suffix", "phon": "n", "meaning": "名词后缀(指小)" }
+    ]
+  },
+  {
+    "word": "maidservant",
+    "valid": true,
+    "phonetic": "/ˈmeɪdsɜːvənt/",
+    "definition": "女仆；侍女",
+    "definition_en": "a female servant",
+    "segments": [
+      { "text": "maid", "type": "root", "phon": "meɪd", "meaning": "少女；女仆" },
+      { "text": "serv", "type": "root", "phon": "sɜːv", "meaning": "服务(拉丁servire)" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "名词后缀，表做…的人" }
+    ]
+  },
+  {
+    "word": "mail",
+    "valid": true,
+    "phonetic": "/meɪl/",
+    "definition": "邮件；邮寄",
+    "definition_en": "letters and packages sent by post",
+    "segments": [
+      { "text": "mail", "type": "root", "phon": "meɪl", "meaning": "邮件" }
+    ]
+  },
+  {
+    "word": "mainframe",
+    "valid": true,
+    "phonetic": "/ˈmeɪnfreɪm/",
+    "definition": "大型主机；主机",
+    "definition_en": "a large powerful computer",
+    "segments": [
+      { "text": "main", "type": "root", "phon": "meɪn", "meaning": "主要的" },
+      { "text": "frame", "type": "root", "phon": "freɪm", "meaning": "框架；机架" }
+    ]
+  },
+  {
+    "word": "mainland",
+    "valid": true,
+    "phonetic": "/ˈmeɪnlənd/",
+    "definition": "大陆；本土",
+    "definition_en": "the main landmass of a country, not its islands",
+    "segments": [
+      { "text": "main", "type": "root", "phon": "meɪn", "meaning": "主要的" },
+      { "text": "land", "type": "root", "phon": "lænd", "meaning": "陆地" }
+    ]
+  }
+]

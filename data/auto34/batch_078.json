@@ -1,0 +1,360 @@
+[
+  {
+    "word": "plight",
+    "valid": true,
+    "phonetic": "/plaɪt/",
+    "definition": "困境；苦境",
+    "definition_en": "a difficult or unfortunate situation",
+    "segments": [
+      { "text": "plight", "type": "root", "phon": "plaɪt", "meaning": "困境" }
+    ]
+  },
+  {
+    "word": "plotted",
+    "valid": true,
+    "phonetic": "/ˈplɒtɪd/",
+    "definition": "密谋；标绘（过去式）",
+    "definition_en": "planned secretly; marked on a chart (past tense)",
+    "segments": [
+      { "text": "plott", "type": "root", "phon": "plɒt", "meaning": "密谋；标绘" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "plotting",
+    "valid": true,
+    "phonetic": "/ˈplɒtɪŋ/",
+    "definition": "密谋；标绘（现在分词）",
+    "definition_en": "planning secretly; charting (present participle)",
+    "segments": [
+      { "text": "plott", "type": "root", "phon": "plɒt", "meaning": "密谋；标绘" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "plum",
+    "valid": true,
+    "phonetic": "/plʌm/",
+    "definition": "李子；梅子",
+    "definition_en": "a soft round fruit with a stone",
+    "segments": [
+      { "text": "plum", "type": "root", "phon": "plʌm", "meaning": "李子" }
+    ]
+  },
+  {
+    "word": "plumbers",
+    "valid": true,
+    "phonetic": "/ˈplʌməz/",
+    "definition": "管道工（复数）",
+    "definition_en": "people who install and repair pipes (plural)",
+    "segments": [
+      { "text": "plumb", "type": "root", "phon": "plʌm", "meaning": "铅；管道" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "plunge",
+    "valid": true,
+    "phonetic": "/plʌndʒ/",
+    "definition": "猛跳；骤降；插入",
+    "definition_en": "to jump or dive suddenly into something",
+    "segments": [
+      { "text": "plunge", "type": "root", "phon": "plʌndʒ", "meaning": "猛跳；插入" }
+    ]
+  },
+  {
+    "word": "plunged",
+    "valid": true,
+    "phonetic": "/plʌndʒd/",
+    "definition": "猛跳；骤降（过去式）",
+    "definition_en": "jumped or dived suddenly (past tense)",
+    "segments": [
+      { "text": "plunge", "type": "root", "phon": "plʌndʒ", "meaning": "猛跳；插入" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "plunges",
+    "valid": true,
+    "phonetic": "/ˈplʌndʒɪz/",
+    "definition": "猛跳；骤降（第三人称单数/复数）",
+    "definition_en": "jumps or dives suddenly (third person singular / plural)",
+    "segments": [
+      { "text": "plunge", "type": "root", "phon": "plʌndʒ", "meaning": "猛跳；插入" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "plunging",
+    "valid": true,
+    "phonetic": "/ˈplʌndʒɪŋ/",
+    "definition": "猛跳；骤降（现在分词）",
+    "definition_en": "jumping or diving suddenly (present participle)",
+    "segments": [
+      { "text": "plung", "type": "root", "phon": "plʌndʒ", "meaning": "猛跳；插入" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "ply",
+    "valid": true,
+    "phonetic": "/plaɪ/",
+    "definition": "厚度层；定期往返；运用",
+    "definition_en": "a layer or thickness; to travel regularly; to use diligently",
+    "segments": [
+      { "text": "ply", "type": "root", "phon": "plaɪ", "meaning": "层；往返" }
+    ]
+  },
+  {
+    "word": "pneumatic",
+    "valid": true,
+    "phonetic": "/njuːˈmætɪk/",
+    "definition": "气动的；充气的",
+    "definition_en": "operated by or filled with air or gas",
+    "segments": [
+      { "text": "pneumat", "type": "root", "phon": "njuːˈmæt", "meaning": "气；呼吸" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "pockets",
+    "valid": true,
+    "phonetic": "/ˈpɒkɪts/",
+    "definition": "口袋（复数）",
+    "definition_en": "small bags sewn into clothing (plural)",
+    "segments": [
+      { "text": "pocket", "type": "root", "phon": "ˈpɒkɪt", "meaning": "口袋" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pointing",
+    "valid": true,
+    "phonetic": "/ˈpɔɪntɪŋ/",
+    "definition": "指向（现在分词）",
+    "definition_en": "directing attention by extending a finger (present participle)",
+    "segments": [
+      { "text": "point", "type": "root", "phon": "pɔɪnt", "meaning": "指；点" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "poison",
+    "valid": true,
+    "phonetic": "/ˈpɔɪzən/",
+    "definition": "毒药；使中毒",
+    "definition_en": "a substance that causes harm or death; to harm with poison",
+    "segments": [
+      { "text": "poison", "type": "root", "phon": "ˈpɔɪzən", "meaning": "毒药" }
+    ]
+  },
+  {
+    "word": "poisoned",
+    "valid": true,
+    "phonetic": "/ˈpɔɪzənd/",
+    "definition": "使中毒；下毒（过去式）",
+    "definition_en": "harmed or killed with poison (past tense)",
+    "segments": [
+      { "text": "poison", "type": "root", "phon": "ˈpɔɪzən", "meaning": "毒药" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "poisonous",
+    "valid": true,
+    "phonetic": "/ˈpɔɪzənəs/",
+    "definition": "有毒的",
+    "definition_en": "containing poison; causing harm",
+    "segments": [
+      { "text": "poison", "type": "root", "phon": "ˈpɔɪzən", "meaning": "毒药" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "充满……的（形容词）" }
+    ]
+  },
+  {
+    "word": "poisons",
+    "valid": true,
+    "phonetic": "/ˈpɔɪzənz/",
+    "definition": "毒药（复数）；下毒（第三人称单数）",
+    "definition_en": "poisonous substances (plural); poisons (third person singular)",
+    "segments": [
+      { "text": "poison", "type": "root", "phon": "ˈpɔɪzən", "meaning": "毒药" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "policies",
+    "valid": true,
+    "phonetic": "/ˈpɒləsiz/",
+    "definition": "政策；保单（复数）",
+    "definition_en": "courses of action; insurance contracts (plural)",
+    "segments": [
+      { "text": "polic", "type": "root", "phon": "ˈpɒləs", "meaning": "政策" },
+      { "text": "ies", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "polished",
+    "valid": true,
+    "phonetic": "/ˈpɒlɪʃt/",
+    "definition": "擦亮的；优雅的（过去式/形容词）",
+    "definition_en": "made smooth and shiny; refined (past tense / adjective)",
+    "segments": [
+      { "text": "polish", "type": "root", "phon": "ˈpɒlɪʃ", "meaning": "擦亮" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/形容词" }
+    ]
+  },
+  {
+    "word": "politely",
+    "valid": true,
+    "phonetic": "/pəˈlaɪtli/",
+    "definition": "礼貌地",
+    "definition_en": "in a courteous and respectful manner",
+    "segments": [
+      { "text": "polite", "type": "root", "phon": "pəˈlaɪt", "meaning": "礼貌的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "politicians",
+    "valid": true,
+    "phonetic": "/ˌpɒləˈtɪʃənz/",
+    "definition": "政治家；政客（复数）",
+    "definition_en": "people involved in politics (plural)",
+    "segments": [
+      { "text": "politic", "type": "root", "phon": "ˈpɒlətɪk", "meaning": "政治" },
+      { "text": "ian", "type": "suffix", "phon": "ɪʃən", "meaning": "从事……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pollute",
+    "valid": true,
+    "phonetic": "/pəˈluːt/",
+    "definition": "污染",
+    "definition_en": "to make dirty or contaminate",
+    "segments": [
+      { "text": "pollute", "type": "root", "phon": "pəˈluːt", "meaning": "污染" }
+    ]
+  },
+  {
+    "word": "polluting",
+    "valid": true,
+    "phonetic": "/pəˈluːtɪŋ/",
+    "definition": "污染（现在分词）",
+    "definition_en": "contaminating (present participle)",
+    "segments": [
+      { "text": "pollut", "type": "root", "phon": "pəˈluːt", "meaning": "污染" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "pollution",
+    "valid": true,
+    "phonetic": "/pəˈluːʃən/",
+    "definition": "污染；污染物",
+    "definition_en": "the presence of harmful substances in the environment",
+    "segments": [
+      { "text": "pollut", "type": "root", "phon": "pəˈluːt", "meaning": "污染" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "动作/状态（名词）" }
+    ]
+  },
+  {
+    "word": "popularity",
+    "valid": true,
+    "phonetic": "/ˌpɒpjuˈlærəti/",
+    "definition": "受欢迎；普及",
+    "definition_en": "the state of being liked by many people",
+    "segments": [
+      { "text": "popular", "type": "root", "phon": "ˈpɒpjʊlə", "meaning": "受欢迎的；大众的" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "性质/状态（名词）" }
+    ]
+  },
+  {
+    "word": "popularly",
+    "valid": true,
+    "phonetic": "/ˈpɒpjʊləli/",
+    "definition": "普遍地；通俗地",
+    "definition_en": "by or among the general public; commonly",
+    "segments": [
+      { "text": "popular", "type": "root", "phon": "ˈpɒpjʊlə", "meaning": "受欢迎的；大众的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "populated",
+    "valid": true,
+    "phonetic": "/ˈpɒpjuleɪtɪd/",
+    "definition": "有人居住的；居住于（过去式）",
+    "definition_en": "inhabited; lived in (past tense / adjective)",
+    "segments": [
+      { "text": "popul", "type": "root", "phon": "ˈpɒpjʊl", "meaning": "人民" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "使……（动词）" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "population",
+    "valid": true,
+    "phonetic": "/ˌpɒpjuˈleɪʃən/",
+    "definition": "人口；全体居民",
+    "definition_en": "all the people living in an area",
+    "segments": [
+      { "text": "popul", "type": "root", "phon": "ˈpɒpjʊl", "meaning": "人民" },
+      { "text": "ation", "type": "suffix", "phon": "ˈleɪʃən", "meaning": "动作/状态（名词）" }
+    ]
+  },
+  {
+    "word": "pork",
+    "valid": true,
+    "phonetic": "/pɔːk/",
+    "definition": "猪肉",
+    "definition_en": "meat from a pig",
+    "segments": [
+      { "text": "pork", "type": "root", "phon": "pɔːk", "meaning": "猪肉" }
+    ]
+  },
+  {
+    "word": "porpoise",
+    "valid": true,
+    "phonetic": "/ˈpɔːpəs/",
+    "definition": "鼠海豚",
+    "definition_en": "a small whale-like sea mammal",
+    "segments": [
+      { "text": "porpoise", "type": "root", "phon": "ˈpɔːpəs", "meaning": "鼠海豚" }
+    ]
+  },
+  {
+    "word": "porpoises",
+    "valid": true,
+    "phonetic": "/ˈpɔːpəsɪz/",
+    "definition": "鼠海豚（复数）",
+    "definition_en": "small whale-like sea mammals (plural)",
+    "segments": [
+      { "text": "porpoise", "type": "root", "phon": "ˈpɔːpəs", "meaning": "鼠海豚" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "portfolio",
+    "valid": true,
+    "phonetic": "/pɔːtˈfəʊliəʊ/",
+    "definition": "公文包；作品集；投资组合",
+    "definition_en": "a case for documents; a collection of works or investments",
+    "segments": [
+      { "text": "port", "type": "root", "phon": "pɔːt", "meaning": "携带" },
+      { "text": "folio", "type": "root", "phon": "ˈfəʊliəʊ", "meaning": "纸页" }
+    ]
+  },
+  {
+    "word": "portrayed",
+    "valid": true,
+    "phonetic": "/pɔːˈtreɪd/",
+    "definition": "描绘；扮演（过去式）",
+    "definition_en": "depicted or represented (past tense)",
+    "segments": [
+      { "text": "portray", "type": "root", "phon": "pɔːˈtreɪ", "meaning": "描绘" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  }
+]

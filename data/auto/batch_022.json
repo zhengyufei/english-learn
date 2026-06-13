@@ -1,0 +1,305 @@
+[
+  {
+    "word": "housewives",
+    "valid": true,
+    "phonetic": "/ˈhaʊswaɪvz/",
+    "definition": "家庭主妇（复数）",
+    "definition_en": "married women who manage a home (plural)",
+    "segments": [
+      { "text": "house", "type": "root", "phon": "haʊs", "meaning": "房屋；家" },
+      { "text": "wive", "type": "root", "phon": "waɪv", "meaning": "妻子（wife的复数形式词干）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "housework",
+    "valid": true,
+    "phonetic": "/ˈhaʊswɜːk/",
+    "definition": "家务",
+    "definition_en": "work done in running a home",
+    "segments": [
+      { "text": "house", "type": "root", "phon": "haʊs", "meaning": "房屋；家" },
+      { "text": "work", "type": "root", "phon": "wɜːk", "meaning": "工作" }
+    ]
+  },
+  {
+    "word": "how",
+    "valid": true,
+    "phonetic": "/haʊ/",
+    "definition": "怎样；如何",
+    "definition_en": "in what way or manner",
+    "segments": [
+      { "text": "how", "type": "root", "phon": "haʊ", "meaning": "怎样；如何" }
+    ]
+  },
+  {
+    "word": "hundred",
+    "valid": true,
+    "phonetic": "/ˈhʌndrəd/",
+    "definition": "一百",
+    "definition_en": "the number 100",
+    "segments": [
+      { "text": "hundred", "type": "root", "phon": "ˈhʌndrəd", "meaning": "一百" }
+    ]
+  },
+  {
+    "word": "hundreds",
+    "valid": true,
+    "phonetic": "/ˈhʌndrədz/",
+    "definition": "数百",
+    "definition_en": "many hundreds; large numbers",
+    "segments": [
+      { "text": "hundred", "type": "root", "phon": "ˈhʌndrəd", "meaning": "一百" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hungry",
+    "valid": true,
+    "phonetic": "/ˈhʌŋɡri/",
+    "definition": "饥饿的",
+    "definition_en": "feeling the need to eat",
+    "segments": [
+      { "text": "hungr", "type": "root", "phon": "ˈhʌŋɡr", "meaning": "饥饿（hunger词干）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "hurriedly",
+    "valid": true,
+    "phonetic": "/ˈhʌrɪdli/",
+    "definition": "匆忙地",
+    "definition_en": "in a hurried way",
+    "segments": [
+      { "text": "hurri", "type": "root", "phon": "ˈhʌri", "meaning": "匆忙（hurry词干）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "形容词/过去分词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，……地" }
+    ]
+  },
+  {
+    "word": "hurry",
+    "valid": true,
+    "phonetic": "/ˈhʌri/",
+    "definition": "匆忙；赶快",
+    "definition_en": "to move or act quickly",
+    "segments": [
+      { "text": "hurry", "type": "root", "phon": "ˈhʌri", "meaning": "匆忙；赶快" }
+    ]
+  },
+  {
+    "word": "hurrying",
+    "valid": true,
+    "phonetic": "/ˈhʌriɪŋ/",
+    "definition": "匆忙（现在分词）",
+    "definition_en": "moving or acting quickly (present participle)",
+    "segments": [
+      { "text": "hurry", "type": "root", "phon": "ˈhʌri", "meaning": "匆忙；赶快" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "hurt",
+    "valid": true,
+    "phonetic": "/hɜːt/",
+    "definition": "伤害；疼痛",
+    "definition_en": "to cause pain or injury",
+    "segments": [
+      { "text": "hurt", "type": "root", "phon": "hɜːt", "meaning": "伤害；疼痛" }
+    ]
+  },
+  {
+    "word": "husband",
+    "valid": true,
+    "phonetic": "/ˈhʌzbənd/",
+    "definition": "丈夫",
+    "definition_en": "a married man",
+    "segments": [
+      { "text": "husband", "type": "root", "phon": "ˈhʌzbənd", "meaning": "丈夫" }
+    ]
+  },
+  {
+    "word": "ice",
+    "valid": true,
+    "phonetic": "/aɪs/",
+    "definition": "冰",
+    "definition_en": "frozen water",
+    "segments": [
+      { "text": "ice", "type": "root", "phon": "aɪs", "meaning": "冰" }
+    ]
+  },
+  {
+    "word": "idea",
+    "valid": true,
+    "phonetic": "/aɪˈdɪə/",
+    "definition": "想法；主意",
+    "definition_en": "a thought or plan",
+    "segments": [
+      { "text": "idea", "type": "root", "phon": "aɪˈdɪə", "meaning": "想法；主意" }
+    ]
+  },
+  {
+    "word": "if",
+    "valid": true,
+    "phonetic": "/ɪf/",
+    "definition": "如果",
+    "definition_en": "on the condition that",
+    "segments": [
+      { "text": "if", "type": "root", "phon": "ɪf", "meaning": "如果" }
+    ]
+  },
+  {
+    "word": "ilk",
+    "valid": true,
+    "phonetic": "/ɪlk/",
+    "definition": "同类；种类",
+    "definition_en": "a type or kind",
+    "segments": [
+      { "text": "ilk", "type": "root", "phon": "ɪlk", "meaning": "同类；种类" }
+    ]
+  },
+  {
+    "word": "ill",
+    "valid": true,
+    "phonetic": "/ɪl/",
+    "definition": "生病的",
+    "definition_en": "not in good health; sick",
+    "segments": [
+      { "text": "ill", "type": "root", "phon": "ɪl", "meaning": "生病的" }
+    ]
+  },
+  {
+    "word": "immediately",
+    "valid": true,
+    "phonetic": "/ɪˈmiːdiətli/",
+    "definition": "立即；马上",
+    "definition_en": "at once; without delay",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪ", "meaning": "否定/强调前缀（in-变体）" },
+      { "text": "mediate", "type": "root", "phon": "ˈmiːdiət", "meaning": "中间的（medi-，中间）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，……地" }
+    ]
+  },
+  {
+    "word": "impossible",
+    "valid": true,
+    "phonetic": "/ɪmˈpɒsəbl/",
+    "definition": "不可能的",
+    "definition_en": "not able to happen or be done",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "否定前缀，不（in-变体）" },
+      { "text": "possible", "type": "root", "phon": "ˈpɒsəbl", "meaning": "可能的" }
+    ]
+  },
+  {
+    "word": "ina",
+    "valid": false,
+    "reason": "OCR garbage / not a standalone word"
+  },
+  {
+    "word": "india",
+    "valid": false,
+    "reason": "proper noun (country name)"
+  },
+  {
+    "word": "indian",
+    "valid": true,
+    "phonetic": "/ˈɪndiən/",
+    "definition": "印度的；印度人",
+    "definition_en": "of India; a person from India",
+    "segments": [
+      { "text": "indi", "type": "root", "phon": "ˈɪndi", "meaning": "印度（India词干）" },
+      { "text": "an", "type": "suffix", "phon": "ən", "meaning": "……的；……人" }
+    ]
+  },
+  {
+    "word": "ing",
+    "valid": false,
+    "reason": "bare affix fragment, not a standalone word"
+  },
+  {
+    "word": "ink",
+    "valid": true,
+    "phonetic": "/ɪŋk/",
+    "definition": "墨水",
+    "definition_en": "colored liquid used for writing",
+    "segments": [
+      { "text": "ink", "type": "root", "phon": "ɪŋk", "meaning": "墨水" }
+    ]
+  },
+  {
+    "word": "inn",
+    "valid": true,
+    "phonetic": "/ɪn/",
+    "definition": "小旅馆；客栈",
+    "definition_en": "a small hotel or pub",
+    "segments": [
+      { "text": "inn", "type": "root", "phon": "ɪn", "meaning": "小旅馆；客栈" }
+    ]
+  },
+  {
+    "word": "instalment",
+    "valid": true,
+    "phonetic": "/ɪnˈstɔːlmənt/",
+    "definition": "分期付款；一部分",
+    "definition_en": "one of several payments or parts",
+    "segments": [
+      { "text": "instal", "type": "root", "phon": "ɪnˈstɔːl", "meaning": "安装；设置" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表行为/结果" }
+    ]
+  },
+  {
+    "word": "instalments",
+    "valid": true,
+    "phonetic": "/ɪnˈstɔːlmənts/",
+    "definition": "分期付款（复数）",
+    "definition_en": "payments or parts (plural)",
+    "segments": [
+      { "text": "instal", "type": "root", "phon": "ɪnˈstɔːl", "meaning": "安装；设置" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表行为/结果" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "instead",
+    "valid": true,
+    "phonetic": "/ɪnˈsted/",
+    "definition": "代替；反而",
+    "definition_en": "as an alternative; in place of",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在……中" },
+      { "text": "stead", "type": "root", "phon": "sted", "meaning": "位置；地方" }
+    ]
+  },
+  {
+    "word": "intelligent",
+    "valid": true,
+    "phonetic": "/ɪnˈtelɪdʒənt/",
+    "definition": "聪明的",
+    "definition_en": "having good understanding; clever",
+    "segments": [
+      { "text": "intelligent", "type": "root", "phon": "ɪnˈtelɪdʒənt", "meaning": "聪明的" }
+    ]
+  },
+  {
+    "word": "interesting",
+    "valid": true,
+    "phonetic": "/ˈɪntrəstɪŋ/",
+    "definition": "有趣的",
+    "definition_en": "holding one's attention; engaging",
+    "segments": [
+      { "text": "interest", "type": "root", "phon": "ˈɪntrəst", "meaning": "兴趣" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀，使人……的" }
+    ]
+  },
+  {
+    "word": "into",
+    "valid": true,
+    "phonetic": "/ˈɪntuː/",
+    "definition": "进入；到……里",
+    "definition_en": "to the inside of",
+    "segments": [
+      { "text": "in", "type": "root", "phon": "ɪn", "meaning": "在里面" },
+      { "text": "to", "type": "root", "phon": "tuː", "meaning": "到；向" }
+    ]
+  }
+]

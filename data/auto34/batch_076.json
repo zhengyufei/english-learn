@@ -1,0 +1,384 @@
+[
+  {
+    "word": "pertinent",
+    "valid": true,
+    "phonetic": "/ˈpɜːtɪnənt/",
+    "definition": "相关的；切题的",
+    "definition_en": "relevant to a particular matter",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "pɜː", "meaning": "彻底；贯穿" },
+      { "text": "tin", "type": "root", "phon": "tɪ", "meaning": "握住（ten/tin=握）" },
+      { "text": "ent", "type": "suffix", "phon": "nənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "perturbed",
+    "valid": true,
+    "phonetic": "/pəˈtɜːbd/",
+    "definition": "感到不安的；烦扰的",
+    "definition_en": "feeling anxious or unsettled",
+    "segments": [
+      { "text": "per", "type": "prefix", "phon": "pə", "meaning": "彻底；强调" },
+      { "text": "turb", "type": "root", "phon": "tɜːb", "meaning": "搅动；扰乱" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "pessimistic",
+    "valid": true,
+    "phonetic": "/ˌpesɪˈmɪstɪk/",
+    "definition": "悲观的",
+    "definition_en": "expecting the worst outcome",
+    "segments": [
+      { "text": "pessim", "type": "root", "phon": "pesɪm", "meaning": "最坏（pessimus=最坏）" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "持某态度者" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "pest",
+    "valid": true,
+    "phonetic": "/pest/",
+    "definition": "害虫；讨厌的人或物",
+    "definition_en": "a destructive insect or troublesome thing",
+    "segments": [
+      { "text": "pest", "type": "root", "phon": "pest", "meaning": "瘟疫；害虫" }
+    ]
+  },
+  {
+    "word": "pester",
+    "valid": true,
+    "phonetic": "/ˈpestə/",
+    "definition": "纠缠；烦扰",
+    "definition_en": "to annoy or harass repeatedly",
+    "segments": [
+      { "text": "pest", "type": "root", "phon": "pest", "meaning": "瘟疫；麻烦" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "反复动作后缀" }
+    ]
+  },
+  {
+    "word": "pestering",
+    "valid": true,
+    "phonetic": "/ˈpestərɪŋ/",
+    "definition": "纠缠的；不断烦扰",
+    "definition_en": "repeatedly annoying or harassing",
+    "segments": [
+      { "text": "pest", "type": "root", "phon": "pest", "meaning": "瘟疫；麻烦" },
+      { "text": "er", "type": "suffix", "phon": "ər", "meaning": "反复动作后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "pesticide",
+    "valid": true,
+    "phonetic": "/ˈpestɪsaɪd/",
+    "definition": "杀虫剂；农药",
+    "definition_en": "a substance for killing pests",
+    "segments": [
+      { "text": "pest", "type": "root", "phon": "pest", "meaning": "害虫" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "cide", "type": "root", "phon": "saɪd", "meaning": "杀（caedere=杀）" }
+    ]
+  },
+  {
+    "word": "pesticides",
+    "valid": true,
+    "phonetic": "/ˈpestɪsaɪdz/",
+    "definition": "杀虫剂（复数）",
+    "definition_en": "substances for killing pests (plural)",
+    "segments": [
+      { "text": "pest", "type": "root", "phon": "pest", "meaning": "害虫" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "cide", "type": "root", "phon": "saɪd", "meaning": "杀（caedere=杀）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "pestilence",
+    "valid": true,
+    "phonetic": "/ˈpestɪləns/",
+    "definition": "瘟疫；时疫",
+    "definition_en": "a fatal epidemic disease",
+    "segments": [
+      { "text": "pestil", "type": "root", "phon": "pestɪl", "meaning": "瘟疫（pestis=瘟疫）" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "pesto",
+    "valid": true,
+    "phonetic": "/ˈpestəʊ/",
+    "definition": "意式青酱（罗勒酱）",
+    "definition_en": "an Italian basil-based sauce",
+    "segments": [
+      { "text": "pesto", "type": "root", "phon": "pestəʊ", "meaning": "意式青酱" }
+    ]
+  },
+  {
+    "word": "pests",
+    "valid": true,
+    "phonetic": "/pests/",
+    "definition": "害虫；讨厌之物（复数）",
+    "definition_en": "destructive insects or pests (plural)",
+    "segments": [
+      { "text": "pest", "type": "root", "phon": "pest", "meaning": "害虫" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "petrified",
+    "valid": true,
+    "phonetic": "/ˈpetrɪfaɪd/",
+    "definition": "吓呆的；石化的",
+    "definition_en": "paralysed with fear; turned to stone",
+    "segments": [
+      { "text": "petr", "type": "root", "phon": "petr", "meaning": "石头（petra=石）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "fied", "type": "suffix", "phon": "faɪd", "meaning": "使成为（-fy的过去式）" }
+    ]
+  },
+  {
+    "word": "pets",
+    "valid": true,
+    "phonetic": "/pets/",
+    "definition": "宠物（复数）",
+    "definition_en": "domestic animals kept for companionship (plural)",
+    "segments": [
+      { "text": "pet", "type": "root", "phon": "pet", "meaning": "宠物" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "phase",
+    "valid": true,
+    "phonetic": "/feɪz/",
+    "definition": "阶段；时期",
+    "definition_en": "a distinct stage in a process",
+    "segments": [
+      { "text": "phase", "type": "root", "phon": "feɪz", "meaning": "阶段；相" }
+    ]
+  },
+  {
+    "word": "phases",
+    "valid": true,
+    "phonetic": "/ˈfeɪzɪz/",
+    "definition": "阶段；时期（复数）",
+    "definition_en": "distinct stages in a process (plural)",
+    "segments": [
+      { "text": "phase", "type": "root", "phon": "feɪz", "meaning": "阶段；相" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "phenomena",
+    "valid": true,
+    "phonetic": "/fɪˈnɒmɪnə/",
+    "definition": "现象（复数）",
+    "definition_en": "observable events or facts (plural)",
+    "segments": [
+      { "text": "phenomen", "type": "root", "phon": "fɪnɒmɪn", "meaning": "显现之物；现象" },
+      { "text": "a", "type": "suffix", "phon": "ə", "meaning": "希腊语复数后缀" }
+    ]
+  },
+  {
+    "word": "phenomenon",
+    "valid": true,
+    "phonetic": "/fɪˈnɒmɪnən/",
+    "definition": "现象",
+    "definition_en": "an observable event or fact",
+    "segments": [
+      { "text": "phenomen", "type": "root", "phon": "fɪnɒmɪn", "meaning": "显现之物（phainein=显现）" },
+      { "text": "on", "type": "suffix", "phon": "ən", "meaning": "希腊语名词后缀" }
+    ]
+  },
+  {
+    "word": "philosopher",
+    "valid": true,
+    "phonetic": "/fɪˈlɒsəfə/",
+    "definition": "哲学家",
+    "definition_en": "a person who studies philosophy",
+    "segments": [
+      { "text": "phil", "type": "root", "phon": "fɪl", "meaning": "爱（philos=爱）" },
+      { "text": "o", "type": "connector", "phon": "ɒ", "meaning": "连接元音" },
+      { "text": "soph", "type": "root", "phon": "səf", "meaning": "智慧（sophia=智）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人的后缀" }
+    ]
+  },
+  {
+    "word": "philosophers",
+    "valid": true,
+    "phonetic": "/fɪˈlɒsəfəz/",
+    "definition": "哲学家（复数）",
+    "definition_en": "people who study philosophy (plural)",
+    "segments": [
+      { "text": "phil", "type": "root", "phon": "fɪl", "meaning": "爱（philos=爱）" },
+      { "text": "o", "type": "connector", "phon": "ɒ", "meaning": "连接元音" },
+      { "text": "soph", "type": "root", "phon": "səf", "meaning": "智慧（sophia=智）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人的后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "philosophical",
+    "valid": true,
+    "phonetic": "/ˌfɪləˈsɒfɪkl/",
+    "definition": "哲学的；豁达的",
+    "definition_en": "relating to philosophy; calmly rational",
+    "segments": [
+      { "text": "phil", "type": "root", "phon": "fɪl", "meaning": "爱（philos=爱）" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "soph", "type": "root", "phon": "sɒf", "meaning": "智慧（sophia=智）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "phones",
+    "valid": true,
+    "phonetic": "/fəʊnz/",
+    "definition": "电话（复数）",
+    "definition_en": "telephones (plural)",
+    "segments": [
+      { "text": "phone", "type": "root", "phon": "fəʊn", "meaning": "电话；声音" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "photographed",
+    "valid": true,
+    "phonetic": "/ˈfəʊtəɡrɑːft/",
+    "definition": "拍照；被拍摄",
+    "definition_en": "took a photograph of (past tense)",
+    "segments": [
+      { "text": "photo", "type": "root", "phon": "fəʊtə", "meaning": "光（phos=光）" },
+      { "text": "graph", "type": "root", "phon": "ɡrɑːf", "meaning": "写；记录（graphein=写）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "photographers",
+    "valid": true,
+    "phonetic": "/fəˈtɒɡrəfəz/",
+    "definition": "摄影师（复数）",
+    "definition_en": "people who take photographs (plural)",
+    "segments": [
+      { "text": "photo", "type": "root", "phon": "fə", "meaning": "光（phos=光）" },
+      { "text": "graph", "type": "root", "phon": "tɒɡrəf", "meaning": "写；记录（graphein=写）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人的后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "physical",
+    "valid": true,
+    "phonetic": "/ˈfɪzɪkl/",
+    "definition": "身体的；物质的；物理的",
+    "definition_en": "relating to the body or matter",
+    "segments": [
+      { "text": "physic", "type": "root", "phon": "fɪzɪk", "meaning": "自然；身体（physis=自然）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "physician",
+    "valid": true,
+    "phonetic": "/fɪˈzɪʃn/",
+    "definition": "内科医生",
+    "definition_en": "a medical doctor",
+    "segments": [
+      { "text": "physic", "type": "root", "phon": "fɪzɪ", "meaning": "自然；医术（physis=自然）" },
+      { "text": "ian", "type": "suffix", "phon": "ʃn", "meaning": "表示从事者" }
+    ]
+  },
+  {
+    "word": "physicists",
+    "valid": true,
+    "phonetic": "/ˈfɪzɪsɪsts/",
+    "definition": "物理学家（复数）",
+    "definition_en": "scientists who study physics (plural)",
+    "segments": [
+      { "text": "physic", "type": "root", "phon": "fɪzɪ", "meaning": "自然；物理（physis=自然）" },
+      { "text": "ist", "type": "suffix", "phon": "sɪst", "meaning": "表示从事者" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "physics",
+    "valid": true,
+    "phonetic": "/ˈfɪzɪks/",
+    "definition": "物理学",
+    "definition_en": "the science of matter and energy",
+    "segments": [
+      { "text": "physic", "type": "root", "phon": "fɪzɪk", "meaning": "自然；物理（physis=自然）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "学科名词后缀" }
+    ]
+  },
+  {
+    "word": "physiological",
+    "valid": true,
+    "phonetic": "/ˌfɪziəˈlɒdʒɪkl/",
+    "definition": "生理的；生理学的",
+    "definition_en": "relating to physiology or bodily functions",
+    "segments": [
+      { "text": "physi", "type": "root", "phon": "fɪzi", "meaning": "自然；身体（physis=自然）" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "log", "type": "root", "phon": "lɒdʒ", "meaning": "学说；研究（logos=言）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "pieced",
+    "valid": true,
+    "phonetic": "/piːst/",
+    "definition": "拼凑；拼合",
+    "definition_en": "assembled from pieces (past tense)",
+    "segments": [
+      { "text": "piece", "type": "root", "phon": "piːs", "meaning": "片；块" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "piled",
+    "valid": true,
+    "phonetic": "/paɪld/",
+    "definition": "堆积；堆放",
+    "definition_en": "stacked into a heap (past tense)",
+    "segments": [
+      { "text": "pile", "type": "root", "phon": "paɪl", "meaning": "堆" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "piles",
+    "valid": true,
+    "phonetic": "/paɪlz/",
+    "definition": "堆；大量（复数）",
+    "definition_en": "heaps; large quantities (plural)",
+    "segments": [
+      { "text": "pile", "type": "root", "phon": "paɪl", "meaning": "堆" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "pillow",
+    "valid": true,
+    "phonetic": "/ˈpɪləʊ/",
+    "definition": "枕头",
+    "definition_en": "a cushion for the head when sleeping",
+    "segments": [
+      { "text": "pillow", "type": "root", "phon": "pɪləʊ", "meaning": "枕头" }
+    ]
+  },
+  {
+    "word": "pills",
+    "valid": true,
+    "phonetic": "/pɪlz/",
+    "definition": "药丸（复数）",
+    "definition_en": "small tablets of medicine (plural)",
+    "segments": [
+      { "text": "pill", "type": "root", "phon": "pɪl", "meaning": "药丸" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+node_modules/
+audio/
+.claude/
+
+words.db-shm
+words.db-wal
+
+*.log
+*.err
+__pycache__/
+*.pyc
+
+tools/*_ocr.txt
+tools/*_ocr.log
+tools/*_ocr.err

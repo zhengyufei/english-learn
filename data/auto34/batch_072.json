@@ -1,0 +1,377 @@
+[
+  {
+    "word": "oppression",
+    "valid": true,
+    "phonetic": "/əˈpreʃ.ən/",
+    "definition": "压迫；压抑",
+    "definition_en": "prolonged cruel or unjust treatment or control",
+    "segments": [
+      { "text": "op", "type": "prefix", "phon": "ə", "meaning": "对…，向（ob-的变体）" },
+      { "text": "press", "type": "root", "phon": "preʃ", "meaning": "压" },
+      { "text": "ion", "type": "suffix", "phon": "ən", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "optimistic",
+    "valid": true,
+    "phonetic": "/ˌɒp.tɪˈmɪs.tɪk/",
+    "definition": "乐观的",
+    "definition_en": "hopeful and confident about the future",
+    "segments": [
+      { "text": "optim", "type": "root", "phon": "ɒp.tɪ", "meaning": "最好（拉丁 optimus）" },
+      { "text": "ist", "type": "suffix", "phon": "ɪs", "meaning": "持…观点者" },
+      { "text": "ic", "type": "suffix", "phon": "tɪk", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "orbit",
+    "valid": true,
+    "phonetic": "/ˈɔː.bɪt/",
+    "definition": "轨道；环绕运行",
+    "definition_en": "the curved path of an object around a star or planet",
+    "segments": [
+      { "text": "orbit", "type": "root", "phon": "ˈɔː.bɪt", "meaning": "轨道（拉丁 orbita 轮迹）" }
+    ]
+  },
+  {
+    "word": "orbiting",
+    "valid": true,
+    "phonetic": "/ˈɔː.bɪ.tɪŋ/",
+    "definition": "环绕运行（中）",
+    "definition_en": "moving in orbit around something",
+    "segments": [
+      { "text": "orbit", "type": "root", "phon": "ˈɔː.bɪt", "meaning": "轨道；环绕" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "ordering",
+    "valid": true,
+    "phonetic": "/ˈɔː.dər.ɪŋ/",
+    "definition": "排序；订购；命令（动名词）",
+    "definition_en": "the act of arranging or requesting something",
+    "segments": [
+      { "text": "order", "type": "root", "phon": "ˈɔː.dər", "meaning": "次序；命令" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "orderly",
+    "valid": true,
+    "phonetic": "/ˈɔː.də.li/",
+    "definition": "有序的；整齐的",
+    "definition_en": "neatly and methodically arranged",
+    "segments": [
+      { "text": "order", "type": "root", "phon": "ˈɔː.də", "meaning": "次序" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "形容词后缀，…的样子" }
+    ]
+  },
+  {
+    "word": "orders",
+    "valid": true,
+    "phonetic": "/ˈɔː.dəz/",
+    "definition": "命令；订单（复数）",
+    "definition_en": "commands or requests (plural)",
+    "segments": [
+      { "text": "order", "type": "root", "phon": "ˈɔː.də", "meaning": "次序；命令" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称后缀" }
+    ]
+  },
+  {
+    "word": "organic",
+    "valid": true,
+    "phonetic": "/ɔːˈɡæn.ɪk/",
+    "definition": "有机的；器官的",
+    "definition_en": "relating to living matter or organisms",
+    "segments": [
+      { "text": "organ", "type": "root", "phon": "ˈɔː.ɡæn", "meaning": "器官；有机体（希腊 organon 工具）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "organically",
+    "valid": true,
+    "phonetic": "/ɔːˈɡæn.ɪ.kli/",
+    "definition": "有机地；自然地",
+    "definition_en": "in an organic or natural manner",
+    "segments": [
+      { "text": "organ", "type": "root", "phon": "ˈɔː.ɡæn", "meaning": "器官；有机体" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" },
+      { "text": "ally", "type": "suffix", "phon": "ə.li", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "organisms",
+    "valid": true,
+    "phonetic": "/ˈɔː.ɡən.ɪ.zəmz/",
+    "definition": "生物体；有机体（复数）",
+    "definition_en": "living things (plural)",
+    "segments": [
+      { "text": "organ", "type": "root", "phon": "ˈɔː.ɡən", "meaning": "器官；有机体" },
+      { "text": "ism", "type": "suffix", "phon": "ɪ.zəm", "meaning": "名词后缀，体系/状态" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "organization",
+    "valid": true,
+    "phonetic": "/ˌɔː.ɡən.aɪˈzeɪ.ʃən/",
+    "definition": "组织；机构",
+    "definition_en": "an organized group of people; the act of organizing",
+    "segments": [
+      { "text": "organ", "type": "root", "phon": "ˈɔː.ɡən", "meaning": "器官；有机体" },
+      { "text": "iz", "type": "suffix", "phon": "aɪz", "meaning": "动词后缀，使…化" },
+      { "text": "ation", "type": "suffix", "phon": "eɪ.ʃən", "meaning": "名词后缀，行为/结果" }
+    ]
+  },
+  {
+    "word": "organized",
+    "valid": true,
+    "phonetic": "/ˈɔː.ɡən.aɪzd/",
+    "definition": "有组织的；安排好的",
+    "definition_en": "arranged in a systematic way",
+    "segments": [
+      { "text": "organ", "type": "root", "phon": "ˈɔː.ɡən", "meaning": "器官；有机体" },
+      { "text": "iz", "type": "suffix", "phon": "aɪz", "meaning": "动词后缀，使…化" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "orgies",
+    "valid": true,
+    "phonetic": "/ˈɔː.dʒiz/",
+    "definition": "狂欢；纵欲（复数）",
+    "definition_en": "wild parties of excessive indulgence (plural)",
+    "segments": [
+      { "text": "orgi", "type": "root", "phon": "ˈɔː.dʒi", "meaning": "狂欢（orgy 的变体）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "origin",
+    "valid": true,
+    "phonetic": "/ˈɒr.ɪ.dʒɪn/",
+    "definition": "起源；起因",
+    "definition_en": "the point where something begins",
+    "segments": [
+      { "text": "orig", "type": "root", "phon": "ˈɒr.ɪ", "meaning": "升起；产生（拉丁 oriri）" },
+      { "text": "in", "type": "suffix", "phon": "dʒɪn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "original",
+    "valid": true,
+    "phonetic": "/əˈrɪdʒ.ən.əl/",
+    "definition": "最初的；原创的",
+    "definition_en": "existing from the beginning; new and inventive",
+    "segments": [
+      { "text": "origin", "type": "root", "phon": "əˈrɪdʒ.ən", "meaning": "起源" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "originally",
+    "valid": true,
+    "phonetic": "/əˈrɪdʒ.ən.əl.i/",
+    "definition": "最初；本来",
+    "definition_en": "at first; in the beginning",
+    "segments": [
+      { "text": "origin", "type": "root", "phon": "əˈrɪdʒ.ən", "meaning": "起源" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，…的" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "originate",
+    "valid": true,
+    "phonetic": "/əˈrɪdʒ.ɪ.neɪt/",
+    "definition": "起源；发起",
+    "definition_en": "to begin or arise from something",
+    "segments": [
+      { "text": "origin", "type": "root", "phon": "əˈrɪdʒ.ɪ", "meaning": "起源" },
+      { "text": "ate", "type": "suffix", "phon": "neɪt", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "origins",
+    "valid": true,
+    "phonetic": "/ˈɒr.ɪ.dʒɪnz/",
+    "definition": "起源；出身（复数）",
+    "definition_en": "the points where things begin (plural)",
+    "segments": [
+      { "text": "orig", "type": "root", "phon": "ˈɒr.ɪ", "meaning": "升起；产生" },
+      { "text": "in", "type": "suffix", "phon": "dʒɪn", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "ornamented",
+    "valid": true,
+    "phonetic": "/ˈɔː.nə.men.tɪd/",
+    "definition": "装饰的；点缀的",
+    "definition_en": "decorated with ornaments",
+    "segments": [
+      { "text": "ornament", "type": "root", "phon": "ˈɔː.nə.mənt", "meaning": "装饰物（拉丁 ornare 装饰）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "orphanages",
+    "valid": true,
+    "phonetic": "/ˈɔː.fən.ɪ.dʒɪz/",
+    "definition": "孤儿院（复数）",
+    "definition_en": "homes for children without parents (plural)",
+    "segments": [
+      { "text": "orphan", "type": "root", "phon": "ˈɔː.fən", "meaning": "孤儿（希腊 orphanos）" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "名词后缀，场所/状态" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "outbreak",
+    "valid": true,
+    "phonetic": "/ˈaʊt.breɪk/",
+    "definition": "爆发；突然发生",
+    "definition_en": "a sudden start of something bad, e.g. disease or war",
+    "segments": [
+      { "text": "out", "type": "prefix", "phon": "aʊt", "meaning": "向外；突然涌出" },
+      { "text": "break", "type": "root", "phon": "breɪk", "meaning": "破裂；爆发" }
+    ]
+  },
+  {
+    "word": "outer",
+    "valid": true,
+    "phonetic": "/ˈaʊ.tər/",
+    "definition": "外部的；外面的",
+    "definition_en": "located on the outside",
+    "segments": [
+      { "text": "out", "type": "root", "phon": "aʊt", "meaning": "外面" },
+      { "text": "er", "type": "suffix", "phon": "ər", "meaning": "比较级后缀，更…的" }
+    ]
+  },
+  {
+    "word": "outlandish",
+    "valid": true,
+    "phonetic": "/aʊtˈlæn.dɪʃ/",
+    "definition": "古怪的；异国情调的",
+    "definition_en": "bizarre or unfamiliar; strange",
+    "segments": [
+      { "text": "out", "type": "prefix", "phon": "aʊt", "meaning": "外；之外" },
+      { "text": "land", "type": "root", "phon": "læn", "meaning": "土地；国度" },
+      { "text": "ish", "type": "suffix", "phon": "dɪʃ", "meaning": "形容词后缀，带…性质的" }
+    ]
+  },
+  {
+    "word": "outlaw",
+    "valid": true,
+    "phonetic": "/ˈaʊt.lɔː/",
+    "definition": "歹徒；使非法",
+    "definition_en": "a criminal; to ban or make illegal",
+    "segments": [
+      { "text": "out", "type": "prefix", "phon": "aʊt", "meaning": "在…之外" },
+      { "text": "law", "type": "root", "phon": "lɔː", "meaning": "法律" }
+    ]
+  },
+  {
+    "word": "outlay",
+    "valid": true,
+    "phonetic": "/ˈaʊt.leɪ/",
+    "definition": "开支；花费",
+    "definition_en": "an amount of money spent",
+    "segments": [
+      { "text": "out", "type": "prefix", "phon": "aʊt", "meaning": "向外（支出）" },
+      { "text": "lay", "type": "root", "phon": "leɪ", "meaning": "放置；铺开" }
+    ]
+  },
+  {
+    "word": "outlet",
+    "valid": true,
+    "phonetic": "/ˈaʊt.let/",
+    "definition": "出口；销路；插座",
+    "definition_en": "a means of release; a point of sale or vent",
+    "segments": [
+      { "text": "out", "type": "prefix", "phon": "aʊt", "meaning": "向外" },
+      { "text": "let", "type": "root", "phon": "let", "meaning": "让；放出" }
+    ]
+  },
+  {
+    "word": "outline",
+    "valid": true,
+    "phonetic": "/ˈaʊt.laɪn/",
+    "definition": "轮廓；概述",
+    "definition_en": "the outer edge; a general description",
+    "segments": [
+      { "text": "out", "type": "prefix", "phon": "aʊt", "meaning": "外部" },
+      { "text": "line", "type": "root", "phon": "laɪn", "meaning": "线条" }
+    ]
+  },
+  {
+    "word": "outlines",
+    "valid": true,
+    "phonetic": "/ˈaʊt.laɪnz/",
+    "definition": "轮廓；概述（复数/第三人称）",
+    "definition_en": "outer edges; gives a general description",
+    "segments": [
+      { "text": "out", "type": "prefix", "phon": "aʊt", "meaning": "外部" },
+      { "text": "line", "type": "root", "phon": "laɪn", "meaning": "线条" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称后缀" }
+    ]
+  },
+  {
+    "word": "outlook",
+    "valid": true,
+    "phonetic": "/ˈaʊt.lʊk/",
+    "definition": "展望；观点；前景",
+    "definition_en": "a view of the future; a point of view",
+    "segments": [
+      { "text": "out", "type": "prefix", "phon": "aʊt", "meaning": "向外" },
+      { "text": "look", "type": "root", "phon": "lʊk", "meaning": "看" }
+    ]
+  },
+  {
+    "word": "outrageous",
+    "valid": true,
+    "phonetic": "/aʊtˈreɪ.dʒəs/",
+    "definition": "骇人的；无礼的；过分的",
+    "definition_en": "shockingly bad or excessive",
+    "segments": [
+      { "text": "outrage", "type": "root", "phon": "aʊtˈreɪ", "meaning": "暴行；愤慨（古法 outrage 过度）" },
+      { "text": "ous", "type": "suffix", "phon": "dʒəs", "meaning": "形容词后缀，充满…的" }
+    ]
+  },
+  {
+    "word": "outsider",
+    "valid": true,
+    "phonetic": "/ˌaʊtˈsaɪ.dər/",
+    "definition": "局外人；外来者",
+    "definition_en": "a person who does not belong to a group",
+    "segments": [
+      { "text": "out", "type": "prefix", "phon": "aʊt", "meaning": "外" },
+      { "text": "side", "type": "root", "phon": "saɪd", "meaning": "边；面" },
+      { "text": "er", "type": "suffix", "phon": "ər", "meaning": "名词后缀，…的人" }
+    ]
+  },
+  {
+    "word": "overalls",
+    "valid": true,
+    "phonetic": "/ˈəʊ.vər.ɔːlz/",
+    "definition": "工装裤；连体工作服（复数）",
+    "definition_en": "loose protective work trousers (plural)",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˈəʊ.vər", "meaning": "在…之上；覆盖" },
+      { "text": "all", "type": "root", "phon": "ɔːl", "meaning": "全部" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "overcame",
+    "valid": true,
+    "phonetic": "/ˌəʊ.vəˈkeɪm/",
+    "definition": "克服；战胜（过去式）",
+    "definition_en": "succeeded in dealing with a difficulty (past tense)",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊ.və", "meaning": "在…之上；超越" },
+      { "text": "came", "type": "root", "phon": "keɪm", "meaning": "来（come 的过去式）" }
+    ]
+  }
+]

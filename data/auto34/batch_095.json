@@ -1,0 +1,349 @@
+[
+  {
+    "word": "serenity",
+    "valid": true,
+    "phonetic": "/səˈrenɪti/",
+    "definition": "宁静；平静",
+    "definition_en": "the state of being calm and peaceful",
+    "segments": [
+      { "text": "seren", "type": "root", "phon": "səˈren", "meaning": "宁静的（serene）" },
+      { "text": "ity", "type": "suffix", "phon": "ɪti", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "series",
+    "valid": true,
+    "phonetic": "/ˈsɪəriːz/",
+    "definition": "系列；一连串",
+    "definition_en": "a number of similar things coming one after another",
+    "segments": [
+      { "text": "series", "type": "root", "phon": "ˈsɪəriːz", "meaning": "系列" }
+    ]
+  },
+  {
+    "word": "seriousness",
+    "valid": true,
+    "phonetic": "/ˈsɪəriəsnəs/",
+    "definition": "严肃；严重性",
+    "definition_en": "the quality of being serious",
+    "segments": [
+      { "text": "serious", "type": "root", "phon": "ˈsɪəriəs", "meaning": "严肃的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀，表性质" }
+    ]
+  },
+  {
+    "word": "servants",
+    "valid": true,
+    "phonetic": "/ˈsɜːvənts/",
+    "definition": "仆人（复数）",
+    "definition_en": "people employed to do domestic work",
+    "segments": [
+      { "text": "serv", "type": "root", "phon": "sɜːv", "meaning": "服务（serve）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "名词后缀，表施事者" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "serves",
+    "valid": true,
+    "phonetic": "/sɜːvz/",
+    "definition": "服务；供应（第三人称单数）",
+    "definition_en": "performs duties or provides service",
+    "segments": [
+      { "text": "serv", "type": "root", "phon": "sɜːv", "meaning": "服务" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "services",
+    "valid": true,
+    "phonetic": "/ˈsɜːvɪsɪz/",
+    "definition": "服务（复数）",
+    "definition_en": "acts of helping or doing work for someone",
+    "segments": [
+      { "text": "serv", "type": "root", "phon": "sɜːv", "meaning": "服务" },
+      { "text": "ice", "type": "suffix", "phon": "ɪs", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "seth",
+    "valid": false,
+    "reason": "专有人名"
+  },
+  {
+    "word": "settled",
+    "valid": true,
+    "phonetic": "/ˈsetld/",
+    "definition": "定居；解决（过去式）",
+    "definition_en": "established a home or resolved a matter",
+    "segments": [
+      { "text": "settl", "type": "root", "phon": "ˈsetl", "meaning": "安顿、定居（settle）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "settlement",
+    "valid": true,
+    "phonetic": "/ˈsetlmənt/",
+    "definition": "定居点；解决；协议",
+    "definition_en": "a place where people settle, or an agreement",
+    "segments": [
+      { "text": "settle", "type": "root", "phon": "ˈsetl", "meaning": "安顿、定居" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表结果/状态" }
+    ]
+  },
+  {
+    "word": "settlements",
+    "valid": true,
+    "phonetic": "/ˈsetlmənts/",
+    "definition": "定居点（复数）",
+    "definition_en": "places where people have settled (plural)",
+    "segments": [
+      { "text": "settle", "type": "root", "phon": "ˈsetl", "meaning": "安顿、定居" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "settlers",
+    "valid": true,
+    "phonetic": "/ˈsetləz/",
+    "definition": "定居者；移民（复数）",
+    "definition_en": "people who settle in a new place",
+    "segments": [
+      { "text": "settl", "type": "root", "phon": "ˈsetl", "meaning": "安顿、定居" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表施事者" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "severe",
+    "valid": true,
+    "phonetic": "/sɪˈvɪə/",
+    "definition": "严重的；严厉的",
+    "definition_en": "very serious or harsh",
+    "segments": [
+      { "text": "severe", "type": "root", "phon": "sɪˈvɪə", "meaning": "严重的" }
+    ]
+  },
+  {
+    "word": "severely",
+    "valid": true,
+    "phonetic": "/sɪˈvɪəli/",
+    "definition": "严重地；严厉地",
+    "definition_en": "in a severe manner",
+    "segments": [
+      { "text": "severe", "type": "root", "phon": "sɪˈvɪə", "meaning": "严重的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "sewage",
+    "valid": true,
+    "phonetic": "/ˈsuːɪdʒ/",
+    "definition": "污水；下水道污物",
+    "definition_en": "waste matter carried away in drains",
+    "segments": [
+      { "text": "sew", "type": "root", "phon": "suː", "meaning": "排水（sewer 相关）" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "名词后缀，表集合/物" }
+    ]
+  },
+  {
+    "word": "sex",
+    "valid": true,
+    "phonetic": "/seks/",
+    "definition": "性别；性",
+    "definition_en": "the state of being male or female",
+    "segments": [
+      { "text": "sex", "type": "root", "phon": "seks", "meaning": "性别" }
+    ]
+  },
+  {
+    "word": "shade",
+    "valid": true,
+    "phonetic": "/ʃeɪd/",
+    "definition": "阴凉处；色调",
+    "definition_en": "an area of relative darkness or a colour tone",
+    "segments": [
+      { "text": "shade", "type": "root", "phon": "ʃeɪd", "meaning": "阴凉；色调" }
+    ]
+  },
+  {
+    "word": "shadow",
+    "valid": true,
+    "phonetic": "/ˈʃædəʊ/",
+    "definition": "影子；阴影",
+    "definition_en": "a dark area cast by an object blocking light",
+    "segments": [
+      { "text": "shadow", "type": "root", "phon": "ˈʃædəʊ", "meaning": "影子" }
+    ]
+  },
+  {
+    "word": "shaking",
+    "valid": true,
+    "phonetic": "/ˈʃeɪkɪŋ/",
+    "definition": "摇动；颤抖（现在分词）",
+    "definition_en": "moving back and forth quickly",
+    "segments": [
+      { "text": "shak", "type": "root", "phon": "ʃeɪk", "meaning": "摇动（shake）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "shaky",
+    "valid": true,
+    "phonetic": "/ˈʃeɪki/",
+    "definition": "摇晃的；不稳的",
+    "definition_en": "shaking or unsteady",
+    "segments": [
+      { "text": "shak", "type": "root", "phon": "ʃeɪk", "meaning": "摇动" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "shallow",
+    "valid": true,
+    "phonetic": "/ˈʃæləʊ/",
+    "definition": "浅的；肤浅的",
+    "definition_en": "not deep",
+    "segments": [
+      { "text": "shallow", "type": "root", "phon": "ˈʃæləʊ", "meaning": "浅的" }
+    ]
+  },
+  {
+    "word": "shaped",
+    "valid": true,
+    "phonetic": "/ʃeɪpt/",
+    "definition": "成形的；塑造（过去式）",
+    "definition_en": "given a particular form",
+    "segments": [
+      { "text": "shap", "type": "root", "phon": "ʃeɪp", "meaning": "形状、塑造（shape）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "shapes",
+    "valid": true,
+    "phonetic": "/ʃeɪps/",
+    "definition": "形状（复数）",
+    "definition_en": "forms or outlines (plural)",
+    "segments": [
+      { "text": "shape", "type": "root", "phon": "ʃeɪp", "meaning": "形状" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "shaping",
+    "valid": true,
+    "phonetic": "/ˈʃeɪpɪŋ/",
+    "definition": "塑造；成形（现在分词）",
+    "definition_en": "giving form to something",
+    "segments": [
+      { "text": "shap", "type": "root", "phon": "ʃeɪp", "meaning": "形状、塑造" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "shared",
+    "valid": true,
+    "phonetic": "/ʃeəd/",
+    "definition": "共享的；分享（过去式）",
+    "definition_en": "divided or used in common",
+    "segments": [
+      { "text": "shar", "type": "root", "phon": "ʃeə", "meaning": "分享（share）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "shares",
+    "valid": true,
+    "phonetic": "/ʃeəz/",
+    "definition": "份额；股份（复数）",
+    "definition_en": "portions or units of stock (plural)",
+    "segments": [
+      { "text": "share", "type": "root", "phon": "ʃeə", "meaning": "份额、分享" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "sharply",
+    "valid": true,
+    "phonetic": "/ˈʃɑːpli/",
+    "definition": "急剧地；尖锐地",
+    "definition_en": "suddenly or in a sharp manner",
+    "segments": [
+      { "text": "sharp", "type": "root", "phon": "ʃɑːp", "meaning": "锋利的、急剧的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "shatter",
+    "valid": true,
+    "phonetic": "/ˈʃætə/",
+    "definition": "粉碎；破灭",
+    "definition_en": "to break into many pieces",
+    "segments": [
+      { "text": "shatter", "type": "root", "phon": "ˈʃætə", "meaning": "粉碎" }
+    ]
+  },
+  {
+    "word": "shaw",
+    "valid": false,
+    "reason": "专有人名/姓氏"
+  },
+  {
+    "word": "shawls",
+    "valid": true,
+    "phonetic": "/ʃɔːlz/",
+    "definition": "披肩；围巾（复数）",
+    "definition_en": "pieces of cloth worn over the shoulders (plural)",
+    "segments": [
+      { "text": "shawl", "type": "root", "phon": "ʃɔːl", "meaning": "披肩" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "shedding",
+    "valid": true,
+    "phonetic": "/ˈʃedɪŋ/",
+    "definition": "脱落；流出（现在分词）",
+    "definition_en": "letting fall or losing (e.g. leaves, tears)",
+    "segments": [
+      { "text": "shed", "type": "root", "phon": "ʃed", "meaning": "脱落、流出（shed）" },
+      { "text": "d", "type": "connector", "phon": "", "meaning": "重复辅音连接" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "sheep",
+    "valid": true,
+    "phonetic": "/ʃiːp/",
+    "definition": "绵羊",
+    "definition_en": "a domesticated animal kept for wool and meat",
+    "segments": [
+      { "text": "sheep", "type": "root", "phon": "ʃiːp", "meaning": "绵羊" }
+    ]
+  },
+  {
+    "word": "sheer",
+    "valid": true,
+    "phonetic": "/ʃɪə/",
+    "definition": "纯粹的；陡峭的；极薄的",
+    "definition_en": "complete, or very steep, or very thin",
+    "segments": [
+      { "text": "sheer", "type": "root", "phon": "ʃɪə", "meaning": "纯粹的、陡峭的" }
+    ]
+  },
+  {
+    "word": "sheets",
+    "valid": true,
+    "phonetic": "/ʃiːts/",
+    "definition": "床单；纸张（复数）",
+    "definition_en": "flat pieces of cloth or paper (plural)",
+    "segments": [
+      { "text": "sheet", "type": "root", "phon": "ʃiːt", "meaning": "片、张、床单" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  }
+]

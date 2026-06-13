@@ -1,0 +1,303 @@
+[
+  {
+    "word": "arm",
+    "valid": true,
+    "phonetic": "/ɑːm/",
+    "definition": "手臂；胳膊",
+    "definition_en": "the upper limb of the human body",
+    "segments": [
+      { "text": "arm", "type": "root", "phon": "ɑːm", "meaning": "手臂" }
+    ]
+  },
+  {
+    "word": "armchair",
+    "valid": true,
+    "phonetic": "/ˈɑːmtʃeə/",
+    "definition": "扶手椅",
+    "definition_en": "a comfortable chair with side supports for the arms",
+    "segments": [
+      { "text": "arm", "type": "root", "phon": "ɑːm", "meaning": "手臂；扶手" },
+      { "text": "chair", "type": "root", "phon": "tʃeə", "meaning": "椅子" }
+    ]
+  },
+  {
+    "word": "armchairs",
+    "valid": true,
+    "phonetic": "/ˈɑːmtʃeəz/",
+    "definition": "扶手椅（复数）",
+    "definition_en": "comfortable chairs with arm supports (plural)",
+    "segments": [
+      { "text": "arm", "type": "root", "phon": "ɑːm", "meaning": "手臂；扶手" },
+      { "text": "chair", "type": "root", "phon": "tʃeə", "meaning": "椅子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "arrive",
+    "valid": true,
+    "phonetic": "/əˈraɪv/",
+    "definition": "到达；抵达",
+    "definition_en": "to reach a place",
+    "segments": [
+      { "text": "arrive", "type": "root", "phon": "əˈraɪv", "meaning": "到达" }
+    ]
+  },
+  {
+    "word": "arrived",
+    "valid": true,
+    "phonetic": "/əˈraɪvd/",
+    "definition": "到达（过去式/过去分词）",
+    "definition_en": "reached a place (past tense)",
+    "segments": [
+      { "text": "arrive", "type": "root", "phon": "əˈraɪv", "meaning": "到达" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "arrives",
+    "valid": true,
+    "phonetic": "/əˈraɪvz/",
+    "definition": "到达（第三人称单数）",
+    "definition_en": "reaches a place (third person singular)",
+    "segments": [
+      { "text": "arrive", "type": "root", "phon": "əˈraɪv", "meaning": "到达" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "as",
+    "valid": true,
+    "phonetic": "/æz/",
+    "definition": "作为；如同；当……时",
+    "definition_en": "to the same degree; while; because",
+    "segments": [
+      { "text": "as", "type": "root", "phon": "æz", "meaning": "作为；如同" }
+    ]
+  },
+  {
+    "word": "ask",
+    "valid": true,
+    "phonetic": "/ɑːsk/",
+    "definition": "问；询问；请求",
+    "definition_en": "to put a question; to request",
+    "segments": [
+      { "text": "ask", "type": "root", "phon": "ɑːsk", "meaning": "问；请求" }
+    ]
+  },
+  {
+    "word": "asked",
+    "valid": true,
+    "phonetic": "/ɑːskt/",
+    "definition": "问（过去式/过去分词）",
+    "definition_en": "asked (past tense)",
+    "segments": [
+      { "text": "ask", "type": "root", "phon": "ɑːsk", "meaning": "问；请求" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "asking",
+    "valid": true,
+    "phonetic": "/ˈɑːskɪŋ/",
+    "definition": "问（现在分词）",
+    "definition_en": "asking (present participle)",
+    "segments": [
+      { "text": "ask", "type": "root", "phon": "ɑːsk", "meaning": "问；请求" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "asks",
+    "valid": true,
+    "phonetic": "/ɑːsks/",
+    "definition": "问（第三人称单数）",
+    "definition_en": "asks (third person singular)",
+    "segments": [
+      { "text": "ask", "type": "root", "phon": "ɑːsk", "meaning": "问；请求" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "asleep",
+    "valid": true,
+    "phonetic": "/əˈsliːp/",
+    "definition": "睡着的；睡熟的",
+    "definition_en": "in a state of sleep",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "处于……状态（前缀）" },
+      { "text": "sleep", "type": "root", "phon": "sliːp", "meaning": "睡眠" }
+    ]
+  },
+  {
+    "word": "aspirin",
+    "valid": true,
+    "phonetic": "/ˈæsprɪn/",
+    "definition": "阿司匹林",
+    "definition_en": "a drug used to relieve pain and reduce fever",
+    "segments": [
+      { "text": "aspirin", "type": "root", "phon": "ˈæsprɪn", "meaning": "阿司匹林" }
+    ]
+  },
+  {
+    "word": "aspirins",
+    "valid": true,
+    "phonetic": "/ˈæsprɪnz/",
+    "definition": "阿司匹林（复数）",
+    "definition_en": "aspirin tablets (plural)",
+    "segments": [
+      { "text": "aspirin", "type": "root", "phon": "ˈæsprɪn", "meaning": "阿司匹林" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "assistant",
+    "valid": true,
+    "phonetic": "/əˈsɪstənt/",
+    "definition": "助手；助理；店员",
+    "definition_en": "a person who helps someone in their work",
+    "segments": [
+      { "text": "assist", "type": "root", "phon": "əˈsɪst", "meaning": "帮助" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "表示人的名词后缀" }
+    ]
+  },
+  {
+    "word": "association",
+    "valid": true,
+    "phonetic": "/əˌsəʊsiˈeɪʃn/",
+    "definition": "协会；联系；交往",
+    "definition_en": "a group of people organized for a common purpose",
+    "segments": [
+      { "text": "associat", "type": "root", "phon": "əˈsəʊsiˌeɪt", "meaning": "联合；交往" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "ate",
+    "valid": true,
+    "phonetic": "/et/",
+    "definition": "吃（eat 的过去式）",
+    "definition_en": "past tense of eat",
+    "segments": [
+      { "text": "ate", "type": "root", "phon": "et", "meaning": "吃（过去式）" }
+    ]
+  },
+  {
+    "word": "ats",
+    "valid": false,
+    "reason": "OCR 噪声/无意义词"
+  },
+  {
+    "word": "attendant",
+    "valid": true,
+    "phonetic": "/əˈtendənt/",
+    "definition": "服务员；侍者；陪从",
+    "definition_en": "a person whose job is to serve or help people in a place",
+    "segments": [
+      { "text": "attend", "type": "root", "phon": "əˈtend", "meaning": "照料；出席" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "表示人的名词后缀" }
+    ]
+  },
+  {
+    "word": "aug",
+    "valid": false,
+    "reason": "August 的缩写片段，非独立单词"
+  },
+  {
+    "word": "august",
+    "valid": true,
+    "phonetic": "/ˈɔːɡəst/",
+    "definition": "八月",
+    "definition_en": "the eighth month of the year",
+    "segments": [
+      { "text": "august", "type": "root", "phon": "ˈɔːɡəst", "meaning": "八月" }
+    ]
+  },
+  {
+    "word": "australian",
+    "valid": true,
+    "phonetic": "/ɒˈstreɪliən/",
+    "definition": "澳大利亚的；澳大利亚人",
+    "definition_en": "relating to Australia; a person from Australia",
+    "segments": [
+      { "text": "australi", "type": "root", "phon": "ɒˈstreɪli", "meaning": "澳大利亚" },
+      { "text": "an", "type": "suffix", "phon": "ən", "meaning": "表示……的人/……的（后缀）" }
+    ]
+  },
+  {
+    "word": "autumn",
+    "valid": true,
+    "phonetic": "/ˈɔːtəm/",
+    "definition": "秋天；秋季",
+    "definition_en": "the season between summer and winter",
+    "segments": [
+      { "text": "autumn", "type": "root", "phon": "ˈɔːtəm", "meaning": "秋天" }
+    ]
+  },
+  {
+    "word": "ave",
+    "valid": true,
+    "phonetic": "/ˈævənjuː/",
+    "definition": "大道（avenue 的缩写）",
+    "definition_en": "abbreviation of avenue",
+    "segments": [
+      { "text": "ave", "type": "root", "phon": "ˈævənjuː", "meaning": "大道" }
+    ]
+  },
+  {
+    "word": "avery",
+    "valid": false,
+    "reason": "专有名词/人名"
+  },
+  {
+    "word": "away",
+    "valid": true,
+    "phonetic": "/əˈweɪ/",
+    "definition": "离开；在远处；away 表示距离",
+    "definition_en": "to or at a distance from a place",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "向；处于（前缀）" },
+      { "text": "way", "type": "root", "phon": "weɪ", "meaning": "路；方向" }
+    ]
+  },
+  {
+    "word": "awe",
+    "valid": true,
+    "phonetic": "/ɔː/",
+    "definition": "敬畏；惊叹",
+    "definition_en": "a feeling of respect mixed with fear or wonder",
+    "segments": [
+      { "text": "awe", "type": "root", "phon": "ɔː", "meaning": "敬畏" }
+    ]
+  },
+  {
+    "word": "awful",
+    "valid": true,
+    "phonetic": "/ˈɔːfl/",
+    "definition": "可怕的；糟糕的；极坏的",
+    "definition_en": "very bad or unpleasant",
+    "segments": [
+      { "text": "aw", "type": "root", "phon": "ɔː", "meaning": "敬畏；可怕（awe 词根）" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "充满……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "baby",
+    "valid": true,
+    "phonetic": "/ˈbeɪbi/",
+    "definition": "婴儿；宝宝",
+    "definition_en": "a very young child",
+    "segments": [
+      { "text": "baby", "type": "root", "phon": "ˈbeɪbi", "meaning": "婴儿" }
+    ]
+  },
+  {
+    "word": "back",
+    "valid": true,
+    "phonetic": "/bæk/",
+    "definition": "背部；后面；返回",
+    "definition_en": "the rear part of the body; to or toward the rear",
+    "segments": [
+      { "text": "back", "type": "root", "phon": "bæk", "meaning": "背部；后面" }
+    ]
+  }
+]

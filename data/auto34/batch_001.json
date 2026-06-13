@@ -1,0 +1,393 @@
+[
+  {
+    "word": "accumulate",
+    "valid": true,
+    "phonetic": "/əˈkjuːmjʊleɪt/",
+    "definition": "积累，积攒",
+    "definition_en": "to gather or pile up gradually",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "cumul", "type": "root", "phon": "ˈkjuːmjʊl", "meaning": "堆积，成堆" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "accumulated",
+    "valid": true,
+    "phonetic": "/əˈkjuːmjʊleɪtɪd/",
+    "definition": "积累的；已积累",
+    "definition_en": "gathered or piled up over time",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "cumul", "type": "root", "phon": "ˈkjuːmjʊl", "meaning": "堆积，成堆" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "accumulates",
+    "valid": true,
+    "phonetic": "/əˈkjuːmjʊleɪts/",
+    "definition": "积累（第三人称单数）",
+    "definition_en": "gathers or piles up gradually",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "cumul", "type": "root", "phon": "ˈkjuːmjʊl", "meaning": "堆积，成堆" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "accumulating",
+    "valid": true,
+    "phonetic": "/əˈkjuːmjʊleɪtɪŋ/",
+    "definition": "正在积累",
+    "definition_en": "gathering or piling up gradually",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "cumul", "type": "root", "phon": "ˈkjuːmjʊl", "meaning": "堆积，成堆" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "accumulation",
+    "valid": true,
+    "phonetic": "/əˌkjuːmjʊˈleɪʃən/",
+    "definition": "积累，积聚物",
+    "definition_en": "the process of gathering or a mass gathered",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "cumul", "type": "root", "phon": "ˈkjuːmjʊl", "meaning": "堆积，成堆" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀，行为/结果" }
+    ]
+  },
+  {
+    "word": "accuracy",
+    "valid": true,
+    "phonetic": "/ˈækjʊrəsi/",
+    "definition": "准确，精确度",
+    "definition_en": "the quality of being correct or precise",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "æ", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "cur", "type": "root", "phon": "kjʊr", "meaning": "关心，留意（cura）" },
+      { "text": "acy", "type": "suffix", "phon": "əsi", "meaning": "名词后缀，性质/状态" }
+    ]
+  },
+  {
+    "word": "achieve",
+    "valid": true,
+    "phonetic": "/əˈtʃiːv/",
+    "definition": "实现，完成，达到",
+    "definition_en": "to successfully reach a goal",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-）" },
+      { "text": "chieve", "type": "root", "phon": "tʃiːv", "meaning": "头/终点，到达终点（chief）" }
+    ]
+  },
+  {
+    "word": "achieved",
+    "valid": true,
+    "phonetic": "/əˈtʃiːvd/",
+    "definition": "已实现，达到了",
+    "definition_en": "successfully reached or accomplished",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-）" },
+      { "text": "chieve", "type": "root", "phon": "tʃiːv", "meaning": "头/终点，到达终点（chief）" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "achievement",
+    "valid": true,
+    "phonetic": "/əˈtʃiːvmənt/",
+    "definition": "成就，成绩",
+    "definition_en": "something accomplished successfully",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-）" },
+      { "text": "chieve", "type": "root", "phon": "tʃiːv", "meaning": "头/终点，到达终点（chief）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，结果/状态" }
+    ]
+  },
+  {
+    "word": "achieving",
+    "valid": true,
+    "phonetic": "/əˈtʃiːvɪŋ/",
+    "definition": "正在实现，达到",
+    "definition_en": "successfully reaching a goal",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-）" },
+      { "text": "chiev", "type": "root", "phon": "tʃiːv", "meaning": "头/终点，到达终点（chief）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "acidic",
+    "valid": true,
+    "phonetic": "/əˈsɪdɪk/",
+    "definition": "酸的，酸性的",
+    "definition_en": "having the properties of an acid",
+    "segments": [
+      { "text": "acid", "type": "root", "phon": "ˈæsɪd", "meaning": "酸" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "acquaint",
+    "valid": true,
+    "phonetic": "/əˈkweɪnt/",
+    "definition": "使熟悉，使了解",
+    "definition_en": "to make familiar with something",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "quaint", "type": "root", "phon": "kweɪnt", "meaning": "知道，认识（cognit）" }
+    ]
+  },
+  {
+    "word": "acquaintances",
+    "valid": true,
+    "phonetic": "/əˈkweɪntənsɪz/",
+    "definition": "熟人，相识的人（复数）",
+    "definition_en": "people one knows slightly",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "quaint", "type": "root", "phon": "kweɪnt", "meaning": "知道，认识（cognit）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀，状态/行为" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "acquainted",
+    "valid": true,
+    "phonetic": "/əˈkweɪntɪd/",
+    "definition": "熟悉的，了解的",
+    "definition_en": "familiar with someone or something",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "quaint", "type": "root", "phon": "kweɪnt", "meaning": "知道，认识（cognit）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "acquired",
+    "valid": true,
+    "phonetic": "/əˈkwaɪəd/",
+    "definition": "获得的，习得的",
+    "definition_en": "gained or obtained",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "ə", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "quir", "type": "root", "phon": "ˈkwaɪə", "meaning": "寻求，获取（quaer）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "acquisition",
+    "valid": true,
+    "phonetic": "/ˌækwɪˈzɪʃən/",
+    "definition": "获得，收购，习得",
+    "definition_en": "the act of gaining or obtaining something",
+    "segments": [
+      { "text": "ac", "type": "prefix", "phon": "æ", "meaning": "朝向，加强（ad-同化）" },
+      { "text": "quis", "type": "root", "phon": "kwɪ", "meaning": "寻求，获取（quaer/quis）" },
+      { "text": "ition", "type": "suffix", "phon": "ˈzɪʃən", "meaning": "名词后缀，行为/结果" }
+    ]
+  },
+  {
+    "word": "acre",
+    "valid": true,
+    "phonetic": "/ˈeɪkə/",
+    "definition": "英亩",
+    "definition_en": "a unit of land area",
+    "segments": [
+      { "text": "acre", "type": "root", "phon": "ˈeɪkə", "meaning": "英亩，田地" }
+    ]
+  },
+  {
+    "word": "acrobatic",
+    "valid": true,
+    "phonetic": "/ˌækrəˈbætɪk/",
+    "definition": "杂技的，杂技般的",
+    "definition_en": "relating to gymnastic or acrobatic feats",
+    "segments": [
+      { "text": "acro", "type": "root", "phon": "ˈækrə", "meaning": "高，顶端（akros）" },
+      { "text": "bat", "type": "root", "phon": "bæt", "meaning": "走，行（bainein）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "actions",
+    "valid": true,
+    "phonetic": "/ˈækʃənz/",
+    "definition": "行动，行为（复数）",
+    "definition_en": "things done; acts",
+    "segments": [
+      { "text": "act", "type": "root", "phon": "ækt", "meaning": "做，行动（ag/act）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，行为/结果" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "activate",
+    "valid": true,
+    "phonetic": "/ˈæktɪveɪt/",
+    "definition": "激活，使活动",
+    "definition_en": "to make active or operative",
+    "segments": [
+      { "text": "act", "type": "root", "phon": "ækt", "meaning": "做，行动（ag/act）" },
+      { "text": "iv", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，有…性质的" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "activities",
+    "valid": true,
+    "phonetic": "/ækˈtɪvɪtiz/",
+    "definition": "活动，行为（复数）",
+    "definition_en": "things people do; pursuits",
+    "segments": [
+      { "text": "act", "type": "root", "phon": "ækt", "meaning": "做，行动（ag/act）" },
+      { "text": "iv", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，有…性质的" },
+      { "text": "iti", "type": "suffix", "phon": "ɪti", "meaning": "名词后缀，性质/状态" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "activity",
+    "valid": true,
+    "phonetic": "/ækˈtɪvɪti/",
+    "definition": "活动，活跃",
+    "definition_en": "the state of doing things; an action",
+    "segments": [
+      { "text": "act", "type": "root", "phon": "ækt", "meaning": "做，行动（ag/act）" },
+      { "text": "iv", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，有…性质的" },
+      { "text": "ity", "type": "suffix", "phon": "ɪti", "meaning": "名词后缀，性质/状态" }
+    ]
+  },
+  {
+    "word": "acton",
+    "valid": false,
+    "reason": "专有名词（地名/人名 Acton）"
+  },
+  {
+    "word": "acts",
+    "valid": true,
+    "phonetic": "/ækts/",
+    "definition": "行动，行为；表演（复数/第三人称单数）",
+    "definition_en": "does things; deeds",
+    "segments": [
+      { "text": "act", "type": "root", "phon": "ækt", "meaning": "做，行动（ag/act）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "adamant",
+    "valid": true,
+    "phonetic": "/ˈædəmənt/",
+    "definition": "坚定的，固执的",
+    "definition_en": "refusing to be persuaded; unyielding",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "不，无（希腊语 a-否定）" },
+      { "text": "dam", "type": "root", "phon": "dəm", "meaning": "驯服，征服（daman）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "additional",
+    "valid": true,
+    "phonetic": "/əˈdɪʃənəl/",
+    "definition": "额外的，附加的",
+    "definition_en": "added; extra",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "ə", "meaning": "朝向，加（ad-）" },
+      { "text": "dit", "type": "root", "phon": "dɪ", "meaning": "给，放（dare）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，行为/结果" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "addresses",
+    "valid": true,
+    "phonetic": "/əˈdresɪz/",
+    "definition": "地址；演说；处理（复数/第三人称单数）",
+    "definition_en": "locations; speeches; deals with",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-）" },
+      { "text": "dress", "type": "root", "phon": "dres", "meaning": "弄直，引导（directus）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "adds",
+    "valid": true,
+    "phonetic": "/ædz/",
+    "definition": "增加，添加（第三人称单数）",
+    "definition_en": "puts together; increases",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æ", "meaning": "朝向，加（ad-）" },
+      { "text": "d", "type": "root", "phon": "d", "meaning": "给，放（dare，d-）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "adequate",
+    "valid": true,
+    "phonetic": "/ˈædɪkwət/",
+    "definition": "足够的，适当的",
+    "definition_en": "sufficient; satisfactory",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æ", "meaning": "朝向，相对（ad-）" },
+      { "text": "equ", "type": "root", "phon": "ɪk", "meaning": "相等，平（aequus）" },
+      { "text": "ate", "type": "suffix", "phon": "wət", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "adequately",
+    "valid": true,
+    "phonetic": "/ˈædɪkwətli/",
+    "definition": "充分地，适当地",
+    "definition_en": "sufficiently; satisfactorily",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "æ", "meaning": "朝向，相对（ad-）" },
+      { "text": "equ", "type": "root", "phon": "ɪk", "meaning": "相等，平（aequus）" },
+      { "text": "ate", "type": "suffix", "phon": "wət", "meaning": "形容词后缀，…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "adjustment",
+    "valid": true,
+    "phonetic": "/əˈdʒʌstmənt/",
+    "definition": "调整，调节",
+    "definition_en": "a small change to make something fit or work better",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-）" },
+      { "text": "just", "type": "root", "phon": "dʒʌst", "meaning": "正确，靠近（juxta/justus）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，行为/结果" }
+    ]
+  },
+  {
+    "word": "administering",
+    "valid": true,
+    "phonetic": "/ədˈmɪnɪstərɪŋ/",
+    "definition": "管理，执行，给予（现在分词）",
+    "definition_en": "managing or giving out",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "朝向（ad-）" },
+      { "text": "minister", "type": "root", "phon": "ˈmɪnɪstə", "meaning": "服务，管理（minister 仆人）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "administration",
+    "valid": true,
+    "phonetic": "/ədˌmɪnɪˈstreɪʃən/",
+    "definition": "管理，行政，政府",
+    "definition_en": "the management of affairs; government",
+    "segments": [
+      { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "朝向（ad-）" },
+      { "text": "minis", "type": "root", "phon": "ˌmɪnɪ", "meaning": "服务，管理（minister）" },
+      { "text": "tr", "type": "connector", "phon": "ˈstr", "meaning": "连接成分" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀，行为/结果" }
+    ]
+  }
+]

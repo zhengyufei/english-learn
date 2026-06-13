@@ -1,0 +1,372 @@
+[
+  {
+    "word": "flocked",
+    "valid": true,
+    "phonetic": "/flɒkt/",
+    "definition": "成群结队（过去式）",
+    "definition_en": "gathered in a crowd (past tense)",
+    "segments": [
+      { "text": "flock", "type": "root", "phon": "flɒk", "meaning": "群；成群聚集" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "flocks",
+    "valid": true,
+    "phonetic": "/flɒks/",
+    "definition": "兽群；鸟群（复数）",
+    "definition_en": "groups of animals or birds (plural)",
+    "segments": [
+      { "text": "flock", "type": "root", "phon": "flɒk", "meaning": "群" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "flooded",
+    "valid": true,
+    "phonetic": "/ˈflʌdɪd/",
+    "definition": "淹没；泛滥（过去式）",
+    "definition_en": "covered with water (past tense)",
+    "segments": [
+      { "text": "flood", "type": "root", "phon": "flʌd", "meaning": "洪水；淹没" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "floors",
+    "valid": true,
+    "phonetic": "/flɔːz/",
+    "definition": "地板；楼层（复数）",
+    "definition_en": "floors or storeys (plural)",
+    "segments": [
+      { "text": "floor", "type": "root", "phon": "flɔː", "meaning": "地板；楼层" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "flourish",
+    "valid": true,
+    "phonetic": "/ˈflʌrɪʃ/",
+    "definition": "繁荣；茂盛",
+    "definition_en": "to grow or develop vigorously",
+    "segments": [
+      { "text": "flour", "type": "root", "phon": "flʌr", "meaning": "花；开花（源自拉丁flor=花）" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "动词后缀" }
+    ]
+  },
+  {
+    "word": "fluctuations",
+    "valid": true,
+    "phonetic": "/ˌflʌktʃuˈeɪʃənz/",
+    "definition": "波动；起伏（复数）",
+    "definition_en": "irregular variations or changes (plural)",
+    "segments": [
+      { "text": "fluctu", "type": "root", "phon": "flʌktʃu", "meaning": "流动；波动（拉丁fluctus=波浪）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀（动作/状态）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "foam",
+    "valid": true,
+    "phonetic": "/fəʊm/",
+    "definition": "泡沫",
+    "definition_en": "a mass of small bubbles",
+    "segments": [
+      { "text": "foam", "type": "root", "phon": "fəʊm", "meaning": "泡沫" }
+    ]
+  },
+  {
+    "word": "foes",
+    "valid": true,
+    "phonetic": "/fəʊz/",
+    "definition": "敌人（复数）",
+    "definition_en": "enemies (plural)",
+    "segments": [
+      { "text": "foe", "type": "root", "phon": "fəʊ", "meaning": "敌人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fog",
+    "valid": true,
+    "phonetic": "/fɒɡ/",
+    "definition": "雾",
+    "definition_en": "thick mist",
+    "segments": [
+      { "text": "fog", "type": "root", "phon": "fɒɡ", "meaning": "雾" }
+    ]
+  },
+  {
+    "word": "followers",
+    "valid": true,
+    "phonetic": "/ˈfɒləʊəz/",
+    "definition": "追随者；信徒（复数）",
+    "definition_en": "people who follow or support (plural)",
+    "segments": [
+      { "text": "follow", "type": "root", "phon": "ˈfɒləʊ", "meaning": "跟随" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fondly",
+    "valid": true,
+    "phonetic": "/ˈfɒndli/",
+    "definition": "深情地；天真地",
+    "definition_en": "in an affectionate manner",
+    "segments": [
+      { "text": "fond", "type": "root", "phon": "fɒnd", "meaning": "喜爱的；深情的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "footnote",
+    "valid": true,
+    "phonetic": "/ˈfʊtnəʊt/",
+    "definition": "脚注",
+    "definition_en": "a note at the bottom of a page",
+    "segments": [
+      { "text": "foot", "type": "root", "phon": "fʊt", "meaning": "脚；底部" },
+      { "text": "note", "type": "root", "phon": "nəʊt", "meaning": "注释" }
+    ]
+  },
+  {
+    "word": "forbidding",
+    "valid": true,
+    "phonetic": "/fəˈbɪdɪŋ/",
+    "definition": "令人生畏的；严峻的",
+    "definition_en": "unfriendly or threatening in appearance",
+    "segments": [
+      { "text": "for", "type": "prefix", "phon": "fə", "meaning": "禁止；远离（古英语前缀）" },
+      { "text": "bid", "type": "root", "phon": "ˈbɪd", "meaning": "命令；吩咐" },
+      { "text": "d", "type": "connector", "phon": "", "meaning": "辅音重复" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "forced",
+    "valid": true,
+    "phonetic": "/fɔːst/",
+    "definition": "被迫的；强迫（过去式）",
+    "definition_en": "compelled (past tense)",
+    "segments": [
+      { "text": "force", "type": "root", "phon": "fɔːs", "meaning": "力量；强迫" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "forcibly",
+    "valid": true,
+    "phonetic": "/ˈfɔːsəbli/",
+    "definition": "强行地；用武力地",
+    "definition_en": "by force or violence",
+    "segments": [
+      { "text": "force", "type": "root", "phon": "fɔːs", "meaning": "力量；强迫" },
+      { "text": "ibl", "type": "suffix", "phon": "əb", "meaning": "可……的（able变体）" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "forecaster",
+    "valid": true,
+    "phonetic": "/ˈfɔːkɑːstə/",
+    "definition": "预报员",
+    "definition_en": "a person who predicts future events",
+    "segments": [
+      { "text": "fore", "type": "prefix", "phon": "fɔː", "meaning": "预先；前" },
+      { "text": "cast", "type": "root", "phon": "kɑːst", "meaning": "投；推算" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "forecasts",
+    "valid": true,
+    "phonetic": "/ˈfɔːkɑːsts/",
+    "definition": "预报；预测（复数）",
+    "definition_en": "predictions of future events (plural)",
+    "segments": [
+      { "text": "fore", "type": "prefix", "phon": "fɔː", "meaning": "预先；前" },
+      { "text": "cast", "type": "root", "phon": "kɑːst", "meaning": "投；推算" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称" }
+    ]
+  },
+  {
+    "word": "forefathers",
+    "valid": true,
+    "phonetic": "/ˈfɔːfɑːðəz/",
+    "definition": "祖先（复数）",
+    "definition_en": "ancestors (plural)",
+    "segments": [
+      { "text": "fore", "type": "prefix", "phon": "fɔː", "meaning": "前；先" },
+      { "text": "father", "type": "root", "phon": "fɑːðə", "meaning": "父亲" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "foreigners",
+    "valid": true,
+    "phonetic": "/ˈfɒrənəz/",
+    "definition": "外国人（复数）",
+    "definition_en": "people from another country (plural)",
+    "segments": [
+      { "text": "foreign", "type": "root", "phon": "ˈfɒrən", "meaning": "外国的（拉丁foris=门外）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "foremost",
+    "valid": true,
+    "phonetic": "/ˈfɔːməʊst/",
+    "definition": "最重要的；最前的",
+    "definition_en": "most prominent or first in position",
+    "segments": [
+      { "text": "fore", "type": "prefix", "phon": "fɔː", "meaning": "前；先" },
+      { "text": "most", "type": "suffix", "phon": "məʊst", "meaning": "最……（最高级）" }
+    ]
+  },
+  {
+    "word": "foresee",
+    "valid": true,
+    "phonetic": "/fɔːˈsiː/",
+    "definition": "预见",
+    "definition_en": "to predict or anticipate",
+    "segments": [
+      { "text": "fore", "type": "prefix", "phon": "fɔː", "meaning": "预先" },
+      { "text": "see", "type": "root", "phon": "siː", "meaning": "看见" }
+    ]
+  },
+  {
+    "word": "foreseen",
+    "valid": true,
+    "phonetic": "/fɔːˈsiːn/",
+    "definition": "预见（过去分词）",
+    "definition_en": "predicted (past participle)",
+    "segments": [
+      { "text": "fore", "type": "prefix", "phon": "fɔː", "meaning": "预先" },
+      { "text": "seen", "type": "root", "phon": "siːn", "meaning": "看见（过去分词）" }
+    ]
+  },
+  {
+    "word": "foresight",
+    "valid": true,
+    "phonetic": "/ˈfɔːsaɪt/",
+    "definition": "先见之明；远见",
+    "definition_en": "the ability to predict the future",
+    "segments": [
+      { "text": "fore", "type": "prefix", "phon": "fɔː", "meaning": "预先" },
+      { "text": "sight", "type": "root", "phon": "saɪt", "meaning": "视力；看见" }
+    ]
+  },
+  {
+    "word": "foretell",
+    "valid": true,
+    "phonetic": "/fɔːˈtel/",
+    "definition": "预言；预告",
+    "definition_en": "to predict or prophesy",
+    "segments": [
+      { "text": "fore", "type": "prefix", "phon": "fɔː", "meaning": "预先" },
+      { "text": "tell", "type": "root", "phon": "tel", "meaning": "讲述" }
+    ]
+  },
+  {
+    "word": "forever",
+    "valid": true,
+    "phonetic": "/fərˈevə/",
+    "definition": "永远",
+    "definition_en": "for all time",
+    "segments": [
+      { "text": "for", "type": "prefix", "phon": "fər", "meaning": "在……期间" },
+      { "text": "ever", "type": "root", "phon": "ˈevə", "meaning": "永远；总是" }
+    ]
+  },
+  {
+    "word": "forge",
+    "valid": true,
+    "phonetic": "/fɔːdʒ/",
+    "definition": "锻造；伪造",
+    "definition_en": "to shape metal; to make a fraudulent copy",
+    "segments": [
+      { "text": "forge", "type": "root", "phon": "fɔːdʒ", "meaning": "锻造；铁匠铺" }
+    ]
+  },
+  {
+    "word": "forged",
+    "valid": true,
+    "phonetic": "/fɔːdʒd/",
+    "definition": "伪造的；锻造（过去式）",
+    "definition_en": "shaped or counterfeited (past tense)",
+    "segments": [
+      { "text": "forge", "type": "root", "phon": "fɔːdʒ", "meaning": "锻造；伪造" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "forgery",
+    "valid": true,
+    "phonetic": "/ˈfɔːdʒəri/",
+    "definition": "伪造；伪造品",
+    "definition_en": "the act of forging; a fraudulent imitation",
+    "segments": [
+      { "text": "forge", "type": "root", "phon": "fɔːdʒ", "meaning": "锻造；伪造" },
+      { "text": "ry", "type": "suffix", "phon": "ri", "meaning": "名词后缀（行为/产物）" }
+    ]
+  },
+  {
+    "word": "forgive",
+    "valid": true,
+    "phonetic": "/fəˈɡɪv/",
+    "definition": "原谅；宽恕",
+    "definition_en": "to stop feeling angry about a wrong",
+    "segments": [
+      { "text": "for", "type": "prefix", "phon": "fə", "meaning": "彻底；完全（强调前缀）" },
+      { "text": "give", "type": "root", "phon": "ɡɪv", "meaning": "给予" }
+    ]
+  },
+  {
+    "word": "forgiven",
+    "valid": true,
+    "phonetic": "/fəˈɡɪvn/",
+    "definition": "原谅（过去分词）",
+    "definition_en": "pardoned (past participle)",
+    "segments": [
+      { "text": "for", "type": "prefix", "phon": "fə", "meaning": "彻底；完全（强调前缀）" },
+      { "text": "give", "type": "root", "phon": "ɡɪv", "meaning": "给予" },
+      { "text": "n", "type": "suffix", "phon": "n", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "formation",
+    "valid": true,
+    "phonetic": "/fɔːˈmeɪʃən/",
+    "definition": "形成；构造；编队",
+    "definition_en": "the act of forming or its result",
+    "segments": [
+      { "text": "form", "type": "root", "phon": "fɔːm", "meaning": "形状；形成（拉丁forma=形式）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀（动作/状态）" }
+    ]
+  },
+  {
+    "word": "formerly",
+    "valid": true,
+    "phonetic": "/ˈfɔːməli/",
+    "definition": "以前；从前",
+    "definition_en": "in the past; previously",
+    "segments": [
+      { "text": "former", "type": "root", "phon": "ˈfɔːmə", "meaning": "以前的；前者" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "formidable",
+    "valid": true,
+    "phonetic": "/ˈfɔːmɪdəbl/",
+    "definition": "可怕的；令人敬畏的；强大的",
+    "definition_en": "inspiring fear or respect; very powerful",
+    "segments": [
+      { "text": "formid", "type": "root", "phon": "ˈfɔːmɪd", "meaning": "畏惧（拉丁formido=恐惧）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可……的；具……性的" }
+    ]
+  }
+]

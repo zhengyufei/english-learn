@@ -1,0 +1,316 @@
+[
+  {
+    "word": "sky",
+    "valid": true,
+    "phonetic": "/skaɪ/",
+    "definition": "天空",
+    "definition_en": "the space above the earth seen from the ground",
+    "segments": [
+      { "text": "sky", "type": "root", "phon": "skaɪ", "meaning": "天空" }
+    ]
+  },
+  {
+    "word": "slay",
+    "valid": true,
+    "phonetic": "/sleɪ/",
+    "definition": "杀死，宰杀",
+    "definition_en": "to kill in a violent way",
+    "segments": [
+      { "text": "slay", "type": "root", "phon": "sleɪ", "meaning": "杀死" }
+    ]
+  },
+  {
+    "word": "sleep",
+    "valid": true,
+    "phonetic": "/sliːp/",
+    "definition": "睡觉",
+    "definition_en": "to rest with eyes closed and mind inactive",
+    "segments": [
+      { "text": "sleep", "type": "root", "phon": "sliːp", "meaning": "睡觉" }
+    ]
+  },
+  {
+    "word": "sleeping",
+    "valid": true,
+    "phonetic": "/ˈsliːpɪŋ/",
+    "definition": "正在睡觉",
+    "definition_en": "in a state of sleep",
+    "segments": [
+      { "text": "sleep", "type": "root", "phon": "sliːp", "meaning": "睡觉" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "slip",
+    "valid": true,
+    "phonetic": "/slɪp/",
+    "definition": "滑倒，滑动",
+    "definition_en": "to slide unexpectedly and lose balance",
+    "segments": [
+      { "text": "slip", "type": "root", "phon": "slɪp", "meaning": "滑倒" }
+    ]
+  },
+  {
+    "word": "slipped",
+    "valid": true,
+    "phonetic": "/slɪpt/",
+    "definition": "滑倒了（过去式）",
+    "definition_en": "past tense of slip",
+    "segments": [
+      { "text": "slipp", "type": "root", "phon": "slɪp", "meaning": "滑倒" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "slow",
+    "valid": true,
+    "phonetic": "/sləʊ/",
+    "definition": "慢的",
+    "definition_en": "not fast; taking a long time",
+    "segments": [
+      { "text": "slow", "type": "root", "phon": "sləʊ", "meaning": "慢的" }
+    ]
+  },
+  {
+    "word": "slowly",
+    "valid": true,
+    "phonetic": "/ˈsləʊli/",
+    "definition": "缓慢地",
+    "definition_en": "in a slow manner",
+    "segments": [
+      { "text": "slow", "type": "root", "phon": "sləʊ", "meaning": "慢的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "small",
+    "valid": true,
+    "phonetic": "/smɔːl/",
+    "definition": "小的",
+    "definition_en": "little in size or amount",
+    "segments": [
+      { "text": "small", "type": "root", "phon": "smɔːl", "meaning": "小的" }
+    ]
+  },
+  {
+    "word": "smaller",
+    "valid": true,
+    "phonetic": "/ˈsmɔːlə/",
+    "definition": "更小的",
+    "definition_en": "comparative of small",
+    "segments": [
+      { "text": "small", "type": "root", "phon": "smɔːl", "meaning": "小的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级后缀" }
+    ]
+  },
+  {
+    "word": "smart",
+    "valid": true,
+    "phonetic": "/smɑːt/",
+    "definition": "聪明的；漂亮整洁的",
+    "definition_en": "clever; neatly dressed",
+    "segments": [
+      { "text": "smart", "type": "root", "phon": "smɑːt", "meaning": "聪明的" }
+    ]
+  },
+  {
+    "word": "smile",
+    "valid": true,
+    "phonetic": "/smaɪl/",
+    "definition": "微笑",
+    "definition_en": "to make a happy facial expression",
+    "segments": [
+      { "text": "smile", "type": "root", "phon": "smaɪl", "meaning": "微笑" }
+    ]
+  },
+  {
+    "word": "smiled",
+    "valid": true,
+    "phonetic": "/smaɪld/",
+    "definition": "微笑了（过去式）",
+    "definition_en": "past tense of smile",
+    "segments": [
+      { "text": "smile", "type": "root", "phon": "smaɪl", "meaning": "微笑" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "smoke",
+    "valid": true,
+    "phonetic": "/sməʊk/",
+    "definition": "烟；吸烟",
+    "definition_en": "the gas given off by burning; to inhale tobacco",
+    "segments": [
+      { "text": "smoke", "type": "root", "phon": "sməʊk", "meaning": "烟" }
+    ]
+  },
+  {
+    "word": "snow",
+    "valid": true,
+    "phonetic": "/snəʊ/",
+    "definition": "雪",
+    "definition_en": "frozen water falling as white flakes",
+    "segments": [
+      { "text": "snow", "type": "root", "phon": "snəʊ", "meaning": "雪" }
+    ]
+  },
+  {
+    "word": "snowed",
+    "valid": true,
+    "phonetic": "/snəʊd/",
+    "definition": "下雪了（过去式）",
+    "definition_en": "past tense of snow",
+    "segments": [
+      { "text": "snow", "type": "root", "phon": "snəʊ", "meaning": "雪" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "snowing",
+    "valid": true,
+    "phonetic": "/ˈsnəʊɪŋ/",
+    "definition": "正在下雪",
+    "definition_en": "present participle of snow",
+    "segments": [
+      { "text": "snow", "type": "root", "phon": "snəʊ", "meaning": "雪" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "snows",
+    "valid": true,
+    "phonetic": "/snəʊz/",
+    "definition": "下雪（第三人称单数）",
+    "definition_en": "third person singular of snow",
+    "segments": [
+      { "text": "snow", "type": "root", "phon": "snəʊ", "meaning": "雪" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "so",
+    "valid": true,
+    "phonetic": "/səʊ/",
+    "definition": "如此，所以",
+    "definition_en": "to such a great extent; therefore",
+    "segments": [
+      { "text": "so", "type": "root", "phon": "səʊ", "meaning": "如此，所以" }
+    ]
+  },
+  {
+    "word": "soap",
+    "valid": true,
+    "phonetic": "/səʊp/",
+    "definition": "肥皂",
+    "definition_en": "a substance used with water for washing",
+    "segments": [
+      { "text": "soap", "type": "root", "phon": "səʊp", "meaning": "肥皂" }
+    ]
+  },
+  {
+    "word": "soft",
+    "valid": true,
+    "phonetic": "/sɒft/",
+    "definition": "柔软的",
+    "definition_en": "not hard; easy to press or shape",
+    "segments": [
+      { "text": "soft", "type": "root", "phon": "sɒft", "meaning": "柔软的" }
+    ]
+  },
+  {
+    "word": "sold",
+    "valid": true,
+    "phonetic": "/səʊld/",
+    "definition": "卖（sell 的过去式）",
+    "definition_en": "past tense of sell",
+    "segments": [
+      { "text": "sold", "type": "root", "phon": "səʊld", "meaning": "卖（过去式）" }
+    ]
+  },
+  {
+    "word": "somebody",
+    "valid": true,
+    "phonetic": "/ˈsʌmbədi/",
+    "definition": "某人",
+    "definition_en": "some person; an unspecified person",
+    "segments": [
+      { "text": "some", "type": "root", "phon": "sʌm", "meaning": "某些" },
+      { "text": "body", "type": "root", "phon": "bədi", "meaning": "人，身体" }
+    ]
+  },
+  {
+    "word": "someone",
+    "valid": true,
+    "phonetic": "/ˈsʌmwʌn/",
+    "definition": "某人",
+    "definition_en": "an unspecified person",
+    "segments": [
+      { "text": "some", "type": "root", "phon": "sʌm", "meaning": "某些" },
+      { "text": "one", "type": "root", "phon": "wʌn", "meaning": "一个人" }
+    ]
+  },
+  {
+    "word": "something",
+    "valid": true,
+    "phonetic": "/ˈsʌmθɪŋ/",
+    "definition": "某物，某事",
+    "definition_en": "an unspecified thing",
+    "segments": [
+      { "text": "some", "type": "root", "phon": "sʌm", "meaning": "某些" },
+      { "text": "thing", "type": "root", "phon": "θɪŋ", "meaning": "东西，事物" }
+    ]
+  },
+  {
+    "word": "sometimes",
+    "valid": true,
+    "phonetic": "/ˈsʌmtaɪmz/",
+    "definition": "有时",
+    "definition_en": "occasionally; on some occasions",
+    "segments": [
+      { "text": "some", "type": "root", "phon": "sʌm", "meaning": "某些" },
+      { "text": "time", "type": "root", "phon": "taɪm", "meaning": "时间" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "somewhere",
+    "valid": true,
+    "phonetic": "/ˈsʌmweə/",
+    "definition": "某处",
+    "definition_en": "in or to an unspecified place",
+    "segments": [
+      { "text": "some", "type": "root", "phon": "sʌm", "meaning": "某些" },
+      { "text": "where", "type": "root", "phon": "weə", "meaning": "地方" }
+    ]
+  },
+  {
+    "word": "son",
+    "valid": true,
+    "phonetic": "/sʌn/",
+    "definition": "儿子",
+    "definition_en": "a male child or offspring",
+    "segments": [
+      { "text": "son", "type": "root", "phon": "sʌn", "meaning": "儿子" }
+    ]
+  },
+  {
+    "word": "soon",
+    "valid": true,
+    "phonetic": "/suːn/",
+    "definition": "很快，不久",
+    "definition_en": "in a short time; before long",
+    "segments": [
+      { "text": "soon", "type": "root", "phon": "suːn", "meaning": "很快" }
+    ]
+  },
+  {
+    "word": "sorry",
+    "valid": true,
+    "phonetic": "/ˈsɒri/",
+    "definition": "抱歉的，难过的",
+    "definition_en": "feeling regret or sympathy",
+    "segments": [
+      { "text": "sorry", "type": "root", "phon": "ˈsɒri", "meaning": "抱歉的" }
+    ]
+  }
+]

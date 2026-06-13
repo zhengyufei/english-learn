@@ -1,0 +1,399 @@
+[
+  {
+    "word": "unaltered",
+    "valid": true,
+    "phonetic": "/ʌnˈɔːltəd/",
+    "definition": "未改变的；原封不动的",
+    "definition_en": "not changed or modified",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "alter", "type": "root", "phon": "ˈɔːltə", "meaning": "改变" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "形容词/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "unashamed",
+    "valid": true,
+    "phonetic": "/ˌʌnəˈʃeɪmd/",
+    "definition": "不害臊的；毫无愧色的",
+    "definition_en": "not feeling shame or guilt",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "ashame", "type": "root", "phon": "əˈʃeɪm", "meaning": "使羞愧" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "形容词/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "unavoidable",
+    "valid": true,
+    "phonetic": "/ˌʌnəˈvɔɪdəbl/",
+    "definition": "不可避免的",
+    "definition_en": "not able to be avoided",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "avoid", "type": "root", "phon": "əˈvɔɪd", "meaning": "避免" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能…的；可…的" }
+    ]
+  },
+  {
+    "word": "unbearable",
+    "valid": true,
+    "phonetic": "/ʌnˈbeərəbl/",
+    "definition": "无法忍受的",
+    "definition_en": "too unpleasant to endure",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "bear", "type": "root", "phon": "beə", "meaning": "忍受" },
+      { "text": "able", "type": "suffix", "phon": "rəbl", "meaning": "能…的；可…的" }
+    ]
+  },
+  {
+    "word": "unbroken",
+    "valid": true,
+    "phonetic": "/ʌnˈbrəʊkən/",
+    "definition": "未破损的；连续不断的",
+    "definition_en": "not broken; continuous",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "broke", "type": "root", "phon": "ˈbrəʊk", "meaning": "打破（break的过去分词词干）" },
+      { "text": "n", "type": "suffix", "phon": "ən", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "uncanny",
+    "valid": true,
+    "phonetic": "/ʌnˈkæni/",
+    "definition": "离奇的；神秘的",
+    "definition_en": "strange or mysterious in an unsettling way",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "canny", "type": "root", "phon": "ˈkæni", "meaning": "精明的；机敏的" }
+    ]
+  },
+  {
+    "word": "uncertain",
+    "valid": true,
+    "phonetic": "/ʌnˈsɜːtn/",
+    "definition": "不确定的",
+    "definition_en": "not known or certain",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "certain", "type": "root", "phon": "ˈsɜːtn", "meaning": "确定的" }
+    ]
+  },
+  {
+    "word": "uncertainties",
+    "valid": true,
+    "phonetic": "/ʌnˈsɜːtntiz/",
+    "definition": "不确定因素（复数）",
+    "definition_en": "things that are not certain or known",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "certain", "type": "root", "phon": "ˈsɜːtn", "meaning": "确定的" },
+      { "text": "ti", "type": "suffix", "phon": "ti", "meaning": "名词后缀（-ty变体）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "unchallenged",
+    "valid": true,
+    "phonetic": "/ʌnˈtʃælɪndʒd/",
+    "definition": "未受质疑的；无人挑战的",
+    "definition_en": "not disputed or questioned",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "challenge", "type": "root", "phon": "ˈtʃælɪndʒ", "meaning": "挑战；质疑" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "unchanged",
+    "valid": true,
+    "phonetic": "/ʌnˈtʃeɪndʒd/",
+    "definition": "未改变的",
+    "definition_en": "not changed; the same",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "change", "type": "root", "phon": "ˈtʃeɪndʒ", "meaning": "改变" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "unchecked",
+    "valid": true,
+    "phonetic": "/ʌnˈtʃekt/",
+    "definition": "未受抑制的；未检查的",
+    "definition_en": "not controlled or examined",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "check", "type": "root", "phon": "tʃek", "meaning": "检查；抑制" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "uncles",
+    "valid": true,
+    "phonetic": "/ˈʌŋklz/",
+    "definition": "叔叔；伯伯；舅舅（复数）",
+    "definition_en": "brothers of one's parent (plural)",
+    "segments": [
+      { "text": "uncle", "type": "root", "phon": "ˈʌŋkl", "meaning": "叔伯舅" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "uncommonly",
+    "valid": true,
+    "phonetic": "/ʌnˈkɒmənli/",
+    "definition": "异常地；非常地",
+    "definition_en": "to an unusual degree; remarkably",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "common", "type": "root", "phon": "ˈkɒmən", "meaning": "常见的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "uncompleted",
+    "valid": true,
+    "phonetic": "/ˌʌnkəmˈpliːtɪd/",
+    "definition": "未完成的",
+    "definition_en": "not finished",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "完全；共同" },
+      { "text": "plete", "type": "root", "phon": "ˈpliːt", "meaning": "填满；完成" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "uncomplicated",
+    "valid": true,
+    "phonetic": "/ʌnˈkɒmplɪkeɪtɪd/",
+    "definition": "不复杂的；简单的",
+    "definition_en": "simple; not complicated",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "com", "type": "prefix", "phon": "ˈkɒm", "meaning": "共同；一起" },
+      { "text": "plic", "type": "root", "phon": "plɪ", "meaning": "折叠；缠绕" },
+      { "text": "ate", "type": "suffix", "phon": "keɪt", "meaning": "动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "unconnected",
+    "valid": true,
+    "phonetic": "/ˌʌnkəˈnektɪd/",
+    "definition": "无关联的；未连接的",
+    "definition_en": "not joined or related",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "con", "type": "prefix", "phon": "kə", "meaning": "共同；一起" },
+      { "text": "nect", "type": "root", "phon": "ˈnekt", "meaning": "系；连接" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "uncut",
+    "valid": true,
+    "phonetic": "/ʌnˈkʌt/",
+    "definition": "未切割的；未删减的",
+    "definition_en": "not cut or shortened",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "cut", "type": "root", "phon": "kʌt", "meaning": "切；删减" }
+    ]
+  },
+  {
+    "word": "undeclared",
+    "valid": true,
+    "phonetic": "/ˌʌndɪˈkleəd/",
+    "definition": "未申报的；未宣布的",
+    "definition_en": "not declared or announced",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "完全；加强" },
+      { "text": "clare", "type": "root", "phon": "ˈkleə", "meaning": "使清楚；声明" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "undeniable",
+    "valid": true,
+    "phonetic": "/ˌʌndɪˈnaɪəbl/",
+    "definition": "不可否认的",
+    "definition_en": "unable to be denied; certain",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下；否定" },
+      { "text": "ny", "type": "root", "phon": "ˈnaɪ", "meaning": "否认（deny词干）" },
+      { "text": "i", "type": "connector", "phon": "ə", "meaning": "连接元音（y→i）" },
+      { "text": "able", "type": "suffix", "phon": "bl", "meaning": "能…的；可…的" }
+    ]
+  },
+  {
+    "word": "underclothes",
+    "valid": true,
+    "phonetic": "/ˈʌndəkləʊðz/",
+    "definition": "内衣",
+    "definition_en": "clothes worn under others, next to the skin",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˈʌndə", "meaning": "在…之下" },
+      { "text": "clothes", "type": "root", "phon": "kləʊðz", "meaning": "衣服" }
+    ]
+  },
+  {
+    "word": "underestimate",
+    "valid": true,
+    "phonetic": "/ˌʌndərˈestɪmeɪt/",
+    "definition": "低估",
+    "definition_en": "to estimate as less than the real value",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndər", "meaning": "在…之下；不足" },
+      { "text": "estim", "type": "root", "phon": "ˈestɪ", "meaning": "估价；估计" },
+      { "text": "ate", "type": "suffix", "phon": "meɪt", "meaning": "动词后缀" }
+    ]
+  },
+  {
+    "word": "underestimated",
+    "valid": true,
+    "phonetic": "/ˌʌndərˈestɪmeɪtɪd/",
+    "definition": "低估了（过去式/过去分词）",
+    "definition_en": "estimated as less than the real value",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndər", "meaning": "在…之下；不足" },
+      { "text": "estim", "type": "root", "phon": "ˈestɪ", "meaning": "估价；估计" },
+      { "text": "ate", "type": "suffix", "phon": "meɪt", "meaning": "动词后缀" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "underestimating",
+    "valid": true,
+    "phonetic": "/ˌʌndərˈestɪmeɪtɪŋ/",
+    "definition": "低估（现在分词）",
+    "definition_en": "estimating as less than the real value",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndər", "meaning": "在…之下；不足" },
+      { "text": "estim", "type": "root", "phon": "ˈestɪ", "meaning": "估价；估计" },
+      { "text": "at", "type": "suffix", "phon": "meɪt", "meaning": "动词后缀（-ate去e）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "undergo",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈɡəʊ/",
+    "definition": "经历；遭受",
+    "definition_en": "to experience or be subjected to",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下" },
+      { "text": "go", "type": "root", "phon": "ˈɡəʊ", "meaning": "去；经历" }
+    ]
+  },
+  {
+    "word": "undergone",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈɡɒn/",
+    "definition": "经历过（undergo的过去分词）",
+    "definition_en": "past participle of undergo",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下" },
+      { "text": "gone", "type": "root", "phon": "ˈɡɒn", "meaning": "去（go的过去分词）" }
+    ]
+  },
+  {
+    "word": "underground",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈɡraʊnd/",
+    "definition": "地下的；地铁",
+    "definition_en": "below the surface of the ground; subway",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下" },
+      { "text": "ground", "type": "root", "phon": "ˈɡraʊnd", "meaning": "地面；土地" }
+    ]
+  },
+  {
+    "word": "underline",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈlaɪn/",
+    "definition": "在…下划线；强调",
+    "definition_en": "to draw a line under; to emphasize",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下" },
+      { "text": "line", "type": "root", "phon": "ˈlaɪn", "meaning": "线" }
+    ]
+  },
+  {
+    "word": "underlining",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈlaɪnɪŋ/",
+    "definition": "划下划线（现在分词）",
+    "definition_en": "drawing a line under; emphasizing",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下" },
+      { "text": "lin", "type": "root", "phon": "ˈlaɪn", "meaning": "线（line去e）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "underside",
+    "valid": true,
+    "phonetic": "/ˈʌndəsaɪd/",
+    "definition": "底面；下侧",
+    "definition_en": "the lower or under surface",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˈʌndə", "meaning": "在…之下" },
+      { "text": "side", "type": "root", "phon": "saɪd", "meaning": "边；面" }
+    ]
+  },
+  {
+    "word": "understandable",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈstændəbl/",
+    "definition": "可理解的；情有可原的",
+    "definition_en": "able to be understood; reasonable",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下；之间" },
+      { "text": "stand", "type": "root", "phon": "ˈstænd", "meaning": "站立；理解" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能…的；可…的" }
+    ]
+  },
+  {
+    "word": "undertaken",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈteɪkən/",
+    "definition": "承担；着手（过去分词）",
+    "definition_en": "past participle of undertake",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下" },
+      { "text": "take", "type": "root", "phon": "ˈteɪk", "meaning": "拿；取" },
+      { "text": "n", "type": "suffix", "phon": "ən", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "undertaking",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈteɪkɪŋ/",
+    "definition": "事业；任务；承诺",
+    "definition_en": "a task or enterprise undertaken",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下" },
+      { "text": "take", "type": "root", "phon": "ˈteɪk", "meaning": "拿；取" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "undertakings",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈteɪkɪŋz/",
+    "definition": "事业；任务（复数）",
+    "definition_en": "tasks or enterprises (plural)",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下" },
+      { "text": "take", "type": "root", "phon": "ˈteɪk", "meaning": "拿；取" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词/动名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "word": "chinese",
+    "valid": true,
+    "phonetic": "/ˌtʃaɪˈniːz/",
+    "definition": "中国的；中国人；汉语",
+    "definition_en": "of China; the Chinese people or language",
+    "segments": [
+      { "text": "chin", "type": "root", "phon": "tʃaɪ", "meaning": "中国（China）" },
+      { "text": "ese", "type": "suffix", "phon": "niːz", "meaning": "……（国家）的人/语言" }
+    ]
+  },
+  {
+    "word": "chocolate",
+    "valid": true,
+    "phonetic": "/ˈtʃɒklət/",
+    "definition": "巧克力",
+    "definition_en": "chocolate",
+    "segments": [
+      { "text": "chocolate", "type": "root", "phon": "ˈtʃɒklət", "meaning": "巧克力" }
+    ]
+  },
+  {
+    "word": "choice",
+    "valid": true,
+    "phonetic": "/tʃɔɪs/",
+    "definition": "选择",
+    "definition_en": "choice; an act of choosing",
+    "segments": [
+      { "text": "choice", "type": "root", "phon": "tʃɔɪs", "meaning": "选择" }
+    ]
+  },
+  {
+    "word": "church",
+    "valid": true,
+    "phonetic": "/tʃɜːtʃ/",
+    "definition": "教堂",
+    "definition_en": "church",
+    "segments": [
+      { "text": "church", "type": "root", "phon": "tʃɜːtʃ", "meaning": "教堂" }
+    ]
+  },
+  {
+    "word": "cigarette",
+    "valid": true,
+    "phonetic": "/ˌsɪɡəˈret/",
+    "definition": "香烟",
+    "definition_en": "cigarette",
+    "segments": [
+      { "text": "cigarette", "type": "root", "phon": "ˌsɪɡəˈret", "meaning": "香烟" }
+    ]
+  },
+  {
+    "word": "cigarettes",
+    "valid": true,
+    "phonetic": "/ˌsɪɡəˈrets/",
+    "definition": "香烟（复数）",
+    "definition_en": "cigarettes",
+    "segments": [
+      { "text": "cigarette", "type": "root", "phon": "ˌsɪɡəˈret", "meaning": "香烟" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cinema",
+    "valid": true,
+    "phonetic": "/ˈsɪnəmə/",
+    "definition": "电影院",
+    "definition_en": "cinema; movie theatre",
+    "segments": [
+      { "text": "cinema", "type": "root", "phon": "ˈsɪnəmə", "meaning": "电影院" }
+    ]
+  },
+  {
+    "word": "city",
+    "valid": true,
+    "phonetic": "/ˈsɪti/",
+    "definition": "城市",
+    "definition_en": "city",
+    "segments": [
+      { "text": "city", "type": "root", "phon": "ˈsɪti", "meaning": "城市" }
+    ]
+  },
+  {
+    "word": "clack",
+    "valid": true,
+    "phonetic": "/klæk/",
+    "definition": "咔哒声；发出咔哒声",
+    "definition_en": "a sharp clattering sound",
+    "segments": [
+      { "text": "clack", "type": "root", "phon": "klæk", "meaning": "咔哒声" }
+    ]
+  },
+  {
+    "word": "class",
+    "valid": true,
+    "phonetic": "/klɑːs/",
+    "definition": "班级；课",
+    "definition_en": "class",
+    "segments": [
+      { "text": "class", "type": "root", "phon": "klɑːs", "meaning": "班级；课" }
+    ]
+  },
+  {
+    "word": "classroom",
+    "valid": true,
+    "phonetic": "/ˈklɑːsruːm/",
+    "definition": "教室",
+    "definition_en": "classroom",
+    "segments": [
+      { "text": "class", "type": "root", "phon": "klɑːs", "meaning": "班级" },
+      { "text": "room", "type": "root", "phon": "ruːm", "meaning": "房间" }
+    ]
+  },
+  {
+    "word": "clean",
+    "valid": true,
+    "phonetic": "/kliːn/",
+    "definition": "干净的；清洁",
+    "definition_en": "clean; to make clean",
+    "segments": [
+      { "text": "clean", "type": "root", "phon": "kliːn", "meaning": "干净的；清洁" }
+    ]
+  },
+  {
+    "word": "cleaned",
+    "valid": true,
+    "phonetic": "/kliːnd/",
+    "definition": "清洁（过去式）",
+    "definition_en": "cleaned (past tense)",
+    "segments": [
+      { "text": "clean", "type": "root", "phon": "kliːn", "meaning": "清洁" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "cleaning",
+    "valid": true,
+    "phonetic": "/ˈkliːnɪŋ/",
+    "definition": "清洁（现在分词/动名词）",
+    "definition_en": "cleaning",
+    "segments": [
+      { "text": "clean", "type": "root", "phon": "kliːn", "meaning": "清洁" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "cleans",
+    "valid": true,
+    "phonetic": "/kliːnz/",
+    "definition": "清洁（第三人称单数）",
+    "definition_en": "cleans (third person singular)",
+    "segments": [
+      { "text": "clean", "type": "root", "phon": "kliːn", "meaning": "清洁" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "clever",
+    "valid": true,
+    "phonetic": "/ˈklevə/",
+    "definition": "聪明的",
+    "definition_en": "clever",
+    "segments": [
+      { "text": "clever", "type": "root", "phon": "ˈklevə", "meaning": "聪明的" }
+    ]
+  },
+  {
+    "word": "climate",
+    "valid": true,
+    "phonetic": "/ˈklaɪmət/",
+    "definition": "气候",
+    "definition_en": "climate",
+    "segments": [
+      { "text": "climate", "type": "root", "phon": "ˈklaɪmət", "meaning": "气候" }
+    ]
+  },
+  {
+    "word": "climb",
+    "valid": true,
+    "phonetic": "/klaɪm/",
+    "definition": "攀爬",
+    "definition_en": "to climb",
+    "segments": [
+      { "text": "climb", "type": "root", "phon": "klaɪm", "meaning": "攀爬" }
+    ]
+  },
+  {
+    "word": "climbed",
+    "valid": true,
+    "phonetic": "/klaɪmd/",
+    "definition": "攀爬（过去式）",
+    "definition_en": "climbed (past tense)",
+    "segments": [
+      { "text": "climb", "type": "root", "phon": "klaɪm", "meaning": "攀爬" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "climbing",
+    "valid": true,
+    "phonetic": "/ˈklaɪmɪŋ/",
+    "definition": "攀爬（现在分词/动名词）",
+    "definition_en": "climbing",
+    "segments": [
+      { "text": "climb", "type": "root", "phon": "klaɪm", "meaning": "攀爬" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "cloakroom",
+    "valid": true,
+    "phonetic": "/ˈkləʊkruːm/",
+    "definition": "衣帽间；寄存处",
+    "definition_en": "cloakroom",
+    "segments": [
+      { "text": "cloak", "type": "root", "phon": "kləʊk", "meaning": "斗篷；外套" },
+      { "text": "room", "type": "root", "phon": "ruːm", "meaning": "房间" }
+    ]
+  },
+  {
+    "word": "clock",
+    "valid": true,
+    "phonetic": "/klɒk/",
+    "definition": "时钟",
+    "definition_en": "clock",
+    "segments": [
+      { "text": "clock", "type": "root", "phon": "klɒk", "meaning": "时钟" }
+    ]
+  },
+  {
+    "word": "clothes",
+    "valid": true,
+    "phonetic": "/kləʊðz/",
+    "definition": "衣服",
+    "definition_en": "clothes",
+    "segments": [
+      { "text": "clothes", "type": "root", "phon": "kləʊðz", "meaning": "衣服" }
+    ]
+  },
+  {
+    "word": "cloud",
+    "valid": true,
+    "phonetic": "/klaʊd/",
+    "definition": "云",
+    "definition_en": "cloud",
+    "segments": [
+      { "text": "cloud", "type": "root", "phon": "klaʊd", "meaning": "云" }
+    ]
+  },
+  {
+    "word": "clouds",
+    "valid": true,
+    "phonetic": "/klaʊdz/",
+    "definition": "云（复数）",
+    "definition_en": "clouds",
+    "segments": [
+      { "text": "cloud", "type": "root", "phon": "klaʊd", "meaning": "云" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "coat",
+    "valid": true,
+    "phonetic": "/kəʊt/",
+    "definition": "外套",
+    "definition_en": "coat",
+    "segments": [
+      { "text": "coat", "type": "root", "phon": "kəʊt", "meaning": "外套" }
+    ]
+  },
+  {
+    "word": "coats",
+    "valid": true,
+    "phonetic": "/kəʊts/",
+    "definition": "外套（复数）",
+    "definition_en": "coats",
+    "segments": [
+      { "text": "coat", "type": "root", "phon": "kəʊt", "meaning": "外套" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "coffee",
+    "valid": true,
+    "phonetic": "/ˈkɒfi/",
+    "definition": "咖啡",
+    "definition_en": "coffee",
+    "segments": [
+      { "text": "coffee", "type": "root", "phon": "ˈkɒfi", "meaning": "咖啡" }
+    ]
+  },
+  {
+    "word": "coin",
+    "valid": true,
+    "phonetic": "/kɔɪn/",
+    "definition": "硬币",
+    "definition_en": "coin",
+    "segments": [
+      { "text": "coin", "type": "root", "phon": "kɔɪn", "meaning": "硬币" }
+    ]
+  },
+  {
+    "word": "coins",
+    "valid": true,
+    "phonetic": "/kɔɪnz/",
+    "definition": "硬币（复数）",
+    "definition_en": "coins",
+    "segments": [
+      { "text": "coin", "type": "root", "phon": "kɔɪn", "meaning": "硬币" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

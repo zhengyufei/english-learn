@@ -1,0 +1,310 @@
+[
+  {
+    "word": "sent",
+    "valid": true,
+    "phonetic": "/sent/",
+    "definition": "送，寄（send的过去式和过去分词）",
+    "definition_en": "past tense and past participle of send",
+    "segments": [
+      { "text": "sent", "type": "root", "phon": "sent", "meaning": "送，寄（send的过去式）" }
+    ]
+  },
+  {
+    "word": "sentence",
+    "valid": true,
+    "phonetic": "/ˈsentəns/",
+    "definition": "句子；判决",
+    "definition_en": "a sentence; to pass judgment",
+    "segments": [
+      { "text": "sentence", "type": "root", "phon": "ˈsentəns", "meaning": "句子" }
+    ]
+  },
+  {
+    "word": "sentences",
+    "valid": true,
+    "phonetic": "/ˈsentənsɪz/",
+    "definition": "句子（复数）",
+    "definition_en": "plural of sentence",
+    "segments": [
+      { "text": "sentence", "type": "root", "phon": "ˈsentəns", "meaning": "句子" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "sept",
+    "valid": false,
+    "reason": "OCR fragment / not standalone NCE Book 1 vocabulary (likely cut from 'september')"
+  },
+  {
+    "word": "september",
+    "valid": true,
+    "phonetic": "/sepˈtembə/",
+    "definition": "九月",
+    "definition_en": "the ninth month of the year",
+    "segments": [
+      { "text": "september", "type": "root", "phon": "sepˈtembə", "meaning": "九月" }
+    ]
+  },
+  {
+    "word": "serve",
+    "valid": true,
+    "phonetic": "/sɜːv/",
+    "definition": "服务，招待",
+    "definition_en": "to serve, to wait on",
+    "segments": [
+      { "text": "serve", "type": "root", "phon": "sɜːv", "meaning": "服务" }
+    ]
+  },
+  {
+    "word": "served",
+    "valid": true,
+    "phonetic": "/sɜːvd/",
+    "definition": "服务（过去式）",
+    "definition_en": "past tense of serve",
+    "segments": [
+      { "text": "serv", "type": "root", "phon": "sɜːv", "meaning": "服务" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "set",
+    "valid": true,
+    "phonetic": "/set/",
+    "definition": "放置；一套",
+    "definition_en": "to set, to place; a set",
+    "segments": [
+      { "text": "set", "type": "root", "phon": "set", "meaning": "放置；一套" }
+    ]
+  },
+  {
+    "word": "sets",
+    "valid": true,
+    "phonetic": "/sets/",
+    "definition": "放置（第三人称单数）；一套（复数）",
+    "definition_en": "third person singular of set; plural of set",
+    "segments": [
+      { "text": "set", "type": "root", "phon": "set", "meaning": "放置；一套" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "seven",
+    "valid": true,
+    "phonetic": "/ˈsevn/",
+    "definition": "七",
+    "definition_en": "the number seven",
+    "segments": [
+      { "text": "seven", "type": "root", "phon": "ˈsevn", "meaning": "七" }
+    ]
+  },
+  {
+    "word": "seventeen",
+    "valid": true,
+    "phonetic": "/ˌsevnˈtiːn/",
+    "definition": "十七",
+    "definition_en": "the number seventeen",
+    "segments": [
+      { "text": "seven", "type": "root", "phon": "ˈsevn", "meaning": "七" },
+      { "text": "teen", "type": "suffix", "phon": "tiːn", "meaning": "十几（构成13-19）" }
+    ]
+  },
+  {
+    "word": "seventh",
+    "valid": true,
+    "phonetic": "/ˈsevnθ/",
+    "definition": "第七",
+    "definition_en": "seventh; the ordinal of seven",
+    "segments": [
+      { "text": "seven", "type": "root", "phon": "ˈsevn", "meaning": "七" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "seventy",
+    "valid": true,
+    "phonetic": "/ˈsevnti/",
+    "definition": "七十",
+    "definition_en": "the number seventy",
+    "segments": [
+      { "text": "seven", "type": "root", "phon": "ˈsevn", "meaning": "七" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "整十数后缀" }
+    ]
+  },
+  {
+    "word": "sewed",
+    "valid": true,
+    "phonetic": "/səʊd/",
+    "definition": "缝（sew的过去式）",
+    "definition_en": "past tense of sew",
+    "segments": [
+      { "text": "sew", "type": "root", "phon": "səʊ", "meaning": "缝纫" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "sharp",
+    "valid": true,
+    "phonetic": "/ʃɑːp/",
+    "definition": "锋利的；敏锐的",
+    "definition_en": "sharp; having a fine edge",
+    "segments": [
+      { "text": "sharp", "type": "root", "phon": "ʃɑːp", "meaning": "锋利的" }
+    ]
+  },
+  {
+    "word": "sharpen",
+    "valid": true,
+    "phonetic": "/ˈʃɑːpən/",
+    "definition": "使锋利，削尖",
+    "definition_en": "to make sharp",
+    "segments": [
+      { "text": "sharp", "type": "root", "phon": "ʃɑːp", "meaning": "锋利的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "使……（动词后缀）" }
+    ]
+  },
+  {
+    "word": "sharpened",
+    "valid": true,
+    "phonetic": "/ˈʃɑːpənd/",
+    "definition": "削尖（过去式）",
+    "definition_en": "past tense of sharpen",
+    "segments": [
+      { "text": "sharp", "type": "root", "phon": "ʃɑːp", "meaning": "锋利的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "使……（动词后缀）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "sharpening",
+    "valid": true,
+    "phonetic": "/ˈʃɑːpənɪŋ/",
+    "definition": "削尖（现在分词）",
+    "definition_en": "present participle of sharpen",
+    "segments": [
+      { "text": "sharp", "type": "root", "phon": "ʃɑːp", "meaning": "锋利的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "使……（动词后缀）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "shave",
+    "valid": true,
+    "phonetic": "/ʃeɪv/",
+    "definition": "刮脸，剃须",
+    "definition_en": "to shave",
+    "segments": [
+      { "text": "shave", "type": "root", "phon": "ʃeɪv", "meaning": "刮脸" }
+    ]
+  },
+  {
+    "word": "shaved",
+    "valid": true,
+    "phonetic": "/ʃeɪvd/",
+    "definition": "刮脸（过去式）",
+    "definition_en": "past tense of shave",
+    "segments": [
+      { "text": "shav", "type": "root", "phon": "ʃeɪv", "meaning": "刮脸" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "shaves",
+    "valid": true,
+    "phonetic": "/ʃeɪvz/",
+    "definition": "刮脸（第三人称单数）",
+    "definition_en": "third person singular of shave",
+    "segments": [
+      { "text": "shave", "type": "root", "phon": "ʃeɪv", "meaning": "刮脸" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "shaving",
+    "valid": true,
+    "phonetic": "/ˈʃeɪvɪŋ/",
+    "definition": "刮脸（现在分词）",
+    "definition_en": "present participle of shave",
+    "segments": [
+      { "text": "shav", "type": "root", "phon": "ʃeɪv", "meaning": "刮脸" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "shelf",
+    "valid": true,
+    "phonetic": "/ʃelf/",
+    "definition": "架子，搁板",
+    "definition_en": "a shelf",
+    "segments": [
+      { "text": "shelf", "type": "root", "phon": "ʃelf", "meaning": "架子" }
+    ]
+  },
+  {
+    "word": "shia",
+    "valid": false,
+    "reason": "proper noun (Shia / 什叶派), not NCE Book 1 common vocabulary"
+  },
+  {
+    "word": "shied",
+    "valid": true,
+    "phonetic": "/ʃaɪd/",
+    "definition": "惊退，畏缩（shy的过去式）",
+    "definition_en": "past tense of shy (to recoil)",
+    "segments": [
+      { "text": "shi", "type": "root", "phon": "ʃaɪ", "meaning": "惊退，害羞" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "shin",
+    "valid": true,
+    "phonetic": "/ʃɪn/",
+    "definition": "胫，小腿",
+    "definition_en": "the shin",
+    "segments": [
+      { "text": "shin", "type": "root", "phon": "ʃɪn", "meaning": "胫，小腿" }
+    ]
+  },
+  {
+    "word": "shine",
+    "valid": true,
+    "phonetic": "/ʃaɪn/",
+    "definition": "发光，照耀",
+    "definition_en": "to shine",
+    "segments": [
+      { "text": "shine", "type": "root", "phon": "ʃaɪn", "meaning": "发光" }
+    ]
+  },
+  {
+    "word": "shines",
+    "valid": true,
+    "phonetic": "/ʃaɪnz/",
+    "definition": "发光（第三人称单数）",
+    "definition_en": "third person singular of shine",
+    "segments": [
+      { "text": "shine", "type": "root", "phon": "ʃaɪn", "meaning": "发光" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "shining",
+    "valid": true,
+    "phonetic": "/ˈʃaɪnɪŋ/",
+    "definition": "发光的，闪耀的",
+    "definition_en": "present participle of shine; shining",
+    "segments": [
+      { "text": "shin", "type": "root", "phon": "ʃaɪn", "meaning": "发光" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "ship",
+    "valid": true,
+    "phonetic": "/ʃɪp/",
+    "definition": "船，轮船",
+    "definition_en": "a ship",
+    "segments": [
+      { "text": "ship", "type": "root", "phon": "ʃɪp", "meaning": "船" }
+    ]
+  }
+]

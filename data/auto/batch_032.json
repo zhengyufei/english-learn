@@ -1,0 +1,311 @@
+[
+  {
+    "word": "orange",
+    "valid": true,
+    "phonetic": "/ˈɒrɪndʒ/",
+    "definition": "橙子；橙色",
+    "definition_en": "a round citrus fruit; the colour orange",
+    "segments": [
+      { "text": "orange", "type": "root", "phon": "ˈɒrɪndʒ", "meaning": "橙子；橙色" }
+    ]
+  },
+  {
+    "word": "oranges",
+    "valid": true,
+    "phonetic": "/ˈɒrɪndʒɪz/",
+    "definition": "橙子（复数）",
+    "definition_en": "oranges (plural)",
+    "segments": [
+      { "text": "orange", "type": "root", "phon": "ˈɒrɪndʒ", "meaning": "橙子" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "orb",
+    "valid": true,
+    "phonetic": "/ɔːb/",
+    "definition": "球体；天体",
+    "definition_en": "a sphere or globe",
+    "segments": [
+      { "text": "orb", "type": "root", "phon": "ɔːb", "meaning": "球体" }
+    ]
+  },
+  {
+    "word": "ores",
+    "valid": true,
+    "phonetic": "/ɔːz/",
+    "definition": "矿石（复数）",
+    "definition_en": "ores (plural)",
+    "segments": [
+      { "text": "ore", "type": "root", "phon": "ɔː", "meaning": "矿石" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "other",
+    "valid": true,
+    "phonetic": "/ˈʌðə/",
+    "definition": "其他的；另外的",
+    "definition_en": "different or additional one",
+    "segments": [
+      { "text": "other", "type": "root", "phon": "ˈʌðə", "meaning": "其他的" }
+    ]
+  },
+  {
+    "word": "otto",
+    "valid": false,
+    "reason": "专有名词/人名"
+  },
+  {
+    "word": "our",
+    "valid": true,
+    "phonetic": "/ˈaʊə/",
+    "definition": "我们的",
+    "definition_en": "belonging to us",
+    "segments": [
+      { "text": "our", "type": "root", "phon": "ˈaʊə", "meaning": "我们的" }
+    ]
+  },
+  {
+    "word": "ours",
+    "valid": true,
+    "phonetic": "/ˈaʊəz/",
+    "definition": "我们的（所有格代词）",
+    "definition_en": "that which belongs to us",
+    "segments": [
+      { "text": "our", "type": "root", "phon": "ˈaʊə", "meaning": "我们的" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "所有格代词后缀" }
+    ]
+  },
+  {
+    "word": "ourselves",
+    "valid": true,
+    "phonetic": "/ˌaʊəˈsɛlvz/",
+    "definition": "我们自己",
+    "definition_en": "we, used reflexively",
+    "segments": [
+      { "text": "our", "type": "root", "phon": "ˌaʊə", "meaning": "我们的" },
+      { "text": "selves", "type": "root", "phon": "ˈsɛlvz", "meaning": "自己（复数）" }
+    ]
+  },
+  {
+    "word": "out",
+    "valid": true,
+    "phonetic": "/aʊt/",
+    "definition": "在外；出去",
+    "definition_en": "away from inside",
+    "segments": [
+      { "text": "out", "type": "root", "phon": "aʊt", "meaning": "在外" }
+    ]
+  },
+  {
+    "word": "over",
+    "valid": true,
+    "phonetic": "/ˈəʊvə/",
+    "definition": "在……上方；越过",
+    "definition_en": "above or across",
+    "segments": [
+      { "text": "over", "type": "root", "phon": "ˈəʊvə", "meaning": "在上方" }
+    ]
+  },
+  {
+    "word": "overseas",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈsiːz/",
+    "definition": "海外的；在国外",
+    "definition_en": "abroad; across the sea",
+    "segments": [
+      { "text": "over", "type": "root", "phon": "ˌəʊvə", "meaning": "越过" },
+      { "text": "seas", "type": "root", "phon": "ˈsiːz", "meaning": "海（复数）" }
+    ]
+  },
+  {
+    "word": "overtake",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈteɪk/",
+    "definition": "超过；赶上",
+    "definition_en": "to catch up with and pass",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "超过" },
+      { "text": "take", "type": "root", "phon": "ˈteɪk", "meaning": "拿；取" }
+    ]
+  },
+  {
+    "word": "overtaken",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈteɪkən/",
+    "definition": "超过（过去分词）",
+    "definition_en": "overtake (past participle)",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "超过" },
+      { "text": "tak", "type": "root", "phon": "ˈteɪk", "meaning": "拿；取" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "overtook",
+    "valid": true,
+    "phonetic": "/ˌəʊvəˈtʊk/",
+    "definition": "超过（过去式）",
+    "definition_en": "overtake (past tense)",
+    "segments": [
+      { "text": "over", "type": "prefix", "phon": "ˌəʊvə", "meaning": "超过" },
+      { "text": "took", "type": "root", "phon": "ˈtʊk", "meaning": "拿（过去式）" }
+    ]
+  },
+  {
+    "word": "owe",
+    "valid": true,
+    "phonetic": "/əʊ/",
+    "definition": "欠（钱、人情等）",
+    "definition_en": "to be in debt to",
+    "segments": [
+      { "text": "owe", "type": "root", "phon": "əʊ", "meaning": "欠" }
+    ]
+  },
+  {
+    "word": "pack",
+    "valid": true,
+    "phonetic": "/pæk/",
+    "definition": "包；包装；一群",
+    "definition_en": "a bundle; to put into a container",
+    "segments": [
+      { "text": "pack", "type": "root", "phon": "pæk", "meaning": "包；打包" }
+    ]
+  },
+  {
+    "word": "packing",
+    "valid": true,
+    "phonetic": "/ˈpækɪŋ/",
+    "definition": "打包；包装",
+    "definition_en": "the act of packing",
+    "segments": [
+      { "text": "pack", "type": "root", "phon": "ˈpæk", "meaning": "打包" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "pad",
+    "valid": true,
+    "phonetic": "/pæd/",
+    "definition": "垫子；便笺簿",
+    "definition_en": "a soft cushion or block of paper",
+    "segments": [
+      { "text": "pad", "type": "root", "phon": "pæd", "meaning": "垫子" }
+    ]
+  },
+  {
+    "word": "pads",
+    "valid": true,
+    "phonetic": "/pædz/",
+    "definition": "垫子（复数）",
+    "definition_en": "pads (plural)",
+    "segments": [
+      { "text": "pad", "type": "root", "phon": "pæd", "meaning": "垫子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "paint",
+    "valid": true,
+    "phonetic": "/peɪnt/",
+    "definition": "油漆；绘画；涂",
+    "definition_en": "coloured liquid; to apply paint",
+    "segments": [
+      { "text": "paint", "type": "root", "phon": "peɪnt", "meaning": "油漆；涂" }
+    ]
+  },
+  {
+    "word": "painted",
+    "valid": true,
+    "phonetic": "/ˈpeɪntɪd/",
+    "definition": "涂过的；画过的（过去式/过去分词）",
+    "definition_en": "paint (past tense/participle)",
+    "segments": [
+      { "text": "paint", "type": "root", "phon": "ˈpeɪnt", "meaning": "涂；画" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "painting",
+    "valid": true,
+    "phonetic": "/ˈpeɪntɪŋ/",
+    "definition": "绘画；油画",
+    "definition_en": "a picture made with paint",
+    "segments": [
+      { "text": "paint", "type": "root", "phon": "ˈpeɪnt", "meaning": "涂；画" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词后缀" }
+    ]
+  },
+  {
+    "word": "pair",
+    "valid": true,
+    "phonetic": "/peə/",
+    "definition": "一对；一双",
+    "definition_en": "a set of two",
+    "segments": [
+      { "text": "pair", "type": "root", "phon": "peə", "meaning": "一对" }
+    ]
+  },
+  {
+    "word": "paper",
+    "valid": true,
+    "phonetic": "/ˈpeɪpə/",
+    "definition": "纸；报纸；论文",
+    "definition_en": "material made from wood pulp",
+    "segments": [
+      { "text": "paper", "type": "root", "phon": "ˈpeɪpə", "meaning": "纸" }
+    ]
+  },
+  {
+    "word": "papers",
+    "valid": true,
+    "phonetic": "/ˈpeɪpəz/",
+    "definition": "文件；报纸（复数）",
+    "definition_en": "papers (plural)",
+    "segments": [
+      { "text": "paper", "type": "root", "phon": "ˈpeɪpə", "meaning": "纸；文件" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "par",
+    "valid": true,
+    "phonetic": "/pɑː/",
+    "definition": "标准；同等；（高尔夫）标准杆数",
+    "definition_en": "an equal level or standard",
+    "segments": [
+      { "text": "par", "type": "root", "phon": "pɑː", "meaning": "标准；同等" }
+    ]
+  },
+  {
+    "word": "pardon",
+    "valid": true,
+    "phonetic": "/ˈpɑːdən/",
+    "definition": "原谅；请再说一遍",
+    "definition_en": "to forgive; an apology",
+    "segments": [
+      { "text": "pardon", "type": "root", "phon": "ˈpɑːdən", "meaning": "原谅" }
+    ]
+  },
+  {
+    "word": "park",
+    "valid": true,
+    "phonetic": "/pɑːk/",
+    "definition": "公园；停车",
+    "definition_en": "a public green area; to park a car",
+    "segments": [
+      { "text": "park", "type": "root", "phon": "pɑːk", "meaning": "公园；停车" }
+    ]
+  },
+  {
+    "word": "parrot",
+    "valid": true,
+    "phonetic": "/ˈpærət/",
+    "definition": "鹦鹉",
+    "definition_en": "a tropical bird that can mimic speech",
+    "segments": [
+      { "text": "parrot", "type": "root", "phon": "ˈpærət", "meaning": "鹦鹉" }
+    ]
+  }
+]

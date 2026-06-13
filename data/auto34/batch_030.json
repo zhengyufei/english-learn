@@ -1,0 +1,383 @@
+[
+  {
+    "word": "dimly",
+    "valid": true,
+    "phonetic": "/ˈdɪmli/",
+    "definition": "昏暗地；模糊地",
+    "definition_en": "in a way that is not bright or clear",
+    "segments": [
+      { "text": "dim", "type": "root", "phon": "dɪm", "meaning": "昏暗的；模糊的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "（副词后缀）……地" }
+    ]
+  },
+  {
+    "word": "dinghy",
+    "valid": true,
+    "phonetic": "/ˈdɪŋɡi/",
+    "definition": "小艇；橡皮艇",
+    "definition_en": "a small open boat",
+    "segments": [
+      { "text": "dinghy", "type": "root", "phon": "ˈdɪŋɡi", "meaning": "小艇" }
+    ]
+  },
+  {
+    "word": "dinners",
+    "valid": true,
+    "phonetic": "/ˈdɪnəz/",
+    "definition": "正餐；晚餐（复数）",
+    "definition_en": "main meals of the day (plural)",
+    "segments": [
+      { "text": "dinner", "type": "root", "phon": "ˈdɪnə", "meaning": "正餐；晚餐" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "（复数）" }
+    ]
+  },
+  {
+    "word": "direct",
+    "valid": true,
+    "phonetic": "/dɪˈrekt/",
+    "definition": "直接的；指导；引导",
+    "definition_en": "straight; to guide or aim",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "dɪ", "meaning": "（dis-）分开；强调" },
+      { "text": "rect", "type": "root", "phon": "rekt", "meaning": "rect=直；引导" }
+    ]
+  },
+  {
+    "word": "directions",
+    "valid": true,
+    "phonetic": "/dɪˈrekʃənz/",
+    "definition": "方向；指示（复数）",
+    "definition_en": "instructions or routes (plural)",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "dɪ", "meaning": "（dis-）分开；强调" },
+      { "text": "rect", "type": "root", "phon": "rekt", "meaning": "rect=直；引导" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "（名词后缀）行为；结果" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "（复数）" }
+    ]
+  },
+  {
+    "word": "dirt",
+    "valid": true,
+    "phonetic": "/dɜːt/",
+    "definition": "污物；泥土",
+    "definition_en": "dust, soil or filth",
+    "segments": [
+      { "text": "dirt", "type": "root", "phon": "dɜːt", "meaning": "污物；泥土" }
+    ]
+  },
+  {
+    "word": "disabled",
+    "valid": true,
+    "phonetic": "/dɪsˈeɪbld/",
+    "definition": "残疾的；丧失能力的",
+    "definition_en": "having a physical or mental condition limiting ability",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；剥夺" },
+      { "text": "able", "type": "root", "phon": "ˈeɪb", "meaning": "能够的" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "（-ed 形容词/过去式）" }
+    ]
+  },
+  {
+    "word": "disadvantage",
+    "valid": true,
+    "phonetic": "/ˌdɪsədˈvɑːntɪdʒ/",
+    "definition": "不利；劣势",
+    "definition_en": "an unfavorable condition",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；相反" },
+      { "text": "advantage", "type": "root", "phon": "ədˈvɑːntɪdʒ", "meaning": "优势；有利条件" }
+    ]
+  },
+  {
+    "word": "disadvantages",
+    "valid": true,
+    "phonetic": "/ˌdɪsədˈvɑːntɪdʒɪz/",
+    "definition": "不利；劣势（复数）",
+    "definition_en": "unfavorable conditions (plural)",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；相反" },
+      { "text": "advantage", "type": "root", "phon": "ədˈvɑːntɪdʒ", "meaning": "优势；有利条件" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "（复数）" }
+    ]
+  },
+  {
+    "word": "disappear",
+    "valid": true,
+    "phonetic": "/ˌdɪsəˈpɪə/",
+    "definition": "消失；不见",
+    "definition_en": "to cease to be visible",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；相反" },
+      { "text": "appear", "type": "root", "phon": "əˈpɪə", "meaning": "出现" }
+    ]
+  },
+  {
+    "word": "disappoint",
+    "valid": true,
+    "phonetic": "/ˌdɪsəˈpɔɪnt/",
+    "definition": "使失望",
+    "definition_en": "to fail to meet expectations",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；剥夺" },
+      { "text": "appoint", "type": "root", "phon": "əˈpɔɪnt", "meaning": "任命；约定" }
+    ]
+  },
+  {
+    "word": "disaster",
+    "valid": true,
+    "phonetic": "/dɪˈzɑːstə/",
+    "definition": "灾难；灾害",
+    "definition_en": "a sudden great misfortune",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "坏的；不利的" },
+      { "text": "aster", "type": "root", "phon": "ˈzɑːstə", "meaning": "aster=星（古义：恶星）" }
+    ]
+  },
+  {
+    "word": "disc",
+    "valid": true,
+    "phonetic": "/dɪsk/",
+    "definition": "圆盘；唱片",
+    "definition_en": "a flat circular object",
+    "segments": [
+      { "text": "disc", "type": "root", "phon": "dɪsk", "meaning": "圆盘" }
+    ]
+  },
+  {
+    "word": "discard",
+    "valid": true,
+    "phonetic": "/dɪˈskɑːd/",
+    "definition": "丢弃；抛弃",
+    "definition_en": "to throw away as useless",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开；去除" },
+      { "text": "card", "type": "root", "phon": "ˈskɑːd", "meaning": "card=纸牌（弃牌）" }
+    ]
+  },
+  {
+    "word": "discarded",
+    "valid": true,
+    "phonetic": "/dɪˈskɑːdɪd/",
+    "definition": "被丢弃的；已抛弃",
+    "definition_en": "thrown away as useless",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开；去除" },
+      { "text": "card", "type": "root", "phon": "ˈskɑːd", "meaning": "card=纸牌（弃牌）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "（过去式/过去分词）" }
+    ]
+  },
+  {
+    "word": "discern",
+    "valid": true,
+    "phonetic": "/dɪˈsɜːn/",
+    "definition": "辨别；看出",
+    "definition_en": "to perceive or recognize clearly",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开；区分" },
+      { "text": "cern", "type": "root", "phon": "ˈsɜːn", "meaning": "cern=分辨；筛选" }
+    ]
+  },
+  {
+    "word": "discharged",
+    "valid": true,
+    "phonetic": "/dɪsˈtʃɑːdʒd/",
+    "definition": "释放；排出；解雇（过去式）",
+    "definition_en": "released, emitted or dismissed",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "去除；相反" },
+      { "text": "charge", "type": "root", "phon": "ˈtʃɑːdʒ", "meaning": "装载；负担" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "（过去式/过去分词）" }
+    ]
+  },
+  {
+    "word": "discipline",
+    "valid": true,
+    "phonetic": "/ˈdɪsəplɪn/",
+    "definition": "纪律；训练；学科",
+    "definition_en": "training, order or a field of study",
+    "segments": [
+      { "text": "disciple", "type": "root", "phon": "ˈdɪsəp", "meaning": "门徒；学习者" },
+      { "text": "ine", "type": "suffix", "phon": "lɪn", "meaning": "（名词后缀）" }
+    ]
+  },
+  {
+    "word": "disciplined",
+    "valid": true,
+    "phonetic": "/ˈdɪsəplɪnd/",
+    "definition": "受过训练的；守纪律的",
+    "definition_en": "showing controlled behavior or training",
+    "segments": [
+      { "text": "disciple", "type": "root", "phon": "ˈdɪsəp", "meaning": "门徒；学习者" },
+      { "text": "ine", "type": "suffix", "phon": "lɪn", "meaning": "（名词后缀）" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "（-ed 形容词/过去式）" }
+    ]
+  },
+  {
+    "word": "discomfort",
+    "valid": true,
+    "phonetic": "/dɪsˈkʌmfət/",
+    "definition": "不适；不舒服",
+    "definition_en": "a feeling of physical or mental unease",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；相反" },
+      { "text": "comfort", "type": "root", "phon": "ˈkʌmfət", "meaning": "舒适；安慰" }
+    ]
+  },
+  {
+    "word": "discoveries",
+    "valid": true,
+    "phonetic": "/dɪˈskʌvəriz/",
+    "definition": "发现（复数）",
+    "definition_en": "things found or learned (plural)",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "去除；相反" },
+      { "text": "cover", "type": "root", "phon": "ˈskʌvə", "meaning": "覆盖" },
+      { "text": "ies", "type": "suffix", "phon": "riz", "meaning": "（-y 变 -ies 复数/名词）" }
+    ]
+  },
+  {
+    "word": "discovers",
+    "valid": true,
+    "phonetic": "/dɪˈskʌvəz/",
+    "definition": "发现（第三人称单数）",
+    "definition_en": "finds or learns of (third person singular)",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "去除；相反" },
+      { "text": "cover", "type": "root", "phon": "ˈskʌvə", "meaning": "覆盖" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "（第三人称单数）" }
+    ]
+  },
+  {
+    "word": "discredited",
+    "valid": true,
+    "phonetic": "/dɪsˈkredɪtɪd/",
+    "definition": "使丧失信誉的；被怀疑的",
+    "definition_en": "shown to be unreliable or false",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；去除" },
+      { "text": "credit", "type": "root", "phon": "ˈkredɪt", "meaning": "信任；信誉" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "（过去式/过去分词）" }
+    ]
+  },
+  {
+    "word": "discreetly",
+    "valid": true,
+    "phonetic": "/dɪˈskriːtli/",
+    "definition": "谨慎地；审慎地",
+    "definition_en": "in a careful and prudent way",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开；区分" },
+      { "text": "creet", "type": "root", "phon": "ˈskriːt", "meaning": "cret=分辨；判断" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "（副词后缀）……地" }
+    ]
+  },
+  {
+    "word": "discussed",
+    "valid": true,
+    "phonetic": "/dɪˈskʌst/",
+    "definition": "讨论（过去式）",
+    "definition_en": "talked about (past tense)",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开；强调" },
+      { "text": "cuss", "type": "root", "phon": "ˈskʌs", "meaning": "cuss=摇动；敲打" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "（过去式/过去分词）" }
+    ]
+  },
+  {
+    "word": "diseases",
+    "valid": true,
+    "phonetic": "/dɪˈziːzɪz/",
+    "definition": "疾病（复数）",
+    "definition_en": "illnesses (plural)",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "否定；相反" },
+      { "text": "ease", "type": "root", "phon": "ˈziːz", "meaning": "安逸；舒适" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "（复数）" }
+    ]
+  },
+  {
+    "word": "disembark",
+    "valid": true,
+    "phonetic": "/ˌdɪsɪmˈbɑːk/",
+    "definition": "下船；登陆",
+    "definition_en": "to leave a ship or aircraft",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；相反" },
+      { "text": "em", "type": "prefix", "phon": "ɪm", "meaning": "使进入" },
+      { "text": "bark", "type": "root", "phon": "ˈbɑːk", "meaning": "bark=小船" }
+    ]
+  },
+  {
+    "word": "disembarked",
+    "valid": true,
+    "phonetic": "/ˌdɪsɪmˈbɑːkt/",
+    "definition": "下船；登陆（过去式）",
+    "definition_en": "left a ship or aircraft (past tense)",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；相反" },
+      { "text": "em", "type": "prefix", "phon": "ɪm", "meaning": "使进入" },
+      { "text": "bark", "type": "root", "phon": "ˈbɑːk", "meaning": "bark=小船" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "（过去式/过去分词）" }
+    ]
+  },
+  {
+    "word": "disguising",
+    "valid": true,
+    "phonetic": "/dɪsˈɡaɪzɪŋ/",
+    "definition": "伪装；掩饰（现在分词）",
+    "definition_en": "concealing the true nature of (present participle)",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "去除；相反" },
+      { "text": "guise", "type": "root", "phon": "ˈɡaɪz", "meaning": "外表；样式" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "（现在分词）" }
+    ]
+  },
+  {
+    "word": "disgusting",
+    "valid": true,
+    "phonetic": "/dɪsˈɡʌstɪŋ/",
+    "definition": "令人厌恶的；恶心的",
+    "definition_en": "causing strong dislike or revulsion",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；相反" },
+      { "text": "gust", "type": "root", "phon": "ˈɡʌst", "meaning": "gust=品尝；味觉" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "（-ing 形容词）" }
+    ]
+  },
+  {
+    "word": "disillusion",
+    "valid": true,
+    "phonetic": "/ˌdɪsɪˈluːʒən/",
+    "definition": "使醒悟；幻灭",
+    "definition_en": "to free from a mistaken belief",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "去除；相反" },
+      { "text": "illusion", "type": "root", "phon": "ɪˈluːʒən", "meaning": "幻觉；错觉" }
+    ]
+  },
+  {
+    "word": "disillusioned",
+    "valid": true,
+    "phonetic": "/ˌdɪsɪˈluːʒənd/",
+    "definition": "醒悟的；理想破灭的",
+    "definition_en": "disappointed after losing a belief",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "去除；相反" },
+      { "text": "illusion", "type": "root", "phon": "ɪˈluːʒən", "meaning": "幻觉；错觉" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "（-ed 形容词/过去式）" }
+    ]
+  },
+  {
+    "word": "disinfectant",
+    "valid": true,
+    "phonetic": "/ˌdɪsɪnˈfektənt/",
+    "definition": "消毒剂；杀菌剂",
+    "definition_en": "a substance that destroys germs",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "去除；相反" },
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入；向内" },
+      { "text": "fect", "type": "root", "phon": "ˈfek", "meaning": "fect=做；制造（感染）" },
+      { "text": "ant", "type": "suffix", "phon": "tənt", "meaning": "（名词后缀）……剂/物" }
+    ]
+  }
+]

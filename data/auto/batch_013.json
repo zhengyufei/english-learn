@@ -1,0 +1,313 @@
+[
+  { "word": "ebay", "valid": false, "reason": "proper noun (brand name)" },
+  {
+    "word": "egg",
+    "valid": true,
+    "phonetic": "/eɡ/",
+    "definition": "蛋；鸡蛋",
+    "definition_en": "an oval object laid by birds, containing a developing young",
+    "segments": [
+      { "text": "egg", "type": "root", "phon": "eɡ", "meaning": "蛋" }
+    ]
+  },
+  {
+    "word": "eggs",
+    "valid": true,
+    "phonetic": "/eɡz/",
+    "definition": "蛋（复数）",
+    "definition_en": "plural of egg",
+    "segments": [
+      { "text": "egg", "type": "root", "phon": "eɡ", "meaning": "蛋" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "eight",
+    "valid": true,
+    "phonetic": "/eɪt/",
+    "definition": "八",
+    "definition_en": "the number 8",
+    "segments": [
+      { "text": "eight", "type": "root", "phon": "eɪt", "meaning": "八" }
+    ]
+  },
+  {
+    "word": "eighteen",
+    "valid": true,
+    "phonetic": "/ˌeɪˈtiːn/",
+    "definition": "十八",
+    "definition_en": "the number 18",
+    "segments": [
+      { "text": "eigh", "type": "root", "phon": "eɪ", "meaning": "八" },
+      { "text": "t", "type": "root", "phon": "t", "meaning": "八（数词词干）" },
+      { "text": "een", "type": "suffix", "phon": "tiːn", "meaning": "构成十几的后缀（-teen）" }
+    ]
+  },
+  {
+    "word": "eighth",
+    "valid": true,
+    "phonetic": "/eɪtθ/",
+    "definition": "第八",
+    "definition_en": "8th; coming after seven others",
+    "segments": [
+      { "text": "eigh", "type": "root", "phon": "eɪ", "meaning": "八" },
+      { "text": "th", "type": "suffix", "phon": "tθ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "eighty",
+    "valid": true,
+    "phonetic": "/ˈeɪti/",
+    "definition": "八十",
+    "definition_en": "the number 80",
+    "segments": [
+      { "text": "eigh", "type": "root", "phon": "eɪ", "meaning": "八" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "构成几十的后缀（-ty）" }
+    ]
+  },
+  {
+    "word": "either",
+    "valid": true,
+    "phonetic": "/ˈaɪðə/",
+    "definition": "（两者中）任一；也（用于否定句）",
+    "definition_en": "one or the other of two; also (in negatives)",
+    "segments": [
+      { "text": "either", "type": "root", "phon": "ˈaɪðə", "meaning": "两者之一" }
+    ]
+  },
+  {
+    "word": "eke",
+    "valid": true,
+    "phonetic": "/iːk/",
+    "definition": "勉强维持；竭力补足",
+    "definition_en": "to make something last longer or be enough, usually with difficulty",
+    "segments": [
+      { "text": "eke", "type": "root", "phon": "iːk", "meaning": "勉强维持" }
+    ]
+  },
+  {
+    "word": "electric",
+    "valid": true,
+    "phonetic": "/ɪˈlektrɪk/",
+    "definition": "电的；用电的",
+    "definition_en": "operated by or producing electricity",
+    "segments": [
+      { "text": "electr", "type": "root", "phon": "ɪˈlektr", "meaning": "电（源于希腊语 elektron 琥珀）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "构成形容词（…的）" }
+    ]
+  },
+  {
+    "word": "eleven",
+    "valid": true,
+    "phonetic": "/ɪˈlevn/",
+    "definition": "十一",
+    "definition_en": "the number 11",
+    "segments": [
+      { "text": "eleven", "type": "root", "phon": "ɪˈlevn", "meaning": "十一" }
+    ]
+  },
+  {
+    "word": "eleventh",
+    "valid": true,
+    "phonetic": "/ɪˈlevnθ/",
+    "definition": "第十一",
+    "definition_en": "11th",
+    "segments": [
+      { "text": "eleven", "type": "root", "phon": "ɪˈlevn", "meaning": "十一" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "else",
+    "valid": true,
+    "phonetic": "/els/",
+    "definition": "别的；其他的",
+    "definition_en": "in addition; other than that mentioned",
+    "segments": [
+      { "text": "else", "type": "root", "phon": "els", "meaning": "别的；其他" }
+    ]
+  },
+  { "word": "ely", "valid": false, "reason": "proper noun (place name)" },
+  {
+    "word": "embarrassed",
+    "valid": true,
+    "phonetic": "/ɪmˈbærəst/",
+    "definition": "尴尬的；窘迫的",
+    "definition_en": "feeling awkward, ashamed or self-conscious",
+    "segments": [
+      { "text": "em", "type": "prefix", "phon": "ɪm", "meaning": "使进入某状态（en- 在 b/p 前的变体）" },
+      { "text": "barrass", "type": "root", "phon": "ˈbærəs", "meaning": "阻碍；使为难（源于 barre 横木）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "employee",
+    "valid": true,
+    "phonetic": "/ɪmˈplɔɪiː/",
+    "definition": "雇员；员工",
+    "definition_en": "a person employed for wages or salary",
+    "segments": [
+      { "text": "em", "type": "prefix", "phon": "ɪm", "meaning": "使进入（en- 的变体）" },
+      { "text": "ploy", "type": "root", "phon": "ˈplɔɪ", "meaning": "使用；运用（源于 plicare 折叠）" },
+      { "text": "ee", "type": "suffix", "phon": "iː", "meaning": "动作的承受者（被…的人）" }
+    ]
+  },
+  {
+    "word": "employees",
+    "valid": true,
+    "phonetic": "/ɪmˈplɔɪiːz/",
+    "definition": "雇员（复数）",
+    "definition_en": "plural of employee",
+    "segments": [
+      { "text": "em", "type": "prefix", "phon": "ɪm", "meaning": "使进入（en- 的变体）" },
+      { "text": "ploy", "type": "root", "phon": "ˈplɔɪ", "meaning": "使用；运用" },
+      { "text": "ee", "type": "suffix", "phon": "iː", "meaning": "动作的承受者（被…的人）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "emptied",
+    "valid": true,
+    "phonetic": "/ˈemptid/",
+    "definition": "倒空；清空（过去式）",
+    "definition_en": "past tense of empty (to make empty)",
+    "segments": [
+      { "text": "empti", "type": "root", "phon": "ˈempti", "meaning": "空的；倒空（empty 在加后缀时 y 变 i）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "empties",
+    "valid": true,
+    "phonetic": "/ˈemptiz/",
+    "definition": "倒空；清空（第三人称单数）",
+    "definition_en": "third-person singular of empty",
+    "segments": [
+      { "text": "empti", "type": "root", "phon": "ˈempti", "meaning": "空的；倒空（empty 在加后缀时 y 变 i）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "empty",
+    "valid": true,
+    "phonetic": "/ˈempti/",
+    "definition": "空的；倒空",
+    "definition_en": "containing nothing; to make empty",
+    "segments": [
+      { "text": "empty", "type": "root", "phon": "ˈempti", "meaning": "空的" }
+    ]
+  },
+  {
+    "word": "emptying",
+    "valid": true,
+    "phonetic": "/ˈemptiɪŋ/",
+    "definition": "倒空；清空（现在分词）",
+    "definition_en": "present participle of empty",
+    "segments": [
+      { "text": "empty", "type": "root", "phon": "ˈempti", "meaning": "空的；倒空" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "end",
+    "valid": true,
+    "phonetic": "/end/",
+    "definition": "结束；末端",
+    "definition_en": "the final part; to finish",
+    "segments": [
+      { "text": "end", "type": "root", "phon": "end", "meaning": "结束；末端" }
+    ]
+  },
+  {
+    "word": "ends",
+    "valid": true,
+    "phonetic": "/endz/",
+    "definition": "结束；末端（复数/第三人称单数）",
+    "definition_en": "plural/third-person singular of end",
+    "segments": [
+      { "text": "end", "type": "root", "phon": "end", "meaning": "结束；末端" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "engineer",
+    "valid": true,
+    "phonetic": "/ˌendʒɪˈnɪə/",
+    "definition": "工程师",
+    "definition_en": "a person who designs or builds engines, machines or structures",
+    "segments": [
+      { "text": "engine", "type": "root", "phon": "ˈendʒɪn", "meaning": "发动机；机械（源于 ingenium 才智）" },
+      { "text": "er", "type": "suffix", "phon": "ˈɪə", "meaning": "从事…的人" }
+    ]
+  },
+  {
+    "word": "engineering",
+    "valid": true,
+    "phonetic": "/ˌendʒɪˈnɪərɪŋ/",
+    "definition": "工程；工程学",
+    "definition_en": "the work or study of designing and building engines, machines and structures",
+    "segments": [
+      { "text": "engine", "type": "root", "phon": "ˈendʒɪn", "meaning": "发动机；机械" },
+      { "text": "er", "type": "suffix", "phon": "ˈɪər", "meaning": "从事…的人" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "构成名词（…活动/学科）" }
+    ]
+  },
+  {
+    "word": "engineers",
+    "valid": true,
+    "phonetic": "/ˌendʒɪˈnɪəz/",
+    "definition": "工程师（复数）",
+    "definition_en": "plural of engineer",
+    "segments": [
+      { "text": "engine", "type": "root", "phon": "ˈendʒɪn", "meaning": "发动机；机械" },
+      { "text": "er", "type": "suffix", "phon": "ˈɪə", "meaning": "从事…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "english",
+    "valid": true,
+    "phonetic": "/ˈɪŋɡlɪʃ/",
+    "definition": "英语；英国的",
+    "definition_en": "the English language; relating to England",
+    "segments": [
+      { "text": "engl", "type": "root", "phon": "ˈɪŋɡl", "meaning": "盎格鲁（England 的词干）" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "构成语言/民族的形容词（…的）" }
+    ]
+  },
+  {
+    "word": "enjoy",
+    "valid": true,
+    "phonetic": "/ɪnˈdʒɔɪ/",
+    "definition": "享受；喜爱",
+    "definition_en": "to get pleasure from something",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使进入某状态" },
+      { "text": "joy", "type": "root", "phon": "dʒɔɪ", "meaning": "快乐；喜悦" }
+    ]
+  },
+  {
+    "word": "enjoyed",
+    "valid": true,
+    "phonetic": "/ɪnˈdʒɔɪd/",
+    "definition": "享受；喜爱（过去式）",
+    "definition_en": "past tense of enjoy",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使进入某状态" },
+      { "text": "joy", "type": "root", "phon": "dʒɔɪ", "meaning": "快乐；喜悦" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "enjoying",
+    "valid": true,
+    "phonetic": "/ɪnˈdʒɔɪɪŋ/",
+    "definition": "享受；喜爱（现在分词）",
+    "definition_en": "present participle of enjoy",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使进入某状态" },
+      { "text": "joy", "type": "root", "phon": "dʒɔɪ", "meaning": "快乐；喜悦" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  }
+]

@@ -1,0 +1,358 @@
+[
+  {
+    "word": "stages",
+    "valid": true,
+    "phonetic": "/ˈsteɪdʒɪz/",
+    "definition": "阶段；舞台（复数）",
+    "definition_en": "phases or platforms (plural)",
+    "segments": [
+      { "text": "stage", "type": "root", "phon": "steɪdʒ", "meaning": "阶段；舞台" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "stagger",
+    "valid": true,
+    "phonetic": "/ˈstæɡə/",
+    "definition": "蹒跚；使震惊；错开",
+    "definition_en": "to walk unsteadily; to astonish",
+    "segments": [
+      { "text": "stagger", "type": "root", "phon": "ˈstæɡə", "meaning": "蹒跚；使震惊" }
+    ]
+  },
+  {
+    "word": "staggering",
+    "valid": true,
+    "phonetic": "/ˈstæɡərɪŋ/",
+    "definition": "惊人的；蹒跚的",
+    "definition_en": "astonishing; reeling",
+    "segments": [
+      { "text": "stagger", "type": "root", "phon": "ˈstæɡə", "meaning": "蹒跚；使震惊" },
+      { "text": "ing", "type": "suffix", "phon": "rɪŋ", "meaning": "形容词/进行" }
+    ]
+  },
+  {
+    "word": "stains",
+    "valid": true,
+    "phonetic": "/steɪnz/",
+    "definition": "污渍；染色（复数）",
+    "definition_en": "marks or discolorations (plural)",
+    "segments": [
+      { "text": "stain", "type": "root", "phon": "steɪn", "meaning": "污渍；染色" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "stall",
+    "valid": true,
+    "phonetic": "/stɔːl/",
+    "definition": "货摊；熄火；拖延",
+    "definition_en": "a stand; to stop or delay",
+    "segments": [
+      { "text": "stall", "type": "root", "phon": "stɔːl", "meaning": "货摊；熄火；拖延" }
+    ]
+  },
+  {
+    "word": "stalls",
+    "valid": true,
+    "phonetic": "/stɔːlz/",
+    "definition": "货摊；正厅前座（复数）",
+    "definition_en": "stands or front seats (plural)",
+    "segments": [
+      { "text": "stall", "type": "root", "phon": "stɔːl", "meaning": "货摊；熄火" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "standards",
+    "valid": true,
+    "phonetic": "/ˈstændədz/",
+    "definition": "标准；规范（复数）",
+    "definition_en": "norms or criteria (plural)",
+    "segments": [
+      { "text": "standard", "type": "root", "phon": "ˈstændəd", "meaning": "标准；规范" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "star",
+    "valid": true,
+    "phonetic": "/stɑː/",
+    "definition": "星；明星",
+    "definition_en": "a celestial body; a celebrity",
+    "segments": [
+      { "text": "star", "type": "root", "phon": "stɑː", "meaning": "星；明星" }
+    ]
+  },
+  {
+    "word": "starboard",
+    "valid": true,
+    "phonetic": "/ˈstɑːbəd/",
+    "definition": "（船的）右舷",
+    "definition_en": "the right side of a ship",
+    "segments": [
+      { "text": "star", "type": "root", "phon": "ˈstɑː", "meaning": "舵（古英语steor）" },
+      { "text": "board", "type": "root", "phon": "bəd", "meaning": "船舷" }
+    ]
+  },
+  {
+    "word": "starting",
+    "valid": true,
+    "phonetic": "/ˈstɑːtɪŋ/",
+    "definition": "开始的；起始",
+    "definition_en": "beginning",
+    "segments": [
+      { "text": "start", "type": "root", "phon": "stɑːt", "meaning": "开始" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/动名词" }
+    ]
+  },
+  {
+    "word": "starts",
+    "valid": true,
+    "phonetic": "/stɑːts/",
+    "definition": "开始（第三人称单数/复数）",
+    "definition_en": "begins; beginnings",
+    "segments": [
+      { "text": "start", "type": "root", "phon": "stɑːt", "meaning": "开始" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "starve",
+    "valid": true,
+    "phonetic": "/stɑːv/",
+    "definition": "挨饿；饿死",
+    "definition_en": "to suffer or die from hunger",
+    "segments": [
+      { "text": "starve", "type": "root", "phon": "stɑːv", "meaning": "挨饿" }
+    ]
+  },
+  {
+    "word": "states",
+    "valid": true,
+    "phonetic": "/steɪts/",
+    "definition": "状态；国家；陈述（复数/第三人称）",
+    "definition_en": "conditions or nations; declares",
+    "segments": [
+      { "text": "state", "type": "root", "phon": "steɪt", "meaning": "状态；国家；陈述" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "stating",
+    "valid": true,
+    "phonetic": "/ˈsteɪtɪŋ/",
+    "definition": "陈述；声明",
+    "definition_en": "declaring",
+    "segments": [
+      { "text": "stat", "type": "root", "phon": "steɪt", "meaning": "陈述；状态" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/动名词" }
+    ]
+  },
+  {
+    "word": "stations",
+    "valid": true,
+    "phonetic": "/ˈsteɪʃənz/",
+    "definition": "车站；台站（复数）",
+    "definition_en": "stops or posts (plural)",
+    "segments": [
+      { "text": "stat", "type": "root", "phon": "steɪ", "meaning": "站立（拉丁stare）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "statistics",
+    "valid": true,
+    "phonetic": "/stəˈtɪstɪks/",
+    "definition": "统计学；统计数据",
+    "definition_en": "the study of numerical data",
+    "segments": [
+      { "text": "stat", "type": "root", "phon": "stə", "meaning": "状态（拉丁status）" },
+      { "text": "ist", "type": "suffix", "phon": "ˈtɪst", "meaning": "人/相关" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "学科/复数" }
+    ]
+  },
+  {
+    "word": "statues",
+    "valid": true,
+    "phonetic": "/ˈstætʃuːz/",
+    "definition": "雕像（复数）",
+    "definition_en": "sculptures (plural)",
+    "segments": [
+      { "text": "statu", "type": "root", "phon": "ˈstætʃuː", "meaning": "雕像（拉丁statua）" },
+      { "text": "e", "type": "connector", "phon": "", "meaning": "拼写连接" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "status",
+    "valid": true,
+    "phonetic": "/ˈsteɪtəs/",
+    "definition": "地位；状态",
+    "definition_en": "position or condition",
+    "segments": [
+      { "text": "stat", "type": "root", "phon": "ˈsteɪt", "meaning": "站立（拉丁stare）" },
+      { "text": "us", "type": "suffix", "phon": "əs", "meaning": "名词（拉丁）" }
+    ]
+  },
+  {
+    "word": "ste",
+    "valid": false,
+    "reason": "OCR碎片，非完整单词"
+  },
+  {
+    "word": "steadily",
+    "valid": true,
+    "phonetic": "/ˈstedɪli/",
+    "definition": "稳定地；持续地",
+    "definition_en": "in a steady manner",
+    "segments": [
+      { "text": "stead", "type": "root", "phon": "sted", "meaning": "稳固；位置" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "拼写连接（y→i）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词" }
+    ]
+  },
+  {
+    "word": "steady",
+    "valid": true,
+    "phonetic": "/ˈstedi/",
+    "definition": "稳定的；平稳的",
+    "definition_en": "firm; stable",
+    "segments": [
+      { "text": "stead", "type": "root", "phon": "sted", "meaning": "稳固；位置" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词" }
+    ]
+  },
+  {
+    "word": "steamboat",
+    "valid": true,
+    "phonetic": "/ˈstiːmbəʊt/",
+    "definition": "汽船",
+    "definition_en": "a boat powered by steam",
+    "segments": [
+      { "text": "steam", "type": "root", "phon": "stiːm", "meaning": "蒸汽" },
+      { "text": "boat", "type": "root", "phon": "bəʊt", "meaning": "船" }
+    ]
+  },
+  {
+    "word": "steamship",
+    "valid": true,
+    "phonetic": "/ˈstiːmʃɪp/",
+    "definition": "汽船；轮船",
+    "definition_en": "a steam-powered ship",
+    "segments": [
+      { "text": "steam", "type": "root", "phon": "stiːm", "meaning": "蒸汽" },
+      { "text": "ship", "type": "root", "phon": "ʃɪp", "meaning": "船" }
+    ]
+  },
+  {
+    "word": "steamships",
+    "valid": true,
+    "phonetic": "/ˈstiːmʃɪps/",
+    "definition": "汽船；轮船（复数）",
+    "definition_en": "steam-powered ships (plural)",
+    "segments": [
+      { "text": "steam", "type": "root", "phon": "stiːm", "meaning": "蒸汽" },
+      { "text": "ship", "type": "root", "phon": "ʃɪp", "meaning": "船" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "steel",
+    "valid": true,
+    "phonetic": "/stiːl/",
+    "definition": "钢；钢铁",
+    "definition_en": "a hard alloy of iron",
+    "segments": [
+      { "text": "steel", "type": "root", "phon": "stiːl", "meaning": "钢" }
+    ]
+  },
+  {
+    "word": "steeper",
+    "valid": true,
+    "phonetic": "/ˈstiːpə/",
+    "definition": "更陡峭的",
+    "definition_en": "more steep",
+    "segments": [
+      { "text": "steep", "type": "root", "phon": "stiːp", "meaning": "陡峭的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "steeply",
+    "valid": true,
+    "phonetic": "/ˈstiːpli/",
+    "definition": "陡峭地；急剧地",
+    "definition_en": "in a steep manner",
+    "segments": [
+      { "text": "steep", "type": "root", "phon": "stiːp", "meaning": "陡峭的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词" }
+    ]
+  },
+  {
+    "word": "stem",
+    "valid": true,
+    "phonetic": "/stem/",
+    "definition": "茎；干；起源于",
+    "definition_en": "a stalk; to originate from",
+    "segments": [
+      { "text": "stem", "type": "root", "phon": "stem", "meaning": "茎；干" }
+    ]
+  },
+  {
+    "word": "stems",
+    "valid": true,
+    "phonetic": "/stemz/",
+    "definition": "茎；起源于（复数/第三人称）",
+    "definition_en": "stalks; originates from",
+    "segments": [
+      { "text": "stem", "type": "root", "phon": "stem", "meaning": "茎；干" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "stereotypes",
+    "valid": true,
+    "phonetic": "/ˈsteriətaɪps/",
+    "definition": "刻板印象（复数）",
+    "definition_en": "fixed oversimplified images (plural)",
+    "segments": [
+      { "text": "stereo", "type": "root", "phon": "ˈsteriə", "meaning": "固体的；立体（希腊stereos）" },
+      { "text": "type", "type": "root", "phon": "taɪp", "meaning": "类型；印模" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "sterilize",
+    "valid": true,
+    "phonetic": "/ˈsterəlaɪz/",
+    "definition": "消毒；使绝育",
+    "definition_en": "to make free of microbes; to make infertile",
+    "segments": [
+      { "text": "steril", "type": "root", "phon": "ˈsterəl", "meaning": "无菌的；不育的" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "使…化（动词）" }
+    ]
+  },
+  {
+    "word": "stern",
+    "valid": true,
+    "phonetic": "/stɜːn/",
+    "definition": "严厉的；船尾",
+    "definition_en": "strict; the rear of a ship",
+    "segments": [
+      { "text": "stern", "type": "root", "phon": "stɜːn", "meaning": "严厉的；船尾" }
+    ]
+  },
+  {
+    "word": "stick",
+    "valid": true,
+    "phonetic": "/stɪk/",
+    "definition": "棍；棒；粘贴",
+    "definition_en": "a thin piece of wood; to adhere",
+    "segments": [
+      { "text": "stick", "type": "root", "phon": "stɪk", "meaning": "棍；粘贴" }
+    ]
+  }
+]

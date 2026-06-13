@@ -1,0 +1,308 @@
+[
+  {
+    "word": "tap",
+    "valid": true,
+    "phonetic": "/tæp/",
+    "definition": "水龙头；轻拍",
+    "definition_en": "a device for controlling water flow; to strike lightly",
+    "segments": [
+      { "text": "tap", "type": "root", "phon": "tæp", "meaning": "水龙头；轻拍" }
+    ]
+  },
+  {
+    "word": "taps",
+    "valid": true,
+    "phonetic": "/tæps/",
+    "definition": "水龙头（复数）；轻拍",
+    "definition_en": "taps; plural of tap",
+    "segments": [
+      { "text": "tap", "type": "root", "phon": "tæp", "meaning": "水龙头" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "tar",
+    "valid": true,
+    "phonetic": "/tɑː/",
+    "definition": "焦油；柏油",
+    "definition_en": "a dark, thick liquid from coal or wood",
+    "segments": [
+      { "text": "tar", "type": "root", "phon": "tɑː", "meaning": "焦油；柏油" }
+    ]
+  },
+  {
+    "word": "tara",
+    "valid": false,
+    "reason": "专有名词/人名"
+  },
+  {
+    "word": "tasked",
+    "valid": true,
+    "phonetic": "/tɑːskt/",
+    "definition": "派给任务（过去式）",
+    "definition_en": "assigned a task (past tense)",
+    "segments": [
+      { "text": "task", "type": "root", "phon": "tɑːsk", "meaning": "任务" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "taxi",
+    "valid": true,
+    "phonetic": "/ˈtæksi/",
+    "definition": "出租车",
+    "definition_en": "a car that takes passengers for a fare",
+    "segments": [
+      { "text": "taxi", "type": "root", "phon": "ˈtæksi", "meaning": "出租车" }
+    ]
+  },
+  {
+    "word": "tea",
+    "valid": true,
+    "phonetic": "/tiː/",
+    "definition": "茶",
+    "definition_en": "a hot drink made from tea leaves",
+    "segments": [
+      { "text": "tea", "type": "root", "phon": "tiː", "meaning": "茶" }
+    ]
+  },
+  {
+    "word": "teacher",
+    "valid": true,
+    "phonetic": "/ˈtiːtʃə/",
+    "definition": "教师",
+    "definition_en": "a person who teaches",
+    "segments": [
+      { "text": "teach", "type": "root", "phon": "tiːtʃ", "meaning": "教" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做某事的人" }
+    ]
+  },
+  {
+    "word": "teachers",
+    "valid": true,
+    "phonetic": "/ˈtiːtʃəz/",
+    "definition": "教师（复数）",
+    "definition_en": "teachers; plural of teacher",
+    "segments": [
+      { "text": "teach", "type": "root", "phon": "tiːtʃ", "meaning": "教" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做某事的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "teapot",
+    "valid": true,
+    "phonetic": "/ˈtiːpɒt/",
+    "definition": "茶壶",
+    "definition_en": "a pot for making and serving tea",
+    "segments": [
+      { "text": "tea", "type": "root", "phon": "tiː", "meaning": "茶" },
+      { "text": "pot", "type": "root", "phon": "pɒt", "meaning": "壶；锅" }
+    ]
+  },
+  {
+    "word": "teapots",
+    "valid": true,
+    "phonetic": "/ˈtiːpɒts/",
+    "definition": "茶壶（复数）",
+    "definition_en": "teapots; plural of teapot",
+    "segments": [
+      { "text": "tea", "type": "root", "phon": "tiː", "meaning": "茶" },
+      { "text": "pot", "type": "root", "phon": "pɒt", "meaning": "壶；锅" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "teaspoonfuls",
+    "valid": true,
+    "phonetic": "/ˈtiːspuːnfʊlz/",
+    "definition": "茶匙的量（复数）",
+    "definition_en": "amounts that a teaspoon holds (plural)",
+    "segments": [
+      { "text": "tea", "type": "root", "phon": "tiː", "meaning": "茶" },
+      { "text": "spoon", "type": "root", "phon": "spuːn", "meaning": "勺；匙" },
+      { "text": "ful", "type": "suffix", "phon": "fʊl", "meaning": "满…的量" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "ted",
+    "valid": false,
+    "reason": "专有名词/人名"
+  },
+  {
+    "word": "tee",
+    "valid": true,
+    "phonetic": "/tiː/",
+    "definition": "球座（高尔夫）；T恤",
+    "definition_en": "a peg used in golf; a T-shirt",
+    "segments": [
+      { "text": "tee", "type": "root", "phon": "tiː", "meaning": "球座" }
+    ]
+  },
+  {
+    "word": "teeth",
+    "valid": true,
+    "phonetic": "/tiːθ/",
+    "definition": "牙齿（复数）",
+    "definition_en": "teeth; plural of tooth",
+    "segments": [
+      { "text": "teeth", "type": "root", "phon": "tiːθ", "meaning": "牙齿（复数）" }
+    ]
+  },
+  {
+    "word": "telephoned",
+    "valid": true,
+    "phonetic": "/ˈtelɪfəʊnd/",
+    "definition": "打电话（过去式）",
+    "definition_en": "called by telephone (past tense)",
+    "segments": [
+      { "text": "tele", "type": "prefix", "phon": "ˈtelɪ", "meaning": "远距离的" },
+      { "text": "phone", "type": "root", "phon": "fəʊn", "meaning": "声音；电话" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "television",
+    "valid": true,
+    "phonetic": "/ˈtelɪvɪʒn/",
+    "definition": "电视",
+    "definition_en": "a device for receiving broadcast images and sound",
+    "segments": [
+      { "text": "tele", "type": "prefix", "phon": "ˈtelɪ", "meaning": "远距离的" },
+      { "text": "vis", "type": "root", "phon": "vɪ", "meaning": "看" },
+      { "text": "ion", "type": "suffix", "phon": "ʒn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "tell",
+    "valid": true,
+    "phonetic": "/tel/",
+    "definition": "告诉",
+    "definition_en": "to say or inform",
+    "segments": [
+      { "text": "tell", "type": "root", "phon": "tel", "meaning": "告诉" }
+    ]
+  },
+  {
+    "word": "telling",
+    "valid": true,
+    "phonetic": "/ˈtelɪŋ/",
+    "definition": "告诉（现在分词）",
+    "definition_en": "telling; present participle of tell",
+    "segments": [
+      { "text": "tell", "type": "root", "phon": "tel", "meaning": "告诉" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "temperature",
+    "valid": true,
+    "phonetic": "/ˈtemprətʃə/",
+    "definition": "温度；体温",
+    "definition_en": "the degree of heat or cold",
+    "segments": [
+      { "text": "temperature", "type": "root", "phon": "ˈtemprətʃə", "meaning": "温度" }
+    ]
+  },
+  {
+    "word": "ten",
+    "valid": true,
+    "phonetic": "/ten/",
+    "definition": "十",
+    "definition_en": "the number 10",
+    "segments": [
+      { "text": "ten", "type": "root", "phon": "ten", "meaning": "十" }
+    ]
+  },
+  {
+    "word": "tenth",
+    "valid": true,
+    "phonetic": "/tenθ/",
+    "definition": "第十",
+    "definition_en": "10th in order",
+    "segments": [
+      { "text": "ten", "type": "root", "phon": "ten", "meaning": "十" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "terrible",
+    "valid": true,
+    "phonetic": "/ˈterəbl/",
+    "definition": "可怕的；糟糕的",
+    "definition_en": "very bad or frightening",
+    "segments": [
+      { "text": "terr", "type": "root", "phon": "ˈter", "meaning": "使害怕" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "可…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "terribly",
+    "valid": true,
+    "phonetic": "/ˈterəbli/",
+    "definition": "非常；糟糕地",
+    "definition_en": "very; in a terrible way",
+    "segments": [
+      { "text": "terr", "type": "root", "phon": "ˈter", "meaning": "使害怕" },
+      { "text": "ibl", "type": "suffix", "phon": "əb", "meaning": "可…的" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "test",
+    "valid": true,
+    "phonetic": "/test/",
+    "definition": "测试；考试",
+    "definition_en": "an examination or trial",
+    "segments": [
+      { "text": "test", "type": "root", "phon": "test", "meaning": "测试" }
+    ]
+  },
+  {
+    "word": "tests",
+    "valid": true,
+    "phonetic": "/tests/",
+    "definition": "测试（复数）",
+    "definition_en": "tests; plural of test",
+    "segments": [
+      { "text": "test", "type": "root", "phon": "test", "meaning": "测试" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "tet",
+    "valid": false,
+    "reason": "OCR噪声/无意义词"
+  },
+  {
+    "word": "text",
+    "valid": true,
+    "phonetic": "/tekst/",
+    "definition": "文本；正文",
+    "definition_en": "written or printed words",
+    "segments": [
+      { "text": "text", "type": "root", "phon": "tekst", "meaning": "文本" }
+    ]
+  },
+  {
+    "word": "than",
+    "valid": true,
+    "phonetic": "/ðæn/",
+    "definition": "比（用于比较）",
+    "definition_en": "used in comparisons",
+    "segments": [
+      { "text": "than", "type": "root", "phon": "ðæn", "meaning": "比" }
+    ]
+  },
+  {
+    "word": "thank",
+    "valid": true,
+    "phonetic": "/θæŋk/",
+    "definition": "感谢",
+    "definition_en": "to express gratitude",
+    "segments": [
+      { "text": "thank", "type": "root", "phon": "θæŋk", "meaning": "感谢" }
+    ]
+  }
+]

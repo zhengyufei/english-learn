@@ -1,0 +1,384 @@
+[
+  {
+    "word": "dustman",
+    "valid": true,
+    "phonetic": "/ˈdʌstmən/",
+    "definition": "清洁工，垃圾清运工",
+    "definition_en": "a person who collects household rubbish",
+    "segments": [
+      { "text": "dust", "type": "root", "phon": "dʌst", "meaning": "灰尘；垃圾" },
+      { "text": "man", "type": "root", "phon": "mən", "meaning": "人" }
+    ]
+  },
+  {
+    "word": "dustmen",
+    "valid": true,
+    "phonetic": "/ˈdʌstmen/",
+    "definition": "清洁工（复数）",
+    "definition_en": "rubbish collectors (plural)",
+    "segments": [
+      { "text": "dust", "type": "root", "phon": "dʌst", "meaning": "灰尘；垃圾" },
+      { "text": "men", "type": "root", "phon": "men", "meaning": "人（复数）" }
+    ]
+  },
+  {
+    "word": "dusty",
+    "valid": true,
+    "phonetic": "/ˈdʌsti/",
+    "definition": "布满灰尘的",
+    "definition_en": "covered with dust",
+    "segments": [
+      { "text": "dust", "type": "root", "phon": "dʌst", "meaning": "灰尘" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "dweller",
+    "valid": true,
+    "phonetic": "/ˈdwelə/",
+    "definition": "居住者，居民",
+    "definition_en": "an inhabitant or resident",
+    "segments": [
+      { "text": "dwell", "type": "root", "phon": "dwel", "meaning": "居住" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "…的人" }
+    ]
+  },
+  {
+    "word": "dwellers",
+    "valid": true,
+    "phonetic": "/ˈdweləz/",
+    "definition": "居民（复数）",
+    "definition_en": "inhabitants or residents",
+    "segments": [
+      { "text": "dwell", "type": "root", "phon": "dwel", "meaning": "居住" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "dwelling",
+    "valid": true,
+    "phonetic": "/ˈdwelɪŋ/",
+    "definition": "住所，住宅",
+    "definition_en": "a place of residence; a house",
+    "segments": [
+      { "text": "dwell", "type": "root", "phon": "dwel", "meaning": "居住" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词后缀（动作/物）" }
+    ]
+  },
+  {
+    "word": "dye",
+    "valid": true,
+    "phonetic": "/daɪ/",
+    "definition": "染料；染色",
+    "definition_en": "to colour with a dye; a colouring substance",
+    "segments": [
+      { "text": "dye", "type": "root", "phon": "daɪ", "meaning": "染；染料" }
+    ]
+  },
+  {
+    "word": "dyed",
+    "valid": true,
+    "phonetic": "/daɪd/",
+    "definition": "染过色的",
+    "definition_en": "coloured with dye",
+    "segments": [
+      { "text": "dye", "type": "root", "phon": "daɪ", "meaning": "染" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "dying",
+    "valid": true,
+    "phonetic": "/ˈdaɪɪŋ/",
+    "definition": "垂死的；临终的",
+    "definition_en": "about to die; ceasing to live",
+    "segments": [
+      { "text": "dy", "type": "root", "phon": "daɪ", "meaning": "死（die的变体）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "eagerly",
+    "valid": true,
+    "phonetic": "/ˈiːɡəli/",
+    "definition": "急切地，热切地",
+    "definition_en": "in an eager, keen manner",
+    "segments": [
+      { "text": "eager", "type": "root", "phon": "ˈiːɡə", "meaning": "急切的，热切的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "…地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "earliest",
+    "valid": true,
+    "phonetic": "/ˈɜːliɪst/",
+    "definition": "最早的",
+    "definition_en": "soonest; first in time",
+    "segments": [
+      { "text": "earli", "type": "root", "phon": "ˈɜːli", "meaning": "早（early的变体）" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "earmarked",
+    "valid": true,
+    "phonetic": "/ˈɪəmɑːkt/",
+    "definition": "指定（用途）的，划拨的",
+    "definition_en": "set aside or designated for a purpose",
+    "segments": [
+      { "text": "ear", "type": "root", "phon": "ɪə", "meaning": "耳朵" },
+      { "text": "mark", "type": "root", "phon": "mɑːk", "meaning": "标记" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "ease",
+    "valid": true,
+    "phonetic": "/iːz/",
+    "definition": "容易；安逸；减轻",
+    "definition_en": "freedom from difficulty; to make less severe",
+    "segments": [
+      { "text": "ease", "type": "root", "phon": "iːz", "meaning": "容易；安逸" }
+    ]
+  },
+  {
+    "word": "eastern",
+    "valid": true,
+    "phonetic": "/ˈiːstən/",
+    "definition": "东方的，东部的",
+    "definition_en": "of or in the east",
+    "segments": [
+      { "text": "east", "type": "root", "phon": "iːst", "meaning": "东方" },
+      { "text": "ern", "type": "suffix", "phon": "ən", "meaning": "方位形容词后缀" }
+    ]
+  },
+  {
+    "word": "eaters",
+    "valid": true,
+    "phonetic": "/ˈiːtəz/",
+    "definition": "食用者，吃…的人（复数）",
+    "definition_en": "people who eat (something)",
+    "segments": [
+      { "text": "eat", "type": "root", "phon": "iːt", "meaning": "吃" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "eccentric",
+    "valid": true,
+    "phonetic": "/ɪkˈsentrɪk/",
+    "definition": "古怪的；古怪的人",
+    "definition_en": "unconventional; a person of odd behaviour",
+    "segments": [
+      { "text": "ec", "type": "prefix", "phon": "ɪk", "meaning": "向外，离开（ex-的变体）" },
+      { "text": "centr", "type": "root", "phon": "ˈsentr", "meaning": "中心" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "eccentricity",
+    "valid": true,
+    "phonetic": "/ˌeksenˈtrɪsəti/",
+    "definition": "古怪，怪癖",
+    "definition_en": "the quality of being eccentric; oddness",
+    "segments": [
+      { "text": "ec", "type": "prefix", "phon": "ek", "meaning": "向外，离开（ex-的变体）" },
+      { "text": "centr", "type": "root", "phon": "ˈsentr", "meaning": "中心" },
+      { "text": "ic", "type": "suffix", "phon": "ɪ", "meaning": "形容词后缀" },
+      { "text": "ity", "type": "suffix", "phon": "səti", "meaning": "…性（名词后缀）" }
+    ]
+  },
+  {
+    "word": "eccentrics",
+    "valid": true,
+    "phonetic": "/ɪkˈsentrɪks/",
+    "definition": "古怪的人（复数）",
+    "definition_en": "people of odd or unconventional behaviour",
+    "segments": [
+      { "text": "ec", "type": "prefix", "phon": "ɪk", "meaning": "向外，离开（ex-的变体）" },
+      { "text": "centr", "type": "root", "phon": "ˈsentr", "meaning": "中心" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "…的（形容词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "echoes",
+    "valid": true,
+    "phonetic": "/ˈekəʊz/",
+    "definition": "回声（复数）；回响",
+    "definition_en": "repeated sounds; reverberations",
+    "segments": [
+      { "text": "echo", "type": "root", "phon": "ˈekəʊ", "meaning": "回声" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "economic",
+    "valid": true,
+    "phonetic": "/ˌiːkəˈnɒmɪk/",
+    "definition": "经济的，经济上的",
+    "definition_en": "relating to the economy or economics",
+    "segments": [
+      { "text": "eco", "type": "root", "phon": "ˌiːkə", "meaning": "家庭；环境（希腊语oikos）" },
+      { "text": "nom", "type": "root", "phon": "ˈnɒm", "meaning": "管理；法则（希腊语nomos）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "economical",
+    "valid": true,
+    "phonetic": "/ˌiːkəˈnɒmɪkl/",
+    "definition": "节约的，经济实惠的",
+    "definition_en": "thrifty; avoiding waste",
+    "segments": [
+      { "text": "eco", "type": "root", "phon": "ˌiːkə", "meaning": "家庭；环境（希腊语oikos）" },
+      { "text": "nom", "type": "root", "phon": "ˈnɒm", "meaning": "管理；法则（希腊语nomos）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "eddies",
+    "valid": true,
+    "phonetic": "/ˈediz/",
+    "definition": "漩涡（复数）",
+    "definition_en": "circular movements of water or air",
+    "segments": [
+      { "text": "eddi", "type": "root", "phon": "ˈedi", "meaning": "漩涡（eddy的变体）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "edged",
+    "valid": true,
+    "phonetic": "/edʒd/",
+    "definition": "缓慢移动；镶边的",
+    "definition_en": "moved gradually; having an edge or border",
+    "segments": [
+      { "text": "edge", "type": "root", "phon": "edʒ", "meaning": "边缘" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "edges",
+    "valid": true,
+    "phonetic": "/ˈedʒɪz/",
+    "definition": "边缘（复数）",
+    "definition_en": "borders or outer limits",
+    "segments": [
+      { "text": "edge", "type": "root", "phon": "edʒ", "meaning": "边缘" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "edifices",
+    "valid": true,
+    "phonetic": "/ˈedɪfɪsɪz/",
+    "definition": "大厦，宏伟建筑（复数）",
+    "definition_en": "large, imposing buildings",
+    "segments": [
+      { "text": "edi", "type": "root", "phon": "ˈedɪ", "meaning": "房屋（拉丁语aedes）" },
+      { "text": "fic", "type": "root", "phon": "fɪs", "meaning": "做，造（拉丁语facere）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "edited",
+    "valid": true,
+    "phonetic": "/ˈedɪtɪd/",
+    "definition": "编辑过的，编校",
+    "definition_en": "prepared or revised for publication",
+    "segments": [
+      { "text": "edit", "type": "root", "phon": "ˈedɪt", "meaning": "编辑（拉丁语edere，出版）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "editions",
+    "valid": true,
+    "phonetic": "/ɪˈdɪʃnz/",
+    "definition": "版本（复数）",
+    "definition_en": "particular forms or versions of a publication",
+    "segments": [
+      { "text": "edit", "type": "root", "phon": "ɪˈdɪt", "meaning": "出版（拉丁语edere）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀（行为/结果）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "editor",
+    "valid": true,
+    "phonetic": "/ˈedɪtə/",
+    "definition": "编辑，主编",
+    "definition_en": "a person who edits a publication",
+    "segments": [
+      { "text": "edit", "type": "root", "phon": "ˈedɪt", "meaning": "编辑（拉丁语edere）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "…的人" }
+    ]
+  },
+  {
+    "word": "editors",
+    "valid": true,
+    "phonetic": "/ˈedɪtəz/",
+    "definition": "编辑（复数）",
+    "definition_en": "people who edit publications",
+    "segments": [
+      { "text": "edit", "type": "root", "phon": "ˈedɪt", "meaning": "编辑（拉丁语edere）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "educated",
+    "valid": true,
+    "phonetic": "/ˈedʒukeɪtɪd/",
+    "definition": "受过教育的",
+    "definition_en": "having received education; well-informed",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ˈe", "meaning": "向外（ex-的变体）" },
+      { "text": "duc", "type": "root", "phon": "dʒu", "meaning": "引导（拉丁语ducere）" },
+      { "text": "ate", "type": "suffix", "phon": "keɪt", "meaning": "使…（动词后缀）" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "educates",
+    "valid": true,
+    "phonetic": "/ˈedʒukeɪts/",
+    "definition": "教育，培养",
+    "definition_en": "gives intellectual or moral instruction to",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ˈe", "meaning": "向外（ex-的变体）" },
+      { "text": "duc", "type": "root", "phon": "dʒu", "meaning": "引导（拉丁语ducere）" },
+      { "text": "ate", "type": "suffix", "phon": "keɪt", "meaning": "使…（动词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "educating",
+    "valid": true,
+    "phonetic": "/ˈedʒukeɪtɪŋ/",
+    "definition": "教育（进行时）",
+    "definition_en": "giving instruction or training to",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ˈe", "meaning": "向外（ex-的变体）" },
+      { "text": "duc", "type": "root", "phon": "dʒu", "meaning": "引导（拉丁语ducere）" },
+      { "text": "at", "type": "suffix", "phon": "keɪt", "meaning": "动词后缀（ate的变体）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "education",
+    "valid": true,
+    "phonetic": "/ˌedʒuˈkeɪʃn/",
+    "definition": "教育",
+    "definition_en": "the process of teaching or learning",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ˌe", "meaning": "向外（ex-的变体）" },
+      { "text": "duc", "type": "root", "phon": "dʒu", "meaning": "引导（拉丁语ducere）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃn", "meaning": "名词后缀（行为/结果）" }
+    ]
+  }
+]

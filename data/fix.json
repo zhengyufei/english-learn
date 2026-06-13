@@ -1,0 +1,11 @@
+[
+  { "word": "danish", "phonetic": "/ˈdeɪnɪʃ/", "definition": "丹麦的；丹麦语", "definition_en": "of Denmark; the Danish language",
+    "segments": [
+      { "text": "dan", "type": "root", "phon": "ˈdeɪn", "meaning": "丹麦（Dane）" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "……的（形容词后缀）" }
+    ] },
+  { "word": "only", "phonetic": "/ˈəʊnli/", "definition": "只；仅仅", "definition_en": "and no one or nothing more",
+    "segments": [ { "text": "only", "type": "root", "phon": "ˈəʊnli", "meaning": "只，仅仅" } ] },
+  { "word": "probably", "phonetic": "/ˈprɒbəbli/", "definition": "大概；很可能", "definition_en": "almost certainly; very likely",
+    "segments": [ { "text": "probably", "type": "root", "phon": "ˈprɒbəbli", "meaning": "很可能" } ] }
+]

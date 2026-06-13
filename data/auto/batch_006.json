@@ -1,0 +1,294 @@
+[
+  {
+    "word": "break",
+    "valid": true,
+    "phonetic": "/breɪk/",
+    "definition": "打破；折断；休息",
+    "definition_en": "to separate into pieces; a pause",
+    "segments": [
+      { "text": "break", "type": "root", "phon": "breɪk", "meaning": "打破；折断" }
+    ]
+  },
+  {
+    "word": "breakfast",
+    "valid": true,
+    "phonetic": "/ˈbrekfəst/",
+    "definition": "早餐",
+    "definition_en": "the first meal of the day",
+    "segments": [
+      { "text": "break", "type": "root", "phon": "brek", "meaning": "打破（指打破禁食）" },
+      { "text": "fast", "type": "root", "phon": "fəst", "meaning": "禁食" }
+    ]
+  },
+  {
+    "word": "bred",
+    "valid": true,
+    "phonetic": "/bred/",
+    "definition": "繁殖；养育（breed的过去式）",
+    "definition_en": "past tense of breed",
+    "segments": [
+      { "text": "bred", "type": "root", "phon": "bred", "meaning": "繁殖；养育（breed的过去式）" }
+    ]
+  },
+  {
+    "word": "bridge",
+    "valid": true,
+    "phonetic": "/brɪdʒ/",
+    "definition": "桥",
+    "definition_en": "a structure spanning a gap",
+    "segments": [
+      { "text": "bridge", "type": "root", "phon": "brɪdʒ", "meaning": "桥" }
+    ]
+  },
+  {
+    "word": "bring",
+    "valid": true,
+    "phonetic": "/brɪŋ/",
+    "definition": "带来",
+    "definition_en": "to carry something to a place",
+    "segments": [
+      { "text": "bring", "type": "root", "phon": "brɪŋ", "meaning": "带来" }
+    ]
+  },
+  {
+    "word": "brother",
+    "valid": true,
+    "phonetic": "/ˈbrʌðə/",
+    "definition": "兄弟",
+    "definition_en": "a male sibling",
+    "segments": [
+      { "text": "brother", "type": "root", "phon": "ˈbrʌðə", "meaning": "兄弟" }
+    ]
+  },
+  {
+    "word": "brought",
+    "valid": true,
+    "phonetic": "/brɔːt/",
+    "definition": "带来（bring的过去式）",
+    "definition_en": "past tense of bring",
+    "segments": [
+      { "text": "brought", "type": "root", "phon": "brɔːt", "meaning": "带来（bring的过去式）" }
+    ]
+  },
+  {
+    "word": "brow",
+    "valid": true,
+    "phonetic": "/braʊ/",
+    "definition": "眉毛；额头",
+    "definition_en": "the forehead or eyebrow",
+    "segments": [
+      { "text": "brow", "type": "root", "phon": "braʊ", "meaning": "眉毛；额头" }
+    ]
+  },
+  {
+    "word": "brown",
+    "valid": true,
+    "phonetic": "/braʊn/",
+    "definition": "棕色的",
+    "definition_en": "the color brown",
+    "segments": [
+      { "text": "brown", "type": "root", "phon": "braʊn", "meaning": "棕色的" }
+    ]
+  },
+  {
+    "word": "building",
+    "valid": true,
+    "phonetic": "/ˈbɪldɪŋ/",
+    "definition": "建筑物",
+    "definition_en": "a structure with walls and a roof",
+    "segments": [
+      { "text": "build", "type": "root", "phon": "bɪld", "meaning": "建造" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词后缀（动作或结果）" }
+    ]
+  },
+  {
+    "word": "bul",
+    "valid": false,
+    "reason": "OCR noise / incomplete fragment, not a standalone word"
+  },
+  {
+    "word": "bus",
+    "valid": true,
+    "phonetic": "/bʌs/",
+    "definition": "公共汽车",
+    "definition_en": "a large road vehicle for passengers",
+    "segments": [
+      { "text": "bus", "type": "root", "phon": "bʌs", "meaning": "公共汽车" }
+    ]
+  },
+  {
+    "word": "busy",
+    "valid": true,
+    "phonetic": "/ˈbɪzi/",
+    "definition": "忙碌的",
+    "definition_en": "having a lot to do",
+    "segments": [
+      { "text": "busy", "type": "root", "phon": "ˈbɪzi", "meaning": "忙碌的" }
+    ]
+  },
+  {
+    "word": "butcher",
+    "valid": true,
+    "phonetic": "/ˈbʊtʃə/",
+    "definition": "肉商；屠夫",
+    "definition_en": "a person who sells or cuts meat",
+    "segments": [
+      { "text": "butcher", "type": "root", "phon": "ˈbʊtʃə", "meaning": "肉商；屠夫" }
+    ]
+  },
+  {
+    "word": "butchers",
+    "valid": true,
+    "phonetic": "/ˈbʊtʃəz/",
+    "definition": "肉店；肉商（复数/所有格）",
+    "definition_en": "butcher's shop; plural of butcher",
+    "segments": [
+      { "text": "butcher", "type": "root", "phon": "ˈbʊtʃə", "meaning": "肉商；屠夫" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/所有格后缀" }
+    ]
+  },
+  {
+    "word": "butter",
+    "valid": true,
+    "phonetic": "/ˈbʌtə/",
+    "definition": "黄油",
+    "definition_en": "a dairy spread made from cream",
+    "segments": [
+      { "text": "butter", "type": "root", "phon": "ˈbʌtə", "meaning": "黄油" }
+    ]
+  },
+  {
+    "word": "buy",
+    "valid": true,
+    "phonetic": "/baɪ/",
+    "definition": "买",
+    "definition_en": "to purchase something",
+    "segments": [
+      { "text": "buy", "type": "root", "phon": "baɪ", "meaning": "买" }
+    ]
+  },
+  {
+    "word": "buys",
+    "valid": true,
+    "phonetic": "/baɪz/",
+    "definition": "买（第三人称单数）",
+    "definition_en": "third person singular of buy",
+    "segments": [
+      { "text": "buy", "type": "root", "phon": "baɪ", "meaning": "买" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "by",
+    "valid": true,
+    "phonetic": "/baɪ/",
+    "definition": "通过；在旁边；被",
+    "definition_en": "near; through the agency of",
+    "segments": [
+      { "text": "by", "type": "root", "phon": "baɪ", "meaning": "通过；在旁边；被" }
+    ]
+  },
+  {
+    "word": "bye",
+    "valid": true,
+    "phonetic": "/baɪ/",
+    "definition": "再见",
+    "definition_en": "goodbye",
+    "segments": [
+      { "text": "bye", "type": "root", "phon": "baɪ", "meaning": "再见" }
+    ]
+  },
+  {
+    "word": "cabbage",
+    "valid": true,
+    "phonetic": "/ˈkæbɪdʒ/",
+    "definition": "卷心菜",
+    "definition_en": "a leafy green vegetable",
+    "segments": [
+      { "text": "cabbage", "type": "root", "phon": "ˈkæbɪdʒ", "meaning": "卷心菜" }
+    ]
+  },
+  {
+    "word": "cabbages",
+    "valid": true,
+    "phonetic": "/ˈkæbɪdʒɪz/",
+    "definition": "卷心菜（复数）",
+    "definition_en": "plural of cabbage",
+    "segments": [
+      { "text": "cabbage", "type": "root", "phon": "ˈkæbɪdʒ", "meaning": "卷心菜" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "cake",
+    "valid": true,
+    "phonetic": "/keɪk/",
+    "definition": "蛋糕",
+    "definition_en": "a sweet baked food",
+    "segments": [
+      { "text": "cake", "type": "root", "phon": "keɪk", "meaning": "蛋糕" }
+    ]
+  },
+  {
+    "word": "cakes",
+    "valid": true,
+    "phonetic": "/keɪks/",
+    "definition": "蛋糕（复数）",
+    "definition_en": "plural of cake",
+    "segments": [
+      { "text": "cake", "type": "root", "phon": "keɪk", "meaning": "蛋糕" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "call",
+    "valid": true,
+    "phonetic": "/kɔːl/",
+    "definition": "呼叫；打电话",
+    "definition_en": "to shout or telephone someone",
+    "segments": [
+      { "text": "call", "type": "root", "phon": "kɔːl", "meaning": "呼叫；打电话" }
+    ]
+  },
+  {
+    "word": "called",
+    "valid": true,
+    "phonetic": "/kɔːld/",
+    "definition": "呼叫（过去式）；名叫",
+    "definition_en": "past tense of call; named",
+    "segments": [
+      { "text": "call", "type": "root", "phon": "kɔːl", "meaning": "呼叫；打电话" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "cam",
+    "valid": false,
+    "reason": "OCR fragment / abbreviation, not NCE Book 1 vocabulary"
+  },
+  {
+    "word": "came",
+    "valid": true,
+    "phonetic": "/keɪm/",
+    "definition": "来（come的过去式）",
+    "definition_en": "past tense of come",
+    "segments": [
+      { "text": "came", "type": "root", "phon": "keɪm", "meaning": "来（come的过去式）" }
+    ]
+  },
+  {
+    "word": "cant",
+    "valid": false,
+    "reason": "OCR/typo of can't (missing apostrophe), not a standalone word"
+  },
+  {
+    "word": "car",
+    "valid": true,
+    "phonetic": "/kɑː/",
+    "definition": "小汽车",
+    "definition_en": "a road vehicle with an engine",
+    "segments": [
+      { "text": "car", "type": "root", "phon": "kɑː", "meaning": "小汽车" }
+    ]
+  }
+]

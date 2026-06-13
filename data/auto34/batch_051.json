@@ -1,0 +1,377 @@
+[
+  {
+    "word": "humans",
+    "valid": true,
+    "phonetic": "/ˈhjuːmənz/",
+    "definition": "人类",
+    "definition_en": "people; the human species",
+    "segments": [
+      { "text": "human", "type": "root", "phon": "ˈhjuːmən", "meaning": "人，人类" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "humble",
+    "valid": true,
+    "phonetic": "/ˈhʌmbl/",
+    "definition": "谦逊的；卑微的",
+    "definition_en": "modest; not proud",
+    "segments": [
+      { "text": "humble", "type": "root", "phon": "ˈhʌmbl", "meaning": "谦逊的；卑微的" }
+    ]
+  },
+  {
+    "word": "humidity",
+    "valid": true,
+    "phonetic": "/hjuːˈmɪdəti/",
+    "definition": "湿度；潮湿",
+    "definition_en": "the amount of moisture in the air",
+    "segments": [
+      { "text": "humid", "type": "root", "phon": "ˈhjuːmɪd", "meaning": "潮湿的" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀，表性质/状态" }
+    ]
+  },
+  {
+    "word": "hunt",
+    "valid": true,
+    "phonetic": "/hʌnt/",
+    "definition": "打猎；搜寻",
+    "definition_en": "to chase and kill animals; to search",
+    "segments": [
+      { "text": "hunt", "type": "root", "phon": "hʌnt", "meaning": "打猎；搜寻" }
+    ]
+  },
+  {
+    "word": "hunter",
+    "valid": true,
+    "phonetic": "/ˈhʌntə/",
+    "definition": "猎人",
+    "definition_en": "a person who hunts",
+    "segments": [
+      { "text": "hunt", "type": "root", "phon": "hʌnt", "meaning": "打猎；搜寻" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "hurled",
+    "valid": true,
+    "phonetic": "/hɜːld/",
+    "definition": "猛投；用力扔（过去式）",
+    "definition_en": "threw with great force",
+    "segments": [
+      { "text": "hurl", "type": "root", "phon": "hɜːl", "meaning": "猛投；用力扔" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "hurtling",
+    "valid": true,
+    "phonetic": "/ˈhɜːtlɪŋ/",
+    "definition": "猛冲；飞驰",
+    "definition_en": "moving very fast in an uncontrolled way",
+    "segments": [
+      { "text": "hurtl", "type": "root", "phon": "ˈhɜːtl", "meaning": "猛冲；飞驰" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "husbands",
+    "valid": true,
+    "phonetic": "/ˈhʌzbəndz/",
+    "definition": "丈夫（复数）",
+    "definition_en": "married men (in relation to their spouse)",
+    "segments": [
+      { "text": "husband", "type": "root", "phon": "ˈhʌzbənd", "meaning": "丈夫" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hydrogen",
+    "valid": true,
+    "phonetic": "/ˈhaɪdrədʒən/",
+    "definition": "氢",
+    "definition_en": "the lightest chemical element, a gas",
+    "segments": [
+      { "text": "hydro", "type": "root", "phon": "ˈhaɪdrə", "meaning": "水" },
+      { "text": "gen", "type": "root", "phon": "dʒən", "meaning": "产生；生成" }
+    ]
+  },
+  {
+    "word": "hygiene",
+    "valid": true,
+    "phonetic": "/ˈhaɪdʒiːn/",
+    "definition": "卫生；保健",
+    "definition_en": "cleanliness for keeping healthy",
+    "segments": [
+      { "text": "hygiene", "type": "root", "phon": "ˈhaɪdʒiːn", "meaning": "卫生；保健" }
+    ]
+  },
+  {
+    "word": "hypnotic",
+    "valid": true,
+    "phonetic": "/hɪpˈnɒtɪk/",
+    "definition": "催眠的；有催眠作用的",
+    "definition_en": "causing or relating to hypnosis or sleep",
+    "segments": [
+      { "text": "hypnot", "type": "root", "phon": "hɪpˈnɒt", "meaning": "睡眠；催眠" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "hypnotize",
+    "valid": true,
+    "phonetic": "/ˈhɪpnətaɪz/",
+    "definition": "对……施催眠术",
+    "definition_en": "to put someone into a hypnotic state",
+    "segments": [
+      { "text": "hypnot", "type": "root", "phon": "ˈhɪpnət", "meaning": "睡眠；催眠" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "动词后缀，使……" }
+    ]
+  },
+  {
+    "word": "hypocrisy",
+    "valid": true,
+    "phonetic": "/hɪˈpɒkrəsi/",
+    "definition": "虚伪；伪善",
+    "definition_en": "pretending to have virtues one does not have",
+    "segments": [
+      { "text": "hypo", "type": "prefix", "phon": "ˈhɪpə", "meaning": "在……之下" },
+      { "text": "cris", "type": "root", "phon": "ˈkrɪs", "meaning": "判断；区分" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "hypocritical",
+    "valid": true,
+    "phonetic": "/ˌhɪpəˈkrɪtɪkl/",
+    "definition": "虚伪的；伪善的",
+    "definition_en": "behaving in a way that contradicts stated beliefs",
+    "segments": [
+      { "text": "hypo", "type": "prefix", "phon": "ˌhɪpə", "meaning": "在……之下" },
+      { "text": "crit", "type": "root", "phon": "ˈkrɪt", "meaning": "判断；区分" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，……的" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "hypothesis",
+    "valid": true,
+    "phonetic": "/haɪˈpɒθəsɪs/",
+    "definition": "假设；假说",
+    "definition_en": "a proposed explanation to be tested",
+    "segments": [
+      { "text": "hypo", "type": "prefix", "phon": "haɪˈpɒ", "meaning": "在……之下" },
+      { "text": "thesis", "type": "root", "phon": "θəsɪs", "meaning": "放置；论点" }
+    ]
+  },
+  {
+    "word": "iceberg",
+    "valid": true,
+    "phonetic": "/ˈaɪsbɜːɡ/",
+    "definition": "冰山",
+    "definition_en": "a large floating mass of ice",
+    "segments": [
+      { "text": "ice", "type": "root", "phon": "aɪs", "meaning": "冰" },
+      { "text": "berg", "type": "root", "phon": "bɜːɡ", "meaning": "山（源自德语/挪威语）" }
+    ]
+  },
+  {
+    "word": "iced",
+    "valid": true,
+    "phonetic": "/aɪst/",
+    "definition": "加冰的；冰镇的",
+    "definition_en": "cooled with or covered in ice",
+    "segments": [
+      { "text": "ice", "type": "root", "phon": "aɪs", "meaning": "冰" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "icy",
+    "valid": true,
+    "phonetic": "/ˈaɪsi/",
+    "definition": "结冰的；冰冷的",
+    "definition_en": "covered with ice; very cold",
+    "segments": [
+      { "text": "ic", "type": "root", "phon": "aɪs", "meaning": "冰" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀，多……的" }
+    ]
+  },
+  {
+    "word": "ideal",
+    "valid": true,
+    "phonetic": "/aɪˈdɪəl/",
+    "definition": "理想的；完美的",
+    "definition_en": "perfect; most suitable",
+    "segments": [
+      { "text": "ide", "type": "root", "phon": "aɪˈdɪ", "meaning": "观念；理念" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "identifiable",
+    "valid": true,
+    "phonetic": "/aɪˌdentɪˈfaɪəbl/",
+    "definition": "可识别的；可辨认的",
+    "definition_en": "able to be recognized or identified",
+    "segments": [
+      { "text": "ident", "type": "root", "phon": "aɪˈdent", "meaning": "相同；同一" },
+      { "text": "ifi", "type": "suffix", "phon": "ɪˈfaɪ", "meaning": "动词后缀，使……" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能……的" }
+    ]
+  },
+  {
+    "word": "identifies",
+    "valid": true,
+    "phonetic": "/aɪˈdentɪfaɪz/",
+    "definition": "识别；确认（第三人称单数）",
+    "definition_en": "recognizes or establishes the identity of",
+    "segments": [
+      { "text": "ident", "type": "root", "phon": "aɪˈdent", "meaning": "相同；同一" },
+      { "text": "ifie", "type": "suffix", "phon": "ɪfaɪ", "meaning": "动词后缀，使……" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "identify",
+    "valid": true,
+    "phonetic": "/aɪˈdentɪfaɪ/",
+    "definition": "识别；确认；认出",
+    "definition_en": "to recognize or establish the identity of",
+    "segments": [
+      { "text": "ident", "type": "root", "phon": "aɪˈdent", "meaning": "相同；同一" },
+      { "text": "ify", "type": "suffix", "phon": "ɪfaɪ", "meaning": "动词后缀，使……" }
+    ]
+  },
+  {
+    "word": "identifying",
+    "valid": true,
+    "phonetic": "/aɪˈdentɪfaɪɪŋ/",
+    "definition": "识别；确认（现在分词）",
+    "definition_en": "recognizing or establishing identity",
+    "segments": [
+      { "text": "ident", "type": "root", "phon": "aɪˈdent", "meaning": "相同；同一" },
+      { "text": "ify", "type": "suffix", "phon": "ɪfaɪ", "meaning": "动词后缀，使……" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "idleness",
+    "valid": true,
+    "phonetic": "/ˈaɪdlnəs/",
+    "definition": "懒散；无所事事",
+    "definition_en": "the state of being idle or inactive",
+    "segments": [
+      { "text": "idle", "type": "root", "phon": "ˈaɪdl", "meaning": "懒散的；闲置的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "idyllic",
+    "valid": true,
+    "phonetic": "/ɪˈdɪlɪk/",
+    "definition": "田园诗般的；恬静美好的",
+    "definition_en": "extremely peaceful and beautiful",
+    "segments": [
+      { "text": "idyll", "type": "root", "phon": "ɪˈdɪl", "meaning": "田园诗；恬静景象" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "ignorance",
+    "valid": true,
+    "phonetic": "/ˈɪɡnərəns/",
+    "definition": "无知；愚昧",
+    "definition_en": "lack of knowledge or information",
+    "segments": [
+      { "text": "ignor", "type": "root", "phon": "ˈɪɡnər", "meaning": "不知道；忽视" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "ignoring",
+    "valid": true,
+    "phonetic": "/ɪɡˈnɔːrɪŋ/",
+    "definition": "忽视；不理会（现在分词）",
+    "definition_en": "paying no attention to",
+    "segments": [
+      { "text": "ignor", "type": "root", "phon": "ɪɡˈnɔːr", "meaning": "忽视；不理会" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "illogical",
+    "valid": true,
+    "phonetic": "/ɪˈlɒdʒɪkl/",
+    "definition": "不合逻辑的；无理的",
+    "definition_en": "not based on logic; unreasonable",
+    "segments": [
+      { "text": "il", "type": "prefix", "phon": "ɪ", "meaning": "不；非（否定）" },
+      { "text": "log", "type": "root", "phon": "ˈlɒdʒ", "meaning": "言说；逻辑" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，……的" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "illuminated",
+    "valid": true,
+    "phonetic": "/ɪˈluːmɪneɪtɪd/",
+    "definition": "照亮的；被照明的",
+    "definition_en": "lit up; provided with light",
+    "segments": [
+      { "text": "il", "type": "prefix", "phon": "ɪ", "meaning": "向；进入（ad-变体）" },
+      { "text": "lumin", "type": "root", "phon": "ˈluːmɪn", "meaning": "光" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使……" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "illumination",
+    "valid": true,
+    "phonetic": "/ɪˌluːmɪˈneɪʃn/",
+    "definition": "照明；阐明",
+    "definition_en": "lighting; the act of making clear",
+    "segments": [
+      { "text": "il", "type": "prefix", "phon": "ɪ", "meaning": "向；进入（ad-变体）" },
+      { "text": "lumin", "type": "root", "phon": "ˌluːmɪ", "meaning": "光" },
+      { "text": "ation", "type": "suffix", "phon": "ˈneɪʃn", "meaning": "名词后缀，表动作/状态" }
+    ]
+  },
+  {
+    "word": "illusion",
+    "valid": true,
+    "phonetic": "/ɪˈluːʒn/",
+    "definition": "幻觉；错觉",
+    "definition_en": "a false idea or perception",
+    "segments": [
+      { "text": "il", "type": "prefix", "phon": "ɪ", "meaning": "向；进入（in-变体）" },
+      { "text": "lus", "type": "root", "phon": "ˈluː", "meaning": "玩弄；嬉戏" },
+      { "text": "ion", "type": "suffix", "phon": "ʒn", "meaning": "名词后缀，表动作/状态" }
+    ]
+  },
+  {
+    "word": "illustrate",
+    "valid": true,
+    "phonetic": "/ˈɪləstreɪt/",
+    "definition": "举例说明；图解",
+    "definition_en": "to explain with examples or pictures",
+    "segments": [
+      { "text": "il", "type": "prefix", "phon": "ˈɪ", "meaning": "向；进入（in-变体）" },
+      { "text": "lustr", "type": "root", "phon": "ləstr", "meaning": "光；照亮" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使……" }
+    ]
+  },
+  {
+    "word": "illustrated",
+    "valid": true,
+    "phonetic": "/ˈɪləstreɪtɪd/",
+    "definition": "有插图的；图解的",
+    "definition_en": "provided with pictures or examples",
+    "segments": [
+      { "text": "il", "type": "prefix", "phon": "ˈɪ", "meaning": "向；进入（in-变体）" },
+      { "text": "lustr", "type": "root", "phon": "ləstr", "meaning": "光；照亮" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使……" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

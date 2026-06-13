@@ -1,0 +1,12 @@
+[
+  {
+    "word": "incredible",
+    "phonetic": "/ɪnˈkredəbl/",
+    "definition": "难以置信的；惊人的",
+    "segments": [
+      { "text": "in",   "type": "prefix", "phon": "ɪn",    "meaning": "否定，不" },
+      { "text": "cred", "type": "root",   "phon": "ˈkred", "meaning": "相信（来自拉丁语 credere）" },
+      { "text": "ible", "type": "suffix", "phon": "əbl",   "meaning": "能……的，可……的（形容词后缀）" }
+    ]
+  }
+]

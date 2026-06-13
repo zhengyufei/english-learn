@@ -1,0 +1,362 @@
+[
+  {
+    "word": "trucks",
+    "valid": true,
+    "phonetic": "/trʌks/",
+    "definition": "卡车（复数）",
+    "definition_en": "large motor vehicles for carrying goods (plural)",
+    "segments": [
+      { "text": "truck", "type": "root", "phon": "trʌk", "meaning": "卡车" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "truly",
+    "valid": true,
+    "phonetic": "/ˈtruːli/",
+    "definition": "真正地；确实地",
+    "definition_en": "in a true or genuine manner",
+    "segments": [
+      { "text": "tru", "type": "root", "phon": "truː", "meaning": "真实的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "trumpet",
+    "valid": true,
+    "phonetic": "/ˈtrʌmpɪt/",
+    "definition": "小号；喇叭",
+    "definition_en": "a brass musical instrument",
+    "segments": [
+      { "text": "trumpet", "type": "root", "phon": "ˈtrʌmpɪt", "meaning": "小号；喇叭" }
+    ]
+  },
+  {
+    "word": "trumpeting",
+    "valid": true,
+    "phonetic": "/ˈtrʌmpɪtɪŋ/",
+    "definition": "（象）吼叫；大声宣扬",
+    "definition_en": "making a loud trumpet-like sound; loudly proclaiming",
+    "segments": [
+      { "text": "trumpet", "type": "root", "phon": "ˈtrʌmpɪt", "meaning": "小号；喇叭（叫声）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "trumpets",
+    "valid": true,
+    "phonetic": "/ˈtrʌmpɪts/",
+    "definition": "小号（复数）",
+    "definition_en": "trumpets (plural)",
+    "segments": [
+      { "text": "trumpet", "type": "root", "phon": "ˈtrʌmpɪt", "meaning": "小号；喇叭" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "trust",
+    "valid": true,
+    "phonetic": "/trʌst/",
+    "definition": "信任；信赖",
+    "definition_en": "firm belief in the reliability of someone or something",
+    "segments": [
+      { "text": "trust", "type": "root", "phon": "trʌst", "meaning": "信任" }
+    ]
+  },
+  {
+    "word": "trusted",
+    "valid": true,
+    "phonetic": "/ˈtrʌstɪd/",
+    "definition": "受信任的；信任了（过去式）",
+    "definition_en": "relied upon; trusted (past tense)",
+    "segments": [
+      { "text": "trust", "type": "root", "phon": "trʌst", "meaning": "信任" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "trusts",
+    "valid": true,
+    "phonetic": "/trʌsts/",
+    "definition": "信任（第三人称单数）；信托",
+    "definition_en": "trusts (third person singular / plural noun)",
+    "segments": [
+      { "text": "trust", "type": "root", "phon": "trʌst", "meaning": "信任" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "truthful",
+    "valid": true,
+    "phonetic": "/ˈtruːθfl/",
+    "definition": "诚实的；真实的",
+    "definition_en": "telling the truth; honest",
+    "segments": [
+      { "text": "truth", "type": "root", "phon": "truːθ", "meaning": "真相；真实" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "充满…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "truths",
+    "valid": true,
+    "phonetic": "/truːðz/",
+    "definition": "真相；真理（复数）",
+    "definition_en": "truths (plural)",
+    "segments": [
+      { "text": "truth", "type": "root", "phon": "truːθ", "meaning": "真相；真理" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tuck",
+    "valid": true,
+    "phonetic": "/tʌk/",
+    "definition": "塞进；折叠",
+    "definition_en": "to push or fold the edge of something into a confined space",
+    "segments": [
+      { "text": "tuck", "type": "root", "phon": "tʌk", "meaning": "塞进；折叠" }
+    ]
+  },
+  {
+    "word": "tucked",
+    "valid": true,
+    "phonetic": "/tʌkt/",
+    "definition": "塞进了（过去式）",
+    "definition_en": "tucked (past tense)",
+    "segments": [
+      { "text": "tuck", "type": "root", "phon": "tʌk", "meaning": "塞进；折叠" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "tunnelled",
+    "valid": true,
+    "phonetic": "/ˈtʌnld/",
+    "definition": "挖隧道（过去式）",
+    "definition_en": "dug a tunnel (past tense)",
+    "segments": [
+      { "text": "tunnel", "type": "root", "phon": "ˈtʌnl", "meaning": "隧道" },
+      { "text": "led", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词（辅音重写）" }
+    ]
+  },
+  {
+    "word": "turbulent",
+    "valid": true,
+    "phonetic": "/ˈtɜːbjələnt/",
+    "definition": "动荡的；汹涌的",
+    "definition_en": "characterized by conflict, disorder, or violent movement",
+    "segments": [
+      { "text": "turbul", "type": "root", "phon": "ˈtɜːbjəl", "meaning": "扰乱；骚动（拉丁turba=混乱）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "turf",
+    "valid": true,
+    "phonetic": "/tɜːf/",
+    "definition": "草皮；草地",
+    "definition_en": "grass and the surface layer of earth held together by its roots",
+    "segments": [
+      { "text": "turf", "type": "root", "phon": "tɜːf", "meaning": "草皮" }
+    ]
+  },
+  {
+    "word": "turkey",
+    "valid": true,
+    "phonetic": "/ˈtɜːki/",
+    "definition": "火鸡",
+    "definition_en": "a large domesticated bird native to North America",
+    "segments": [
+      { "text": "turkey", "type": "root", "phon": "ˈtɜːki", "meaning": "火鸡" }
+    ]
+  },
+  {
+    "word": "turtle",
+    "valid": true,
+    "phonetic": "/ˈtɜːtl/",
+    "definition": "海龟；龟",
+    "definition_en": "a reptile with a bony or cartilaginous shell",
+    "segments": [
+      { "text": "turtle", "type": "root", "phon": "ˈtɜːtl", "meaning": "海龟；龟" }
+    ]
+  },
+  {
+    "word": "turtles",
+    "valid": true,
+    "phonetic": "/ˈtɜːtlz/",
+    "definition": "海龟（复数）",
+    "definition_en": "turtles (plural)",
+    "segments": [
+      { "text": "turtle", "type": "root", "phon": "ˈtɜːtl", "meaning": "海龟；龟" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tusk",
+    "valid": true,
+    "phonetic": "/tʌsk/",
+    "definition": "（象等的）长牙",
+    "definition_en": "a long pointed tooth, as in elephants",
+    "segments": [
+      { "text": "tusk", "type": "root", "phon": "tʌsk", "meaning": "长牙" }
+    ]
+  },
+  {
+    "word": "tusks",
+    "valid": true,
+    "phonetic": "/tʌsks/",
+    "definition": "长牙（复数）",
+    "definition_en": "tusks (plural)",
+    "segments": [
+      { "text": "tusk", "type": "root", "phon": "tʌsk", "meaning": "长牙" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tween",
+    "valid": true,
+    "phonetic": "/twiːn/",
+    "definition": "青春期前的少年（10-12岁）",
+    "definition_en": "a child between about 10 and 12 years old",
+    "segments": [
+      { "text": "tween", "type": "root", "phon": "twiːn", "meaning": "青春期前少年（between缩略）" }
+    ]
+  },
+  {
+    "word": "twin",
+    "valid": true,
+    "phonetic": "/twɪn/",
+    "definition": "双胞胎之一",
+    "definition_en": "one of two children born at the same birth",
+    "segments": [
+      { "text": "twin", "type": "root", "phon": "twɪn", "meaning": "双胞胎" }
+    ]
+  },
+  {
+    "word": "twisted",
+    "valid": true,
+    "phonetic": "/ˈtwɪstɪd/",
+    "definition": "扭曲的；缠绕了（过去式）",
+    "definition_en": "twisted (past tense / adjective)",
+    "segments": [
+      { "text": "twist", "type": "root", "phon": "twɪst", "meaning": "扭转；缠绕" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "twisting",
+    "valid": true,
+    "phonetic": "/ˈtwɪstɪŋ/",
+    "definition": "扭转；弯曲（进行）",
+    "definition_en": "turning or bending (continuous)",
+    "segments": [
+      { "text": "twist", "type": "root", "phon": "twɪst", "meaning": "扭转；缠绕" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "twitter",
+    "valid": true,
+    "phonetic": "/ˈtwɪtə/",
+    "definition": "（鸟）啁啾；叽叽喳喳",
+    "definition_en": "to make a series of short high sounds, as birds do",
+    "segments": [
+      { "text": "twitter", "type": "root", "phon": "ˈtwɪtə", "meaning": "鸟鸣；啁啾" }
+    ]
+  },
+  {
+    "word": "twittering",
+    "valid": true,
+    "phonetic": "/ˈtwɪtərɪŋ/",
+    "definition": "（鸟）啁啾（进行）",
+    "definition_en": "chirping; making twittering sounds (continuous)",
+    "segments": [
+      { "text": "twitter", "type": "root", "phon": "ˈtwɪtər", "meaning": "鸟鸣；啁啾" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "twofold",
+    "valid": true,
+    "phonetic": "/ˈtuːfəʊld/",
+    "definition": "两倍的；双重的",
+    "definition_en": "twice as great or as many; having two parts",
+    "segments": [
+      { "text": "two", "type": "root", "phon": "tuː", "meaning": "二；两" },
+      { "text": "fold", "type": "suffix", "phon": "fəʊld", "meaning": "…倍；…重" }
+    ]
+  },
+  {
+    "word": "typewriters",
+    "valid": true,
+    "phonetic": "/ˈtaɪpraɪtəz/",
+    "definition": "打字机（复数）",
+    "definition_en": "typewriters (plural)",
+    "segments": [
+      { "text": "type", "type": "root", "phon": "taɪp", "meaning": "字体；打字" },
+      { "text": "writ", "type": "root", "phon": "raɪt", "meaning": "写" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "…的人/物" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "typical",
+    "valid": true,
+    "phonetic": "/ˈtɪpɪkl/",
+    "definition": "典型的；有代表性的",
+    "definition_en": "having the distinctive qualities of a particular type",
+    "segments": [
+      { "text": "typ", "type": "root", "phon": "tɪp", "meaning": "类型（希腊typos=印记/类型）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "…的（形容词后缀）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "typist",
+    "valid": true,
+    "phonetic": "/ˈtaɪpɪst/",
+    "definition": "打字员",
+    "definition_en": "a person who types, especially professionally",
+    "segments": [
+      { "text": "typ", "type": "root", "phon": "taɪp", "meaning": "打字；类型" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "…的人" }
+    ]
+  },
+  {
+    "word": "ultimate",
+    "valid": true,
+    "phonetic": "/ˈʌltɪmət/",
+    "definition": "最终的；最根本的",
+    "definition_en": "being the final or most extreme of its kind",
+    "segments": [
+      { "text": "ultim", "type": "root", "phon": "ˈʌltɪm", "meaning": "最后的（拉丁ultimus=最远）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "unacceptable",
+    "valid": true,
+    "phonetic": "/ˌʌnəkˈseptəbl/",
+    "definition": "不可接受的",
+    "definition_en": "not satisfactory or allowable",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；否定" },
+      { "text": "ac", "type": "prefix", "phon": "ək", "meaning": "向；朝（ad-同化）" },
+      { "text": "cept", "type": "root", "phon": "sept", "meaning": "拿；取（拉丁capere）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "unaffected",
+    "valid": true,
+    "phonetic": "/ˌʌnəˈfektɪd/",
+    "definition": "未受影响的；自然不做作的",
+    "definition_en": "not influenced or changed; sincere and natural",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；否定" },
+      { "text": "af", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad-同化）" },
+      { "text": "fect", "type": "root", "phon": "fekt", "meaning": "做；造成（拉丁facere）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词/形容词" }
+    ]
+  }
+]

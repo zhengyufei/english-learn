@@ -1,0 +1,356 @@
+[
+  {
+    "word": "savages",
+    "valid": true,
+    "phonetic": "/ˈsævɪdʒɪz/",
+    "definition": "野蛮人；未开化的人",
+    "definition_en": "uncivilized or wild people",
+    "segments": [
+      { "text": "savage", "type": "root", "phon": "ˈsævɪdʒ", "meaning": "野蛮人" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "scale",
+    "valid": true,
+    "phonetic": "/skeɪl/",
+    "definition": "规模；刻度；天平；鳞片",
+    "definition_en": "a range of levels, or a measuring instrument",
+    "segments": [
+      { "text": "scale", "type": "root", "phon": "skeɪl", "meaning": "规模；刻度" }
+    ]
+  },
+  {
+    "word": "scalp",
+    "valid": true,
+    "phonetic": "/skælp/",
+    "definition": "头皮",
+    "definition_en": "the skin covering the top of the head",
+    "segments": [
+      { "text": "scalp", "type": "root", "phon": "skælp", "meaning": "头皮" }
+    ]
+  },
+  {
+    "word": "scanty",
+    "valid": true,
+    "phonetic": "/ˈskænti/",
+    "definition": "不足的；缺乏的",
+    "definition_en": "barely sufficient; meagre",
+    "segments": [
+      { "text": "scant", "type": "root", "phon": "skænt", "meaning": "不足的" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "scavengers",
+    "valid": true,
+    "phonetic": "/ˈskævɪndʒəz/",
+    "definition": "食腐动物；拾荒者",
+    "definition_en": "animals or people that feed on or collect refuse",
+    "segments": [
+      { "text": "scaveng", "type": "root", "phon": "ˈskævɪndʒ", "meaning": "清除腐物；拾取" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "执行者" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "scenes",
+    "valid": true,
+    "phonetic": "/siːnz/",
+    "definition": "场景；情景",
+    "definition_en": "places or settings where events occur",
+    "segments": [
+      { "text": "scene", "type": "root", "phon": "siːn", "meaning": "场景" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "scent",
+    "valid": true,
+    "phonetic": "/sent/",
+    "definition": "气味；香味",
+    "definition_en": "a distinctive smell",
+    "segments": [
+      { "text": "scent", "type": "root", "phon": "sent", "meaning": "气味" }
+    ]
+  },
+  {
+    "word": "scheduled",
+    "valid": true,
+    "phonetic": "/ˈʃedjuːld/",
+    "definition": "安排好的；预定的",
+    "definition_en": "planned for a particular time",
+    "segments": [
+      { "text": "schedul", "type": "root", "phon": "ˈʃedjuːl", "meaning": "安排；计划" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "schemes",
+    "valid": true,
+    "phonetic": "/skiːmz/",
+    "definition": "方案；计划；阴谋",
+    "definition_en": "plans or systematic arrangements",
+    "segments": [
+      { "text": "scheme", "type": "root", "phon": "skiːm", "meaning": "方案；计划" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "scholarship",
+    "valid": true,
+    "phonetic": "/ˈskɒləʃɪp/",
+    "definition": "奖学金；学问",
+    "definition_en": "a grant for study, or academic learning",
+    "segments": [
+      { "text": "scholar", "type": "root", "phon": "ˈskɒlə", "meaning": "学者" },
+      { "text": "ship", "type": "suffix", "phon": "ʃɪp", "meaning": "身份；状态" }
+    ]
+  },
+  {
+    "word": "schoolgirl",
+    "valid": true,
+    "phonetic": "/ˈskuːlɡɜːl/",
+    "definition": "女学生",
+    "definition_en": "a girl attending school",
+    "segments": [
+      { "text": "school", "type": "root", "phon": "skuːl", "meaning": "学校" },
+      { "text": "girl", "type": "root", "phon": "ɡɜːl", "meaning": "女孩" }
+    ]
+  },
+  {
+    "word": "science",
+    "valid": true,
+    "phonetic": "/ˈsaɪəns/",
+    "definition": "科学",
+    "definition_en": "systematic study of the natural world",
+    "segments": [
+      { "text": "sci", "type": "root", "phon": "saɪ", "meaning": "知道；知识" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "sciences",
+    "valid": true,
+    "phonetic": "/ˈsaɪənsɪz/",
+    "definition": "科学（复数）",
+    "definition_en": "branches of systematic knowledge",
+    "segments": [
+      { "text": "sci", "type": "root", "phon": "saɪ", "meaning": "知道；知识" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "scientific",
+    "valid": true,
+    "phonetic": "/ˌsaɪənˈtɪfɪk/",
+    "definition": "科学的",
+    "definition_en": "relating to or based on science",
+    "segments": [
+      { "text": "sci", "type": "root", "phon": "saɪ", "meaning": "知道；知识" },
+      { "text": "enti", "type": "connector", "phon": "ən", "meaning": "连接成分" },
+      { "text": "fic", "type": "suffix", "phon": "tɪfɪk", "meaning": "做；使（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "scoop",
+    "valid": true,
+    "phonetic": "/skuːp/",
+    "definition": "舀；勺子；独家新闻",
+    "definition_en": "to lift with a scoop; a ladle",
+    "segments": [
+      { "text": "scoop", "type": "root", "phon": "skuːp", "meaning": "舀；勺子" }
+    ]
+  },
+  {
+    "word": "scooped",
+    "valid": true,
+    "phonetic": "/skuːpt/",
+    "definition": "舀起；铲起（过去式）",
+    "definition_en": "lifted or hollowed out with a scoop",
+    "segments": [
+      { "text": "scoop", "type": "root", "phon": "skuːp", "meaning": "舀；勺子" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "scope",
+    "valid": true,
+    "phonetic": "/skəʊp/",
+    "definition": "范围；余地",
+    "definition_en": "the extent or range of something",
+    "segments": [
+      { "text": "scope", "type": "root", "phon": "skəʊp", "meaning": "范围；看" }
+    ]
+  },
+  {
+    "word": "scorn",
+    "valid": true,
+    "phonetic": "/skɔːn/",
+    "definition": "轻蔑；藐视",
+    "definition_en": "contempt or disdain",
+    "segments": [
+      { "text": "scorn", "type": "root", "phon": "skɔːn", "meaning": "轻蔑" }
+    ]
+  },
+  {
+    "word": "scour",
+    "valid": true,
+    "phonetic": "/ˈskaʊə/",
+    "definition": "擦洗；搜寻",
+    "definition_en": "to clean by scrubbing, or to search thoroughly",
+    "segments": [
+      { "text": "scour", "type": "root", "phon": "ˈskaʊə", "meaning": "擦洗；搜寻" }
+    ]
+  },
+  {
+    "word": "scoured",
+    "valid": true,
+    "phonetic": "/ˈskaʊəd/",
+    "definition": "擦洗；搜遍（过去式）",
+    "definition_en": "scrubbed clean or searched thoroughly",
+    "segments": [
+      { "text": "scour", "type": "root", "phon": "ˈskaʊə", "meaning": "擦洗；搜寻" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "scouting",
+    "valid": true,
+    "phonetic": "/ˈskaʊtɪŋ/",
+    "definition": "侦察；童子军活动",
+    "definition_en": "exploring or observing to gather information",
+    "segments": [
+      { "text": "scout", "type": "root", "phon": "skaʊt", "meaning": "侦察" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "scramble",
+    "valid": true,
+    "phonetic": "/ˈskræmbl/",
+    "definition": "攀爬；争抢；炒（蛋）",
+    "definition_en": "to clamber hastily or struggle for something",
+    "segments": [
+      { "text": "scramble", "type": "root", "phon": "ˈskræmbl", "meaning": "攀爬；争抢" }
+    ]
+  },
+  {
+    "word": "scrambled",
+    "valid": true,
+    "phonetic": "/ˈskræmbld/",
+    "definition": "攀爬；混乱（过去式）",
+    "definition_en": "clambered or mixed up hastily",
+    "segments": [
+      { "text": "scrambl", "type": "root", "phon": "ˈskræmbl", "meaning": "攀爬；争抢" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "scratches",
+    "valid": true,
+    "phonetic": "/ˈskrætʃɪz/",
+    "definition": "抓痕；划痕（复数）",
+    "definition_en": "marks made by scratching",
+    "segments": [
+      { "text": "scratch", "type": "root", "phon": "skrætʃ", "meaning": "抓；划" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "scream",
+    "valid": true,
+    "phonetic": "/skriːm/",
+    "definition": "尖叫",
+    "definition_en": "to cry out loudly and shrilly",
+    "segments": [
+      { "text": "scream", "type": "root", "phon": "skriːm", "meaning": "尖叫" }
+    ]
+  },
+  {
+    "word": "screaming",
+    "valid": true,
+    "phonetic": "/ˈskriːmɪŋ/",
+    "definition": "尖叫（现在分词）",
+    "definition_en": "crying out loudly and shrilly",
+    "segments": [
+      { "text": "scream", "type": "root", "phon": "skriːm", "meaning": "尖叫" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "screams",
+    "valid": true,
+    "phonetic": "/skriːmz/",
+    "definition": "尖叫声（复数）",
+    "definition_en": "loud shrill cries",
+    "segments": [
+      { "text": "scream", "type": "root", "phon": "skriːm", "meaning": "尖叫" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "screen",
+    "valid": true,
+    "phonetic": "/skriːn/",
+    "definition": "屏幕；银幕；遮挡",
+    "definition_en": "a flat surface for display, or a protective barrier",
+    "segments": [
+      { "text": "screen", "type": "root", "phon": "skriːn", "meaning": "屏幕；遮挡" }
+    ]
+  },
+  {
+    "word": "script",
+    "valid": true,
+    "phonetic": "/skrɪpt/",
+    "definition": "剧本；脚本；笔迹",
+    "definition_en": "the written text of a play or film",
+    "segments": [
+      { "text": "script", "type": "root", "phon": "skrɪpt", "meaning": "写；文字" }
+    ]
+  },
+  {
+    "word": "scrub",
+    "valid": true,
+    "phonetic": "/skrʌb/",
+    "definition": "擦洗；灌木丛",
+    "definition_en": "to clean by rubbing hard",
+    "segments": [
+      { "text": "scrub", "type": "root", "phon": "skrʌb", "meaning": "擦洗" }
+    ]
+  },
+  {
+    "word": "scrubbed",
+    "valid": true,
+    "phonetic": "/skrʌbd/",
+    "definition": "擦洗（过去式）",
+    "definition_en": "cleaned by rubbing hard",
+    "segments": [
+      { "text": "scrub", "type": "root", "phon": "skrʌb", "meaning": "擦洗" },
+      { "text": "b", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "sculpture",
+    "valid": true,
+    "phonetic": "/ˈskʌlptʃə/",
+    "definition": "雕塑；雕刻品",
+    "definition_en": "a work of art carved or modelled",
+    "segments": [
+      { "text": "sculpt", "type": "root", "phon": "skʌlpt", "meaning": "雕刻" },
+      { "text": "ure", "type": "suffix", "phon": "tʃə", "meaning": "名词后缀（行为/结果）" }
+    ]
+  },
+  {
+    "word": "scurry",
+    "valid": true,
+    "phonetic": "/ˈskʌri/",
+    "definition": "急匆匆地跑；小步快跑",
+    "definition_en": "to move hurriedly with short quick steps",
+    "segments": [
+      { "text": "scurry", "type": "root", "phon": "ˈskʌri", "meaning": "急跑" }
+    ]
+  }
+]

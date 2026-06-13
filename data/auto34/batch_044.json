@@ -1,0 +1,361 @@
+[
+  {
+    "word": "formula",
+    "valid": true,
+    "phonetic": "/ˈfɔːmjʊlə/",
+    "definition": "公式；配方",
+    "definition_en": "a fixed rule, method, or set of symbols",
+    "segments": [
+      { "text": "form", "type": "root", "phon": "fɔːm", "meaning": "形式；形状" },
+      { "text": "ula", "type": "suffix", "phon": "jʊlə", "meaning": "小词后缀（指小）" }
+    ]
+  },
+  {
+    "word": "forties",
+    "valid": true,
+    "phonetic": "/ˈfɔːtiz/",
+    "definition": "四十几岁；四十年代",
+    "definition_en": "the numbers or years from 40 to 49",
+    "segments": [
+      { "text": "fort", "type": "root", "phon": "fɔːt", "meaning": "四十（four+ty 变体）" },
+      { "text": "ie", "type": "connector", "phon": "i", "meaning": "复数前 y→ie 变体" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "foundations",
+    "valid": true,
+    "phonetic": "/faʊnˈdeɪʃənz/",
+    "definition": "地基；基础；基金会",
+    "definition_en": "the bases on which things are built or established",
+    "segments": [
+      { "text": "found", "type": "root", "phon": "faʊnd", "meaning": "建立；奠基" },
+      { "text": "ation", "type": "suffix", "phon": "eɪʃən", "meaning": "名词后缀（行为/结果）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "founded",
+    "valid": true,
+    "phonetic": "/ˈfaʊndɪd/",
+    "definition": "建立；创办（过去式）",
+    "definition_en": "established; set up",
+    "segments": [
+      { "text": "found", "type": "root", "phon": "faʊnd", "meaning": "建立；创办" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "fountain",
+    "valid": true,
+    "phonetic": "/ˈfaʊntɪn/",
+    "definition": "喷泉；源泉",
+    "definition_en": "a jet or spring of water",
+    "segments": [
+      { "text": "fountain", "type": "root", "phon": "ˈfaʊntɪn", "meaning": "喷泉；源泉" }
+    ]
+  },
+  {
+    "word": "fowl",
+    "valid": true,
+    "phonetic": "/faʊl/",
+    "definition": "家禽；禽类",
+    "definition_en": "a bird, especially a domestic one kept for eggs or meat",
+    "segments": [
+      { "text": "fowl", "type": "root", "phon": "faʊl", "meaning": "家禽；禽类" }
+    ]
+  },
+  {
+    "word": "fra",
+    "valid": false,
+    "reason": "OCR 噪声/非独立词"
+  },
+  {
+    "word": "fraction",
+    "valid": true,
+    "phonetic": "/ˈfrækʃən/",
+    "definition": "分数；小部分",
+    "definition_en": "a small part; a numerical quantity that is not a whole number",
+    "segments": [
+      { "text": "fract", "type": "root", "phon": "frækt", "meaning": "断裂；分（frangere）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "fragment",
+    "valid": true,
+    "phonetic": "/ˈfrægmənt/",
+    "definition": "碎片；片段",
+    "definition_en": "a small piece broken off something",
+    "segments": [
+      { "text": "frag", "type": "root", "phon": "fræg", "meaning": "破碎（frangere）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（结果/物）" }
+    ]
+  },
+  {
+    "word": "fragments",
+    "valid": true,
+    "phonetic": "/ˈfrægmənts/",
+    "definition": "碎片；片段（复数）",
+    "definition_en": "small pieces broken off",
+    "segments": [
+      { "text": "frag", "type": "root", "phon": "fræg", "meaning": "破碎（frangere）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（结果/物）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "framed",
+    "valid": true,
+    "phonetic": "/freɪmd/",
+    "definition": "装框的；构陷（过去式）",
+    "definition_en": "put in a frame; falsely incriminated",
+    "segments": [
+      { "text": "frame", "type": "root", "phon": "freɪm", "meaning": "框架；构成" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "frankly",
+    "valid": true,
+    "phonetic": "/ˈfræŋkli/",
+    "definition": "坦白地；坦率地",
+    "definition_en": "in an open and honest manner",
+    "segments": [
+      { "text": "frank", "type": "root", "phon": "fræŋk", "meaning": "坦率的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "frantically",
+    "valid": true,
+    "phonetic": "/ˈfræntɪkli/",
+    "definition": "疯狂地；慌乱地",
+    "definition_en": "in a wild, distracted manner from fear or anxiety",
+    "segments": [
+      { "text": "frant", "type": "root", "phon": "frænt", "meaning": "狂乱（与 frenzy 同源）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "ə", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "fraudulent",
+    "valid": true,
+    "phonetic": "/ˈfrɔːdjʊlənt/",
+    "definition": "欺诈的；骗取的",
+    "definition_en": "obtained or done by deception",
+    "segments": [
+      { "text": "fraud", "type": "root", "phon": "frɔːd", "meaning": "欺诈" },
+      { "text": "ulent", "type": "suffix", "phon": "jʊlənt", "meaning": "形容词后缀（富有…的）" }
+    ]
+  },
+  {
+    "word": "freckle",
+    "valid": true,
+    "phonetic": "/ˈfrekl/",
+    "definition": "雀斑",
+    "definition_en": "a small brown spot on the skin",
+    "segments": [
+      { "text": "freckle", "type": "root", "phon": "ˈfrekl", "meaning": "雀斑" }
+    ]
+  },
+  {
+    "word": "freckles",
+    "valid": true,
+    "phonetic": "/ˈfreklz/",
+    "definition": "雀斑（复数）",
+    "definition_en": "small brown spots on the skin",
+    "segments": [
+      { "text": "freckle", "type": "root", "phon": "ˈfrekl", "meaning": "雀斑" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "freed",
+    "valid": true,
+    "phonetic": "/friːd/",
+    "definition": "释放；解放（过去式）",
+    "definition_en": "set free; released",
+    "segments": [
+      { "text": "free", "type": "root", "phon": "friː", "meaning": "自由的；解放" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "freedom",
+    "valid": true,
+    "phonetic": "/ˈfriːdəm/",
+    "definition": "自由",
+    "definition_en": "the state of being free",
+    "segments": [
+      { "text": "free", "type": "root", "phon": "friː", "meaning": "自由的" },
+      { "text": "dom", "type": "suffix", "phon": "dəm", "meaning": "名词后缀（状态/领域）" }
+    ]
+  },
+  {
+    "word": "freedoms",
+    "valid": true,
+    "phonetic": "/ˈfriːdəmz/",
+    "definition": "自由（权利，复数）",
+    "definition_en": "rights or states of being free",
+    "segments": [
+      { "text": "free", "type": "root", "phon": "friː", "meaning": "自由的" },
+      { "text": "dom", "type": "suffix", "phon": "dəm", "meaning": "名词后缀（状态/领域）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "freezing",
+    "valid": true,
+    "phonetic": "/ˈfriːzɪŋ/",
+    "definition": "冰冻的；极冷的",
+    "definition_en": "very cold; turning to ice",
+    "segments": [
+      { "text": "freez", "type": "root", "phon": "friːz", "meaning": "结冰（freeze 去 e）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "frequency",
+    "valid": true,
+    "phonetic": "/ˈfriːkwənsi/",
+    "definition": "频率；频繁",
+    "definition_en": "the rate at which something occurs",
+    "segments": [
+      { "text": "frequ", "type": "root", "phon": "friːkw", "meaning": "频繁（frequens）" },
+      { "text": "ency", "type": "suffix", "phon": "ənsi", "meaning": "名词后缀（性质/状态）" }
+    ]
+  },
+  {
+    "word": "fresco",
+    "valid": true,
+    "phonetic": "/ˈfreskəʊ/",
+    "definition": "湿壁画；壁画",
+    "definition_en": "a painting done on wet plaster",
+    "segments": [
+      { "text": "fresco", "type": "root", "phon": "ˈfreskəʊ", "meaning": "湿壁画" }
+    ]
+  },
+  {
+    "word": "frescoes",
+    "valid": true,
+    "phonetic": "/ˈfreskəʊz/",
+    "definition": "湿壁画（复数）",
+    "definition_en": "paintings done on wet plaster",
+    "segments": [
+      { "text": "fresco", "type": "root", "phon": "ˈfreskəʊ", "meaning": "湿壁画" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "freshwater",
+    "valid": true,
+    "phonetic": "/ˈfreʃwɔːtə/",
+    "definition": "淡水的",
+    "definition_en": "of or living in water that is not salty",
+    "segments": [
+      { "text": "fresh", "type": "root", "phon": "freʃ", "meaning": "新鲜的；淡的" },
+      { "text": "water", "type": "root", "phon": "wɔːtə", "meaning": "水" }
+    ]
+  },
+  {
+    "word": "friction",
+    "valid": true,
+    "phonetic": "/ˈfrɪkʃən/",
+    "definition": "摩擦；摩擦力；不和",
+    "definition_en": "resistance from rubbing; conflict",
+    "segments": [
+      { "text": "frict", "type": "root", "phon": "frɪkt", "meaning": "摩擦（fricare）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "friendless",
+    "valid": true,
+    "phonetic": "/ˈfrendləs/",
+    "definition": "没有朋友的",
+    "definition_en": "having no friends",
+    "segments": [
+      { "text": "friend", "type": "root", "phon": "frend", "meaning": "朋友" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "无…的（否定后缀）" }
+    ]
+  },
+  {
+    "word": "friendlier",
+    "valid": true,
+    "phonetic": "/ˈfrendliə/",
+    "definition": "更友好的",
+    "definition_en": "more friendly",
+    "segments": [
+      { "text": "friend", "type": "root", "phon": "frend", "meaning": "朋友" },
+      { "text": "li", "type": "suffix", "phon": "li", "meaning": "形容词后缀（-ly 变体）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "frighten",
+    "valid": true,
+    "phonetic": "/ˈfraɪtn/",
+    "definition": "使惊吓；恐吓",
+    "definition_en": "to make someone afraid",
+    "segments": [
+      { "text": "fright", "type": "root", "phon": "fraɪt", "meaning": "惊恐" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "动词后缀（使…）" }
+    ]
+  },
+  {
+    "word": "fro",
+    "valid": true,
+    "phonetic": "/frəʊ/",
+    "definition": "向后（仅用于 to and fro）",
+    "definition_en": "backward (only in 'to and fro')",
+    "segments": [
+      { "text": "fro", "type": "root", "phon": "frəʊ", "meaning": "向后；往返" }
+    ]
+  },
+  {
+    "word": "frontier",
+    "valid": true,
+    "phonetic": "/ˈfrʌntɪə/",
+    "definition": "边境；前沿",
+    "definition_en": "a border between countries; the limit of knowledge",
+    "segments": [
+      { "text": "front", "type": "root", "phon": "frʌnt", "meaning": "前面；前线" },
+      { "text": "ier", "type": "suffix", "phon": "ɪə", "meaning": "名词后缀（地点/事物）" }
+    ]
+  },
+  {
+    "word": "frowned",
+    "valid": true,
+    "phonetic": "/fraʊnd/",
+    "definition": "皱眉（过去式）",
+    "definition_en": "made an angry or worried facial expression",
+    "segments": [
+      { "text": "frown", "type": "root", "phon": "fraʊn", "meaning": "皱眉" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "frozen",
+    "valid": true,
+    "phonetic": "/ˈfrəʊzn/",
+    "definition": "冰冻的；冻结的",
+    "definition_en": "turned to ice; very cold",
+    "segments": [
+      { "text": "froz", "type": "root", "phon": "frəʊz", "meaning": "结冰（freeze 的强变化形）" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "fruits",
+    "valid": true,
+    "phonetic": "/fruːts/",
+    "definition": "水果；果实；成果（复数）",
+    "definition_en": "the edible products of plants; results",
+    "segments": [
+      { "text": "fruit", "type": "root", "phon": "fruːt", "meaning": "水果；果实" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  }
+]

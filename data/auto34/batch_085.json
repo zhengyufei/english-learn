@@ -1,0 +1,371 @@
+[
+  {
+    "word": "rash",
+    "valid": true,
+    "phonetic": "/ræʃ/",
+    "definition": "皮疹；轻率的",
+    "definition_en": "a skin eruption; reckless",
+    "segments": [
+      { "text": "rash", "type": "root", "phon": "ræʃ", "meaning": "皮疹；轻率" }
+    ]
+  },
+  {
+    "word": "rashly",
+    "valid": true,
+    "phonetic": "/ˈræʃli/",
+    "definition": "轻率地，鲁莽地",
+    "definition_en": "in a reckless manner",
+    "segments": [
+      { "text": "rash", "type": "root", "phon": "ræʃ", "meaning": "轻率的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "rated",
+    "valid": true,
+    "phonetic": "/ˈreɪtɪd/",
+    "definition": "被评级的，被估价的",
+    "definition_en": "assigned a value or rank",
+    "segments": [
+      { "text": "rat", "type": "root", "phon": "reɪt", "meaning": "评价；估价" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rational",
+    "valid": true,
+    "phonetic": "/ˈræʃənl/",
+    "definition": "理性的，合理的",
+    "definition_en": "based on reason; logical",
+    "segments": [
+      { "text": "ratio", "type": "root", "phon": "ˈræʃ", "meaning": "比率；理性（ratio=计算/理性）" },
+      { "text": "n", "type": "connector", "phon": "ə", "meaning": "连接音" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "rattle",
+    "valid": true,
+    "phonetic": "/ˈrætl/",
+    "definition": "格格作响；拨浪鼓",
+    "definition_en": "to make rapid short sharp sounds",
+    "segments": [
+      { "text": "rattle", "type": "root", "phon": "ˈrætl", "meaning": "格格作响" }
+    ]
+  },
+  {
+    "word": "rattlesnakes",
+    "valid": true,
+    "phonetic": "/ˈrætlsneɪks/",
+    "definition": "响尾蛇（复数）",
+    "definition_en": "rattlesnakes (plural)",
+    "segments": [
+      { "text": "rattle", "type": "root", "phon": "ˈrætl", "meaning": "格格作响（响）" },
+      { "text": "snake", "type": "root", "phon": "sneɪk", "meaning": "蛇" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "raul",
+    "valid": false,
+    "reason": "proper noun / personal name (Raul)"
+  },
+  {
+    "word": "razor",
+    "valid": true,
+    "phonetic": "/ˈreɪzə/",
+    "definition": "剃刀，刮胡刀",
+    "definition_en": "a sharp instrument for shaving",
+    "segments": [
+      { "text": "razor", "type": "root", "phon": "ˈreɪzə", "meaning": "剃刀" }
+    ]
+  },
+  {
+    "word": "reaches",
+    "valid": true,
+    "phonetic": "/ˈriːtʃɪz/",
+    "definition": "到达；伸出（第三人称单数）",
+    "definition_en": "arrives at; extends to (third person singular)",
+    "segments": [
+      { "text": "reach", "type": "root", "phon": "riːtʃ", "meaning": "到达；伸出" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "reaching",
+    "valid": true,
+    "phonetic": "/ˈriːtʃɪŋ/",
+    "definition": "正在到达；伸出",
+    "definition_en": "arriving at; extending (present participle)",
+    "segments": [
+      { "text": "reach", "type": "root", "phon": "riːtʃ", "meaning": "到达；伸出" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "reaction",
+    "valid": true,
+    "phonetic": "/riˈækʃn/",
+    "definition": "反应，反作用",
+    "definition_en": "a response to something",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ri", "meaning": "回；反" },
+      { "text": "act", "type": "root", "phon": "ækt", "meaning": "做；行动" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "……行为/状态（名词）" }
+    ]
+  },
+  {
+    "word": "reader",
+    "valid": true,
+    "phonetic": "/ˈriːdə/",
+    "definition": "读者",
+    "definition_en": "a person who reads",
+    "segments": [
+      { "text": "read", "type": "root", "phon": "riːd", "meaning": "读" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "readers",
+    "valid": true,
+    "phonetic": "/ˈriːdəz/",
+    "definition": "读者（复数）",
+    "definition_en": "persons who read (plural)",
+    "segments": [
+      { "text": "read", "type": "root", "phon": "riːd", "meaning": "读" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "readily",
+    "valid": true,
+    "phonetic": "/ˈredɪli/",
+    "definition": "乐意地；容易地",
+    "definition_en": "willingly; easily",
+    "segments": [
+      { "text": "read", "type": "root", "phon": "red", "meaning": "ready=准备好的（词根）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接音（y→i）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "readings",
+    "valid": true,
+    "phonetic": "/ˈriːdɪŋz/",
+    "definition": "读物；读数（复数）",
+    "definition_en": "things read; meter values (plural)",
+    "segments": [
+      { "text": "read", "type": "root", "phon": "riːd", "meaning": "读" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "……行为/物（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "realistic",
+    "valid": true,
+    "phonetic": "/ˌrɪəˈlɪstɪk/",
+    "definition": "现实的，逼真的",
+    "definition_en": "true to life; practical",
+    "segments": [
+      { "text": "real", "type": "root", "phon": "rɪə", "meaning": "真实的（res=物/真实）" },
+      { "text": "ist", "type": "suffix", "phon": "ˈlɪst", "meaning": "……主义/者" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "reality",
+    "valid": true,
+    "phonetic": "/riˈæləti/",
+    "definition": "现实，真实",
+    "definition_en": "the state of being real",
+    "segments": [
+      { "text": "real", "type": "root", "phon": "riˈæl", "meaning": "真实的" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "……性/状态（名词）" }
+    ]
+  },
+  {
+    "word": "realizes",
+    "valid": true,
+    "phonetic": "/ˈrɪəlaɪzɪz/",
+    "definition": "意识到；实现（第三人称单数）",
+    "definition_en": "becomes aware of; achieves (third person singular)",
+    "segments": [
+      { "text": "real", "type": "root", "phon": "ˈrɪə", "meaning": "真实的" },
+      { "text": "ize", "type": "suffix", "phon": "laɪz", "meaning": "使……（动词）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "realm",
+    "valid": true,
+    "phonetic": "/relm/",
+    "definition": "王国；领域",
+    "definition_en": "a kingdom; a domain",
+    "segments": [
+      { "text": "realm", "type": "root", "phon": "relm", "meaning": "王国；领域" }
+    ]
+  },
+  {
+    "word": "realms",
+    "valid": true,
+    "phonetic": "/relmz/",
+    "definition": "王国；领域（复数）",
+    "definition_en": "kingdoms; domains (plural)",
+    "segments": [
+      { "text": "realm", "type": "root", "phon": "relm", "meaning": "王国；领域" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "reasonably",
+    "valid": true,
+    "phonetic": "/ˈriːznəbli/",
+    "definition": "合理地；相当地",
+    "definition_en": "in a reasonable manner; fairly",
+    "segments": [
+      { "text": "reason", "type": "root", "phon": "ˈriːzn", "meaning": "理由；推理" },
+      { "text": "abl", "type": "suffix", "phon": "əb", "meaning": "可……的（形容词）" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "reassembled",
+    "valid": true,
+    "phonetic": "/ˌriːəˈsembld/",
+    "definition": "重新组装；重新集合",
+    "definition_en": "put together or gathered again",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "riː", "meaning": "再次" },
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-=朝向（同化为as-）" },
+      { "text": "semble", "type": "root", "phon": "ˈsemb", "meaning": "聚集（simul=一起）" },
+      { "text": "d", "type": "suffix", "phon": "ld", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "reborn",
+    "valid": true,
+    "phonetic": "/ˌriːˈbɔːn/",
+    "definition": "再生的，重生的",
+    "definition_en": "born again; revived",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "riː", "meaning": "再次" },
+      { "text": "born", "type": "root", "phon": "bɔːn", "meaning": "出生" }
+    ]
+  },
+  {
+    "word": "rebound",
+    "valid": true,
+    "phonetic": "/rɪˈbaʊnd/",
+    "definition": "弹回，反弹",
+    "definition_en": "to bounce back",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；反" },
+      { "text": "bound", "type": "root", "phon": "baʊnd", "meaning": "跳跃；弹" }
+    ]
+  },
+  {
+    "word": "rebounded",
+    "valid": true,
+    "phonetic": "/rɪˈbaʊndɪd/",
+    "definition": "弹回了，反弹了",
+    "definition_en": "bounced back (past tense)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；反" },
+      { "text": "bound", "type": "root", "phon": "baʊnd", "meaning": "跳跃；弹" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rebounding",
+    "valid": true,
+    "phonetic": "/rɪˈbaʊndɪŋ/",
+    "definition": "正在反弹",
+    "definition_en": "bouncing back (present participle)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；反" },
+      { "text": "bound", "type": "root", "phon": "baʊnd", "meaning": "跳跃；弹" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "rebuked",
+    "valid": true,
+    "phonetic": "/rɪˈbjuːkt/",
+    "definition": "斥责，指责（过去式）",
+    "definition_en": "scolded; reprimanded (past tense)",
+    "segments": [
+      { "text": "rebuke", "type": "root", "phon": "rɪˈbjuːk", "meaning": "斥责" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "recalled",
+    "valid": true,
+    "phonetic": "/rɪˈkɔːld/",
+    "definition": "回忆起；召回（过去式）",
+    "definition_en": "remembered; summoned back (past tense)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；再" },
+      { "text": "call", "type": "root", "phon": "kɔːl", "meaning": "呼叫" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "recede",
+    "valid": true,
+    "phonetic": "/rɪˈsiːd/",
+    "definition": "后退，逐渐远去",
+    "definition_en": "to move back; to withdraw",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；后" },
+      { "text": "cede", "type": "root", "phon": "ˈsiːd", "meaning": "走；行（ced/cess=走）" }
+    ]
+  },
+  {
+    "word": "receipt",
+    "valid": true,
+    "phonetic": "/rɪˈsiːt/",
+    "definition": "收据；收到",
+    "definition_en": "a written acknowledgment of payment",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back" },
+      { "text": "ceipt", "type": "root", "phon": "ˈsiːt", "meaning": "拿；取（cap/cept=拿）" }
+    ]
+  },
+  {
+    "word": "receives",
+    "valid": true,
+    "phonetic": "/rɪˈsiːvz/",
+    "definition": "收到，接收（第三人称单数）",
+    "definition_en": "gets; takes in (third person singular)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；back" },
+      { "text": "ceive", "type": "root", "phon": "ˈsiːv", "meaning": "拿；取（cap/ceive=拿）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "recluse",
+    "valid": true,
+    "phonetic": "/rɪˈkluːs/",
+    "definition": "隐士，遁世者",
+    "definition_en": "a person who lives in seclusion",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；后" },
+      { "text": "cluse", "type": "root", "phon": "ˈkluːs", "meaning": "关闭（claus/clud=关）" }
+    ]
+  },
+  {
+    "word": "recognition",
+    "valid": true,
+    "phonetic": "/ˌrekəɡˈnɪʃn/",
+    "definition": "认出；承认",
+    "definition_en": "the act of recognizing",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌre", "meaning": "再次" },
+      { "text": "cogn", "type": "root", "phon": "kəɡ", "meaning": "知道（gnos/cogn=知）" },
+      { "text": "ition", "type": "suffix", "phon": "ˈnɪʃn", "meaning": "……行为/状态（名词）" }
+    ]
+  }
+]

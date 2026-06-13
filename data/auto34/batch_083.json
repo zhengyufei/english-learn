@@ -1,0 +1,377 @@
+[
+  {
+    "word": "psychiatric",
+    "valid": true,
+    "phonetic": "/ˌsaɪkiˈætrɪk/",
+    "definition": "精神病学的；精神科的",
+    "definition_en": "relating to mental illness or its treatment",
+    "segments": [
+      { "text": "psych", "type": "root", "phon": "saɪk", "meaning": "心灵；精神" },
+      { "text": "iatr", "type": "root", "phon": "iˈætr", "meaning": "医治；治疗" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "psychiatrist",
+    "valid": true,
+    "phonetic": "/saɪˈkaɪətrɪst/",
+    "definition": "精神病医生",
+    "definition_en": "a doctor who treats mental illness",
+    "segments": [
+      { "text": "psych", "type": "root", "phon": "saɪk", "meaning": "心灵；精神" },
+      { "text": "iatr", "type": "root", "phon": "ˈaɪətr", "meaning": "医治；治疗" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "……者（人）" }
+    ]
+  },
+  {
+    "word": "psychologist",
+    "valid": true,
+    "phonetic": "/saɪˈkɒlədʒɪst/",
+    "definition": "心理学家",
+    "definition_en": "an expert in psychology",
+    "segments": [
+      { "text": "psych", "type": "root", "phon": "saɪk", "meaning": "心灵；精神" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "log", "type": "root", "phon": "lə", "meaning": "学问；研究" },
+      { "text": "ist", "type": "suffix", "phon": "dʒɪst", "meaning": "……者（人）" }
+    ]
+  },
+  {
+    "word": "psychology",
+    "valid": true,
+    "phonetic": "/saɪˈkɒlədʒi/",
+    "definition": "心理学",
+    "definition_en": "the study of the mind and behaviour",
+    "segments": [
+      { "text": "psych", "type": "root", "phon": "saɪk", "meaning": "心灵；精神" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "logy", "type": "suffix", "phon": "lədʒi", "meaning": "……学；学科" }
+    ]
+  },
+  {
+    "word": "publication",
+    "valid": true,
+    "phonetic": "/ˌpʌblɪˈkeɪʃən/",
+    "definition": "出版；出版物",
+    "definition_en": "the act of publishing, or a published work",
+    "segments": [
+      { "text": "public", "type": "root", "phon": "pʌblɪ", "meaning": "公众；公开" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃən", "meaning": "……的行为或结果（名词）" }
+    ]
+  },
+  {
+    "word": "publications",
+    "valid": true,
+    "phonetic": "/ˌpʌblɪˈkeɪʃənz/",
+    "definition": "出版物（复数）",
+    "definition_en": "published works (plural)",
+    "segments": [
+      { "text": "public", "type": "root", "phon": "pʌblɪ", "meaning": "公众；公开" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃən", "meaning": "……的行为或结果（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "publicity",
+    "valid": true,
+    "phonetic": "/pʌbˈlɪsəti/",
+    "definition": "宣传；公众关注",
+    "definition_en": "public attention or promotion",
+    "segments": [
+      { "text": "public", "type": "root", "phon": "pʌbˈlɪs", "meaning": "公众；公开" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "……性；状态（名词）" }
+    ]
+  },
+  {
+    "word": "publicly",
+    "valid": true,
+    "phonetic": "/ˈpʌblɪkli/",
+    "definition": "公开地；公然地",
+    "definition_en": "in a way seen or known by everyone",
+    "segments": [
+      { "text": "public", "type": "root", "phon": "ˈpʌblɪk", "meaning": "公众；公开" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "publish",
+    "valid": true,
+    "phonetic": "/ˈpʌblɪʃ/",
+    "definition": "出版；发表",
+    "definition_en": "to produce printed work for sale or distribution",
+    "segments": [
+      { "text": "publish", "type": "root", "phon": "ˈpʌblɪʃ", "meaning": "出版；发表" }
+    ]
+  },
+  {
+    "word": "publishing",
+    "valid": true,
+    "phonetic": "/ˈpʌblɪʃɪŋ/",
+    "definition": "出版业；正在出版",
+    "definition_en": "the business or act of publishing",
+    "segments": [
+      { "text": "publish", "type": "root", "phon": "ˈpʌblɪʃ", "meaning": "出版；发表" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/进行（名词后缀）" }
+    ]
+  },
+  {
+    "word": "pudding",
+    "valid": true,
+    "phonetic": "/ˈpʊdɪŋ/",
+    "definition": "布丁；甜点",
+    "definition_en": "a sweet cooked dessert",
+    "segments": [
+      { "text": "pudding", "type": "root", "phon": "ˈpʊdɪŋ", "meaning": "布丁；甜点" }
+    ]
+  },
+  {
+    "word": "pumas",
+    "valid": true,
+    "phonetic": "/ˈpjuːməz/",
+    "definition": "美洲狮（复数）",
+    "definition_en": "large American wild cats (plural)",
+    "segments": [
+      { "text": "puma", "type": "root", "phon": "ˈpjuːmə", "meaning": "美洲狮" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pump",
+    "valid": true,
+    "phonetic": "/pʌmp/",
+    "definition": "泵；抽吸",
+    "definition_en": "a device for moving liquid or gas",
+    "segments": [
+      { "text": "pump", "type": "root", "phon": "pʌmp", "meaning": "泵；抽吸" }
+    ]
+  },
+  {
+    "word": "pumping",
+    "valid": true,
+    "phonetic": "/ˈpʌmpɪŋ/",
+    "definition": "抽吸；泵送",
+    "definition_en": "moving liquid or gas with a pump",
+    "segments": [
+      { "text": "pump", "type": "root", "phon": "ˈpʌmp", "meaning": "泵；抽吸" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行（现在分词）" }
+    ]
+  },
+  {
+    "word": "punctuality",
+    "valid": true,
+    "phonetic": "/ˌpʌŋktʃuˈæləti/",
+    "definition": "守时；准时",
+    "definition_en": "the quality of being on time",
+    "segments": [
+      { "text": "punct", "type": "root", "phon": "pʌŋkt", "meaning": "点；刺" },
+      { "text": "ual", "type": "suffix", "phon": "ʃuəl", "meaning": "……的（形容词）" },
+      { "text": "ity", "type": "suffix", "phon": "ˈæləti", "meaning": "……性；状态（名词）" }
+    ]
+  },
+  {
+    "word": "punctually",
+    "valid": true,
+    "phonetic": "/ˈpʌŋktʃuəli/",
+    "definition": "准时地",
+    "definition_en": "at the agreed or correct time",
+    "segments": [
+      { "text": "punct", "type": "root", "phon": "ˈpʌŋkt", "meaning": "点；刺" },
+      { "text": "ual", "type": "suffix", "phon": "ʃuə", "meaning": "……的（形容词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "punctuated",
+    "valid": true,
+    "phonetic": "/ˈpʌŋktʃueɪtɪd/",
+    "definition": "加标点；不时打断",
+    "definition_en": "interrupted at intervals; marked with punctuation",
+    "segments": [
+      { "text": "punct", "type": "root", "phon": "ˈpʌŋkt", "meaning": "点；刺" },
+      { "text": "u", "type": "connector", "phon": "ʃu", "meaning": "连接元音" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "使……（动词）" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "puncture",
+    "valid": true,
+    "phonetic": "/ˈpʌŋktʃə/",
+    "definition": "刺孔；扎破",
+    "definition_en": "a small hole made by a sharp point",
+    "segments": [
+      { "text": "punct", "type": "root", "phon": "ˈpʌŋkt", "meaning": "点；刺" },
+      { "text": "ure", "type": "suffix", "phon": "ʃə", "meaning": "……行为或结果（名词）" }
+    ]
+  },
+  {
+    "word": "punctured",
+    "valid": true,
+    "phonetic": "/ˈpʌŋktʃəd/",
+    "definition": "被刺穿的；扎破了",
+    "definition_en": "having a hole made by a sharp point",
+    "segments": [
+      { "text": "punct", "type": "root", "phon": "ˈpʌŋkt", "meaning": "点；刺" },
+      { "text": "ure", "type": "suffix", "phon": "ʃə", "meaning": "……行为或结果（名词）" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "purchase",
+    "valid": true,
+    "phonetic": "/ˈpɜːtʃəs/",
+    "definition": "购买；购置",
+    "definition_en": "to buy something",
+    "segments": [
+      { "text": "purchase", "type": "root", "phon": "ˈpɜːtʃəs", "meaning": "购买" }
+    ]
+  },
+  {
+    "word": "purchases",
+    "valid": true,
+    "phonetic": "/ˈpɜːtʃəsɪz/",
+    "definition": "购买（复数/第三人称）",
+    "definition_en": "buys; things bought (plural)",
+    "segments": [
+      { "text": "purchase", "type": "root", "phon": "ˈpɜːtʃəs", "meaning": "购买" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "purple",
+    "valid": true,
+    "phonetic": "/ˈpɜːpəl/",
+    "definition": "紫色；紫色的",
+    "definition_en": "a colour between red and blue",
+    "segments": [
+      { "text": "purple", "type": "root", "phon": "ˈpɜːpəl", "meaning": "紫色" }
+    ]
+  },
+  {
+    "word": "purposefully",
+    "valid": true,
+    "phonetic": "/ˈpɜːpəsfəli/",
+    "definition": "有目的地；坚定地",
+    "definition_en": "in a determined, deliberate way",
+    "segments": [
+      { "text": "purpose", "type": "root", "phon": "ˈpɜːpəs", "meaning": "目的" },
+      { "text": "ful", "type": "suffix", "phon": "fə", "meaning": "充满……的（形容词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "pushed",
+    "valid": true,
+    "phonetic": "/pʊʃt/",
+    "definition": "推；推动（过去式）",
+    "definition_en": "pressed or moved something away (past tense)",
+    "segments": [
+      { "text": "push", "type": "root", "phon": "pʊʃ", "meaning": "推" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "puts",
+    "valid": true,
+    "phonetic": "/pʊts/",
+    "definition": "放置（第三人称单数）",
+    "definition_en": "places something (third person singular)",
+    "segments": [
+      { "text": "put", "type": "root", "phon": "pʊt", "meaning": "放置" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "puzzle",
+    "valid": true,
+    "phonetic": "/ˈpʌzəl/",
+    "definition": "谜；使困惑",
+    "definition_en": "a problem or game; to confuse",
+    "segments": [
+      { "text": "puzzle", "type": "root", "phon": "ˈpʌzəl", "meaning": "谜；困惑" }
+    ]
+  },
+  {
+    "word": "puzzled",
+    "valid": true,
+    "phonetic": "/ˈpʌzəld/",
+    "definition": "困惑的；迷惑不解的",
+    "definition_en": "confused or unable to understand",
+    "segments": [
+      { "text": "puzzle", "type": "root", "phon": "ˈpʌzəl", "meaning": "谜；困惑" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "puzzling",
+    "valid": true,
+    "phonetic": "/ˈpʌzlɪŋ/",
+    "definition": "令人困惑的",
+    "definition_en": "difficult to understand or explain",
+    "segments": [
+      { "text": "puzzl", "type": "root", "phon": "ˈpʌzl", "meaning": "谜；困惑" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "令人……的（现在分词）" }
+    ]
+  },
+  {
+    "word": "quake",
+    "valid": true,
+    "phonetic": "/kweɪk/",
+    "definition": "颤抖；地震",
+    "definition_en": "to shake or tremble; an earthquake",
+    "segments": [
+      { "text": "quake", "type": "root", "phon": "kweɪk", "meaning": "颤抖；震动" }
+    ]
+  },
+  {
+    "word": "qualification",
+    "valid": true,
+    "phonetic": "/ˌkwɒlɪfɪˈkeɪʃən/",
+    "definition": "资格；资历",
+    "definition_en": "a skill or quality that makes one suitable",
+    "segments": [
+      { "text": "qual", "type": "root", "phon": "kwɒl", "meaning": "性质；品质" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "fic", "type": "root", "phon": "fɪ", "meaning": "做；使" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃən", "meaning": "……的行为或结果（名词）" }
+    ]
+  },
+  {
+    "word": "qualifications",
+    "valid": true,
+    "phonetic": "/ˌkwɒlɪfɪˈkeɪʃənz/",
+    "definition": "资格；资历（复数）",
+    "definition_en": "skills or qualities making one suitable (plural)",
+    "segments": [
+      { "text": "qual", "type": "root", "phon": "kwɒl", "meaning": "性质；品质" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "fic", "type": "root", "phon": "fɪ", "meaning": "做；使" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃən", "meaning": "……的行为或结果（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "qualify",
+    "valid": true,
+    "phonetic": "/ˈkwɒlɪfaɪ/",
+    "definition": "使具备资格；合格",
+    "definition_en": "to be or make eligible or suitable",
+    "segments": [
+      { "text": "qual", "type": "root", "phon": "ˈkwɒl", "meaning": "性质；品质" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "fy", "type": "suffix", "phon": "faɪ", "meaning": "使……（动词）" }
+    ]
+  },
+  {
+    "word": "qualities",
+    "valid": true,
+    "phonetic": "/ˈkwɒlətiz/",
+    "definition": "品质；特性（复数）",
+    "definition_en": "characteristics or features (plural)",
+    "segments": [
+      { "text": "qual", "type": "root", "phon": "ˈkwɒl", "meaning": "性质；品质" },
+      { "text": "iti", "type": "suffix", "phon": "ət", "meaning": "……性；状态（名词）" },
+      { "text": "es", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  }
+]

@@ -1,0 +1,373 @@
+[
+  {
+    "word": "paratrooper",
+    "valid": true,
+    "phonetic": "/ˈpærəˌtruːpə/",
+    "definition": "伞兵",
+    "definition_en": "a soldier trained to parachute into combat",
+    "segments": [
+      { "text": "para", "type": "prefix", "phon": "ˈpærə", "meaning": "降落伞；旁/防护" },
+      { "text": "troop", "type": "root", "phon": "truːp", "meaning": "部队、士兵" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人" }
+    ]
+  },
+  {
+    "word": "paratroopers",
+    "valid": true,
+    "phonetic": "/ˈpærəˌtruːpəz/",
+    "definition": "伞兵（复数）",
+    "definition_en": "soldiers trained to parachute into combat",
+    "segments": [
+      { "text": "para", "type": "prefix", "phon": "ˈpærə", "meaning": "降落伞；旁/防护" },
+      { "text": "troop", "type": "root", "phon": "truːp", "meaning": "部队、士兵" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "parishioners",
+    "valid": true,
+    "phonetic": "/pəˈrɪʃənəz/",
+    "definition": "教区居民（复数）",
+    "definition_en": "members of a church parish",
+    "segments": [
+      { "text": "parish", "type": "root", "phon": "ˈpærɪʃ", "meaning": "教区" },
+      { "text": "ion", "type": "suffix", "phon": "ən", "meaning": "名词后缀" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "parliamentary",
+    "valid": true,
+    "phonetic": "/ˌpɑːləˈmentəri/",
+    "definition": "议会的",
+    "definition_en": "relating to a parliament",
+    "segments": [
+      { "text": "parliament", "type": "root", "phon": "ˈpɑːləmənt", "meaning": "议会" },
+      { "text": "ary", "type": "suffix", "phon": "əri", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "parquet",
+    "valid": true,
+    "phonetic": "/ˈpɑːkeɪ/",
+    "definition": "拼花地板",
+    "definition_en": "flooring made of wooden blocks in a pattern",
+    "segments": [
+      { "text": "parquet", "type": "root", "phon": "ˈpɑːkeɪ", "meaning": "拼花地板" }
+    ]
+  },
+  {
+    "word": "partial",
+    "valid": true,
+    "phonetic": "/ˈpɑːʃl/",
+    "definition": "部分的；偏袒的",
+    "definition_en": "existing only in part; biased",
+    "segments": [
+      { "text": "part", "type": "root", "phon": "pɑːt", "meaning": "部分" },
+      { "text": "ial", "type": "suffix", "phon": "ʃl", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "particle",
+    "valid": true,
+    "phonetic": "/ˈpɑːtɪkl/",
+    "definition": "微粒；粒子",
+    "definition_en": "a tiny portion of matter",
+    "segments": [
+      { "text": "part", "type": "root", "phon": "pɑːt", "meaning": "部分" },
+      { "text": "icle", "type": "suffix", "phon": "ɪkl", "meaning": "小……（指小后缀）" }
+    ]
+  },
+  {
+    "word": "particles",
+    "valid": true,
+    "phonetic": "/ˈpɑːtɪklz/",
+    "definition": "微粒；粒子（复数）",
+    "definition_en": "tiny portions of matter",
+    "segments": [
+      { "text": "part", "type": "root", "phon": "pɑːt", "meaning": "部分" },
+      { "text": "icle", "type": "suffix", "phon": "ɪkl", "meaning": "小……（指小后缀）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "partly",
+    "valid": true,
+    "phonetic": "/ˈpɑːtli/",
+    "definition": "部分地",
+    "definition_en": "to some extent; not completely",
+    "segments": [
+      { "text": "part", "type": "root", "phon": "pɑːt", "meaning": "部分" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "partner",
+    "valid": true,
+    "phonetic": "/ˈpɑːtnə/",
+    "definition": "伙伴；搭档",
+    "definition_en": "a person who shares an activity with another",
+    "segments": [
+      { "text": "part", "type": "root", "phon": "pɑːt", "meaning": "部分、份额" },
+      { "text": "ner", "type": "suffix", "phon": "nə", "meaning": "表示人" }
+    ]
+  },
+  {
+    "word": "partnership",
+    "valid": true,
+    "phonetic": "/ˈpɑːtnəʃɪp/",
+    "definition": "合伙关系；伙伴关系",
+    "definition_en": "the state of being a partner",
+    "segments": [
+      { "text": "part", "type": "root", "phon": "pɑːt", "meaning": "部分、份额" },
+      { "text": "ner", "type": "suffix", "phon": "nə", "meaning": "表示人" },
+      { "text": "ship", "type": "suffix", "phon": "ʃɪp", "meaning": "表示状态、关系" }
+    ]
+  },
+  {
+    "word": "passer",
+    "valid": true,
+    "phonetic": "/ˈpɑːsə/",
+    "definition": "经过的人",
+    "definition_en": "a person who passes by",
+    "segments": [
+      { "text": "pass", "type": "root", "phon": "pɑːs", "meaning": "经过、通过" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人" }
+    ]
+  },
+  {
+    "word": "passers",
+    "valid": true,
+    "phonetic": "/ˈpɑːsəz/",
+    "definition": "经过的人（复数）",
+    "definition_en": "people who pass by",
+    "segments": [
+      { "text": "pass", "type": "root", "phon": "pɑːs", "meaning": "经过、通过" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "passes",
+    "valid": true,
+    "phonetic": "/ˈpɑːsɪz/",
+    "definition": "经过；通过（第三人称单数/复数）",
+    "definition_en": "goes by; or multiple passes",
+    "segments": [
+      { "text": "pass", "type": "root", "phon": "pɑːs", "meaning": "经过、通过" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "passion",
+    "valid": true,
+    "phonetic": "/ˈpæʃn/",
+    "definition": "激情；热情",
+    "definition_en": "strong and barely controllable emotion",
+    "segments": [
+      { "text": "pass", "type": "root", "phon": "pæ", "meaning": "受苦、感受（拉丁词根）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "passionately",
+    "valid": true,
+    "phonetic": "/ˈpæʃənətli/",
+    "definition": "热情地；充满激情地",
+    "definition_en": "in a passionate manner",
+    "segments": [
+      { "text": "pass", "type": "root", "phon": "pæ", "meaning": "受苦、感受（拉丁词根）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "……的（形容词后缀）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "pastoral",
+    "valid": true,
+    "phonetic": "/ˈpɑːstərəl/",
+    "definition": "田园的；牧师的",
+    "definition_en": "relating to the countryside or to a pastor",
+    "segments": [
+      { "text": "pastor", "type": "root", "phon": "ˈpɑːstə", "meaning": "牧人、牧师" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "pasture",
+    "valid": true,
+    "phonetic": "/ˈpɑːstʃə/",
+    "definition": "牧场；草地",
+    "definition_en": "land covered with grass for grazing",
+    "segments": [
+      { "text": "pastur", "type": "root", "phon": "ˈpɑːstʃ", "meaning": "放牧、草地（拉丁词根）" },
+      { "text": "e", "type": "suffix", "phon": "ə", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "pastures",
+    "valid": true,
+    "phonetic": "/ˈpɑːstʃəz/",
+    "definition": "牧场；草地（复数）",
+    "definition_en": "areas of grassland for grazing",
+    "segments": [
+      { "text": "pastur", "type": "root", "phon": "ˈpɑːstʃ", "meaning": "放牧、草地（拉丁词根）" },
+      { "text": "e", "type": "suffix", "phon": "ə", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "patented",
+    "valid": true,
+    "phonetic": "/ˈpeɪtəntɪd/",
+    "definition": "已取得专利的",
+    "definition_en": "protected by a patent",
+    "segments": [
+      { "text": "patent", "type": "root", "phon": "ˈpeɪtənt", "meaning": "专利" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "patents",
+    "valid": true,
+    "phonetic": "/ˈpeɪtənts/",
+    "definition": "专利（复数）",
+    "definition_en": "official rights to make or sell an invention",
+    "segments": [
+      { "text": "patent", "type": "root", "phon": "ˈpeɪtənt", "meaning": "专利" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "patients",
+    "valid": true,
+    "phonetic": "/ˈpeɪʃnts/",
+    "definition": "病人（复数）",
+    "definition_en": "people receiving medical treatment",
+    "segments": [
+      { "text": "pati", "type": "root", "phon": "ˈpeɪ", "meaning": "受苦、忍受（拉丁词根）" },
+      { "text": "ent", "type": "suffix", "phon": "ʃnt", "meaning": "表示人（名词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "patriotism",
+    "valid": true,
+    "phonetic": "/ˈpætriətɪzəm/",
+    "definition": "爱国主义",
+    "definition_en": "love of and devotion to one's country",
+    "segments": [
+      { "text": "patri", "type": "root", "phon": "ˈpætri", "meaning": "父、祖国（拉丁词根）" },
+      { "text": "ot", "type": "suffix", "phon": "ət", "meaning": "表示人（如爱国者）" },
+      { "text": "ism", "type": "suffix", "phon": "ɪzəm", "meaning": "……主义" }
+    ]
+  },
+  {
+    "word": "patrols",
+    "valid": true,
+    "phonetic": "/pəˈtrəʊlz/",
+    "definition": "巡逻；巡逻队（复数）",
+    "definition_en": "acts of patrolling; patrolling groups",
+    "segments": [
+      { "text": "patrol", "type": "root", "phon": "pəˈtrəʊl", "meaning": "巡逻" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "patronage",
+    "valid": true,
+    "phonetic": "/ˈpætrənɪdʒ/",
+    "definition": "赞助；惠顾",
+    "definition_en": "support given by a patron",
+    "segments": [
+      { "text": "patron", "type": "root", "phon": "ˈpætrən", "meaning": "赞助人、保护人" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "名词后缀（行为、状态）" }
+    ]
+  },
+  {
+    "word": "pau",
+    "valid": false,
+    "reason": "OCR 噪音/不完整片段，非完整单词"
+  },
+  {
+    "word": "paused",
+    "valid": true,
+    "phonetic": "/pɔːzd/",
+    "definition": "暂停了",
+    "definition_en": "stopped temporarily",
+    "segments": [
+      { "text": "paus", "type": "root", "phon": "pɔːz", "meaning": "暂停" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "payments",
+    "valid": true,
+    "phonetic": "/ˈpeɪmənts/",
+    "definition": "付款（复数）",
+    "definition_en": "amounts paid or acts of paying",
+    "segments": [
+      { "text": "pay", "type": "root", "phon": "peɪ", "meaning": "支付" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（行为、结果）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "peaceful",
+    "valid": true,
+    "phonetic": "/ˈpiːsfl/",
+    "definition": "和平的；宁静的",
+    "definition_en": "free from disturbance; tranquil",
+    "segments": [
+      { "text": "peace", "type": "root", "phon": "piːs", "meaning": "和平" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "充满……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "peacefully",
+    "valid": true,
+    "phonetic": "/ˈpiːsfəli/",
+    "definition": "和平地；宁静地",
+    "definition_en": "in a peaceful manner",
+    "segments": [
+      { "text": "peace", "type": "root", "phon": "piːs", "meaning": "和平" },
+      { "text": "ful", "type": "suffix", "phon": "fə", "meaning": "充满……的（形容词后缀）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "peacetime",
+    "valid": true,
+    "phonetic": "/ˈpiːstaɪm/",
+    "definition": "和平时期",
+    "definition_en": "a period when a country is not at war",
+    "segments": [
+      { "text": "peace", "type": "root", "phon": "piːs", "meaning": "和平" },
+      { "text": "time", "type": "root", "phon": "taɪm", "meaning": "时期、时间" }
+    ]
+  },
+  {
+    "word": "peak",
+    "valid": true,
+    "phonetic": "/piːk/",
+    "definition": "顶峰；高峰",
+    "definition_en": "the highest point",
+    "segments": [
+      { "text": "peak", "type": "root", "phon": "piːk", "meaning": "顶峰、高峰" }
+    ]
+  },
+  {
+    "word": "pedestrian",
+    "valid": true,
+    "phonetic": "/pəˈdestriən/",
+    "definition": "行人",
+    "definition_en": "a person walking rather than travelling in a vehicle",
+    "segments": [
+      { "text": "ped", "type": "root", "phon": "pə", "meaning": "脚（拉丁词根）" },
+      { "text": "estr", "type": "connector", "phon": "ˈdestr", "meaning": "连接成分" },
+      { "text": "ian", "type": "suffix", "phon": "iən", "meaning": "表示人（名词后缀）" }
+    ]
+  }
+]

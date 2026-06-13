@@ -1,0 +1,312 @@
+[
+  {
+    "word": "hid",
+    "valid": true,
+    "phonetic": "/hɪd/",
+    "definition": "藏（hide的过去式）",
+    "definition_en": "past tense of hide",
+    "segments": [
+      { "text": "hid", "type": "root", "phon": "hɪd", "meaning": "藏（hide的过去式）" }
+    ]
+  },
+  {
+    "word": "high",
+    "valid": true,
+    "phonetic": "/haɪ/",
+    "definition": "高的",
+    "definition_en": "having a great vertical extent",
+    "segments": [
+      { "text": "high", "type": "root", "phon": "haɪ", "meaning": "高的" }
+    ]
+  },
+  {
+    "word": "hill",
+    "valid": true,
+    "phonetic": "/hɪl/",
+    "definition": "小山，山丘",
+    "definition_en": "a naturally raised area of land",
+    "segments": [
+      { "text": "hill", "type": "root", "phon": "hɪl", "meaning": "小山" }
+    ]
+  },
+  {
+    "word": "hills",
+    "valid": true,
+    "phonetic": "/hɪlz/",
+    "definition": "小山（复数）",
+    "definition_en": "hills (plural)",
+    "segments": [
+      { "text": "hill", "type": "root", "phon": "hɪl", "meaning": "小山" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "him",
+    "valid": true,
+    "phonetic": "/hɪm/",
+    "definition": "他（宾格）",
+    "definition_en": "him (object pronoun)",
+    "segments": [
+      { "text": "him", "type": "root", "phon": "hɪm", "meaning": "他（宾格）" }
+    ]
+  },
+  {
+    "word": "himself",
+    "valid": true,
+    "phonetic": "/hɪmˈself/",
+    "definition": "他自己",
+    "definition_en": "himself (reflexive pronoun)",
+    "segments": [
+      { "text": "him", "type": "root", "phon": "hɪm", "meaning": "他" },
+      { "text": "self", "type": "root", "phon": "self", "meaning": "自己" }
+    ]
+  },
+  {
+    "word": "hip",
+    "valid": true,
+    "phonetic": "/hɪp/",
+    "definition": "臀部，髋部",
+    "definition_en": "the side of the body above the leg",
+    "segments": [
+      { "text": "hip", "type": "root", "phon": "hɪp", "meaning": "臀部" }
+    ]
+  },
+  {
+    "word": "his",
+    "valid": true,
+    "phonetic": "/hɪz/",
+    "definition": "他的",
+    "definition_en": "belonging to him",
+    "segments": [
+      { "text": "his", "type": "root", "phon": "hɪz", "meaning": "他的" }
+    ]
+  },
+  {
+    "word": "hit",
+    "valid": true,
+    "phonetic": "/hɪt/",
+    "definition": "打，击中",
+    "definition_en": "to strike with force",
+    "segments": [
+      { "text": "hit", "type": "root", "phon": "hɪt", "meaning": "打，击中" }
+    ]
+  },
+  {
+    "word": "holiday",
+    "valid": true,
+    "phonetic": "/ˈhɒlədeɪ/",
+    "definition": "假日，节日",
+    "definition_en": "a day of festivity or recreation",
+    "segments": [
+      { "text": "holi", "type": "root", "phon": "ˈhɒlə", "meaning": "神圣的（holy）" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "日子" }
+    ]
+  },
+  {
+    "word": "holidays",
+    "valid": true,
+    "phonetic": "/ˈhɒlədeɪz/",
+    "definition": "假日（复数）",
+    "definition_en": "holidays (plural)",
+    "segments": [
+      { "text": "holi", "type": "root", "phon": "ˈhɒlə", "meaning": "神圣的（holy）" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "日子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "home",
+    "valid": true,
+    "phonetic": "/həʊm/",
+    "definition": "家",
+    "definition_en": "the place where one lives",
+    "segments": [
+      { "text": "home", "type": "root", "phon": "həʊm", "meaning": "家" }
+    ]
+  },
+  {
+    "word": "homework",
+    "valid": true,
+    "phonetic": "/ˈhəʊmwɜːk/",
+    "definition": "家庭作业",
+    "definition_en": "schoolwork done at home",
+    "segments": [
+      { "text": "home", "type": "root", "phon": "həʊm", "meaning": "家" },
+      { "text": "work", "type": "root", "phon": "wɜːk", "meaning": "工作，作业" }
+    ]
+  },
+  {
+    "word": "honey",
+    "valid": true,
+    "phonetic": "/ˈhʌni/",
+    "definition": "蜂蜜",
+    "definition_en": "a sweet substance made by bees",
+    "segments": [
+      { "text": "honey", "type": "root", "phon": "ˈhʌni", "meaning": "蜂蜜" }
+    ]
+  },
+  {
+    "word": "hoo",
+    "valid": false,
+    "reason": "OCR noise / nonsense, not a standalone word"
+  },
+  {
+    "word": "hook",
+    "valid": true,
+    "phonetic": "/hʊk/",
+    "definition": "钩子",
+    "definition_en": "a curved device for catching or holding",
+    "segments": [
+      { "text": "hook", "type": "root", "phon": "hʊk", "meaning": "钩子" }
+    ]
+  },
+  {
+    "word": "hope",
+    "valid": true,
+    "phonetic": "/həʊp/",
+    "definition": "希望",
+    "definition_en": "to want something to happen",
+    "segments": [
+      { "text": "hope", "type": "root", "phon": "həʊp", "meaning": "希望" }
+    ]
+  },
+  {
+    "word": "hopes",
+    "valid": true,
+    "phonetic": "/həʊps/",
+    "definition": "希望（第三人称单数/复数）",
+    "definition_en": "hopes (third person singular / plural)",
+    "segments": [
+      { "text": "hope", "type": "root", "phon": "həʊp", "meaning": "希望" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "hostel",
+    "valid": true,
+    "phonetic": "/ˈhɒstl/",
+    "definition": "旅舍，招待所",
+    "definition_en": "an inexpensive lodging place",
+    "segments": [
+      { "text": "hostel", "type": "root", "phon": "ˈhɒstl", "meaning": "旅舍" }
+    ]
+  },
+  {
+    "word": "hostess",
+    "valid": true,
+    "phonetic": "/ˈhəʊstəs/",
+    "definition": "女主人，女服务员",
+    "definition_en": "a female host",
+    "segments": [
+      { "text": "host", "type": "root", "phon": "həʊst", "meaning": "主人" },
+      { "text": "ess", "type": "suffix", "phon": "əs", "meaning": "表示女性" }
+    ]
+  },
+  {
+    "word": "hostesses",
+    "valid": true,
+    "phonetic": "/ˈhəʊstəsɪz/",
+    "definition": "女主人（复数）",
+    "definition_en": "hostesses (plural)",
+    "segments": [
+      { "text": "host", "type": "root", "phon": "həʊst", "meaning": "主人" },
+      { "text": "ess", "type": "suffix", "phon": "əs", "meaning": "表示女性" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hot",
+    "valid": true,
+    "phonetic": "/hɒt/",
+    "definition": "热的",
+    "definition_en": "having a high temperature",
+    "segments": [
+      { "text": "hot", "type": "root", "phon": "hɒt", "meaning": "热的" }
+    ]
+  },
+  {
+    "word": "hotel",
+    "valid": true,
+    "phonetic": "/həʊˈtel/",
+    "definition": "旅馆，酒店",
+    "definition_en": "an establishment providing lodging",
+    "segments": [
+      { "text": "hotel", "type": "root", "phon": "həʊˈtel", "meaning": "旅馆" }
+    ]
+  },
+  {
+    "word": "hotels",
+    "valid": true,
+    "phonetic": "/həʊˈtelz/",
+    "definition": "旅馆（复数）",
+    "definition_en": "hotels (plural)",
+    "segments": [
+      { "text": "hotel", "type": "root", "phon": "həʊˈtel", "meaning": "旅馆" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hotter",
+    "valid": true,
+    "phonetic": "/ˈhɒtə/",
+    "definition": "更热的（比较级）",
+    "definition_en": "comparative of hot",
+    "segments": [
+      { "text": "hot", "type": "root", "phon": "hɒt", "meaning": "热的" },
+      { "text": "ter", "type": "suffix", "phon": "tə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "hottest",
+    "valid": true,
+    "phonetic": "/ˈhɒtɪst/",
+    "definition": "最热的（最高级）",
+    "definition_en": "superlative of hot",
+    "segments": [
+      { "text": "hot", "type": "root", "phon": "hɒt", "meaning": "热的" },
+      { "text": "test", "type": "suffix", "phon": "tɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "hour",
+    "valid": true,
+    "phonetic": "/ˈaʊə/",
+    "definition": "小时",
+    "definition_en": "a period of 60 minutes",
+    "segments": [
+      { "text": "hour", "type": "root", "phon": "ˈaʊə", "meaning": "小时" }
+    ]
+  },
+  {
+    "word": "hours",
+    "valid": true,
+    "phonetic": "/ˈaʊəz/",
+    "definition": "小时（复数）",
+    "definition_en": "hours (plural)",
+    "segments": [
+      { "text": "hour", "type": "root", "phon": "ˈaʊə", "meaning": "小时" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "house",
+    "valid": true,
+    "phonetic": "/haʊs/",
+    "definition": "房子",
+    "definition_en": "a building for human habitation",
+    "segments": [
+      { "text": "house", "type": "root", "phon": "haʊs", "meaning": "房子" }
+    ]
+  },
+  {
+    "word": "housewife",
+    "valid": true,
+    "phonetic": "/ˈhaʊswaɪf/",
+    "definition": "家庭主妇",
+    "definition_en": "a woman who manages a household",
+    "segments": [
+      { "text": "house", "type": "root", "phon": "haʊs", "meaning": "房子，家" },
+      { "text": "wife", "type": "root", "phon": "waɪf", "meaning": "妻子，妇女" }
+    ]
+  }
+]

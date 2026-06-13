@@ -1,0 +1,354 @@
+[
+  {
+    "word": "sticking",
+    "valid": true,
+    "phonetic": "/ˈstɪkɪŋ/",
+    "definition": "粘住；卡住（stick的现在分词）",
+    "definition_en": "present participle of stick; adhering or becoming fixed",
+    "segments": [
+      { "text": "stick", "type": "root", "phon": "stɪk", "meaning": "粘；插" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "stillness",
+    "valid": true,
+    "phonetic": "/ˈstɪlnəs/",
+    "definition": "寂静；静止",
+    "definition_en": "the quality of being quiet and motionless",
+    "segments": [
+      { "text": "still", "type": "root", "phon": "stɪl", "meaning": "静止的；安静的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "性质；状态" }
+    ]
+  },
+  {
+    "word": "sting",
+    "valid": true,
+    "phonetic": "/stɪŋ/",
+    "definition": "刺；蜇；刺痛",
+    "definition_en": "to prick or wound with a sharp point",
+    "segments": [
+      { "text": "sting", "type": "root", "phon": "stɪŋ", "meaning": "刺；蜇" }
+    ]
+  },
+  {
+    "word": "stir",
+    "valid": true,
+    "phonetic": "/stɜː/",
+    "definition": "搅动；激起",
+    "definition_en": "to move a liquid by mixing; to rouse",
+    "segments": [
+      { "text": "stir", "type": "root", "phon": "stɜː", "meaning": "搅动；激起" }
+    ]
+  },
+  {
+    "word": "stock",
+    "valid": true,
+    "phonetic": "/stɒk/",
+    "definition": "存货；股票；储备",
+    "definition_en": "a supply of goods; shares in a company",
+    "segments": [
+      { "text": "stock", "type": "root", "phon": "stɒk", "meaning": "存货；储备" }
+    ]
+  },
+  {
+    "word": "storeroom",
+    "valid": true,
+    "phonetic": "/ˈstɔːruːm/",
+    "definition": "储藏室",
+    "definition_en": "a room for storing things",
+    "segments": [
+      { "text": "store", "type": "root", "phon": "stɔː", "meaning": "储存；储藏" },
+      { "text": "room", "type": "root", "phon": "ruːm", "meaning": "房间" }
+    ]
+  },
+  {
+    "word": "storey",
+    "valid": true,
+    "phonetic": "/ˈstɔːri/",
+    "definition": "（楼房的）层",
+    "definition_en": "a floor or level of a building",
+    "segments": [
+      { "text": "storey", "type": "root", "phon": "ˈstɔːri", "meaning": "楼层" }
+    ]
+  },
+  {
+    "word": "storeys",
+    "valid": true,
+    "phonetic": "/ˈstɔːriz/",
+    "definition": "楼层（复数）",
+    "definition_en": "floors or levels of a building (plural)",
+    "segments": [
+      { "text": "storey", "type": "root", "phon": "ˈstɔːri", "meaning": "楼层" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "storms",
+    "valid": true,
+    "phonetic": "/stɔːmz/",
+    "definition": "暴风雨（复数）",
+    "definition_en": "violent weather events (plural)",
+    "segments": [
+      { "text": "storm", "type": "root", "phon": "stɔːm", "meaning": "暴风雨" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "stoutly",
+    "valid": true,
+    "phonetic": "/ˈstaʊtli/",
+    "definition": "坚定地；顽强地",
+    "definition_en": "in a determined or sturdy manner",
+    "segments": [
+      { "text": "stout", "type": "root", "phon": "staʊt", "meaning": "坚定的；结实的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词" }
+    ]
+  },
+  {
+    "word": "strain",
+    "valid": true,
+    "phonetic": "/streɪn/",
+    "definition": "拉紧；紧张；劳损",
+    "definition_en": "to stretch tightly; tension or pressure",
+    "segments": [
+      { "text": "strain", "type": "root", "phon": "streɪn", "meaning": "拉紧；紧张" }
+    ]
+  },
+  {
+    "word": "strangers",
+    "valid": true,
+    "phonetic": "/ˈstreɪndʒəz/",
+    "definition": "陌生人（复数）",
+    "definition_en": "people one does not know (plural)",
+    "segments": [
+      { "text": "strange", "type": "root", "phon": "streɪndʒ", "meaning": "陌生的；奇怪的" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "人；施动者" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "strata",
+    "valid": true,
+    "phonetic": "/ˈstrɑːtə/",
+    "definition": "地层；阶层（stratum的复数）",
+    "definition_en": "layers; plural of stratum",
+    "segments": [
+      { "text": "strat", "type": "root", "phon": "strɑːt", "meaning": "层；铺展（拉丁词根）" },
+      { "text": "a", "type": "suffix", "phon": "ə", "meaning": "复数（拉丁）" }
+    ]
+  },
+  {
+    "word": "stray",
+    "valid": true,
+    "phonetic": "/streɪ/",
+    "definition": "走失；迷路；离群的",
+    "definition_en": "to wander away; lost or astray",
+    "segments": [
+      { "text": "stray", "type": "root", "phon": "streɪ", "meaning": "走失；迷路" }
+    ]
+  },
+  {
+    "word": "streamed",
+    "valid": true,
+    "phonetic": "/striːmd/",
+    "definition": "流动；涌出（过去式）",
+    "definition_en": "flowed; past tense of stream",
+    "segments": [
+      { "text": "stream", "type": "root", "phon": "striːm", "meaning": "流；溪流" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "streaming",
+    "valid": true,
+    "phonetic": "/ˈstriːmɪŋ/",
+    "definition": "流动；涌流（现在分词）",
+    "definition_en": "flowing continuously; present participle of stream",
+    "segments": [
+      { "text": "stream", "type": "root", "phon": "striːm", "meaning": "流；溪流" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "streams",
+    "valid": true,
+    "phonetic": "/striːmz/",
+    "definition": "溪流；流（复数/第三人称）",
+    "definition_en": "small rivers; flows (plural)",
+    "segments": [
+      { "text": "stream", "type": "root", "phon": "striːm", "meaning": "流；溪流" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "strength",
+    "valid": true,
+    "phonetic": "/streŋθ/",
+    "definition": "力量；强度",
+    "definition_en": "the quality of being strong; power",
+    "segments": [
+      { "text": "streng", "type": "root", "phon": "streŋ", "meaning": "强壮（strong的变体）" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "名词（性质、状态）" }
+    ]
+  },
+  {
+    "word": "stressing",
+    "valid": true,
+    "phonetic": "/ˈstresɪŋ/",
+    "definition": "强调；使紧张（现在分词）",
+    "definition_en": "emphasizing; present participle of stress",
+    "segments": [
+      { "text": "stress", "type": "root", "phon": "stres", "meaning": "压力；强调" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "stretch",
+    "valid": true,
+    "phonetic": "/stretʃ/",
+    "definition": "伸展；拉长",
+    "definition_en": "to extend or make longer",
+    "segments": [
+      { "text": "stretch", "type": "root", "phon": "stretʃ", "meaning": "伸展；拉长" }
+    ]
+  },
+  {
+    "word": "stretching",
+    "valid": true,
+    "phonetic": "/ˈstretʃɪŋ/",
+    "definition": "伸展（现在分词）",
+    "definition_en": "extending; present participle of stretch",
+    "segments": [
+      { "text": "stretch", "type": "root", "phon": "stretʃ", "meaning": "伸展；拉长" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "strictly",
+    "valid": true,
+    "phonetic": "/ˈstrɪktli/",
+    "definition": "严格地；确切地",
+    "definition_en": "in a strict or precise manner",
+    "segments": [
+      { "text": "strict", "type": "root", "phon": "strɪkt", "meaning": "严格的（拉丁strict=拉紧）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词" }
+    ]
+  },
+  {
+    "word": "strikes",
+    "valid": true,
+    "phonetic": "/straɪks/",
+    "definition": "打击；罢工（复数/第三人称）",
+    "definition_en": "hits; work stoppages (plural/third person)",
+    "segments": [
+      { "text": "strike", "type": "root", "phon": "straɪk", "meaning": "打击；罢工" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称" }
+    ]
+  },
+  {
+    "word": "strive",
+    "valid": true,
+    "phonetic": "/straɪv/",
+    "definition": "努力；奋斗",
+    "definition_en": "to make great efforts; to struggle",
+    "segments": [
+      { "text": "strive", "type": "root", "phon": "straɪv", "meaning": "努力；奋斗" }
+    ]
+  },
+  {
+    "word": "stroke",
+    "valid": true,
+    "phonetic": "/strəʊk/",
+    "definition": "抚摸；一击；中风",
+    "definition_en": "to caress; a blow; a sudden illness",
+    "segments": [
+      { "text": "stroke", "type": "root", "phon": "strəʊk", "meaning": "抚摸；一击" }
+    ]
+  },
+  {
+    "word": "stroll",
+    "valid": true,
+    "phonetic": "/strəʊl/",
+    "definition": "散步；闲逛",
+    "definition_en": "to walk in a leisurely way",
+    "segments": [
+      { "text": "stroll", "type": "root", "phon": "strəʊl", "meaning": "散步；闲逛" }
+    ]
+  },
+  {
+    "word": "stronger",
+    "valid": true,
+    "phonetic": "/ˈstrɒŋɡə/",
+    "definition": "更强壮的（比较级）",
+    "definition_en": "more strong; comparative of strong",
+    "segments": [
+      { "text": "strong", "type": "root", "phon": "strɒŋ", "meaning": "强壮的" },
+      { "text": "er", "type": "suffix", "phon": "ɡə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "strongly",
+    "valid": true,
+    "phonetic": "/ˈstrɒŋli/",
+    "definition": "强烈地；坚固地",
+    "definition_en": "in a strong or forceful manner",
+    "segments": [
+      { "text": "strong", "type": "root", "phon": "strɒŋ", "meaning": "强壮的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词" }
+    ]
+  },
+  {
+    "word": "struggling",
+    "valid": true,
+    "phonetic": "/ˈstrʌɡlɪŋ/",
+    "definition": "挣扎；奋斗（现在分词）",
+    "definition_en": "striving against difficulty; present participle of struggle",
+    "segments": [
+      { "text": "struggl", "type": "root", "phon": "strʌɡl", "meaning": "挣扎；奋斗（struggle去e）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "strychnine",
+    "valid": true,
+    "phonetic": "/ˈstrɪkniːn/",
+    "definition": "马钱子碱；士的宁（一种毒药）",
+    "definition_en": "a highly poisonous alkaloid",
+    "segments": [
+      { "text": "strychnine", "type": "root", "phon": "ˈstrɪkniːn", "meaning": "士的宁；马钱子碱" }
+    ]
+  },
+  {
+    "word": "studied",
+    "valid": true,
+    "phonetic": "/ˈstʌdid/",
+    "definition": "学习；研究（过去式）",
+    "definition_en": "learned; past tense of study",
+    "segments": [
+      { "text": "studi", "type": "root", "phon": "ˈstʌdi", "meaning": "学习；研究（study改i）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "studies",
+    "valid": true,
+    "phonetic": "/ˈstʌdiz/",
+    "definition": "学习；研究（复数/第三人称）",
+    "definition_en": "the act of studying (plural/third person)",
+    "segments": [
+      { "text": "studi", "type": "root", "phon": "ˈstʌdi", "meaning": "学习；研究（study改i）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数/第三人称" }
+    ]
+  },
+  {
+    "word": "stuff",
+    "valid": true,
+    "phonetic": "/stʌf/",
+    "definition": "东西；材料；填塞",
+    "definition_en": "material or things; to fill tightly",
+    "segments": [
+      { "text": "stuff", "type": "root", "phon": "stʌf", "meaning": "东西；材料" }
+    ]
+  }
+]

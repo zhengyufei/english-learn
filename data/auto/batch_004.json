@@ -1,0 +1,308 @@
+[
+  {
+    "word": "beer",
+    "valid": true,
+    "phonetic": "/bɪə/",
+    "definition": "啤酒",
+    "definition_en": "an alcoholic drink made from malt and hops",
+    "segments": [
+      { "text": "beer", "type": "root", "phon": "bɪə", "meaning": "啤酒" }
+    ]
+  },
+  {
+    "word": "beets",
+    "valid": true,
+    "phonetic": "/biːts/",
+    "definition": "甜菜（复数）",
+    "definition_en": "beetroot plants (plural)",
+    "segments": [
+      { "text": "beet", "type": "root", "phon": "biːt", "meaning": "甜菜" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "before",
+    "valid": true,
+    "phonetic": "/bɪˈfɔː/",
+    "definition": "在……之前",
+    "definition_en": "earlier than; in front of",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "在……（前缀）" },
+      { "text": "fore", "type": "root", "phon": "fɔː", "meaning": "前方；之前" }
+    ]
+  },
+  {
+    "word": "beg",
+    "valid": true,
+    "phonetic": "/beɡ/",
+    "definition": "乞求；恳求",
+    "definition_en": "to ask earnestly for something",
+    "segments": [
+      { "text": "beg", "type": "root", "phon": "beɡ", "meaning": "乞求" }
+    ]
+  },
+  {
+    "word": "began",
+    "valid": true,
+    "phonetic": "/bɪˈɡæn/",
+    "definition": "开始（begin的过去式）",
+    "definition_en": "past tense of begin",
+    "segments": [
+      { "text": "began", "type": "root", "phon": "bɪˈɡæn", "meaning": "开始（过去式）" }
+    ]
+  },
+  {
+    "word": "beginning",
+    "valid": true,
+    "phonetic": "/bɪˈɡɪnɪŋ/",
+    "definition": "开始；开端",
+    "definition_en": "the start of something",
+    "segments": [
+      { "text": "beginn", "type": "root", "phon": "bɪˈɡɪn", "meaning": "开始" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/进行（后缀）" }
+    ]
+  },
+  {
+    "word": "behind",
+    "valid": true,
+    "phonetic": "/bɪˈhaɪnd/",
+    "definition": "在……后面",
+    "definition_en": "at the back of",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "在……（前缀）" },
+      { "text": "hind", "type": "root", "phon": "haɪnd", "meaning": "后方" }
+    ]
+  },
+  {
+    "word": "believe",
+    "valid": true,
+    "phonetic": "/bɪˈliːv/",
+    "definition": "相信",
+    "definition_en": "to accept as true",
+    "segments": [
+      { "text": "believe", "type": "root", "phon": "bɪˈliːv", "meaning": "相信" }
+    ]
+  },
+  {
+    "word": "believes",
+    "valid": true,
+    "phonetic": "/bɪˈliːvz/",
+    "definition": "相信（第三人称单数）",
+    "definition_en": "believes (third person singular)",
+    "segments": [
+      { "text": "believe", "type": "root", "phon": "bɪˈliːv", "meaning": "相信" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "belong",
+    "valid": true,
+    "phonetic": "/bɪˈlɒŋ/",
+    "definition": "属于",
+    "definition_en": "to be the property of; to be a member of",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "加强（前缀）" },
+      { "text": "long", "type": "root", "phon": "lɒŋ", "meaning": "属于（源自long）" }
+    ]
+  },
+  {
+    "word": "belongs",
+    "valid": true,
+    "phonetic": "/bɪˈlɒŋz/",
+    "definition": "属于（第三人称单数）",
+    "definition_en": "belongs (third person singular)",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "加强（前缀）" },
+      { "text": "long", "type": "root", "phon": "lɒŋ", "meaning": "属于（源自long）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "bes",
+    "valid": false,
+    "reason": "OCR noise / not a standalone English word"
+  },
+  {
+    "word": "beside",
+    "valid": true,
+    "phonetic": "/bɪˈsaɪd/",
+    "definition": "在……旁边",
+    "definition_en": "next to; at the side of",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "在……（前缀）" },
+      { "text": "side", "type": "root", "phon": "saɪd", "meaning": "旁边；侧面" }
+    ]
+  },
+  {
+    "word": "best",
+    "valid": true,
+    "phonetic": "/best/",
+    "definition": "最好的",
+    "definition_en": "of the highest quality (superlative of good)",
+    "segments": [
+      { "text": "best", "type": "root", "phon": "best", "meaning": "最好的" }
+    ]
+  },
+  {
+    "word": "bet",
+    "valid": true,
+    "phonetic": "/bet/",
+    "definition": "打赌；赌注",
+    "definition_en": "to risk money on an outcome",
+    "segments": [
+      { "text": "bet", "type": "root", "phon": "bet", "meaning": "打赌" }
+    ]
+  },
+  {
+    "word": "beta",
+    "valid": true,
+    "phonetic": "/ˈbiːtə/",
+    "definition": "希腊字母β；测试版",
+    "definition_en": "the second letter of the Greek alphabet; test version",
+    "segments": [
+      { "text": "beta", "type": "root", "phon": "ˈbiːtə", "meaning": "希腊字母β" }
+    ]
+  },
+  {
+    "word": "better",
+    "valid": true,
+    "phonetic": "/ˈbetə/",
+    "definition": "更好的",
+    "definition_en": "of higher quality (comparative of good)",
+    "segments": [
+      { "text": "bett", "type": "root", "phon": "bet", "meaning": "好" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级（后缀）" }
+    ]
+  },
+  {
+    "word": "between",
+    "valid": true,
+    "phonetic": "/bɪˈtwiːn/",
+    "definition": "在……之间",
+    "definition_en": "in the space separating two things",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "在……（前缀）" },
+      { "text": "tween", "type": "root", "phon": "twiːn", "meaning": "两个（源自two）" }
+    ]
+  },
+  {
+    "word": "big",
+    "valid": true,
+    "phonetic": "/bɪɡ/",
+    "definition": "大的",
+    "definition_en": "large in size",
+    "segments": [
+      { "text": "big", "type": "root", "phon": "bɪɡ", "meaning": "大的" }
+    ]
+  },
+  {
+    "word": "bird",
+    "valid": true,
+    "phonetic": "/bɜːd/",
+    "definition": "鸟",
+    "definition_en": "a feathered, winged animal",
+    "segments": [
+      { "text": "bird", "type": "root", "phon": "bɜːd", "meaning": "鸟" }
+    ]
+  },
+  {
+    "word": "birds",
+    "valid": true,
+    "phonetic": "/bɜːdz/",
+    "definition": "鸟（复数）",
+    "definition_en": "birds (plural)",
+    "segments": [
+      { "text": "bird", "type": "root", "phon": "bɜːd", "meaning": "鸟" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "birthday",
+    "valid": true,
+    "phonetic": "/ˈbɜːθdeɪ/",
+    "definition": "生日",
+    "definition_en": "the anniversary of one's birth",
+    "segments": [
+      { "text": "birth", "type": "root", "phon": "bɜːθ", "meaning": "出生" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "日子" }
+    ]
+  },
+  {
+    "word": "bis",
+    "valid": false,
+    "reason": "OCR noise / not a standalone English word"
+  },
+  {
+    "word": "biscuit",
+    "valid": true,
+    "phonetic": "/ˈbɪskɪt/",
+    "definition": "饼干",
+    "definition_en": "a small baked unleavened cake",
+    "segments": [
+      { "text": "biscuit", "type": "root", "phon": "ˈbɪskɪt", "meaning": "饼干" }
+    ]
+  },
+  {
+    "word": "biscuits",
+    "valid": true,
+    "phonetic": "/ˈbɪskɪts/",
+    "definition": "饼干（复数）",
+    "definition_en": "biscuits (plural)",
+    "segments": [
+      { "text": "biscuit", "type": "root", "phon": "ˈbɪskɪt", "meaning": "饼干" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "bit",
+    "valid": true,
+    "phonetic": "/bɪt/",
+    "definition": "一点；少量",
+    "definition_en": "a small amount or piece",
+    "segments": [
+      { "text": "bit", "type": "root", "phon": "bɪt", "meaning": "一点；少量" }
+    ]
+  },
+  {
+    "word": "bitten",
+    "valid": true,
+    "phonetic": "/ˈbɪtn/",
+    "definition": "咬（bite的过去分词）",
+    "definition_en": "past participle of bite",
+    "segments": [
+      { "text": "bitt", "type": "root", "phon": "bɪt", "meaning": "咬" },
+      { "text": "en", "type": "suffix", "phon": "n", "meaning": "过去分词（后缀）" }
+    ]
+  },
+  {
+    "word": "black",
+    "valid": true,
+    "phonetic": "/blæk/",
+    "definition": "黑色的",
+    "definition_en": "of the darkest color",
+    "segments": [
+      { "text": "black", "type": "root", "phon": "blæk", "meaning": "黑色的" }
+    ]
+  },
+  {
+    "word": "blackboard",
+    "valid": true,
+    "phonetic": "/ˈblækbɔːd/",
+    "definition": "黑板",
+    "definition_en": "a dark board for writing on with chalk",
+    "segments": [
+      { "text": "black", "type": "root", "phon": "blæk", "meaning": "黑色的" },
+      { "text": "board", "type": "root", "phon": "bɔːd", "meaning": "板" }
+    ]
+  },
+  {
+    "word": "blouse",
+    "valid": true,
+    "phonetic": "/blaʊz/",
+    "definition": "女衬衫",
+    "definition_en": "a loose upper garment worn by women",
+    "segments": [
+      { "text": "blouse", "type": "root", "phon": "blaʊz", "meaning": "女衬衫" }
+    ]
+  }
+]

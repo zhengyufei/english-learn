@@ -1,0 +1,304 @@
+[
+  {
+    "word": "bad",
+    "valid": true,
+    "phonetic": "/bæd/",
+    "definition": "坏的；糟糕的",
+    "definition_en": "not good; of poor quality",
+    "segments": [
+      { "text": "bad", "type": "root", "phon": "bæd", "meaning": "坏的" }
+    ]
+  },
+  {
+    "word": "badly",
+    "valid": true,
+    "phonetic": "/ˈbædli/",
+    "definition": "糟糕地；严重地",
+    "definition_en": "in a bad manner; severely",
+    "segments": [
+      { "text": "bad", "type": "root", "phon": "bæd", "meaning": "坏的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，构成方式副词" }
+    ]
+  },
+  {
+    "word": "bag",
+    "valid": true,
+    "phonetic": "/bæɡ/",
+    "definition": "袋子；包",
+    "definition_en": "a container made of flexible material",
+    "segments": [
+      { "text": "bag", "type": "root", "phon": "bæɡ", "meaning": "袋子；包" }
+    ]
+  },
+  {
+    "word": "bah",
+    "valid": false,
+    "reason": "感叹词/拟声噪音，非核心词汇"
+  },
+  {
+    "word": "baker",
+    "valid": true,
+    "phonetic": "/ˈbeɪkə/",
+    "definition": "面包师",
+    "definition_en": "a person who bakes bread",
+    "segments": [
+      { "text": "bak", "type": "root", "phon": "beɪk", "meaning": "烘焙" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示从事某动作的人" }
+    ]
+  },
+  {
+    "word": "bakers",
+    "valid": true,
+    "phonetic": "/ˈbeɪkəz/",
+    "definition": "面包师（复数）",
+    "definition_en": "people who bake bread (plural)",
+    "segments": [
+      { "text": "bak", "type": "root", "phon": "beɪk", "meaning": "烘焙" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示从事某动作的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "banana",
+    "valid": true,
+    "phonetic": "/bəˈnɑːnə/",
+    "definition": "香蕉",
+    "definition_en": "a long curved tropical fruit",
+    "segments": [
+      { "text": "banana", "type": "root", "phon": "bəˈnɑːnə", "meaning": "香蕉" }
+    ]
+  },
+  {
+    "word": "bananas",
+    "valid": true,
+    "phonetic": "/bəˈnɑːnəz/",
+    "definition": "香蕉（复数）",
+    "definition_en": "long curved tropical fruits (plural)",
+    "segments": [
+      { "text": "banana", "type": "root", "phon": "bəˈnɑːnə", "meaning": "香蕉" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "bank",
+    "valid": true,
+    "phonetic": "/bæŋk/",
+    "definition": "银行；河岸",
+    "definition_en": "a financial institution; the land beside a river",
+    "segments": [
+      { "text": "bank", "type": "root", "phon": "bæŋk", "meaning": "银行；河岸" }
+    ]
+  },
+  {
+    "word": "banks",
+    "valid": true,
+    "phonetic": "/bæŋks/",
+    "definition": "银行（复数）",
+    "definition_en": "financial institutions (plural)",
+    "segments": [
+      { "text": "bank", "type": "root", "phon": "bæŋk", "meaning": "银行；河岸" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "bar",
+    "valid": true,
+    "phonetic": "/bɑː/",
+    "definition": "酒吧；条；棒",
+    "definition_en": "a counter for serving drinks; a long piece of solid material",
+    "segments": [
+      { "text": "bar", "type": "root", "phon": "bɑː", "meaning": "酒吧；条；棒" }
+    ]
+  },
+  {
+    "word": "basket",
+    "valid": true,
+    "phonetic": "/ˈbɑːskɪt/",
+    "definition": "篮子",
+    "definition_en": "a container made of woven material",
+    "segments": [
+      { "text": "basket", "type": "root", "phon": "ˈbɑːskɪt", "meaning": "篮子" }
+    ]
+  },
+  {
+    "word": "baskets",
+    "valid": true,
+    "phonetic": "/ˈbɑːskɪts/",
+    "definition": "篮子（复数）",
+    "definition_en": "containers made of woven material (plural)",
+    "segments": [
+      { "text": "basket", "type": "root", "phon": "ˈbɑːskɪt", "meaning": "篮子" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "bat",
+    "valid": true,
+    "phonetic": "/bæt/",
+    "definition": "球棒；蝙蝠",
+    "definition_en": "a club used in sports; a flying mammal",
+    "segments": [
+      { "text": "bat", "type": "root", "phon": "bæt", "meaning": "球棒；蝙蝠" }
+    ]
+  },
+  {
+    "word": "bath",
+    "valid": true,
+    "phonetic": "/bɑːθ/",
+    "definition": "洗澡；浴缸",
+    "definition_en": "the act of washing the body; a bathtub",
+    "segments": [
+      { "text": "bath", "type": "root", "phon": "bɑːθ", "meaning": "洗澡；浴缸" }
+    ]
+  },
+  {
+    "word": "battle",
+    "valid": true,
+    "phonetic": "/ˈbætl/",
+    "definition": "战斗；战役",
+    "definition_en": "a fight between armed forces",
+    "segments": [
+      { "text": "battle", "type": "root", "phon": "ˈbætl", "meaning": "战斗；战役" }
+    ]
+  },
+  {
+    "word": "bax",
+    "valid": false,
+    "reason": "OCR噪音/无意义拼写，非真实单词"
+  },
+  {
+    "word": "bay",
+    "valid": true,
+    "phonetic": "/beɪ/",
+    "definition": "海湾",
+    "definition_en": "a broad inlet of the sea",
+    "segments": [
+      { "text": "bay", "type": "root", "phon": "beɪ", "meaning": "海湾" }
+    ]
+  },
+  {
+    "word": "bean",
+    "valid": true,
+    "phonetic": "/biːn/",
+    "definition": "豆子",
+    "definition_en": "an edible seed of certain plants",
+    "segments": [
+      { "text": "bean", "type": "root", "phon": "biːn", "meaning": "豆子" }
+    ]
+  },
+  {
+    "word": "beans",
+    "valid": true,
+    "phonetic": "/biːnz/",
+    "definition": "豆子（复数）",
+    "definition_en": "edible seeds of certain plants (plural)",
+    "segments": [
+      { "text": "bean", "type": "root", "phon": "biːn", "meaning": "豆子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "beard",
+    "valid": true,
+    "phonetic": "/bɪəd/",
+    "definition": "胡须",
+    "definition_en": "hair growing on the chin and cheeks",
+    "segments": [
+      { "text": "beard", "type": "root", "phon": "bɪəd", "meaning": "胡须" }
+    ]
+  },
+  {
+    "word": "beat",
+    "valid": true,
+    "phonetic": "/biːt/",
+    "definition": "打；击败；节拍",
+    "definition_en": "to strike repeatedly; to defeat; a rhythm",
+    "segments": [
+      { "text": "beat", "type": "root", "phon": "biːt", "meaning": "打；击败；节拍" }
+    ]
+  },
+  {
+    "word": "beautiful",
+    "valid": true,
+    "phonetic": "/ˈbjuːtɪfl/",
+    "definition": "美丽的",
+    "definition_en": "pleasing to the senses; very attractive",
+    "segments": [
+      { "text": "beauti", "type": "root", "phon": "ˈbjuːtɪ", "meaning": "美；美丽" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "形容词后缀，意为充满……的" }
+    ]
+  },
+  {
+    "word": "beauty",
+    "valid": true,
+    "phonetic": "/ˈbjuːti/",
+    "definition": "美；美丽",
+    "definition_en": "the quality of being beautiful",
+    "segments": [
+      { "text": "beaut", "type": "root", "phon": "ˈbjuːt", "meaning": "美" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀，表示性质或状态" }
+    ]
+  },
+  {
+    "word": "because",
+    "valid": true,
+    "phonetic": "/bɪˈkɒz/",
+    "definition": "因为",
+    "definition_en": "for the reason that",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "古英语前缀，表强调/关于" },
+      { "text": "cause", "type": "root", "phon": "ˈkɒz", "meaning": "原因" }
+    ]
+  },
+  {
+    "word": "bed",
+    "valid": true,
+    "phonetic": "/bed/",
+    "definition": "床",
+    "definition_en": "a piece of furniture for sleeping",
+    "segments": [
+      { "text": "bed", "type": "root", "phon": "bed", "meaning": "床" }
+    ]
+  },
+  {
+    "word": "bedroom",
+    "valid": true,
+    "phonetic": "/ˈbedruːm/",
+    "definition": "卧室",
+    "definition_en": "a room for sleeping",
+    "segments": [
+      { "text": "bed", "type": "root", "phon": "bed", "meaning": "床" },
+      { "text": "room", "type": "root", "phon": "ruːm", "meaning": "房间" }
+    ]
+  },
+  {
+    "word": "bee",
+    "valid": true,
+    "phonetic": "/biː/",
+    "definition": "蜜蜂",
+    "definition_en": "a flying insect that makes honey",
+    "segments": [
+      { "text": "bee", "type": "root", "phon": "biː", "meaning": "蜜蜂" }
+    ]
+  },
+  {
+    "word": "beef",
+    "valid": true,
+    "phonetic": "/biːf/",
+    "definition": "牛肉",
+    "definition_en": "the meat of a cow",
+    "segments": [
+      { "text": "beef", "type": "root", "phon": "biːf", "meaning": "牛肉" }
+    ]
+  },
+  {
+    "word": "been",
+    "valid": true,
+    "phonetic": "/biːn/",
+    "definition": "be 的过去分词",
+    "definition_en": "past participle of be",
+    "segments": [
+      { "text": "been", "type": "root", "phon": "biːn", "meaning": "be 的过去分词" }
+    ]
+  }
+]

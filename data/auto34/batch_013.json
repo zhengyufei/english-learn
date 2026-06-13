@@ -1,0 +1,359 @@
+[
+  {
+    "word": "bud",
+    "valid": true,
+    "phonetic": "/bʌd/",
+    "definition": "芽，蓓蕾",
+    "definition_en": "a small growth that develops into a leaf or flower",
+    "segments": [
+      { "text": "bud", "type": "root", "phon": "bʌd", "meaning": "芽，蓓蕾" }
+    ]
+  },
+  {
+    "word": "bullion",
+    "valid": true,
+    "phonetic": "/ˈbʊliən/",
+    "definition": "金条；银块；金银",
+    "definition_en": "gold or silver in bulk before coining",
+    "segments": [
+      { "text": "bullion", "type": "root", "phon": "ˈbʊliən", "meaning": "金条；金银块" }
+    ]
+  },
+  {
+    "word": "bumped",
+    "valid": true,
+    "phonetic": "/bʌmpt/",
+    "definition": "撞，碰（过去式）",
+    "definition_en": "knocked or collided with something",
+    "segments": [
+      { "text": "bump", "type": "root", "phon": "bʌmp", "meaning": "撞，碰" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "bundle",
+    "valid": true,
+    "phonetic": "/ˈbʌndl/",
+    "definition": "捆，束，包",
+    "definition_en": "a collection of things tied or wrapped together",
+    "segments": [
+      { "text": "bundle", "type": "root", "phon": "ˈbʌndl", "meaning": "捆，束" }
+    ]
+  },
+  {
+    "word": "bundles",
+    "valid": true,
+    "phonetic": "/ˈbʌndlz/",
+    "definition": "捆，束（复数）",
+    "definition_en": "collections of things tied together (plural)",
+    "segments": [
+      { "text": "bundle", "type": "root", "phon": "ˈbʌndl", "meaning": "捆，束" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "burdened",
+    "valid": true,
+    "phonetic": "/ˈbɜːdnd/",
+    "definition": "使负重；使烦恼（过去式）",
+    "definition_en": "loaded with a heavy burden or trouble",
+    "segments": [
+      { "text": "burden", "type": "root", "phon": "ˈbɜːdn", "meaning": "负担，重负" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "burglar",
+    "valid": true,
+    "phonetic": "/ˈbɜːɡlə/",
+    "definition": "夜盗，入室窃贼",
+    "definition_en": "a person who breaks into a building to steal",
+    "segments": [
+      { "text": "burglar", "type": "root", "phon": "ˈbɜːɡlə", "meaning": "入室窃贼" }
+    ]
+  },
+  {
+    "word": "burglars",
+    "valid": true,
+    "phonetic": "/ˈbɜːɡləz/",
+    "definition": "夜盗，窃贼（复数）",
+    "definition_en": "people who break into buildings to steal (plural)",
+    "segments": [
+      { "text": "burglar", "type": "root", "phon": "ˈbɜːɡlə", "meaning": "入室窃贼" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "burglary",
+    "valid": true,
+    "phonetic": "/ˈbɜːɡləri/",
+    "definition": "入室盗窃（罪）",
+    "definition_en": "the crime of entering a building to steal",
+    "segments": [
+      { "text": "burglar", "type": "root", "phon": "ˈbɜːɡlə", "meaning": "入室窃贼" },
+      { "text": "y", "type": "suffix", "phon": "ri", "meaning": "名词后缀（行为/状态）" }
+    ]
+  },
+  {
+    "word": "burgle",
+    "valid": true,
+    "phonetic": "/ˈbɜːɡl/",
+    "definition": "入室盗窃",
+    "definition_en": "to break into a building and steal",
+    "segments": [
+      { "text": "burgle", "type": "root", "phon": "ˈbɜːɡl", "meaning": "入室盗窃" }
+    ]
+  },
+  {
+    "word": "burial",
+    "valid": true,
+    "phonetic": "/ˈberiəl/",
+    "definition": "埋葬，葬礼",
+    "definition_en": "the act of burying a dead body",
+    "segments": [
+      { "text": "buri", "type": "root", "phon": "ˈberi", "meaning": "埋葬（bury）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "名词后缀（行为）" }
+    ]
+  },
+  {
+    "word": "burrowing",
+    "valid": true,
+    "phonetic": "/ˈbʌrəʊɪŋ/",
+    "definition": "挖洞，钻洞（现在分词）",
+    "definition_en": "digging a hole or tunnel in the ground",
+    "segments": [
+      { "text": "burrow", "type": "root", "phon": "ˈbʌrəʊ", "meaning": "洞穴；挖洞" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "burrows",
+    "valid": true,
+    "phonetic": "/ˈbʌrəʊz/",
+    "definition": "洞穴（复数）；挖洞",
+    "definition_en": "holes or tunnels dug by animals (plural)",
+    "segments": [
+      { "text": "burrow", "type": "root", "phon": "ˈbʌrəʊ", "meaning": "洞穴；挖洞" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "bursts",
+    "valid": true,
+    "phonetic": "/bɜːsts/",
+    "definition": "爆裂，迸发（复数/第三人称）",
+    "definition_en": "breaks open or explodes suddenly",
+    "segments": [
+      { "text": "burst", "type": "root", "phon": "bɜːst", "meaning": "爆裂，迸发" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "busily",
+    "valid": true,
+    "phonetic": "/ˈbɪzɪli/",
+    "definition": "忙碌地",
+    "definition_en": "in a busy manner",
+    "segments": [
+      { "text": "busi", "type": "root", "phon": "ˈbɪzɪ", "meaning": "忙碌的（busy）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "businesses",
+    "valid": true,
+    "phonetic": "/ˈbɪznɪsɪz/",
+    "definition": "生意，企业（复数）",
+    "definition_en": "commercial enterprises or companies (plural)",
+    "segments": [
+      { "text": "busi", "type": "root", "phon": "ˈbɪz", "meaning": "忙碌的（busy）" },
+      { "text": "ness", "type": "suffix", "phon": "nɪs", "meaning": "名词后缀（状态）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "butted",
+    "valid": true,
+    "phonetic": "/ˈbʌtɪd/",
+    "definition": "用头（角）顶撞（过去式）",
+    "definition_en": "hit or pushed with the head or horns",
+    "segments": [
+      { "text": "butt", "type": "root", "phon": "bʌt", "meaning": "（用头）顶撞" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "button",
+    "valid": true,
+    "phonetic": "/ˈbʌtn/",
+    "definition": "纽扣；按钮",
+    "definition_en": "a small fastener or a knob to press",
+    "segments": [
+      { "text": "button", "type": "root", "phon": "ˈbʌtn", "meaning": "纽扣；按钮" }
+    ]
+  },
+  {
+    "word": "butts",
+    "valid": true,
+    "phonetic": "/bʌts/",
+    "definition": "（烟）蒂；顶撞（复数）",
+    "definition_en": "thick ends or stubs; head-strikes (plural)",
+    "segments": [
+      { "text": "butt", "type": "root", "phon": "bʌt", "meaning": "末端；顶撞" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "buyer",
+    "valid": true,
+    "phonetic": "/ˈbaɪə/",
+    "definition": "买主，买方",
+    "definition_en": "a person who buys something",
+    "segments": [
+      { "text": "buy", "type": "root", "phon": "baɪ", "meaning": "买" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "施动者后缀（…的人）" }
+    ]
+  },
+  {
+    "word": "buzzing",
+    "valid": true,
+    "phonetic": "/ˈbʌzɪŋ/",
+    "definition": "嗡嗡作响（现在分词）",
+    "definition_en": "making a low continuous humming sound",
+    "segments": [
+      { "text": "buzz", "type": "root", "phon": "bʌz", "meaning": "嗡嗡声" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "cabinets",
+    "valid": true,
+    "phonetic": "/ˈkæbɪnəts/",
+    "definition": "橱柜；内阁（复数）",
+    "definition_en": "cupboards or government councils (plural)",
+    "segments": [
+      { "text": "cabinet", "type": "root", "phon": "ˈkæbɪnət", "meaning": "橱柜；内阁" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cables",
+    "valid": true,
+    "phonetic": "/ˈkeɪblz/",
+    "definition": "缆绳；电缆（复数）",
+    "definition_en": "thick ropes or wires (plural)",
+    "segments": [
+      { "text": "cable", "type": "root", "phon": "ˈkeɪbl", "meaning": "缆绳；电缆" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cabs",
+    "valid": true,
+    "phonetic": "/kæbz/",
+    "definition": "出租车（复数）",
+    "definition_en": "taxis (plural)",
+    "segments": [
+      { "text": "cab", "type": "root", "phon": "kæb", "meaning": "出租车" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cacti",
+    "valid": true,
+    "phonetic": "/ˈkæktaɪ/",
+    "definition": "仙人掌（复数）",
+    "definition_en": "cactus plants (plural)",
+    "segments": [
+      { "text": "cact", "type": "root", "phon": "ˈkækt", "meaning": "仙人掌（cactus）" },
+      { "text": "i", "type": "suffix", "phon": "aɪ", "meaning": "拉丁语复数后缀" }
+    ]
+  },
+  {
+    "word": "calculated",
+    "valid": true,
+    "phonetic": "/ˈkælkjuleɪtɪd/",
+    "definition": "计算；精心策划的（过去式）",
+    "definition_en": "worked out by computation; deliberately planned",
+    "segments": [
+      { "text": "calcul", "type": "root", "phon": "ˈkælkju", "meaning": "计算（calc=小石子/算）" },
+      { "text": "ate", "type": "suffix", "phon": "leɪt", "meaning": "动词后缀（使…）" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "calculates",
+    "valid": true,
+    "phonetic": "/ˈkælkjuleɪts/",
+    "definition": "计算（第三人称单数）",
+    "definition_en": "works out by computation (third person singular)",
+    "segments": [
+      { "text": "calcul", "type": "root", "phon": "ˈkælkju", "meaning": "计算（calc=小石子/算）" },
+      { "text": "ate", "type": "suffix", "phon": "leɪt", "meaning": "动词后缀（使…）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "calendar",
+    "valid": true,
+    "phonetic": "/ˈkælɪndə/",
+    "definition": "日历，历法",
+    "definition_en": "a chart showing days, weeks, and months",
+    "segments": [
+      { "text": "calendar", "type": "root", "phon": "ˈkælɪndə", "meaning": "日历" }
+    ]
+  },
+  {
+    "word": "calendars",
+    "valid": true,
+    "phonetic": "/ˈkælɪndəz/",
+    "definition": "日历（复数）",
+    "definition_en": "charts showing days and months (plural)",
+    "segments": [
+      { "text": "calendar", "type": "root", "phon": "ˈkælɪndə", "meaning": "日历" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "calender",
+    "valid": true,
+    "phonetic": "/ˈkælɪndə/",
+    "definition": "压光机；轧光",
+    "definition_en": "a machine for pressing or smoothing paper or cloth",
+    "segments": [
+      { "text": "calender", "type": "root", "phon": "ˈkælɪndə", "meaning": "压光机" }
+    ]
+  },
+  {
+    "word": "calf",
+    "valid": true,
+    "phonetic": "/kɑːf/",
+    "definition": "小牛；小腿肚",
+    "definition_en": "a young cow; the back of the lower leg",
+    "segments": [
+      { "text": "calf", "type": "root", "phon": "kɑːf", "meaning": "小牛；小腿肚" }
+    ]
+  },
+  {
+    "word": "calves",
+    "valid": true,
+    "phonetic": "/kɑːvz/",
+    "definition": "小牛；小腿肚（复数）",
+    "definition_en": "young cows; backs of the lower legs (plural)",
+    "segments": [
+      { "text": "calve", "type": "root", "phon": "kɑːv", "meaning": "小牛；小腿肚（calf）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cameras",
+    "valid": true,
+    "phonetic": "/ˈkæmərəz/",
+    "definition": "照相机，摄影机（复数）",
+    "definition_en": "devices for taking photographs or video (plural)",
+    "segments": [
+      { "text": "camera", "type": "root", "phon": "ˈkæmərə", "meaning": "照相机" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

@@ -1,0 +1,315 @@
+[
+  {
+    "word": "twentieth",
+    "valid": true,
+    "phonetic": "/ˈtwentiəθ/",
+    "definition": "第二十；第二十的",
+    "definition_en": "20th; the ordinal form of twenty",
+    "segments": [
+      { "text": "twenti", "type": "root", "phon": "ˈtwenti", "meaning": "二十" },
+      { "text": "eth", "type": "suffix", "phon": "əθ", "meaning": "序数词后缀（第…）" }
+    ]
+  },
+  {
+    "word": "twenty",
+    "valid": true,
+    "phonetic": "/ˈtwenti/",
+    "definition": "二十",
+    "definition_en": "the number 20",
+    "segments": [
+      { "text": "twenty", "type": "root", "phon": "ˈtwenti", "meaning": "二十" }
+    ]
+  },
+  {
+    "word": "twi",
+    "valid": false,
+    "reason": "OCR 噪声/不完整词，非独立单词"
+  },
+  {
+    "word": "two",
+    "valid": true,
+    "phonetic": "/tuː/",
+    "definition": "二",
+    "definition_en": "the number 2",
+    "segments": [
+      { "text": "two", "type": "root", "phon": "tuː", "meaning": "二" }
+    ]
+  },
+  {
+    "word": "type",
+    "valid": true,
+    "phonetic": "/taɪp/",
+    "definition": "类型；打字",
+    "definition_en": "a kind or category; to write with a keyboard",
+    "segments": [
+      { "text": "type", "type": "root", "phon": "taɪp", "meaning": "类型；打字" }
+    ]
+  },
+  {
+    "word": "typed",
+    "valid": true,
+    "phonetic": "/taɪpt/",
+    "definition": "打字（过去式）",
+    "definition_en": "wrote using a keyboard (past tense)",
+    "segments": [
+      { "text": "type", "type": "root", "phon": "taɪp", "meaning": "打字" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "typing",
+    "valid": true,
+    "phonetic": "/ˈtaɪpɪŋ/",
+    "definition": "打字（进行时）",
+    "definition_en": "the act of writing with a keyboard",
+    "segments": [
+      { "text": "typ", "type": "root", "phon": "taɪp", "meaning": "打字" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "tyre",
+    "valid": true,
+    "phonetic": "/ˈtaɪə/",
+    "definition": "轮胎",
+    "definition_en": "a rubber covering for a wheel",
+    "segments": [
+      { "text": "tyre", "type": "root", "phon": "ˈtaɪə", "meaning": "轮胎" }
+    ]
+  },
+  {
+    "word": "ugly",
+    "valid": true,
+    "phonetic": "/ˈʌɡli/",
+    "definition": "丑陋的",
+    "definition_en": "unpleasant to look at",
+    "segments": [
+      { "text": "ugly", "type": "root", "phon": "ˈʌɡli", "meaning": "丑陋的" }
+    ]
+  },
+  {
+    "word": "umbrella",
+    "valid": true,
+    "phonetic": "/ʌmˈbrelə/",
+    "definition": "雨伞",
+    "definition_en": "a device to protect against rain",
+    "segments": [
+      { "text": "umbrella", "type": "root", "phon": "ʌmˈbrelə", "meaning": "雨伞" }
+    ]
+  },
+  {
+    "word": "umbrellas",
+    "valid": true,
+    "phonetic": "/ʌmˈbreləz/",
+    "definition": "雨伞（复数）",
+    "definition_en": "more than one umbrella",
+    "segments": [
+      { "text": "umbrella", "type": "root", "phon": "ʌmˈbrelə", "meaning": "雨伞" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "unclear",
+    "valid": true,
+    "phonetic": "/ʌnˈklɪə/",
+    "definition": "不清楚的",
+    "definition_en": "not clear or easy to understand",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "否定前缀（不）" },
+      { "text": "clear", "type": "root", "phon": "klɪə", "meaning": "清楚的" }
+    ]
+  },
+  {
+    "word": "uncomfortable",
+    "valid": true,
+    "phonetic": "/ʌnˈkʌmftəbl/",
+    "definition": "不舒服的",
+    "definition_en": "not comfortable",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "否定前缀（不）" },
+      { "text": "comfort", "type": "root", "phon": "ˈkʌmfət", "meaning": "舒适" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "形容词后缀（能…的）" }
+    ]
+  },
+  {
+    "word": "under",
+    "valid": true,
+    "phonetic": "/ˈʌndə/",
+    "definition": "在…下面",
+    "definition_en": "below or beneath something",
+    "segments": [
+      { "text": "under", "type": "root", "phon": "ˈʌndə", "meaning": "在…下面" }
+    ]
+  },
+  {
+    "word": "understand",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈstænd/",
+    "definition": "理解，明白",
+    "definition_en": "to grasp the meaning of something",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下/之间" },
+      { "text": "stand", "type": "root", "phon": "ˈstænd", "meaning": "站立" }
+    ]
+  },
+  {
+    "word": "understands",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈstændz/",
+    "definition": "理解（第三人称单数）",
+    "definition_en": "grasps the meaning (third person singular)",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下/之间" },
+      { "text": "stand", "type": "root", "phon": "ˈstænd", "meaning": "站立" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "understood",
+    "valid": true,
+    "phonetic": "/ˌʌndəˈstʊd/",
+    "definition": "理解（过去式/过去分词）",
+    "definition_en": "grasped the meaning (past tense of understand)",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˌʌndə", "meaning": "在…之下/之间" },
+      { "text": "stood", "type": "root", "phon": "ˈstʊd", "meaning": "站立（过去式）" }
+    ]
+  },
+  {
+    "word": "untidy",
+    "valid": true,
+    "phonetic": "/ʌnˈtaɪdi/",
+    "definition": "不整洁的，凌乱的",
+    "definition_en": "not neat or in order",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "否定前缀（不）" },
+      { "text": "tidy", "type": "root", "phon": "ˈtaɪdi", "meaning": "整洁的" }
+    ]
+  },
+  {
+    "word": "unusual",
+    "valid": true,
+    "phonetic": "/ʌnˈjuːʒuəl/",
+    "definition": "不寻常的",
+    "definition_en": "not usual; rare",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "否定前缀（不）" },
+      { "text": "usual", "type": "root", "phon": "ˈjuːʒuəl", "meaning": "通常的" }
+    ]
+  },
+  {
+    "word": "up",
+    "valid": true,
+    "phonetic": "/ʌp/",
+    "definition": "向上",
+    "definition_en": "toward a higher position",
+    "segments": [
+      { "text": "up", "type": "root", "phon": "ʌp", "meaning": "向上" }
+    ]
+  },
+  {
+    "word": "upstairs",
+    "valid": true,
+    "phonetic": "/ˌʌpˈsteəz/",
+    "definition": "在楼上，向楼上",
+    "definition_en": "on or to an upper floor",
+    "segments": [
+      { "text": "up", "type": "root", "phon": "ʌp", "meaning": "向上" },
+      { "text": "stair", "type": "root", "phon": "steə", "meaning": "楼梯" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "urgent",
+    "valid": true,
+    "phonetic": "/ˈɜːdʒənt/",
+    "definition": "紧急的",
+    "definition_en": "needing immediate attention",
+    "segments": [
+      { "text": "urg", "type": "root", "phon": "ɜːdʒ", "meaning": "催促，急迫" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "us",
+    "valid": true,
+    "phonetic": "/ʌs/",
+    "definition": "我们（宾格）",
+    "definition_en": "objective form of we",
+    "segments": [
+      { "text": "us", "type": "root", "phon": "ʌs", "meaning": "我们（宾格）" }
+    ]
+  },
+  {
+    "word": "use",
+    "valid": true,
+    "phonetic": "/juːz/",
+    "definition": "使用",
+    "definition_en": "to employ for a purpose",
+    "segments": [
+      { "text": "use", "type": "root", "phon": "juːz", "meaning": "使用" }
+    ]
+  },
+  {
+    "word": "using",
+    "valid": true,
+    "phonetic": "/ˈjuːzɪŋ/",
+    "definition": "使用（进行时）",
+    "definition_en": "employing for a purpose",
+    "segments": [
+      { "text": "us", "type": "root", "phon": "juːz", "meaning": "使用" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "usually",
+    "valid": true,
+    "phonetic": "/ˈjuːʒuəli/",
+    "definition": "通常",
+    "definition_en": "in most cases; normally",
+    "segments": [
+      { "text": "usual", "type": "root", "phon": "ˈjuːʒuəl", "meaning": "通常的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "valley",
+    "valid": true,
+    "phonetic": "/ˈvæli/",
+    "definition": "山谷",
+    "definition_en": "a low area between hills or mountains",
+    "segments": [
+      { "text": "valley", "type": "root", "phon": "ˈvæli", "meaning": "山谷" }
+    ]
+  },
+  {
+    "word": "van",
+    "valid": true,
+    "phonetic": "/væn/",
+    "definition": "厢式货车",
+    "definition_en": "a covered vehicle for transporting goods",
+    "segments": [
+      { "text": "van", "type": "root", "phon": "væn", "meaning": "厢式货车" }
+    ]
+  },
+  {
+    "word": "vase",
+    "valid": true,
+    "phonetic": "/vɑːz/",
+    "definition": "花瓶",
+    "definition_en": "a container for holding flowers",
+    "segments": [
+      { "text": "vase", "type": "root", "phon": "vɑːz", "meaning": "花瓶" }
+    ]
+  },
+  {
+    "word": "vegetable",
+    "valid": true,
+    "phonetic": "/ˈvedʒtəbl/",
+    "definition": "蔬菜",
+    "definition_en": "a plant grown for food",
+    "segments": [
+      { "text": "vegetable", "type": "root", "phon": "ˈvedʒtəbl", "meaning": "蔬菜" }
+    ]
+  }
+]

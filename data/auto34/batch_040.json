@@ -1,0 +1,356 @@
+[
+  {
+    "word": "factories",
+    "valid": true,
+    "phonetic": "/ˈfæktəriz/",
+    "definition": "工厂（复数）",
+    "definition_en": "buildings where goods are manufactured (plural)",
+    "segments": [
+      { "text": "fact", "type": "root", "phon": "fækt", "meaning": "做、制造" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "表场所/施事" },
+      { "text": "ies", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "factual",
+    "valid": true,
+    "phonetic": "/ˈfæktʃuəl/",
+    "definition": "事实的、真实的",
+    "definition_en": "based on or concerned with facts",
+    "segments": [
+      { "text": "fact", "type": "root", "phon": "fækt", "meaning": "事实" },
+      { "text": "ual", "type": "suffix", "phon": "tʃuəl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "faded",
+    "valid": true,
+    "phonetic": "/ˈfeɪdɪd/",
+    "definition": "褪色的、凋谢的",
+    "definition_en": "having lost colour or freshness",
+    "segments": [
+      { "text": "fad", "type": "root", "phon": "feɪd", "meaning": "褪色、衰退" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "failing",
+    "valid": true,
+    "phonetic": "/ˈfeɪlɪŋ/",
+    "definition": "缺点；失败（现在分词）",
+    "definition_en": "a weakness or fault; not succeeding",
+    "segments": [
+      { "text": "fail", "type": "root", "phon": "feɪl", "meaning": "失败" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "fails",
+    "valid": true,
+    "phonetic": "/feɪlz/",
+    "definition": "失败（第三人称单数）",
+    "definition_en": "does not succeed (third person singular)",
+    "segments": [
+      { "text": "fail", "type": "root", "phon": "feɪl", "meaning": "失败" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "failures",
+    "valid": true,
+    "phonetic": "/ˈfeɪljəz/",
+    "definition": "失败、故障（复数）",
+    "definition_en": "instances of not succeeding (plural)",
+    "segments": [
+      { "text": "fail", "type": "root", "phon": "feɪl", "meaning": "失败" },
+      { "text": "ure", "type": "suffix", "phon": "jə", "meaning": "名词后缀，表行为/结果" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "faint",
+    "valid": true,
+    "phonetic": "/feɪnt/",
+    "definition": "微弱的；昏厥",
+    "definition_en": "weak, dim; to lose consciousness",
+    "segments": [
+      { "text": "faint", "type": "root", "phon": "feɪnt", "meaning": "微弱的、昏厥" }
+    ]
+  },
+  {
+    "word": "faintly",
+    "valid": true,
+    "phonetic": "/ˈfeɪntli/",
+    "definition": "微弱地、隐约地",
+    "definition_en": "in a weak or slight way",
+    "segments": [
+      { "text": "faint", "type": "root", "phon": "feɪnt", "meaning": "微弱的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "faith",
+    "valid": true,
+    "phonetic": "/feɪθ/",
+    "definition": "信任、信仰",
+    "definition_en": "complete trust or belief",
+    "segments": [
+      { "text": "faith", "type": "root", "phon": "feɪθ", "meaning": "信仰、信任" }
+    ]
+  },
+  {
+    "word": "faithfully",
+    "valid": true,
+    "phonetic": "/ˈfeɪθfəli/",
+    "definition": "忠实地、忠诚地",
+    "definition_en": "in a loyal and faithful manner",
+    "segments": [
+      { "text": "faith", "type": "root", "phon": "feɪθ", "meaning": "信仰、忠诚" },
+      { "text": "ful", "type": "suffix", "phon": "fə", "meaning": "充满…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "falter",
+    "valid": true,
+    "phonetic": "/ˈfɔːltə/",
+    "definition": "蹒跚、动摇、支吾",
+    "definition_en": "to hesitate or lose strength",
+    "segments": [
+      { "text": "falter", "type": "root", "phon": "ˈfɔːltə", "meaning": "蹒跚、动摇" }
+    ]
+  },
+  {
+    "word": "fanciful",
+    "valid": true,
+    "phonetic": "/ˈfænsɪfʊl/",
+    "definition": "异想天开的、空想的",
+    "definition_en": "overly imaginative or unreal",
+    "segments": [
+      { "text": "fanci", "type": "root", "phon": "ˈfænsɪ", "meaning": "幻想、空想" },
+      { "text": "ful", "type": "suffix", "phon": "fʊl", "meaning": "充满…的" }
+    ]
+  },
+  {
+    "word": "farmed",
+    "valid": true,
+    "phonetic": "/fɑːmd/",
+    "definition": "耕作、养殖（过去式）",
+    "definition_en": "cultivated land or raised animals (past)",
+    "segments": [
+      { "text": "farm", "type": "root", "phon": "fɑːm", "meaning": "农场、耕作" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "farmers",
+    "valid": true,
+    "phonetic": "/ˈfɑːməz/",
+    "definition": "农民（复数）",
+    "definition_en": "people who run farms (plural)",
+    "segments": [
+      { "text": "farm", "type": "root", "phon": "fɑːm", "meaning": "农场" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表人，做…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "farmhands",
+    "valid": true,
+    "phonetic": "/ˈfɑːmhændz/",
+    "definition": "农场工人（复数）",
+    "definition_en": "farm labourers (plural)",
+    "segments": [
+      { "text": "farm", "type": "root", "phon": "fɑːm", "meaning": "农场" },
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "工人、人手" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "farming",
+    "valid": true,
+    "phonetic": "/ˈfɑːmɪŋ/",
+    "definition": "农业、耕作",
+    "definition_en": "the activity of growing crops or raising animals",
+    "segments": [
+      { "text": "farm", "type": "root", "phon": "fɑːm", "meaning": "农场、耕作" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "farms",
+    "valid": true,
+    "phonetic": "/fɑːmz/",
+    "definition": "农场（复数）",
+    "definition_en": "areas of land for growing crops or raising animals (plural)",
+    "segments": [
+      { "text": "farm", "type": "root", "phon": "fɑːm", "meaning": "农场" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "faro",
+    "valid": true,
+    "phonetic": "/ˈfeərəʊ/",
+    "definition": "法罗牌（一种纸牌赌博游戏）",
+    "definition_en": "a gambling card game",
+    "segments": [
+      { "text": "faro", "type": "root", "phon": "ˈfeərəʊ", "meaning": "法罗牌游戏" }
+    ]
+  },
+  {
+    "word": "farther",
+    "valid": true,
+    "phonetic": "/ˈfɑːðə/",
+    "definition": "更远地（far的比较级）",
+    "definition_en": "at or to a greater distance",
+    "segments": [
+      { "text": "far", "type": "root", "phon": "fɑː", "meaning": "远" },
+      { "text": "ther", "type": "suffix", "phon": "ðə", "meaning": "比较级后缀" }
+    ]
+  },
+  {
+    "word": "fascinate",
+    "valid": true,
+    "phonetic": "/ˈfæsɪneɪt/",
+    "definition": "使着迷、迷住",
+    "definition_en": "to attract and hold the interest of",
+    "segments": [
+      { "text": "fascin", "type": "root", "phon": "ˈfæsɪn", "meaning": "迷住、施魔法" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "fascinated",
+    "valid": true,
+    "phonetic": "/ˈfæsɪneɪtɪd/",
+    "definition": "着迷的、入迷的",
+    "definition_en": "strongly attracted and interested",
+    "segments": [
+      { "text": "fascin", "type": "root", "phon": "ˈfæsɪn", "meaning": "迷住" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "fascinates",
+    "valid": true,
+    "phonetic": "/ˈfæsɪneɪts/",
+    "definition": "使着迷（第三人称单数）",
+    "definition_en": "attracts and holds the interest of (third person singular)",
+    "segments": [
+      { "text": "fascin", "type": "root", "phon": "ˈfæsɪn", "meaning": "迷住" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "fascinating",
+    "valid": true,
+    "phonetic": "/ˈfæsɪneɪtɪŋ/",
+    "definition": "迷人的、极有趣的",
+    "definition_en": "extremely interesting",
+    "segments": [
+      { "text": "fascin", "type": "root", "phon": "ˈfæsɪn", "meaning": "迷住" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "fascination",
+    "valid": true,
+    "phonetic": "/ˌfæsɪˈneɪʃən/",
+    "definition": "迷恋、魅力",
+    "definition_en": "the state of being intensely interested",
+    "segments": [
+      { "text": "fascin", "type": "root", "phon": "ˈfæsɪn", "meaning": "迷住" },
+      { "text": "at", "type": "suffix", "phon": "eɪ", "meaning": "动词后缀" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "fashioned",
+    "valid": true,
+    "phonetic": "/ˈfæʃənd/",
+    "definition": "制作的、塑造的（过去式）",
+    "definition_en": "shaped or made (past)",
+    "segments": [
+      { "text": "fashion", "type": "root", "phon": "ˈfæʃən", "meaning": "式样、制作" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "fasten",
+    "valid": true,
+    "phonetic": "/ˈfɑːsən/",
+    "definition": "系紧、扣牢",
+    "definition_en": "to close or join securely",
+    "segments": [
+      { "text": "fast", "type": "root", "phon": "fɑːs", "meaning": "牢固的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "fastest",
+    "valid": true,
+    "phonetic": "/ˈfɑːstɪst/",
+    "definition": "最快的（fast最高级）",
+    "definition_en": "quickest (superlative of fast)",
+    "segments": [
+      { "text": "fast", "type": "root", "phon": "fɑːst", "meaning": "快的" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级后缀" }
+    ]
+  },
+  {
+    "word": "fathom",
+    "valid": true,
+    "phonetic": "/ˈfæðəm/",
+    "definition": "理解、揣摩；英寻（水深单位）",
+    "definition_en": "to understand fully; a unit of water depth",
+    "segments": [
+      { "text": "fathom", "type": "root", "phon": "ˈfæðəm", "meaning": "理解、英寻" }
+    ]
+  },
+  {
+    "word": "fathoms",
+    "valid": true,
+    "phonetic": "/ˈfæðəmz/",
+    "definition": "英寻（复数）；理解（第三人称单数）",
+    "definition_en": "units of water depth (plural); understands",
+    "segments": [
+      { "text": "fathom", "type": "root", "phon": "ˈfæðəm", "meaning": "英寻、理解" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "fault",
+    "valid": true,
+    "phonetic": "/fɔːlt/",
+    "definition": "缺点、过错；断层",
+    "definition_en": "a defect or mistake; a geological fracture",
+    "segments": [
+      { "text": "fault", "type": "root", "phon": "fɔːlt", "meaning": "缺点、过错" }
+    ]
+  },
+  {
+    "word": "faxes",
+    "valid": true,
+    "phonetic": "/ˈfæksɪz/",
+    "definition": "传真（复数）",
+    "definition_en": "facsimile messages (plural)",
+    "segments": [
+      { "text": "fax", "type": "root", "phon": "fæks", "meaning": "传真" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "faye",
+    "valid": false,
+    "reason": "专有人名（Faye）"
+  },
+  {
+    "word": "fdr",
+    "valid": false,
+    "reason": "专有名缩写（Franklin D. Roosevelt）"
+  }
+]

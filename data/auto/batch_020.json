@@ -1,0 +1,319 @@
+[
+  {
+    "word": "handbag",
+    "valid": true,
+    "phonetic": "/ˈhændbæɡ/",
+    "definition": "手提包；女用手袋",
+    "definition_en": "a bag carried in the hand, used by women",
+    "segments": [
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "手" },
+      { "text": "bag", "type": "root", "phon": "bæɡ", "meaning": "包；袋" }
+    ]
+  },
+  {
+    "word": "handbags",
+    "valid": true,
+    "phonetic": "/ˈhændbæɡz/",
+    "definition": "手提包（复数）",
+    "definition_en": "handbags (plural)",
+    "segments": [
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "手" },
+      { "text": "bag", "type": "root", "phon": "bæɡ", "meaning": "包；袋" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "handle",
+    "valid": true,
+    "phonetic": "/ˈhændl/",
+    "definition": "把手；处理",
+    "definition_en": "a part used to hold or control something; to deal with",
+    "segments": [
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "手" },
+      { "text": "le", "type": "suffix", "phon": "l", "meaning": "名词后缀（工具）" }
+    ]
+  },
+  {
+    "word": "hands",
+    "valid": true,
+    "phonetic": "/hændz/",
+    "definition": "手（复数）",
+    "definition_en": "hands (plural)",
+    "segments": [
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "手" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "handwriting",
+    "valid": true,
+    "phonetic": "/ˈhændraɪtɪŋ/",
+    "definition": "书写；笔迹",
+    "definition_en": "writing done by hand; a person's style of writing",
+    "segments": [
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "手" },
+      { "text": "writ", "type": "root", "phon": "raɪt", "meaning": "写" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词后缀" }
+    ]
+  },
+  {
+    "word": "happen",
+    "valid": true,
+    "phonetic": "/ˈhæpən/",
+    "definition": "发生",
+    "definition_en": "to take place; to occur",
+    "segments": [
+      { "text": "happen", "type": "root", "phon": "ˈhæpən", "meaning": "发生" }
+    ]
+  },
+  {
+    "word": "happened",
+    "valid": true,
+    "phonetic": "/ˈhæpənd/",
+    "definition": "发生（过去式）",
+    "definition_en": "happened (past tense)",
+    "segments": [
+      { "text": "happen", "type": "root", "phon": "ˈhæpən", "meaning": "发生" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "happy",
+    "valid": true,
+    "phonetic": "/ˈhæpi/",
+    "definition": "快乐的；高兴的",
+    "definition_en": "feeling or showing pleasure",
+    "segments": [
+      { "text": "happ", "type": "root", "phon": "hæp", "meaning": "幸运；快乐" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "hard",
+    "valid": true,
+    "phonetic": "/hɑːd/",
+    "definition": "硬的；困难的",
+    "definition_en": "solid and firm; difficult",
+    "segments": [
+      { "text": "hard", "type": "root", "phon": "hɑːd", "meaning": "硬的；困难的" }
+    ]
+  },
+  {
+    "word": "has",
+    "valid": true,
+    "phonetic": "/hæz/",
+    "definition": "有（have的第三人称单数）",
+    "definition_en": "third person singular of have",
+    "segments": [
+      { "text": "has", "type": "root", "phon": "hæz", "meaning": "有（have第三人称单数）" }
+    ]
+  },
+  {
+    "word": "hat",
+    "valid": true,
+    "phonetic": "/hæt/",
+    "definition": "帽子",
+    "definition_en": "a covering for the head",
+    "segments": [
+      { "text": "hat", "type": "root", "phon": "hæt", "meaning": "帽子" }
+    ]
+  },
+  {
+    "word": "hate",
+    "valid": true,
+    "phonetic": "/heɪt/",
+    "definition": "憎恨；讨厌",
+    "definition_en": "to dislike strongly",
+    "segments": [
+      { "text": "hate", "type": "root", "phon": "heɪt", "meaning": "憎恨；讨厌" }
+    ]
+  },
+  {
+    "word": "hats",
+    "valid": true,
+    "phonetic": "/hæts/",
+    "definition": "帽子（复数）",
+    "definition_en": "hats (plural)",
+    "segments": [
+      { "text": "hat", "type": "root", "phon": "hæt", "meaning": "帽子" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "haven",
+    "valid": true,
+    "phonetic": "/ˈheɪvn/",
+    "definition": "避难所；港湾",
+    "definition_en": "a place of safety or refuge",
+    "segments": [
+      { "text": "haven", "type": "root", "phon": "ˈheɪvn", "meaning": "避难所；港湾" }
+    ]
+  },
+  {
+    "word": "having",
+    "valid": true,
+    "phonetic": "/ˈhævɪŋ/",
+    "definition": "有；具有（have的现在分词）",
+    "definition_en": "present participle of have",
+    "segments": [
+      { "text": "hav", "type": "root", "phon": "hæv", "meaning": "有" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "hay",
+    "valid": true,
+    "phonetic": "/heɪ/",
+    "definition": "干草",
+    "definition_en": "grass that has been cut and dried",
+    "segments": [
+      { "text": "hay", "type": "root", "phon": "heɪ", "meaning": "干草" }
+    ]
+  },
+  {
+    "word": "headache",
+    "valid": true,
+    "phonetic": "/ˈhedeɪk/",
+    "definition": "头痛",
+    "definition_en": "a continuous pain in the head",
+    "segments": [
+      { "text": "head", "type": "root", "phon": "hed", "meaning": "头" },
+      { "text": "ache", "type": "root", "phon": "eɪk", "meaning": "疼痛" }
+    ]
+  },
+  {
+    "word": "hear",
+    "valid": true,
+    "phonetic": "/hɪə/",
+    "definition": "听见",
+    "definition_en": "to perceive sound with the ears",
+    "segments": [
+      { "text": "hear", "type": "root", "phon": "hɪə", "meaning": "听见" }
+    ]
+  },
+  {
+    "word": "heard",
+    "valid": true,
+    "phonetic": "/hɜːd/",
+    "definition": "听见（过去式）",
+    "definition_en": "past tense of hear",
+    "segments": [
+      { "text": "hear", "type": "root", "phon": "hɪə", "meaning": "听见" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "heavier",
+    "valid": true,
+    "phonetic": "/ˈheviə/",
+    "definition": "更重的（heavy比较级）",
+    "definition_en": "comparative of heavy",
+    "segments": [
+      { "text": "heav", "type": "root", "phon": "hev", "meaning": "重" },
+      { "text": "i", "type": "connector", "phon": "i", "meaning": "连接成分（y变i）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级后缀" }
+    ]
+  },
+  {
+    "word": "heaviest",
+    "valid": true,
+    "phonetic": "/ˈheviɪst/",
+    "definition": "最重的（heavy最高级）",
+    "definition_en": "superlative of heavy",
+    "segments": [
+      { "text": "heav", "type": "root", "phon": "hev", "meaning": "重" },
+      { "text": "i", "type": "connector", "phon": "i", "meaning": "连接成分（y变i）" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级后缀" }
+    ]
+  },
+  {
+    "word": "heavily",
+    "valid": true,
+    "phonetic": "/ˈhevɪli/",
+    "definition": "沉重地；大量地",
+    "definition_en": "in a heavy manner; to a great degree",
+    "segments": [
+      { "text": "heav", "type": "root", "phon": "hev", "meaning": "重" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接成分（y变i）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "heavy",
+    "valid": true,
+    "phonetic": "/ˈhevi/",
+    "definition": "重的",
+    "definition_en": "having great weight",
+    "segments": [
+      { "text": "heav", "type": "root", "phon": "hev", "meaning": "重" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "heb",
+    "valid": false,
+    "reason": "OCR noise / not a standalone English word"
+  },
+  {
+    "word": "hello",
+    "valid": true,
+    "phonetic": "/həˈləʊ/",
+    "definition": "你好",
+    "definition_en": "a greeting",
+    "segments": [
+      { "text": "hello", "type": "root", "phon": "həˈləʊ", "meaning": "你好" }
+    ]
+  },
+  {
+    "word": "help",
+    "valid": true,
+    "phonetic": "/help/",
+    "definition": "帮助",
+    "definition_en": "to assist; to make easier for someone",
+    "segments": [
+      { "text": "help", "type": "root", "phon": "help", "meaning": "帮助" }
+    ]
+  },
+  {
+    "word": "hem",
+    "valid": true,
+    "phonetic": "/hem/",
+    "definition": "（衣服的）褶边；卷边",
+    "definition_en": "the edge of cloth folded and sewn",
+    "segments": [
+      { "text": "hem", "type": "root", "phon": "hem", "meaning": "褶边；卷边" }
+    ]
+  },
+  {
+    "word": "here",
+    "valid": true,
+    "phonetic": "/hɪə/",
+    "definition": "这里",
+    "definition_en": "in or to this place",
+    "segments": [
+      { "text": "here", "type": "root", "phon": "hɪə", "meaning": "这里" }
+    ]
+  },
+  {
+    "word": "hers",
+    "valid": true,
+    "phonetic": "/hɜːz/",
+    "definition": "她的（名词性物主代词）",
+    "definition_en": "belonging to her",
+    "segments": [
+      { "text": "her", "type": "root", "phon": "hɜː", "meaning": "她的" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "名词性物主代词后缀" }
+    ]
+  },
+  {
+    "word": "herself",
+    "valid": true,
+    "phonetic": "/hɜːˈself/",
+    "definition": "她自己",
+    "definition_en": "the reflexive form of she/her",
+    "segments": [
+      { "text": "her", "type": "root", "phon": "hɜː", "meaning": "她" },
+      { "text": "self", "type": "root", "phon": "self", "meaning": "自己" }
+    ]
+  }
+]

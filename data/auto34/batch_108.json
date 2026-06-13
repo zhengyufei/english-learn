@@ -1,0 +1,353 @@
+[
+  {
+    "word": "tom",
+    "valid": false,
+    "reason": "proper noun / personal name"
+  },
+  {
+    "word": "ton",
+    "valid": true,
+    "phonetic": "/tʌn/",
+    "definition": "吨",
+    "definition_en": "a unit of weight",
+    "segments": [
+      { "text": "ton", "type": "root", "phon": "tʌn", "meaning": "吨" }
+    ]
+  },
+  {
+    "word": "toothed",
+    "valid": true,
+    "phonetic": "/tuːθt/",
+    "definition": "有齿的；带锯齿的",
+    "definition_en": "having teeth or tooth-like points",
+    "segments": [
+      { "text": "tooth", "type": "root", "phon": "tuːθ", "meaning": "牙齿" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "形容词后缀，具有…的" }
+    ]
+  },
+  {
+    "word": "topic",
+    "valid": true,
+    "phonetic": "/ˈtɒpɪk/",
+    "definition": "话题；主题",
+    "definition_en": "a subject of discussion",
+    "segments": [
+      { "text": "topic", "type": "root", "phon": "ˈtɒpɪk", "meaning": "话题" }
+    ]
+  },
+  {
+    "word": "topics",
+    "valid": true,
+    "phonetic": "/ˈtɒpɪks/",
+    "definition": "话题（复数）",
+    "definition_en": "subjects of discussion (plural)",
+    "segments": [
+      { "text": "topic", "type": "root", "phon": "ˈtɒpɪk", "meaning": "话题" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "torchlight",
+    "valid": true,
+    "phonetic": "/ˈtɔːtʃlaɪt/",
+    "definition": "火炬光；手电光",
+    "definition_en": "the light of a torch",
+    "segments": [
+      { "text": "torch", "type": "root", "phon": "tɔːtʃ", "meaning": "火炬；手电筒" },
+      { "text": "light", "type": "root", "phon": "laɪt", "meaning": "光" }
+    ]
+  },
+  {
+    "word": "tore",
+    "valid": true,
+    "phonetic": "/tɔː/",
+    "definition": "撕裂（tear的过去式）",
+    "definition_en": "past tense of tear",
+    "segments": [
+      { "text": "tore", "type": "root", "phon": "tɔː", "meaning": "撕裂（过去式）" }
+    ]
+  },
+  {
+    "word": "torpedo",
+    "valid": true,
+    "phonetic": "/tɔːˈpiːdəʊ/",
+    "definition": "鱼雷",
+    "definition_en": "an underwater missile",
+    "segments": [
+      { "text": "torpedo", "type": "root", "phon": "tɔːˈpiːdəʊ", "meaning": "鱼雷" }
+    ]
+  },
+  {
+    "word": "torpedoed",
+    "valid": true,
+    "phonetic": "/tɔːˈpiːdəʊd/",
+    "definition": "用鱼雷攻击（过去式）",
+    "definition_en": "attacked with a torpedo (past tense)",
+    "segments": [
+      { "text": "torpedo", "type": "root", "phon": "tɔːˈpiːdəʊ", "meaning": "鱼雷" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "torrent",
+    "valid": true,
+    "phonetic": "/ˈtɒrənt/",
+    "definition": "急流；洪流",
+    "definition_en": "a strong, fast-moving stream",
+    "segments": [
+      { "text": "torrent", "type": "root", "phon": "ˈtɒrənt", "meaning": "急流" }
+    ]
+  },
+  {
+    "word": "torrents",
+    "valid": true,
+    "phonetic": "/ˈtɒrənts/",
+    "definition": "急流；洪流（复数）",
+    "definition_en": "strong, fast-moving streams (plural)",
+    "segments": [
+      { "text": "torrent", "type": "root", "phon": "ˈtɒrənt", "meaning": "急流" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "toss",
+    "valid": true,
+    "phonetic": "/tɒs/",
+    "definition": "投掷；抛",
+    "definition_en": "to throw lightly",
+    "segments": [
+      { "text": "toss", "type": "root", "phon": "tɒs", "meaning": "投掷" }
+    ]
+  },
+  {
+    "word": "tossed",
+    "valid": true,
+    "phonetic": "/tɒst/",
+    "definition": "投掷（过去式）",
+    "definition_en": "threw lightly (past tense)",
+    "segments": [
+      { "text": "toss", "type": "root", "phon": "tɒs", "meaning": "投掷" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "touching",
+    "valid": true,
+    "phonetic": "/ˈtʌtʃɪŋ/",
+    "definition": "动人的；接触",
+    "definition_en": "moving; affecting the emotions",
+    "segments": [
+      { "text": "touch", "type": "root", "phon": "tʌtʃ", "meaning": "触摸；触动" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "tough",
+    "valid": true,
+    "phonetic": "/tʌf/",
+    "definition": "坚韧的；困难的",
+    "definition_en": "strong; difficult",
+    "segments": [
+      { "text": "tough", "type": "root", "phon": "tʌf", "meaning": "坚韧的" }
+    ]
+  },
+  {
+    "word": "tour",
+    "valid": true,
+    "phonetic": "/tʊə/",
+    "definition": "旅行；巡回",
+    "definition_en": "a journey for pleasure",
+    "segments": [
+      { "text": "tour", "type": "root", "phon": "tʊə", "meaning": "旅行" }
+    ]
+  },
+  {
+    "word": "towers",
+    "valid": true,
+    "phonetic": "/ˈtaʊəz/",
+    "definition": "塔；高楼（复数）",
+    "definition_en": "tall structures (plural)",
+    "segments": [
+      { "text": "tower", "type": "root", "phon": "ˈtaʊə", "meaning": "塔" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "toxic",
+    "valid": true,
+    "phonetic": "/ˈtɒksɪk/",
+    "definition": "有毒的",
+    "definition_en": "poisonous",
+    "segments": [
+      { "text": "tox", "type": "root", "phon": "ˈtɒks", "meaning": "毒" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "trace",
+    "valid": true,
+    "phonetic": "/treɪs/",
+    "definition": "痕迹；追踪",
+    "definition_en": "a mark or sign; to follow",
+    "segments": [
+      { "text": "trace", "type": "root", "phon": "treɪs", "meaning": "痕迹；追踪" }
+    ]
+  },
+  {
+    "word": "traced",
+    "valid": true,
+    "phonetic": "/treɪst/",
+    "definition": "追踪（过去式）",
+    "definition_en": "followed or found (past tense)",
+    "segments": [
+      { "text": "trac", "type": "root", "phon": "treɪs", "meaning": "痕迹；追踪" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "traces",
+    "valid": true,
+    "phonetic": "/ˈtreɪsɪz/",
+    "definition": "痕迹（复数）",
+    "definition_en": "marks or signs (plural)",
+    "segments": [
+      { "text": "trace", "type": "root", "phon": "treɪs", "meaning": "痕迹" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "trade",
+    "valid": true,
+    "phonetic": "/treɪd/",
+    "definition": "贸易；交易",
+    "definition_en": "the buying and selling of goods",
+    "segments": [
+      { "text": "trade", "type": "root", "phon": "treɪd", "meaning": "贸易" }
+    ]
+  },
+  {
+    "word": "tradesmen",
+    "valid": true,
+    "phonetic": "/ˈtreɪdzmən/",
+    "definition": "商人；手艺人（复数）",
+    "definition_en": "people engaged in trade (plural)",
+    "segments": [
+      { "text": "trades", "type": "root", "phon": "treɪdz", "meaning": "贸易；行业" },
+      { "text": "men", "type": "root", "phon": "mən", "meaning": "男人们" }
+    ]
+  },
+  {
+    "word": "tradition",
+    "valid": true,
+    "phonetic": "/trəˈdɪʃən/",
+    "definition": "传统",
+    "definition_en": "a custom passed down over time",
+    "segments": [
+      { "text": "tradit", "type": "root", "phon": "trəˈdɪ", "meaning": "传递；交付" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "traditional",
+    "valid": true,
+    "phonetic": "/trəˈdɪʃənəl/",
+    "definition": "传统的",
+    "definition_en": "relating to tradition",
+    "segments": [
+      { "text": "tradit", "type": "root", "phon": "trəˈdɪ", "meaning": "传递；交付" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "traditionally",
+    "valid": true,
+    "phonetic": "/trəˈdɪʃənəli/",
+    "definition": "传统上",
+    "definition_en": "in a traditional way",
+    "segments": [
+      { "text": "tradit", "type": "root", "phon": "trəˈdɪ", "meaning": "传递；交付" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，…的" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "traditions",
+    "valid": true,
+    "phonetic": "/trəˈdɪʃənz/",
+    "definition": "传统（复数）",
+    "definition_en": "customs passed down (plural)",
+    "segments": [
+      { "text": "tradit", "type": "root", "phon": "trəˈdɪ", "meaning": "传递；交付" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "tragic",
+    "valid": true,
+    "phonetic": "/ˈtrædʒɪk/",
+    "definition": "悲剧的；不幸的",
+    "definition_en": "very sad; relating to tragedy",
+    "segments": [
+      { "text": "trag", "type": "root", "phon": "ˈtrædʒ", "meaning": "悲剧；山羊（希腊词源）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "trail",
+    "valid": true,
+    "phonetic": "/treɪl/",
+    "definition": "小径；踪迹",
+    "definition_en": "a path or track",
+    "segments": [
+      { "text": "trail", "type": "root", "phon": "treɪl", "meaning": "小径；踪迹" }
+    ]
+  },
+  {
+    "word": "trainer",
+    "valid": true,
+    "phonetic": "/ˈtreɪnə/",
+    "definition": "教练；训练者",
+    "definition_en": "a person who trains others",
+    "segments": [
+      { "text": "train", "type": "root", "phon": "treɪn", "meaning": "训练" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀，做…的人" }
+    ]
+  },
+  {
+    "word": "tramps",
+    "valid": true,
+    "phonetic": "/træmps/",
+    "definition": "流浪汉（复数）；重步行走",
+    "definition_en": "vagrants (plural); walks heavily",
+    "segments": [
+      { "text": "tramp", "type": "root", "phon": "træmp", "meaning": "流浪汉；重步走" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称后缀" }
+    ]
+  },
+  {
+    "word": "transmit",
+    "valid": true,
+    "phonetic": "/trænzˈmɪt/",
+    "definition": "传送；传播",
+    "definition_en": "to send or pass on",
+    "segments": [
+      { "text": "trans", "type": "prefix", "phon": "trænz", "meaning": "横过；越过" },
+      { "text": "mit", "type": "root", "phon": "ˈmɪt", "meaning": "送；发（mit=送）" }
+    ]
+  },
+  {
+    "word": "transmits",
+    "valid": true,
+    "phonetic": "/trænzˈmɪts/",
+    "definition": "传送（第三人称单数）",
+    "definition_en": "sends or passes on (third person singular)",
+    "segments": [
+      { "text": "trans", "type": "prefix", "phon": "trænz", "meaning": "横过；越过" },
+      { "text": "mit", "type": "root", "phon": "ˈmɪt", "meaning": "送；发（mit=送）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  }
+]

@@ -1,0 +1,353 @@
+[
+  {
+    "word": "cruelty",
+    "valid": true,
+    "phonetic": "/ˈkruːəlti/",
+    "definition": "残忍；残酷",
+    "definition_en": "behaviour that causes pain or suffering",
+    "segments": [
+      { "text": "cruel", "type": "root", "phon": "ˈkruːəl", "meaning": "残忍的" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "名词后缀，表性质" }
+    ]
+  },
+  {
+    "word": "cruise",
+    "valid": true,
+    "phonetic": "/kruːz/",
+    "definition": "乘船巡游；巡航",
+    "definition_en": "a voyage on a ship for pleasure",
+    "segments": [
+      { "text": "cruise", "type": "root", "phon": "kruːz", "meaning": "巡航；巡游" }
+    ]
+  },
+  {
+    "word": "cruiser",
+    "valid": true,
+    "phonetic": "/ˈkruːzə/",
+    "definition": "巡洋舰；游艇",
+    "definition_en": "a large fast warship or a motorboat",
+    "segments": [
+      { "text": "cruis", "type": "root", "phon": "kruːz", "meaning": "巡航" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表施事物" }
+    ]
+  },
+  {
+    "word": "cruises",
+    "valid": true,
+    "phonetic": "/ˈkruːzɪz/",
+    "definition": "巡游（复数/三单）",
+    "definition_en": "voyages on a ship for pleasure; cruises",
+    "segments": [
+      { "text": "cruise", "type": "root", "phon": "kruːz", "meaning": "巡航；巡游" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "crust",
+    "valid": true,
+    "phonetic": "/krʌst/",
+    "definition": "硬壳；面包皮；地壳",
+    "definition_en": "a hard outer layer or covering",
+    "segments": [
+      { "text": "crust", "type": "root", "phon": "krʌst", "meaning": "硬壳" }
+    ]
+  },
+  {
+    "word": "cry",
+    "valid": true,
+    "phonetic": "/kraɪ/",
+    "definition": "哭；喊叫",
+    "definition_en": "to shed tears or shout loudly",
+    "segments": [
+      { "text": "cry", "type": "root", "phon": "kraɪ", "meaning": "哭；喊" }
+    ]
+  },
+  {
+    "word": "cubes",
+    "valid": true,
+    "phonetic": "/kjuːbz/",
+    "definition": "立方体；方块（复数）",
+    "definition_en": "solid objects with six equal square faces",
+    "segments": [
+      { "text": "cube", "type": "root", "phon": "kjuːb", "meaning": "立方体；方块" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "culpable",
+    "valid": true,
+    "phonetic": "/ˈkʌlpəbl/",
+    "definition": "有罪的；应受谴责的",
+    "definition_en": "deserving blame; guilty",
+    "segments": [
+      { "text": "culp", "type": "root", "phon": "kʌlp", "meaning": "罪过（拉丁culpa=过失）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "形容词后缀，可…的；应…的" }
+    ]
+  },
+  {
+    "word": "cultivation",
+    "valid": true,
+    "phonetic": "/ˌkʌltɪˈveɪʃn/",
+    "definition": "耕种；培养",
+    "definition_en": "the preparation of land for crops; development",
+    "segments": [
+      { "text": "cult", "type": "root", "phon": "kʌlt", "meaning": "耕作；培养（拉丁colere）" },
+      { "text": "iv", "type": "suffix", "phon": "ɪv", "meaning": "形容词性后缀" },
+      { "text": "ation", "type": "suffix", "phon": "eɪʃn", "meaning": "名词后缀，表动作/过程" }
+    ]
+  },
+  {
+    "word": "culture",
+    "valid": true,
+    "phonetic": "/ˈkʌltʃə/",
+    "definition": "文化；培养",
+    "definition_en": "the customs and beliefs of a society; cultivation",
+    "segments": [
+      { "text": "cult", "type": "root", "phon": "kʌlt", "meaning": "耕作；培养" },
+      { "text": "ure", "type": "suffix", "phon": "ʃə", "meaning": "名词后缀，表行为/结果" }
+    ]
+  },
+  {
+    "word": "cultures",
+    "valid": true,
+    "phonetic": "/ˈkʌltʃəz/",
+    "definition": "文化（复数）",
+    "definition_en": "the customs and beliefs of societies; cultures",
+    "segments": [
+      { "text": "cult", "type": "root", "phon": "kʌlt", "meaning": "耕作；培养" },
+      { "text": "ure", "type": "suffix", "phon": "ʃə", "meaning": "名词后缀，表行为/结果" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cur",
+    "valid": true,
+    "phonetic": "/kɜː/",
+    "definition": "杂种狗；恶狗",
+    "definition_en": "an aggressive or mongrel dog",
+    "segments": [
+      { "text": "cur", "type": "root", "phon": "kɜː", "meaning": "劣狗；杂种狗" }
+    ]
+  },
+  {
+    "word": "curative",
+    "valid": true,
+    "phonetic": "/ˈkjʊərətɪv/",
+    "definition": "有疗效的；治疗的",
+    "definition_en": "able to cure illness",
+    "segments": [
+      { "text": "cur", "type": "root", "phon": "kjʊər", "meaning": "治愈（拉丁cura=照料）" },
+      { "text": "at", "type": "suffix", "phon": "ət", "meaning": "动词派生成分" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，有…性质的" }
+    ]
+  },
+  {
+    "word": "curiosity",
+    "valid": true,
+    "phonetic": "/ˌkjʊəriˈɒsəti/",
+    "definition": "好奇心；奇物",
+    "definition_en": "a strong desire to know; a strange object",
+    "segments": [
+      { "text": "curios", "type": "root", "phon": "kjʊəriˈɒs", "meaning": "好奇的（curious）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀，表性质/状态" }
+    ]
+  },
+  {
+    "word": "curls",
+    "valid": true,
+    "phonetic": "/kɜːlz/",
+    "definition": "卷发；卷曲物（复数）",
+    "definition_en": "curved or coiled lengths of hair",
+    "segments": [
+      { "text": "curl", "type": "root", "phon": "kɜːl", "meaning": "卷曲；卷发" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "current",
+    "valid": true,
+    "phonetic": "/ˈkʌrənt/",
+    "definition": "当前的；水流；电流",
+    "definition_en": "happening now; a flow of water or electricity",
+    "segments": [
+      { "text": "curr", "type": "root", "phon": "kʌr", "meaning": "流；跑（拉丁currere）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词/名词后缀，表正在…的" }
+    ]
+  },
+  {
+    "word": "currents",
+    "valid": true,
+    "phonetic": "/ˈkʌrənts/",
+    "definition": "水流；电流（复数）",
+    "definition_en": "flows of water or electricity",
+    "segments": [
+      { "text": "curr", "type": "root", "phon": "kʌr", "meaning": "流；跑" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "名词后缀，表…的事物" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "curvature",
+    "valid": true,
+    "phonetic": "/ˈkɜːvətʃə/",
+    "definition": "弯曲；曲率",
+    "definition_en": "the degree to which something is curved",
+    "segments": [
+      { "text": "curv", "type": "root", "phon": "kɜːv", "meaning": "弯曲（拉丁curvus）" },
+      { "text": "at", "type": "suffix", "phon": "ə", "meaning": "派生成分" },
+      { "text": "ure", "type": "suffix", "phon": "tʃə", "meaning": "名词后缀，表状态/结果" }
+    ]
+  },
+  {
+    "word": "curved",
+    "valid": true,
+    "phonetic": "/kɜːvd/",
+    "definition": "弯曲的；弯成…的",
+    "definition_en": "having a smoothly bent shape",
+    "segments": [
+      { "text": "curv", "type": "root", "phon": "kɜːv", "meaning": "弯曲" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "cushion",
+    "valid": true,
+    "phonetic": "/ˈkʊʃn/",
+    "definition": "垫子；缓冲",
+    "definition_en": "a soft pad used for support or comfort",
+    "segments": [
+      { "text": "cushion", "type": "root", "phon": "ˈkʊʃn", "meaning": "垫子" }
+    ]
+  },
+  {
+    "word": "customized",
+    "valid": true,
+    "phonetic": "/ˈkʌstəmaɪzd/",
+    "definition": "定制的；定做的",
+    "definition_en": "made or modified to individual specifications",
+    "segments": [
+      { "text": "custom", "type": "root", "phon": "ˈkʌstəm", "meaning": "习惯；惯例；定制" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "动词后缀，使…化" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "cycle",
+    "valid": true,
+    "phonetic": "/ˈsaɪkl/",
+    "definition": "循环；周期；自行车",
+    "definition_en": "a series of events that repeats; a bicycle",
+    "segments": [
+      { "text": "cycle", "type": "root", "phon": "ˈsaɪkl", "meaning": "圈；循环（希腊kyklos=圆）" }
+    ]
+  },
+  {
+    "word": "cycles",
+    "valid": true,
+    "phonetic": "/ˈsaɪklz/",
+    "definition": "循环；周期（复数）",
+    "definition_en": "series of repeating events; cycles",
+    "segments": [
+      { "text": "cycle", "type": "root", "phon": "ˈsaɪkl", "meaning": "圈；循环" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "cylinder",
+    "valid": true,
+    "phonetic": "/ˈsɪlɪndə/",
+    "definition": "圆柱体；汽缸",
+    "definition_en": "a solid or hollow tube-shaped object",
+    "segments": [
+      { "text": "cylinder", "type": "root", "phon": "ˈsɪlɪndə", "meaning": "圆柱；汽缸" }
+    ]
+  },
+  {
+    "word": "cynic",
+    "valid": true,
+    "phonetic": "/ˈsɪnɪk/",
+    "definition": "愤世嫉俗者；犬儒",
+    "definition_en": "a person who believes people act only out of self-interest",
+    "segments": [
+      { "text": "cyn", "type": "root", "phon": "sɪn", "meaning": "犬（希腊kyon=狗）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "名词/形容词后缀，表…的人/…的" }
+    ]
+  },
+  {
+    "word": "dab",
+    "valid": true,
+    "phonetic": "/dæb/",
+    "definition": "轻拍；轻涂",
+    "definition_en": "to touch lightly and quickly",
+    "segments": [
+      { "text": "dab", "type": "root", "phon": "dæb", "meaning": "轻拍；轻涂" }
+    ]
+  },
+  {
+    "word": "dad",
+    "valid": true,
+    "phonetic": "/dæd/",
+    "definition": "爸爸",
+    "definition_en": "an informal word for father",
+    "segments": [
+      { "text": "dad", "type": "root", "phon": "dæd", "meaning": "爸爸" }
+    ]
+  },
+  {
+    "word": "dagger",
+    "valid": true,
+    "phonetic": "/ˈdæɡə/",
+    "definition": "匕首；短剑",
+    "definition_en": "a short pointed knife used as a weapon",
+    "segments": [
+      { "text": "dagger", "type": "root", "phon": "ˈdæɡə", "meaning": "匕首" }
+    ]
+  },
+  {
+    "word": "daily",
+    "valid": true,
+    "phonetic": "/ˈdeɪli/",
+    "definition": "每日的；日报",
+    "definition_en": "happening every day",
+    "segments": [
+      { "text": "dai", "type": "root", "phon": "deɪ", "meaning": "日；天（day）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "形容词/副词后缀，每…地" }
+    ]
+  },
+  {
+    "word": "dali",
+    "valid": false,
+    "reason": "专有名词（人名，画家达利）"
+  },
+  {
+    "word": "dam",
+    "valid": true,
+    "phonetic": "/dæm/",
+    "definition": "水坝；拦水",
+    "definition_en": "a barrier built to hold back water",
+    "segments": [
+      { "text": "dam", "type": "root", "phon": "dæm", "meaning": "水坝" }
+    ]
+  },
+  {
+    "word": "damaging",
+    "valid": true,
+    "phonetic": "/ˈdæmɪdʒɪŋ/",
+    "definition": "有害的；造成损害的",
+    "definition_en": "causing harm or injury",
+    "segments": [
+      { "text": "damag", "type": "root", "phon": "ˈdæmɪdʒ", "meaning": "损害" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "damp",
+    "valid": true,
+    "phonetic": "/dæmp/",
+    "definition": "潮湿的；湿气",
+    "definition_en": "slightly wet",
+    "segments": [
+      { "text": "damp", "type": "root", "phon": "dæmp", "meaning": "潮湿" }
+    ]
+  }
+]

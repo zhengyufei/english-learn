@@ -1,0 +1,380 @@
+[
+  {
+    "word": "beforehand",
+    "valid": true,
+    "phonetic": "/bɪˈfɔːhænd/",
+    "definition": "事先；预先",
+    "definition_en": "in advance; ahead of time",
+    "segments": [
+      { "text": "before", "type": "root", "phon": "bɪˈfɔː", "meaning": "在……之前" },
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "手；时间点" }
+    ]
+  },
+  {
+    "word": "beggars",
+    "valid": true,
+    "phonetic": "/ˈbeɡəz/",
+    "definition": "乞丐（复数）",
+    "definition_en": "people who beg for money or food",
+    "segments": [
+      { "text": "beg", "type": "root", "phon": "beɡ", "meaning": "乞讨" },
+      { "text": "ar", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "begging",
+    "valid": true,
+    "phonetic": "/ˈbeɡɪŋ/",
+    "definition": "乞讨；恳求",
+    "definition_en": "asking earnestly for something",
+    "segments": [
+      { "text": "beg", "type": "root", "phon": "beɡ", "meaning": "乞讨" },
+      { "text": "g", "type": "connector", "phon": "", "meaning": "拼写双写" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "beginnings",
+    "valid": true,
+    "phonetic": "/bɪˈɡɪnɪŋz/",
+    "definition": "开端；起源（复数）",
+    "definition_en": "the points at which things start",
+    "segments": [
+      { "text": "begin", "type": "root", "phon": "bɪˈɡɪn", "meaning": "开始" },
+      { "text": "n", "type": "connector", "phon": "", "meaning": "拼写双写" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词化（行为/结果）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "behalf",
+    "valid": true,
+    "phonetic": "/bɪˈhɑːf/",
+    "definition": "代表；为了……的利益",
+    "definition_en": "in the interest or support of someone",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "由；关于" },
+      { "text": "half", "type": "root", "phon": "hɑːf", "meaning": "一方；方面" }
+    ]
+  },
+  {
+    "word": "behaving",
+    "valid": true,
+    "phonetic": "/bɪˈheɪvɪŋ/",
+    "definition": "行为表现；举止",
+    "definition_en": "acting in a particular way",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "使；加强动作" },
+      { "text": "hav", "type": "root", "phon": "heɪv", "meaning": "持有；保持（have）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "beings",
+    "valid": true,
+    "phonetic": "/ˈbiːɪŋz/",
+    "definition": "生物；存在（复数）",
+    "definition_en": "living creatures; existences",
+    "segments": [
+      { "text": "be", "type": "root", "phon": "biː", "meaning": "存在；是" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词化（存在物）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "belief",
+    "valid": true,
+    "phonetic": "/bɪˈliːf/",
+    "definition": "信念；相信",
+    "definition_en": "acceptance that something is true",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "加强语气" },
+      { "text": "lief", "type": "root", "phon": "liːf", "meaning": "相信；珍爱" }
+    ]
+  },
+  {
+    "word": "beliefs",
+    "valid": true,
+    "phonetic": "/bɪˈliːfs/",
+    "definition": "信念（复数）",
+    "definition_en": "things one accepts as true",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "加强语气" },
+      { "text": "lief", "type": "root", "phon": "liːf", "meaning": "相信；珍爱" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "belly",
+    "valid": true,
+    "phonetic": "/ˈbeli/",
+    "definition": "腹部；肚子",
+    "definition_en": "the front part of the body containing the stomach",
+    "segments": [
+      { "text": "belly", "type": "root", "phon": "ˈbeli", "meaning": "腹部；肚子" }
+    ]
+  },
+  {
+    "word": "belongings",
+    "valid": true,
+    "phonetic": "/bɪˈlɒŋɪŋz/",
+    "definition": "财物；随身物品",
+    "definition_en": "personal possessions",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "加强语气" },
+      { "text": "long", "type": "root", "phon": "lɒŋ", "meaning": "属于；归属" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词化（所属物）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "benefit",
+    "valid": true,
+    "phonetic": "/ˈbenɪfɪt/",
+    "definition": "好处；利益；受益",
+    "definition_en": "an advantage or profit gained",
+    "segments": [
+      { "text": "bene", "type": "prefix", "phon": "ˈbenɪ", "meaning": "好；善" },
+      { "text": "fit", "type": "root", "phon": "fɪt", "meaning": "做（facere=做）" }
+    ]
+  },
+  {
+    "word": "benefited",
+    "valid": true,
+    "phonetic": "/ˈbenɪfɪtɪd/",
+    "definition": "获益；受益（过去式）",
+    "definition_en": "received an advantage from",
+    "segments": [
+      { "text": "bene", "type": "prefix", "phon": "ˈbenɪ", "meaning": "好；善" },
+      { "text": "fit", "type": "root", "phon": "fɪt", "meaning": "做（facere=做）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "bent",
+    "valid": true,
+    "phonetic": "/bent/",
+    "definition": "弯曲的；倾向",
+    "definition_en": "curved; not straight",
+    "segments": [
+      { "text": "bent", "type": "root", "phon": "bent", "meaning": "弯曲（bend的过去式）" }
+    ]
+  },
+  {
+    "word": "bequeathed",
+    "valid": true,
+    "phonetic": "/bɪˈkwiːðd/",
+    "definition": "遗赠；遗留（过去式）",
+    "definition_en": "left property to someone in a will",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "加强语气" },
+      { "text": "queath", "type": "root", "phon": "kwiːð", "meaning": "宣称；遗赠（cwethan=说）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "betray",
+    "valid": true,
+    "phonetic": "/bɪˈtreɪ/",
+    "definition": "背叛；出卖",
+    "definition_en": "to be disloyal to; to reveal treacherously",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "彻底；加强语气" },
+      { "text": "tray", "type": "root", "phon": "treɪ", "meaning": "交付；背叛（tradere=交出）" }
+    ]
+  },
+  {
+    "word": "betrayed",
+    "valid": true,
+    "phonetic": "/bɪˈtreɪd/",
+    "definition": "背叛了；出卖了（过去式）",
+    "definition_en": "was disloyal to; revealed treacherously",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "彻底；加强语气" },
+      { "text": "tray", "type": "root", "phon": "treɪ", "meaning": "交付；背叛（tradere=交出）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "bets",
+    "valid": true,
+    "phonetic": "/bets/",
+    "definition": "打赌；赌注（复数/第三人称）",
+    "definition_en": "wagers; stakes risked on an outcome",
+    "segments": [
+      { "text": "bet", "type": "root", "phon": "bet", "meaning": "打赌；赌注" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "betted",
+    "valid": true,
+    "phonetic": "/ˈbetɪd/",
+    "definition": "打赌（过去式）",
+    "definition_en": "wagered money on an outcome",
+    "segments": [
+      { "text": "bet", "type": "root", "phon": "bet", "meaning": "打赌" },
+      { "text": "t", "type": "connector", "phon": "", "meaning": "拼写双写" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "bewildered",
+    "valid": true,
+    "phonetic": "/bɪˈwɪldəd/",
+    "definition": "迷惑的；不知所措的",
+    "definition_en": "deeply confused or puzzled",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "使；彻底" },
+      { "text": "wilder", "type": "root", "phon": "ˈwɪldə", "meaning": "使迷失（wild=荒野）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "bewildering",
+    "valid": true,
+    "phonetic": "/bɪˈwɪldərɪŋ/",
+    "definition": "令人迷惑的",
+    "definition_en": "causing confusion",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "使；彻底" },
+      { "text": "wilder", "type": "root", "phon": "ˈwɪldə", "meaning": "使迷失（wild=荒野）" },
+      { "text": "ing", "type": "suffix", "phon": "rɪŋ", "meaning": "现在分词（形容词性）" }
+    ]
+  },
+  {
+    "word": "bewilderment",
+    "valid": true,
+    "phonetic": "/bɪˈwɪldəmənt/",
+    "definition": "迷惑；困惑",
+    "definition_en": "a state of confusion",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "使；彻底" },
+      { "text": "wilder", "type": "root", "phon": "ˈwɪldə", "meaning": "使迷失（wild=荒野）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词化（状态）" }
+    ]
+  },
+  {
+    "word": "beyond",
+    "valid": true,
+    "phonetic": "/bɪˈjɒnd/",
+    "definition": "在……之外；超过",
+    "definition_en": "on the far side of; surpassing",
+    "segments": [
+      { "text": "be", "type": "prefix", "phon": "bɪ", "meaning": "在（by）" },
+      { "text": "yond", "type": "root", "phon": "jɒnd", "meaning": "那边；远处（geond）" }
+    ]
+  },
+  {
+    "word": "bike",
+    "valid": true,
+    "phonetic": "/baɪk/",
+    "definition": "自行车；摩托车",
+    "definition_en": "a bicycle or motorcycle",
+    "segments": [
+      { "text": "bike", "type": "root", "phon": "baɪk", "meaning": "自行车" }
+    ]
+  },
+  {
+    "word": "binding",
+    "valid": true,
+    "phonetic": "/ˈbaɪndɪŋ/",
+    "definition": "捆绑的；有约束力的；装订",
+    "definition_en": "obligatory; the act of fastening",
+    "segments": [
+      { "text": "bind", "type": "root", "phon": "baɪnd", "meaning": "捆绑；束缚" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/名词化" }
+    ]
+  },
+  {
+    "word": "biologists",
+    "valid": true,
+    "phonetic": "/baɪˈɒlədʒɪsts/",
+    "definition": "生物学家（复数）",
+    "definition_en": "scientists who study living things",
+    "segments": [
+      { "text": "bio", "type": "root", "phon": "baɪ", "meaning": "生命" },
+      { "text": "log", "type": "root", "phon": "ˈɒlə", "meaning": "学科；论述（logos=言/学）" },
+      { "text": "ist", "type": "suffix", "phon": "dʒɪst", "meaning": "从事……的人" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "biology",
+    "valid": true,
+    "phonetic": "/baɪˈɒlədʒi/",
+    "definition": "生物学",
+    "definition_en": "the study of living organisms",
+    "segments": [
+      { "text": "bio", "type": "root", "phon": "baɪ", "meaning": "生命" },
+      { "text": "log", "type": "root", "phon": "ˈɒlə", "meaning": "学科；论述（logos=言/学）" },
+      { "text": "y", "type": "suffix", "phon": "dʒi", "meaning": "名词化（学科）" }
+    ]
+  },
+  {
+    "word": "birth",
+    "valid": true,
+    "phonetic": "/bɜːθ/",
+    "definition": "出生；诞生",
+    "definition_en": "the act of being born",
+    "segments": [
+      { "text": "birth", "type": "root", "phon": "bɜːθ", "meaning": "出生" }
+    ]
+  },
+  {
+    "word": "births",
+    "valid": true,
+    "phonetic": "/bɜːθs/",
+    "definition": "出生；诞生（复数）",
+    "definition_en": "instances of being born",
+    "segments": [
+      { "text": "birth", "type": "root", "phon": "bɜːθ", "meaning": "出生" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "bitter",
+    "valid": true,
+    "phonetic": "/ˈbɪtə/",
+    "definition": "苦的；痛苦的；尖刻的",
+    "definition_en": "having a sharp, unpleasant taste; resentful",
+    "segments": [
+      { "text": "bitter", "type": "root", "phon": "ˈbɪtə", "meaning": "苦的" }
+    ]
+  },
+  {
+    "word": "blackberries",
+    "valid": true,
+    "phonetic": "/ˈblækbəriz/",
+    "definition": "黑莓（复数）",
+    "definition_en": "dark edible berries of the bramble",
+    "segments": [
+      { "text": "black", "type": "root", "phon": "ˈblæk", "meaning": "黑色的" },
+      { "text": "berri", "type": "root", "phon": "bər", "meaning": "浆果（berry）" },
+      { "text": "es", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "blackberry",
+    "valid": true,
+    "phonetic": "/ˈblækbəri/",
+    "definition": "黑莓",
+    "definition_en": "a dark edible berry of the bramble",
+    "segments": [
+      { "text": "black", "type": "root", "phon": "ˈblæk", "meaning": "黑色的" },
+      { "text": "berry", "type": "root", "phon": "bəri", "meaning": "浆果" }
+    ]
+  },
+  {
+    "word": "blamed",
+    "valid": true,
+    "phonetic": "/bleɪmd/",
+    "definition": "责备；归咎（过去式）",
+    "definition_en": "held responsible for a fault",
+    "segments": [
+      { "text": "blame", "type": "root", "phon": "bleɪm", "meaning": "责备；归咎" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

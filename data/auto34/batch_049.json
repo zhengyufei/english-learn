@@ -1,0 +1,357 @@
+[
+  {
+    "word": "hauling",
+    "valid": true,
+    "phonetic": "/ˈhɔːlɪŋ/",
+    "definition": "拖，拉",
+    "definition_en": "pulling or dragging with effort",
+    "segments": [
+      { "text": "haul", "type": "root", "phon": "hɔːl", "meaning": "拖，拉" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "hawsers",
+    "valid": true,
+    "phonetic": "/ˈhɔːzəz/",
+    "definition": "粗缆绳，系船索",
+    "definition_en": "thick ropes or cables for mooring ships",
+    "segments": [
+      { "text": "hawser", "type": "root", "phon": "ˈhɔːzə", "meaning": "缆绳，系船索" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hazard",
+    "valid": true,
+    "phonetic": "/ˈhæzəd/",
+    "definition": "危险，危害",
+    "definition_en": "a danger or risk",
+    "segments": [
+      { "text": "hazard", "type": "root", "phon": "ˈhæzəd", "meaning": "危险，危害" }
+    ]
+  },
+  {
+    "word": "hazards",
+    "valid": true,
+    "phonetic": "/ˈhæzədz/",
+    "definition": "危险，危害（复数）",
+    "definition_en": "dangers or risks",
+    "segments": [
+      { "text": "hazard", "type": "root", "phon": "ˈhæzəd", "meaning": "危险，危害" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "headed",
+    "valid": true,
+    "phonetic": "/ˈhedɪd/",
+    "definition": "朝向，带头；有标题的",
+    "definition_en": "moved towards; having a heading",
+    "segments": [
+      { "text": "head", "type": "root", "phon": "hed", "meaning": "头，朝向" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "headlight",
+    "valid": true,
+    "phonetic": "/ˈhedlaɪt/",
+    "definition": "车前灯",
+    "definition_en": "a main light at the front of a vehicle",
+    "segments": [
+      { "text": "head", "type": "root", "phon": "hed", "meaning": "头，前部" },
+      { "text": "light", "type": "root", "phon": "laɪt", "meaning": "灯，光" }
+    ]
+  },
+  {
+    "word": "headlights",
+    "valid": true,
+    "phonetic": "/ˈhedlaɪts/",
+    "definition": "车前灯（复数）",
+    "definition_en": "the main lights at the front of a vehicle",
+    "segments": [
+      { "text": "head", "type": "root", "phon": "hed", "meaning": "头，前部" },
+      { "text": "light", "type": "root", "phon": "laɪt", "meaning": "灯，光" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "heads",
+    "valid": true,
+    "phonetic": "/hedz/",
+    "definition": "头（复数）；朝向",
+    "definition_en": "heads; moves towards",
+    "segments": [
+      { "text": "head", "type": "root", "phon": "hed", "meaning": "头" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "heady",
+    "valid": true,
+    "phonetic": "/ˈhedi/",
+    "definition": "令人陶醉的，使人兴奋的",
+    "definition_en": "intoxicating or exhilarating",
+    "segments": [
+      { "text": "head", "type": "root", "phon": "hed", "meaning": "头" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "healthier",
+    "valid": true,
+    "phonetic": "/ˈhelθiə/",
+    "definition": "更健康的",
+    "definition_en": "more healthy",
+    "segments": [
+      { "text": "health", "type": "root", "phon": "helθ", "meaning": "健康" },
+      { "text": "i", "type": "connector", "phon": "i", "meaning": "连接（y变i）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "healthy",
+    "valid": true,
+    "phonetic": "/ˈhelθi/",
+    "definition": "健康的",
+    "definition_en": "in good health",
+    "segments": [
+      { "text": "health", "type": "root", "phon": "helθ", "meaning": "健康" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "heaped",
+    "valid": true,
+    "phonetic": "/hiːpt/",
+    "definition": "堆积，堆满",
+    "definition_en": "piled up in a heap",
+    "segments": [
+      { "text": "heap", "type": "root", "phon": "hiːp", "meaning": "堆" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "heat",
+    "valid": true,
+    "phonetic": "/hiːt/",
+    "definition": "热，热量",
+    "definition_en": "warmth or high temperature",
+    "segments": [
+      { "text": "heat", "type": "root", "phon": "hiːt", "meaning": "热" }
+    ]
+  },
+  {
+    "word": "heath",
+    "valid": true,
+    "phonetic": "/hiːθ/",
+    "definition": "荒野，石南丛生的荒地",
+    "definition_en": "an area of open uncultivated land",
+    "segments": [
+      { "text": "heath", "type": "root", "phon": "hiːθ", "meaning": "荒野" }
+    ]
+  },
+  {
+    "word": "heaved",
+    "valid": true,
+    "phonetic": "/hiːvd/",
+    "definition": "（用力）举起，抛，起伏",
+    "definition_en": "lifted or threw with effort",
+    "segments": [
+      { "text": "heav", "type": "root", "phon": "hiːv", "meaning": "举起，抛" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "heights",
+    "valid": true,
+    "phonetic": "/haɪts/",
+    "definition": "高度，高处（复数）",
+    "definition_en": "high places or measures of how high",
+    "segments": [
+      { "text": "height", "type": "root", "phon": "haɪt", "meaning": "高度" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "helicopters",
+    "valid": true,
+    "phonetic": "/ˈhelɪkɒptəz/",
+    "definition": "直升机（复数）",
+    "definition_en": "aircraft with rotating overhead blades",
+    "segments": [
+      { "text": "helico", "type": "root", "phon": "ˈhelɪkəʊ", "meaning": "螺旋" },
+      { "text": "pter", "type": "root", "phon": "ptə", "meaning": "翼，翅膀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hell",
+    "valid": true,
+    "phonetic": "/hel/",
+    "definition": "地狱",
+    "definition_en": "a place of evil or torment",
+    "segments": [
+      { "text": "hell", "type": "root", "phon": "hel", "meaning": "地狱" }
+    ]
+  },
+  {
+    "word": "hence",
+    "valid": true,
+    "phonetic": "/hens/",
+    "definition": "因此，从此",
+    "definition_en": "for this reason; from now",
+    "segments": [
+      { "text": "hence", "type": "root", "phon": "hens", "meaning": "因此" }
+    ]
+  },
+  {
+    "word": "hens",
+    "valid": true,
+    "phonetic": "/henz/",
+    "definition": "母鸡（复数）",
+    "definition_en": "female chickens",
+    "segments": [
+      { "text": "hen", "type": "root", "phon": "hen", "meaning": "母鸡" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hep",
+    "valid": false,
+    "reason": "俚语/拟声片段，非新概念正式词汇，疑为OCR噪声"
+  },
+  {
+    "word": "herds",
+    "valid": true,
+    "phonetic": "/hɜːdz/",
+    "definition": "兽群，牧群（复数）",
+    "definition_en": "groups of animals",
+    "segments": [
+      { "text": "herd", "type": "root", "phon": "hɜːd", "meaning": "兽群" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "heretics",
+    "valid": true,
+    "phonetic": "/ˈherətɪks/",
+    "definition": "异端者，异教徒（复数）",
+    "definition_en": "people holding beliefs against orthodoxy",
+    "segments": [
+      { "text": "heret", "type": "root", "phon": "ˈherət", "meaning": "选择（异端，源自希腊语hairesis）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的人/相关的" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hermit",
+    "valid": true,
+    "phonetic": "/ˈhɜːmɪt/",
+    "definition": "隐士，隐居者",
+    "definition_en": "a person living in solitude",
+    "segments": [
+      { "text": "hermit", "type": "root", "phon": "ˈhɜːmɪt", "meaning": "隐士（源自希腊语erēmos荒漠）" }
+    ]
+  },
+  {
+    "word": "heroine",
+    "valid": true,
+    "phonetic": "/ˈherəʊɪn/",
+    "definition": "女英雄，女主角",
+    "definition_en": "a female hero or chief female character",
+    "segments": [
+      { "text": "hero", "type": "root", "phon": "ˈherəʊ", "meaning": "英雄" },
+      { "text": "ine", "type": "suffix", "phon": "ɪn", "meaning": "阴性后缀" }
+    ]
+  },
+  {
+    "word": "herring",
+    "valid": true,
+    "phonetic": "/ˈherɪŋ/",
+    "definition": "鲱鱼",
+    "definition_en": "a silvery sea fish",
+    "segments": [
+      { "text": "herring", "type": "root", "phon": "ˈherɪŋ", "meaning": "鲱鱼" }
+    ]
+  },
+  {
+    "word": "hey",
+    "valid": true,
+    "phonetic": "/heɪ/",
+    "definition": "嘿（招呼或引起注意）",
+    "definition_en": "an exclamation to attract attention",
+    "segments": [
+      { "text": "hey", "type": "root", "phon": "heɪ", "meaning": "嘿（感叹词）" }
+    ]
+  },
+  {
+    "word": "hierarchies",
+    "valid": true,
+    "phonetic": "/ˈhaɪərɑːkiz/",
+    "definition": "等级制度，层级（复数）",
+    "definition_en": "systems of ranks or levels",
+    "segments": [
+      { "text": "hier", "type": "root", "phon": "ˈhaɪə", "meaning": "神圣的（希腊语hieros）" },
+      { "text": "arch", "type": "root", "phon": "ɑːk", "meaning": "统治，首领" },
+      { "text": "ie", "type": "connector", "phon": "i", "meaning": "连接（y变ie）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "highest",
+    "valid": true,
+    "phonetic": "/ˈhaɪɪst/",
+    "definition": "最高的",
+    "definition_en": "most high",
+    "segments": [
+      { "text": "high", "type": "root", "phon": "haɪ", "meaning": "高" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级" }
+    ]
+  },
+  {
+    "word": "hilarious",
+    "valid": true,
+    "phonetic": "/hɪˈleəriəs/",
+    "definition": "极其滑稽的，令人捧腹的",
+    "definition_en": "extremely funny",
+    "segments": [
+      { "text": "hilar", "type": "root", "phon": "hɪˈleər", "meaning": "欢乐的（拉丁语hilaris）" },
+      { "text": "i", "type": "connector", "phon": "i", "meaning": "连接元音" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "充满……的（形容词）" }
+    ]
+  },
+  {
+    "word": "hips",
+    "valid": true,
+    "phonetic": "/hɪps/",
+    "definition": "臀部，髋部（复数）",
+    "definition_en": "the parts of the body at the sides above the legs",
+    "segments": [
+      { "text": "hip", "type": "root", "phon": "hɪp", "meaning": "臀部，髋" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "hire",
+    "valid": true,
+    "phonetic": "/ˈhaɪə/",
+    "definition": "租用，雇用",
+    "definition_en": "to employ or rent for payment",
+    "segments": [
+      { "text": "hire", "type": "root", "phon": "ˈhaɪə", "meaning": "租用，雇用" }
+    ]
+  },
+  {
+    "word": "hiring",
+    "valid": true,
+    "phonetic": "/ˈhaɪərɪŋ/",
+    "definition": "租用，雇用（进行时）",
+    "definition_en": "employing or renting",
+    "segments": [
+      { "text": "hir", "type": "root", "phon": "ˈhaɪə", "meaning": "租用，雇用" },
+      { "text": "ing", "type": "suffix", "phon": "rɪŋ", "meaning": "现在分词" }
+    ]
+  }
+]

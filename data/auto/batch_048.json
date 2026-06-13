@@ -1,0 +1,308 @@
+[
+  {
+    "word": "tickets",
+    "valid": true,
+    "phonetic": "/ˈtɪkɪts/",
+    "definition": "票；入场券（复数）",
+    "definition_en": "tickets (plural)",
+    "segments": [
+      { "text": "ticket", "type": "root", "phon": "ˈtɪkɪt", "meaning": "票" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tics",
+    "valid": true,
+    "phonetic": "/tɪks/",
+    "definition": "抽搐；痉挛（复数）",
+    "definition_en": "tics (plural)",
+    "segments": [
+      { "text": "tic", "type": "root", "phon": "tɪk", "meaning": "抽搐" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tidy",
+    "valid": true,
+    "phonetic": "/ˈtaɪdi/",
+    "definition": "整洁的",
+    "definition_en": "neat and orderly",
+    "segments": [
+      { "text": "tidy", "type": "root", "phon": "ˈtaɪdi", "meaning": "整洁的" }
+    ]
+  },
+  {
+    "word": "tie",
+    "valid": true,
+    "phonetic": "/taɪ/",
+    "definition": "领带；系，捆",
+    "definition_en": "necktie; to fasten",
+    "segments": [
+      { "text": "tie", "type": "root", "phon": "taɪ", "meaning": "领带；系" }
+    ]
+  },
+  {
+    "word": "tied",
+    "valid": true,
+    "phonetic": "/taɪd/",
+    "definition": "系；捆（过去式）",
+    "definition_en": "tied (past tense)",
+    "segments": [
+      { "text": "tie", "type": "root", "phon": "taɪ", "meaning": "系，捆" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "ties",
+    "valid": true,
+    "phonetic": "/taɪz/",
+    "definition": "领带；纽带（复数）",
+    "definition_en": "ties (plural)",
+    "segments": [
+      { "text": "tie", "type": "root", "phon": "taɪ", "meaning": "领带；纽带" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "till",
+    "valid": true,
+    "phonetic": "/tɪl/",
+    "definition": "直到",
+    "definition_en": "until",
+    "segments": [
+      { "text": "till", "type": "root", "phon": "tɪl", "meaning": "直到" }
+    ]
+  },
+  {
+    "word": "time",
+    "valid": true,
+    "phonetic": "/taɪm/",
+    "definition": "时间",
+    "definition_en": "time",
+    "segments": [
+      { "text": "time", "type": "root", "phon": "taɪm", "meaning": "时间" }
+    ]
+  },
+  {
+    "word": "times",
+    "valid": true,
+    "phonetic": "/taɪmz/",
+    "definition": "次数；倍（复数）",
+    "definition_en": "times (plural)",
+    "segments": [
+      { "text": "time", "type": "root", "phon": "taɪm", "meaning": "时间；次" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tin",
+    "valid": true,
+    "phonetic": "/tɪn/",
+    "definition": "锡；罐头",
+    "definition_en": "tin; can",
+    "segments": [
+      { "text": "tin", "type": "root", "phon": "tɪn", "meaning": "锡；罐头" }
+    ]
+  },
+  {
+    "word": "tins",
+    "valid": true,
+    "phonetic": "/tɪnz/",
+    "definition": "罐头（复数）",
+    "definition_en": "tins (plural)",
+    "segments": [
+      { "text": "tin", "type": "root", "phon": "tɪn", "meaning": "罐头" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tint",
+    "valid": true,
+    "phonetic": "/tɪnt/",
+    "definition": "色调；浅色",
+    "definition_en": "a shade of color",
+    "segments": [
+      { "text": "tint", "type": "root", "phon": "tɪnt", "meaning": "色调" }
+    ]
+  },
+  {
+    "word": "tired",
+    "valid": true,
+    "phonetic": "/ˈtaɪəd/",
+    "definition": "疲倦的",
+    "definition_en": "feeling weary",
+    "segments": [
+      { "text": "tire", "type": "root", "phon": "ˈtaɪə", "meaning": "使疲倦" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "形容词/过去分词" }
+    ]
+  },
+  {
+    "word": "tit",
+    "valid": true,
+    "phonetic": "/tɪt/",
+    "definition": "山雀（一种小鸟）",
+    "definition_en": "a small songbird",
+    "segments": [
+      { "text": "tit", "type": "root", "phon": "tɪt", "meaning": "山雀" }
+    ]
+  },
+  {
+    "word": "tobacco",
+    "valid": true,
+    "phonetic": "/təˈbækəʊ/",
+    "definition": "烟草",
+    "definition_en": "tobacco",
+    "segments": [
+      { "text": "tobacco", "type": "root", "phon": "təˈbækəʊ", "meaning": "烟草" }
+    ]
+  },
+  {
+    "word": "today",
+    "valid": true,
+    "phonetic": "/təˈdeɪ/",
+    "definition": "今天",
+    "definition_en": "today",
+    "segments": [
+      { "text": "to", "type": "prefix", "phon": "tə", "meaning": "在……" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "天" }
+    ]
+  },
+  {
+    "word": "toe",
+    "valid": true,
+    "phonetic": "/təʊ/",
+    "definition": "脚趾",
+    "definition_en": "toe",
+    "segments": [
+      { "text": "toe", "type": "root", "phon": "təʊ", "meaning": "脚趾" }
+    ]
+  },
+  {
+    "word": "together",
+    "valid": true,
+    "phonetic": "/təˈɡeðə/",
+    "definition": "一起",
+    "definition_en": "together",
+    "segments": [
+      { "text": "together", "type": "root", "phon": "təˈɡeðə", "meaning": "一起" }
+    ]
+  },
+  {
+    "word": "toilet",
+    "valid": true,
+    "phonetic": "/ˈtɔɪlɪt/",
+    "definition": "厕所；马桶",
+    "definition_en": "toilet",
+    "segments": [
+      { "text": "toilet", "type": "root", "phon": "ˈtɔɪlɪt", "meaning": "厕所" }
+    ]
+  },
+  {
+    "word": "told",
+    "valid": true,
+    "phonetic": "/təʊld/",
+    "definition": "告诉（过去式）",
+    "definition_en": "told (past tense of tell)",
+    "segments": [
+      { "text": "told", "type": "root", "phon": "təʊld", "meaning": "告诉（tell的过去式）" }
+    ]
+  },
+  {
+    "word": "tom",
+    "valid": false,
+    "reason": "专有名词/人名 (Tom)"
+  },
+  {
+    "word": "tomato",
+    "valid": true,
+    "phonetic": "/təˈmɑːtəʊ/",
+    "definition": "西红柿",
+    "definition_en": "tomato",
+    "segments": [
+      { "text": "tomato", "type": "root", "phon": "təˈmɑːtəʊ", "meaning": "西红柿" }
+    ]
+  },
+  {
+    "word": "tomatoes",
+    "valid": true,
+    "phonetic": "/təˈmɑːtəʊz/",
+    "definition": "西红柿（复数）",
+    "definition_en": "tomatoes (plural)",
+    "segments": [
+      { "text": "tomato", "type": "root", "phon": "təˈmɑːtəʊ", "meaning": "西红柿" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tome",
+    "valid": true,
+    "phonetic": "/təʊm/",
+    "definition": "大部头书；卷",
+    "definition_en": "a large heavy book",
+    "segments": [
+      { "text": "tome", "type": "root", "phon": "təʊm", "meaning": "大部头书" }
+    ]
+  },
+  {
+    "word": "tomorrow",
+    "valid": true,
+    "phonetic": "/təˈmɒrəʊ/",
+    "definition": "明天",
+    "definition_en": "tomorrow",
+    "segments": [
+      { "text": "to", "type": "prefix", "phon": "tə", "meaning": "在……" },
+      { "text": "morrow", "type": "root", "phon": "ˈmɒrəʊ", "meaning": "次日，早晨（古）" }
+    ]
+  },
+  {
+    "word": "tongue",
+    "valid": true,
+    "phonetic": "/tʌŋ/",
+    "definition": "舌头；语言",
+    "definition_en": "tongue; language",
+    "segments": [
+      { "text": "tongue", "type": "root", "phon": "tʌŋ", "meaning": "舌头" }
+    ]
+  },
+  {
+    "word": "tonight",
+    "valid": true,
+    "phonetic": "/təˈnaɪt/",
+    "definition": "今晚",
+    "definition_en": "tonight",
+    "segments": [
+      { "text": "to", "type": "prefix", "phon": "tə", "meaning": "在……" },
+      { "text": "night", "type": "root", "phon": "naɪt", "meaning": "夜晚" }
+    ]
+  },
+  {
+    "word": "too",
+    "valid": true,
+    "phonetic": "/tuː/",
+    "definition": "也；太",
+    "definition_en": "also; excessively",
+    "segments": [
+      { "text": "too", "type": "root", "phon": "tuː", "meaning": "也；太" }
+    ]
+  },
+  {
+    "word": "took",
+    "valid": true,
+    "phonetic": "/tʊk/",
+    "definition": "拿（过去式）",
+    "definition_en": "took (past tense of take)",
+    "segments": [
+      { "text": "took", "type": "root", "phon": "tʊk", "meaning": "拿（take的过去式）" }
+    ]
+  },
+  {
+    "word": "toot",
+    "valid": true,
+    "phonetic": "/tuːt/",
+    "definition": "嘟嘟声；按喇叭",
+    "definition_en": "to make a short sound with a horn",
+    "segments": [
+      { "text": "toot", "type": "root", "phon": "tuːt", "meaning": "嘟嘟声" }
+    ]
+  }
+]

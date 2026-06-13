@@ -1,0 +1,297 @@
+[
+  {
+    "word": "introduce",
+    "valid": true,
+    "phonetic": "/ˌɪntrəˈdjuːs/",
+    "definition": "介绍；引入",
+    "definition_en": "to present someone or bring something into use",
+    "segments": [
+      { "text": "intro", "type": "prefix", "phon": "ˌɪntrə", "meaning": "向内；在内" },
+      { "text": "duce", "type": "root", "phon": "ˈdjuːs", "meaning": "引导；带领" }
+    ]
+  },
+  {
+    "word": "introduced",
+    "valid": true,
+    "phonetic": "/ˌɪntrəˈdjuːst/",
+    "definition": "介绍了；引入了",
+    "definition_en": "past tense of introduce",
+    "segments": [
+      { "text": "intro", "type": "prefix", "phon": "ˌɪntrə", "meaning": "向内；在内" },
+      { "text": "duc", "type": "root", "phon": "ˈdjuːs", "meaning": "引导；带领" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "invite",
+    "valid": true,
+    "phonetic": "/ɪnˈvaɪt/",
+    "definition": "邀请",
+    "definition_en": "to ask someone to come or take part",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；朝向" },
+      { "text": "vite", "type": "root", "phon": "ˈvaɪt", "meaning": "召唤；请" }
+    ]
+  },
+  {
+    "word": "invited",
+    "valid": true,
+    "phonetic": "/ɪnˈvaɪtɪd/",
+    "definition": "邀请了",
+    "definition_en": "past tense of invite",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；朝向" },
+      { "text": "vit", "type": "root", "phon": "ˈvaɪt", "meaning": "召唤；请" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "ion",
+    "valid": true,
+    "phonetic": "/ˈaɪən/",
+    "definition": "离子",
+    "definition_en": "an electrically charged atom or molecule",
+    "segments": [
+      { "text": "ion", "type": "root", "phon": "ˈaɪən", "meaning": "离子" }
+    ]
+  },
+  {
+    "word": "italian",
+    "valid": true,
+    "phonetic": "/ɪˈtæliən/",
+    "definition": "意大利的；意大利人；意大利语",
+    "definition_en": "relating to Italy; an Italian person or language",
+    "segments": [
+      { "text": "ital", "type": "root", "phon": "ɪˈtæl", "meaning": "意大利" },
+      { "text": "ian", "type": "suffix", "phon": "iən", "meaning": "……的人；……的" }
+    ]
+  },
+  {
+    "word": "its",
+    "valid": true,
+    "phonetic": "/ɪts/",
+    "definition": "它的",
+    "definition_en": "belonging to it",
+    "segments": [
+      { "text": "it", "type": "root", "phon": "ɪt", "meaning": "它" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "所有格" }
+    ]
+  },
+  {
+    "word": "itself",
+    "valid": true,
+    "phonetic": "/ɪtˈself/",
+    "definition": "它自己",
+    "definition_en": "used to refer to a thing as the object of itself",
+    "segments": [
+      { "text": "it", "type": "root", "phon": "ɪt", "meaning": "它" },
+      { "text": "self", "type": "root", "phon": "ˈself", "meaning": "自身" }
+    ]
+  },
+  {
+    "word": "jam",
+    "valid": true,
+    "phonetic": "/dʒæm/",
+    "definition": "果酱",
+    "definition_en": "a sweet spread made from fruit and sugar",
+    "segments": [
+      { "text": "jam", "type": "root", "phon": "dʒæm", "meaning": "果酱" }
+    ]
+  },
+  {
+    "word": "jan",
+    "valid": false,
+    "reason": "proper name / abbreviation, not vocabulary"
+  },
+  {
+    "word": "january",
+    "valid": true,
+    "phonetic": "/ˈdʒænjuəri/",
+    "definition": "一月",
+    "definition_en": "the first month of the year",
+    "segments": [
+      { "text": "january", "type": "root", "phon": "ˈdʒænjuəri", "meaning": "一月" }
+    ]
+  },
+  {
+    "word": "japanese",
+    "valid": true,
+    "phonetic": "/ˌdʒæpəˈniːz/",
+    "definition": "日本的；日本人；日语",
+    "definition_en": "relating to Japan; a Japanese person or language",
+    "segments": [
+      { "text": "japan", "type": "root", "phon": "ˌdʒæpə", "meaning": "日本" },
+      { "text": "ese", "type": "suffix", "phon": "ˈniːz", "meaning": "……的人；……的语言" }
+    ]
+  },
+  {
+    "word": "jet",
+    "valid": true,
+    "phonetic": "/dʒet/",
+    "definition": "喷气式飞机；喷射",
+    "definition_en": "a fast aircraft; a stream of liquid or gas",
+    "segments": [
+      { "text": "jet", "type": "root", "phon": "dʒet", "meaning": "喷气式飞机" }
+    ]
+  },
+  {
+    "word": "job",
+    "valid": true,
+    "phonetic": "/dʒɒb/",
+    "definition": "工作",
+    "definition_en": "a paid position of regular employment",
+    "segments": [
+      { "text": "job", "type": "root", "phon": "dʒɒb", "meaning": "工作" }
+    ]
+  },
+  {
+    "word": "jobs",
+    "valid": true,
+    "phonetic": "/dʒɒbz/",
+    "definition": "工作（复数）",
+    "definition_en": "plural of job",
+    "segments": [
+      { "text": "job", "type": "root", "phon": "dʒɒb", "meaning": "工作" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "jocks",
+    "valid": false,
+    "reason": "OCR noise / not Book 1 vocabulary"
+  },
+  {
+    "word": "joke",
+    "valid": true,
+    "phonetic": "/dʒəʊk/",
+    "definition": "笑话；开玩笑",
+    "definition_en": "something said or done to cause amusement",
+    "segments": [
+      { "text": "joke", "type": "root", "phon": "dʒəʊk", "meaning": "笑话" }
+    ]
+  },
+  {
+    "word": "joking",
+    "valid": true,
+    "phonetic": "/ˈdʒəʊkɪŋ/",
+    "definition": "开玩笑（进行时）",
+    "definition_en": "present participle of joke",
+    "segments": [
+      { "text": "jok", "type": "root", "phon": "ˈdʒəʊk", "meaning": "笑话；开玩笑" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "july",
+    "valid": true,
+    "phonetic": "/dʒuˈlaɪ/",
+    "definition": "七月",
+    "definition_en": "the seventh month of the year",
+    "segments": [
+      { "text": "july", "type": "root", "phon": "dʒuˈlaɪ", "meaning": "七月" }
+    ]
+  },
+  {
+    "word": "jump",
+    "valid": true,
+    "phonetic": "/dʒʌmp/",
+    "definition": "跳",
+    "definition_en": "to push oneself off the ground into the air",
+    "segments": [
+      { "text": "jump", "type": "root", "phon": "dʒʌmp", "meaning": "跳" }
+    ]
+  },
+  {
+    "word": "jumped",
+    "valid": true,
+    "phonetic": "/dʒʌmpt/",
+    "definition": "跳了",
+    "definition_en": "past tense of jump",
+    "segments": [
+      { "text": "jump", "type": "root", "phon": "dʒʌmp", "meaning": "跳" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "jumping",
+    "valid": true,
+    "phonetic": "/ˈdʒʌmpɪŋ/",
+    "definition": "跳（进行时）",
+    "definition_en": "present participle of jump",
+    "segments": [
+      { "text": "jump", "type": "root", "phon": "ˈdʒʌmp", "meaning": "跳" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "june",
+    "valid": true,
+    "phonetic": "/dʒuːn/",
+    "definition": "六月",
+    "definition_en": "the sixth month of the year",
+    "segments": [
+      { "text": "june", "type": "root", "phon": "dʒuːn", "meaning": "六月" }
+    ]
+  },
+  {
+    "word": "just",
+    "valid": true,
+    "phonetic": "/dʒʌst/",
+    "definition": "刚刚；只是；公正的",
+    "definition_en": "exactly; only; fair",
+    "segments": [
+      { "text": "just", "type": "root", "phon": "dʒʌst", "meaning": "刚刚；只是" }
+    ]
+  },
+  {
+    "word": "kan",
+    "valid": false,
+    "reason": "OCR noise / not a standalone word"
+  },
+  {
+    "word": "kat",
+    "valid": false,
+    "reason": "proper name / OCR noise, not vocabulary"
+  },
+  {
+    "word": "keen",
+    "valid": true,
+    "phonetic": "/kiːn/",
+    "definition": "热衷的；敏锐的",
+    "definition_en": "eager; sharp or quick to understand",
+    "segments": [
+      { "text": "keen", "type": "root", "phon": "kiːn", "meaning": "热衷的；敏锐的" }
+    ]
+  },
+  {
+    "word": "keep",
+    "valid": true,
+    "phonetic": "/kiːp/",
+    "definition": "保持；保留",
+    "definition_en": "to have or retain possession of",
+    "segments": [
+      { "text": "keep", "type": "root", "phon": "kiːp", "meaning": "保持；保留" }
+    ]
+  },
+  {
+    "word": "keeping",
+    "valid": true,
+    "phonetic": "/ˈkiːpɪŋ/",
+    "definition": "保持（进行时）",
+    "definition_en": "present participle of keep",
+    "segments": [
+      { "text": "keep", "type": "root", "phon": "ˈkiːp", "meaning": "保持；保留" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "kettle",
+    "valid": true,
+    "phonetic": "/ˈketl/",
+    "definition": "水壶",
+    "definition_en": "a container with a lid and spout for boiling water",
+    "segments": [
+      { "text": "kettle", "type": "root", "phon": "ˈketl", "meaning": "水壶" }
+    ]
+  }
+]

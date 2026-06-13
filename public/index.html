@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>词根单词本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="title-row">
+      <h1>词根单词本</h1>
+      <span id="counts" class="counts"></span>
+    </div>
+    <div class="legend">
+      <span class="chip prefix">前缀</span>
+      <span class="chip root">词根</span>
+      <span class="chip suffix">后缀</span>
+      <span class="chip connector">连接</span>
+      <span class="hint">· 多个词根用不同颜色区分</span>
+    </div>
+  </header>
+
+  <!-- 过滤区 -->
+  <div class="filters">
+    <input id="q" type="text" placeholder="搜单词…" autocomplete="off" />
+    <input id="frag" type="text" placeholder="按片段过滤，如 port" autocomplete="off" />
+    <select id="type">
+      <option value="">全部类型</option>
+      <option value="prefix">含前缀</option>
+      <option value="root">含词根</option>
+      <option value="suffix">含后缀</option>
+      <option value="connector">含连接</option>
+    </select>
+    <div class="status-group" id="status">
+      <button data-v="all" class="active">全部</button>
+      <button data-v="done">已拆解</button>
+      <button data-v="pending">待拆解</button>
+    </div>
+    <button id="clearBtn" class="ghost">清除</button>
+  </div>
+
+  <main>
+    <aside class="sidebar">
+      <h4>按词根快速过滤 <span class="muted" id="rootCount"></span></h4>
+      <div id="rootChips" class="root-chips"></div>
+    </aside>
+    <section id="list" class="list"></section>
+    <section id="detail" class="detail"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,405 @@
+[
+  {
+    "word": "underwear",
+    "valid": true,
+    "phonetic": "/ˈʌndəweə/",
+    "definition": "内衣",
+    "definition_en": "clothing worn under other clothes, next to the skin",
+    "segments": [
+      { "text": "under", "type": "prefix", "phon": "ˈʌndə", "meaning": "在…下面" },
+      { "text": "wear", "type": "root", "phon": "weə", "meaning": "穿着；衣物" }
+    ]
+  },
+  {
+    "word": "undetected",
+    "valid": true,
+    "phonetic": "/ˌʌndɪˈtektɪd/",
+    "definition": "未被察觉的",
+    "definition_en": "not noticed or discovered",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "去除；向下" },
+      { "text": "tect", "type": "root", "phon": "tekt", "meaning": "覆盖（探测的词根）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词；被…的" }
+    ]
+  },
+  {
+    "word": "undignified",
+    "valid": true,
+    "phonetic": "/ʌnˈdɪɡnɪfaɪd/",
+    "definition": "有失尊严的；不庄重的",
+    "definition_en": "lacking dignity; not appropriately serious or proper",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；无" },
+      { "text": "dign", "type": "root", "phon": "ˈdɪɡn", "meaning": "尊贵（dign=值得）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "fied", "type": "suffix", "phon": "faɪd", "meaning": "使成为…的" }
+    ]
+  },
+  {
+    "word": "undoing",
+    "valid": true,
+    "phonetic": "/ʌnˈduːɪŋ/",
+    "definition": "毁灭（的原因）；解开",
+    "definition_en": "the cause of someone's ruin; the act of reversing something",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "相反动作；解除" },
+      { "text": "do", "type": "root", "phon": "duː", "meaning": "做" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词；进行" }
+    ]
+  },
+  {
+    "word": "undoubtedly",
+    "valid": true,
+    "phonetic": "/ʌnˈdaʊtɪdli/",
+    "definition": "毫无疑问地",
+    "definition_en": "without any doubt; certainly",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；无" },
+      { "text": "doubt", "type": "root", "phon": "daʊt", "meaning": "怀疑" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "undue",
+    "valid": true,
+    "phonetic": "/ʌnˈdjuː/",
+    "definition": "过度的；不适当的",
+    "definition_en": "excessive or inappropriate",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "due", "type": "root", "phon": "djuː", "meaning": "应有的；适当的" }
+    ]
+  },
+  {
+    "word": "undulating",
+    "valid": true,
+    "phonetic": "/ˈʌndjʊleɪtɪŋ/",
+    "definition": "起伏的；波动的",
+    "definition_en": "moving or shaped in smooth wavelike motions",
+    "segments": [
+      { "text": "undul", "type": "root", "phon": "ˈʌndjʊl", "meaning": "波浪（und=波）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行；形容词" }
+    ]
+  },
+  {
+    "word": "unduly",
+    "valid": true,
+    "phonetic": "/ʌnˈdjuːli/",
+    "definition": "过度地；不适当地",
+    "definition_en": "to an unwarranted degree; excessively",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "du", "type": "root", "phon": "djuː", "meaning": "应有的；适当的（due）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "unexpected",
+    "valid": true,
+    "phonetic": "/ˌʌnɪkˈspektɪd/",
+    "definition": "意外的；未预料到的",
+    "definition_en": "not anticipated; surprising",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "pect", "type": "root", "phon": "ˈspekt", "meaning": "看（spect=看）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词；被…的" }
+    ]
+  },
+  {
+    "word": "unfailing",
+    "valid": true,
+    "phonetic": "/ʌnˈfeɪlɪŋ/",
+    "definition": "不衰竭的；可靠的",
+    "definition_en": "reliable and constant; never running short",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；无" },
+      { "text": "fail", "type": "root", "phon": "feɪl", "meaning": "失败；衰竭" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "unfair",
+    "valid": true,
+    "phonetic": "/ʌnˈfeə/",
+    "definition": "不公平的",
+    "definition_en": "not just or equitable",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "fair", "type": "root", "phon": "feə", "meaning": "公平的" }
+    ]
+  },
+  {
+    "word": "unfinished",
+    "valid": true,
+    "phonetic": "/ʌnˈfɪnɪʃt/",
+    "definition": "未完成的",
+    "definition_en": "not completed",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "finish", "type": "root", "phon": "ˈfɪnɪʃ", "meaning": "完成" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去分词；…的" }
+    ]
+  },
+  {
+    "word": "unforeseen",
+    "valid": true,
+    "phonetic": "/ˌʌnfɔːˈsiːn/",
+    "definition": "未预见到的",
+    "definition_en": "not anticipated or predicted",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "fore", "type": "prefix", "phon": "fɔː", "meaning": "预先；前" },
+      { "text": "seen", "type": "root", "phon": "siːn", "meaning": "看见（see的过去分词）" }
+    ]
+  },
+  {
+    "word": "unforgivable",
+    "valid": true,
+    "phonetic": "/ˌʌnfəˈɡɪvəbl/",
+    "definition": "不可原谅的",
+    "definition_en": "too bad to be forgiven",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "for", "type": "prefix", "phon": "fə", "meaning": "完全；彻底" },
+      { "text": "giv", "type": "root", "phon": "ˈɡɪv", "meaning": "给（give）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "unfortunate",
+    "valid": true,
+    "phonetic": "/ʌnˈfɔːtʃənət/",
+    "definition": "不幸的",
+    "definition_en": "having or marked by bad luck",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "fortun", "type": "root", "phon": "ˈfɔːtʃən", "meaning": "运气（fortun=命运）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "unfortunately",
+    "valid": true,
+    "phonetic": "/ʌnˈfɔːtʃənətli/",
+    "definition": "不幸地；遗憾地",
+    "definition_en": "regrettably; by bad luck",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "fortun", "type": "root", "phon": "ˈfɔːtʃən", "meaning": "运气（fortun=命运）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "unharmed",
+    "valid": true,
+    "phonetic": "/ʌnˈhɑːmd/",
+    "definition": "未受伤害的",
+    "definition_en": "not hurt or damaged",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "harm", "type": "root", "phon": "hɑːm", "meaning": "伤害" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词；…的" }
+    ]
+  },
+  {
+    "word": "unimportant",
+    "valid": true,
+    "phonetic": "/ˌʌnɪmˈpɔːtənt/",
+    "definition": "不重要的",
+    "definition_en": "not important; insignificant",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "进入；向内" },
+      { "text": "port", "type": "root", "phon": "ˈpɔːt", "meaning": "携带（port=运）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "uninhabited",
+    "valid": true,
+    "phonetic": "/ˌʌnɪnˈhæbɪtɪd/",
+    "definition": "无人居住的",
+    "definition_en": "having no inhabitants; not lived in",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；无" },
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在…内" },
+      { "text": "habit", "type": "root", "phon": "ˈhæbɪt", "meaning": "居住（habit=住）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "…的" }
+    ]
+  },
+  {
+    "word": "unintelligible",
+    "valid": true,
+    "phonetic": "/ˌʌnɪnˈtelɪdʒəbl/",
+    "definition": "无法理解的；难懂的",
+    "definition_en": "impossible to understand",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；无" },
+      { "text": "intel", "type": "prefix", "phon": "ɪnˈtel", "meaning": "在…之间（inter的变体）" },
+      { "text": "lig", "type": "root", "phon": "ɪdʒ", "meaning": "选择；读（leg/lig=选/读）" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "unintentionally",
+    "valid": true,
+    "phonetic": "/ˌʌnɪnˈtenʃənəli/",
+    "definition": "无意地；非故意地",
+    "definition_en": "not done on purpose; accidentally",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内" },
+      { "text": "tent", "type": "root", "phon": "ˈten", "meaning": "伸展（tent=伸）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "uninvited",
+    "valid": true,
+    "phonetic": "/ˌʌnɪnˈvaɪtɪd/",
+    "definition": "未受邀请的",
+    "definition_en": "not invited",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内" },
+      { "text": "vit", "type": "root", "phon": "ˈvaɪt", "meaning": "邀请（vit=邀）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "…的" }
+    ]
+  },
+  {
+    "word": "uniquely",
+    "valid": true,
+    "phonetic": "/juːˈniːkli/",
+    "definition": "独特地；唯一地",
+    "definition_en": "in a way that is unlike anything else",
+    "segments": [
+      { "text": "uni", "type": "prefix", "phon": "juːˈniː", "meaning": "一；单一" },
+      { "text": "que", "type": "suffix", "phon": "k", "meaning": "形容词后缀（unique）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "universal",
+    "valid": true,
+    "phonetic": "/ˌjuːnɪˈvɜːsl/",
+    "definition": "普遍的；通用的",
+    "definition_en": "applicable to all; affecting everyone",
+    "segments": [
+      { "text": "uni", "type": "prefix", "phon": "ˌjuːnɪ", "meaning": "一；统一" },
+      { "text": "vers", "type": "root", "phon": "ˈvɜːs", "meaning": "转（vers=转向）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "universities",
+    "valid": true,
+    "phonetic": "/ˌjuːnɪˈvɜːsətiz/",
+    "definition": "大学（复数）",
+    "definition_en": "institutions of higher education (plural)",
+    "segments": [
+      { "text": "uni", "type": "prefix", "phon": "ˌjuːnɪ", "meaning": "一；统一" },
+      { "text": "vers", "type": "root", "phon": "ˈvɜːs", "meaning": "转（vers=转向）" },
+      { "text": "iti", "type": "suffix", "phon": "əti", "meaning": "名词后缀（-ity）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "unjust",
+    "valid": true,
+    "phonetic": "/ʌnˈdʒʌst/",
+    "definition": "不公正的",
+    "definition_en": "not fair or just",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "just", "type": "root", "phon": "dʒʌst", "meaning": "公正的（just=正）" }
+    ]
+  },
+  {
+    "word": "unlike",
+    "valid": true,
+    "phonetic": "/ʌnˈlaɪk/",
+    "definition": "不像；与…不同",
+    "definition_en": "different from; not similar to",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "like", "type": "root", "phon": "laɪk", "meaning": "像；相似" }
+    ]
+  },
+  {
+    "word": "unlikely",
+    "valid": true,
+    "phonetic": "/ʌnˈlaɪkli/",
+    "definition": "不太可能的",
+    "definition_en": "not likely to happen or be true",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；非" },
+      { "text": "like", "type": "root", "phon": "ˈlaɪk", "meaning": "像；相似" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "unlimited",
+    "valid": true,
+    "phonetic": "/ʌnˈlɪmɪtɪd/",
+    "definition": "无限的",
+    "definition_en": "without any limits",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；无" },
+      { "text": "limit", "type": "root", "phon": "ˈlɪmɪt", "meaning": "限制" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "…的" }
+    ]
+  },
+  {
+    "word": "unlock",
+    "valid": true,
+    "phonetic": "/ʌnˈlɒk/",
+    "definition": "开锁；解开",
+    "definition_en": "to undo the lock of; to open",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "解除；相反动作" },
+      { "text": "lock", "type": "root", "phon": "lɒk", "meaning": "锁" }
+    ]
+  },
+  {
+    "word": "unlocking",
+    "valid": true,
+    "phonetic": "/ʌnˈlɒkɪŋ/",
+    "definition": "开锁；解开（进行）",
+    "definition_en": "the act of undoing a lock",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "解除；相反动作" },
+      { "text": "lock", "type": "root", "phon": "ˈlɒk", "meaning": "锁" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词；进行" }
+    ]
+  },
+  {
+    "word": "unmade",
+    "valid": true,
+    "phonetic": "/ʌnˈmeɪd/",
+    "definition": "未整理的；未做成的",
+    "definition_en": "not made or arranged; (of a bed) not tidied",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "made", "type": "root", "phon": "meɪd", "meaning": "做（make的过去分词）" }
+    ]
+  },
+  {
+    "word": "unopened",
+    "valid": true,
+    "phonetic": "/ʌnˈəʊpənd/",
+    "definition": "未打开的",
+    "definition_en": "not opened",
+    "segments": [
+      { "text": "un", "type": "prefix", "phon": "ʌn", "meaning": "不；未" },
+      { "text": "open", "type": "root", "phon": "ˈəʊpən", "meaning": "打开" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "…的" }
+    ]
+  }
+]

@@ -1,0 +1,294 @@
+[
+  { "word": "pars", "valid": false, "reason": "Latin word (not standalone English vocabulary), OCR fragment" },
+  {
+    "word": "party",
+    "valid": true,
+    "phonetic": "/ˈpɑːti/",
+    "definition": "聚会；政党",
+    "definition_en": "a social gathering; a political group",
+    "segments": [
+      { "text": "party", "type": "root", "phon": "ˈpɑːti", "meaning": "聚会；政党" }
+    ]
+  },
+  {
+    "word": "pass",
+    "valid": true,
+    "phonetic": "/pɑːs/",
+    "definition": "通过；传递",
+    "definition_en": "to move past; to hand over",
+    "segments": [
+      { "text": "pass", "type": "root", "phon": "pɑːs", "meaning": "通过；传递" }
+    ]
+  },
+  {
+    "word": "passed",
+    "valid": true,
+    "phonetic": "/pɑːst/",
+    "definition": "通过（过去式）",
+    "definition_en": "past tense of pass",
+    "segments": [
+      { "text": "pass", "type": "root", "phon": "pɑːs", "meaning": "通过；传递" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "passenger",
+    "valid": true,
+    "phonetic": "/ˈpæsɪndʒə/",
+    "definition": "乘客",
+    "definition_en": "a person travelling in a vehicle",
+    "segments": [
+      { "text": "passenger", "type": "root", "phon": "ˈpæsɪndʒə", "meaning": "乘客" }
+    ]
+  },
+  {
+    "word": "passengers",
+    "valid": true,
+    "phonetic": "/ˈpæsɪndʒəz/",
+    "definition": "乘客（复数）",
+    "definition_en": "plural of passenger",
+    "segments": [
+      { "text": "passenger", "type": "root", "phon": "ˈpæsɪndʒə", "meaning": "乘客" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "passport",
+    "valid": true,
+    "phonetic": "/ˈpɑːspɔːt/",
+    "definition": "护照",
+    "definition_en": "an official travel document",
+    "segments": [
+      { "text": "pass", "type": "root", "phon": "pɑːs", "meaning": "通过" },
+      { "text": "port", "type": "root", "phon": "pɔːt", "meaning": "港口；门" }
+    ]
+  },
+  {
+    "word": "passports",
+    "valid": true,
+    "phonetic": "/ˈpɑːspɔːts/",
+    "definition": "护照（复数）",
+    "definition_en": "plural of passport",
+    "segments": [
+      { "text": "pass", "type": "root", "phon": "pɑːs", "meaning": "通过" },
+      { "text": "port", "type": "root", "phon": "pɔːt", "meaning": "港口；门" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "past",
+    "valid": true,
+    "phonetic": "/pɑːst/",
+    "definition": "过去的；过去",
+    "definition_en": "time gone by; previous",
+    "segments": [
+      { "text": "past", "type": "root", "phon": "pɑːst", "meaning": "过去的；过去" }
+    ]
+  },
+  {
+    "word": "pattern",
+    "valid": true,
+    "phonetic": "/ˈpætən/",
+    "definition": "图案；模式",
+    "definition_en": "a repeated design or model",
+    "segments": [
+      { "text": "pattern", "type": "root", "phon": "ˈpætən", "meaning": "图案；模式" }
+    ]
+  },
+  {
+    "word": "pay",
+    "valid": true,
+    "phonetic": "/peɪ/",
+    "definition": "支付",
+    "definition_en": "to give money for goods or work",
+    "segments": [
+      { "text": "pay", "type": "root", "phon": "peɪ", "meaning": "支付" }
+    ]
+  },
+  {
+    "word": "pea",
+    "valid": true,
+    "phonetic": "/piː/",
+    "definition": "豌豆",
+    "definition_en": "a small round green seed eaten as a vegetable",
+    "segments": [
+      { "text": "pea", "type": "root", "phon": "piː", "meaning": "豌豆" }
+    ]
+  },
+  {
+    "word": "peach",
+    "valid": true,
+    "phonetic": "/piːtʃ/",
+    "definition": "桃子",
+    "definition_en": "a soft round juicy fruit",
+    "segments": [
+      { "text": "peach", "type": "root", "phon": "piːtʃ", "meaning": "桃子" }
+    ]
+  },
+  {
+    "word": "peaches",
+    "valid": true,
+    "phonetic": "/ˈpiːtʃɪz/",
+    "definition": "桃子（复数）",
+    "definition_en": "plural of peach",
+    "segments": [
+      { "text": "peach", "type": "root", "phon": "piːtʃ", "meaning": "桃子" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "pear",
+    "valid": true,
+    "phonetic": "/peə/",
+    "definition": "梨",
+    "definition_en": "a sweet fruit narrow at the top",
+    "segments": [
+      { "text": "pear", "type": "root", "phon": "peə", "meaning": "梨" }
+    ]
+  },
+  {
+    "word": "pears",
+    "valid": true,
+    "phonetic": "/peəz/",
+    "definition": "梨（复数）",
+    "definition_en": "plural of pear",
+    "segments": [
+      { "text": "pear", "type": "root", "phon": "peə", "meaning": "梨" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "peas",
+    "valid": true,
+    "phonetic": "/piːz/",
+    "definition": "豌豆（复数）",
+    "definition_en": "plural of pea",
+    "segments": [
+      { "text": "pea", "type": "root", "phon": "piː", "meaning": "豌豆" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "peat",
+    "valid": true,
+    "phonetic": "/piːt/",
+    "definition": "泥炭",
+    "definition_en": "partly decayed plant matter used as fuel",
+    "segments": [
+      { "text": "peat", "type": "root", "phon": "piːt", "meaning": "泥炭" }
+    ]
+  },
+  {
+    "word": "peculiar",
+    "valid": true,
+    "phonetic": "/pɪˈkjuːliə/",
+    "definition": "奇特的；特有的",
+    "definition_en": "strange; particular to something",
+    "segments": [
+      { "text": "peculiar", "type": "root", "phon": "pɪˈkjuːliə", "meaning": "奇特的；特有的" }
+    ]
+  },
+  {
+    "word": "pen",
+    "valid": true,
+    "phonetic": "/pen/",
+    "definition": "钢笔",
+    "definition_en": "an instrument for writing with ink",
+    "segments": [
+      { "text": "pen", "type": "root", "phon": "pen", "meaning": "钢笔" }
+    ]
+  },
+  {
+    "word": "pence",
+    "valid": true,
+    "phonetic": "/pens/",
+    "definition": "便士（penny 的复数）",
+    "definition_en": "plural of penny (British coin)",
+    "segments": [
+      { "text": "pence", "type": "root", "phon": "pens", "meaning": "便士" }
+    ]
+  },
+  {
+    "word": "pencil",
+    "valid": true,
+    "phonetic": "/ˈpensl/",
+    "definition": "铅笔",
+    "definition_en": "an instrument for writing with graphite",
+    "segments": [
+      { "text": "pencil", "type": "root", "phon": "ˈpensl", "meaning": "铅笔" }
+    ]
+  },
+  {
+    "word": "pencils",
+    "valid": true,
+    "phonetic": "/ˈpenslz/",
+    "definition": "铅笔（复数）",
+    "definition_en": "plural of pencil",
+    "segments": [
+      { "text": "pencil", "type": "root", "phon": "ˈpensl", "meaning": "铅笔" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "penny",
+    "valid": true,
+    "phonetic": "/ˈpeni/",
+    "definition": "便士；分",
+    "definition_en": "a small British or American coin",
+    "segments": [
+      { "text": "penny", "type": "root", "phon": "ˈpeni", "meaning": "便士；分" }
+    ]
+  },
+  {
+    "word": "pens",
+    "valid": true,
+    "phonetic": "/penz/",
+    "definition": "钢笔（复数）",
+    "definition_en": "plural of pen",
+    "segments": [
+      { "text": "pen", "type": "root", "phon": "pen", "meaning": "钢笔" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "people",
+    "valid": true,
+    "phonetic": "/ˈpiːpl/",
+    "definition": "人；人们",
+    "definition_en": "human beings in general",
+    "segments": [
+      { "text": "people", "type": "root", "phon": "ˈpiːpl", "meaning": "人；人们" }
+    ]
+  },
+  {
+    "word": "perhaps",
+    "valid": true,
+    "phonetic": "/pəˈhæps/",
+    "definition": "也许；可能",
+    "definition_en": "possibly; maybe",
+    "segments": [
+      { "text": "perhaps", "type": "root", "phon": "pəˈhæps", "meaning": "也许；可能" }
+    ]
+  },
+  {
+    "word": "person",
+    "valid": true,
+    "phonetic": "/ˈpɜːsn/",
+    "definition": "人；个人",
+    "definition_en": "an individual human being",
+    "segments": [
+      { "text": "person", "type": "root", "phon": "ˈpɜːsn", "meaning": "人；个人" }
+    ]
+  },
+  { "word": "pes", "valid": false, "reason": "Latin/anatomical term (foot), not standalone English vocabulary" },
+  {
+    "word": "phone",
+    "valid": true,
+    "phonetic": "/fəʊn/",
+    "definition": "电话",
+    "definition_en": "a device for speaking to people at a distance",
+    "segments": [
+      { "text": "phone", "type": "root", "phon": "fəʊn", "meaning": "电话" }
+    ]
+  }
+]

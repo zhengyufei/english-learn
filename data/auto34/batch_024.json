@@ -1,0 +1,363 @@
+[
+  {
+    "word": "courts",
+    "valid": true,
+    "phonetic": "/kɔːts/",
+    "definition": "法院；球场（复数）",
+    "definition_en": "courts (plural of court)",
+    "segments": [
+      { "text": "court", "type": "root", "phon": "kɔːt", "meaning": "法院；球场" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cousins",
+    "valid": true,
+    "phonetic": "/ˈkʌzɪnz/",
+    "definition": "堂（表）兄弟姐妹（复数）",
+    "definition_en": "cousins (plural)",
+    "segments": [
+      { "text": "cousin", "type": "root", "phon": "ˈkʌzɪn", "meaning": "堂（表）兄弟姐妹" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cowboy",
+    "valid": true,
+    "phonetic": "/ˈkaʊbɔɪ/",
+    "definition": "牛仔；牧牛人",
+    "definition_en": "cowboy",
+    "segments": [
+      { "text": "cow", "type": "root", "phon": "kaʊ", "meaning": "牛" },
+      { "text": "boy", "type": "root", "phon": "bɔɪ", "meaning": "男孩" }
+    ]
+  },
+  {
+    "word": "cowed",
+    "valid": true,
+    "phonetic": "/kaʊd/",
+    "definition": "被吓住的；被威吓的",
+    "definition_en": "intimidated; cowed",
+    "segments": [
+      { "text": "cow", "type": "root", "phon": "kaʊ", "meaning": "恐吓；使畏缩" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "crack",
+    "valid": true,
+    "phonetic": "/kræk/",
+    "definition": "裂缝；破裂；爆裂声",
+    "definition_en": "crack; split",
+    "segments": [
+      { "text": "crack", "type": "root", "phon": "kræk", "meaning": "裂缝；破裂" }
+    ]
+  },
+  {
+    "word": "craft",
+    "valid": true,
+    "phonetic": "/krɑːft/",
+    "definition": "工艺；手艺；船只",
+    "definition_en": "craft; skill",
+    "segments": [
+      { "text": "craft", "type": "root", "phon": "krɑːft", "meaning": "工艺；手艺" }
+    ]
+  },
+  {
+    "word": "cramped",
+    "valid": true,
+    "phonetic": "/kræmpt/",
+    "definition": "狭窄的；拥挤的",
+    "definition_en": "cramped; confined",
+    "segments": [
+      { "text": "cramp", "type": "root", "phon": "kræmp", "meaning": "挤压；束缚" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "crane",
+    "valid": true,
+    "phonetic": "/kreɪn/",
+    "definition": "起重机；鹤",
+    "definition_en": "crane",
+    "segments": [
+      { "text": "crane", "type": "root", "phon": "kreɪn", "meaning": "起重机；鹤" }
+    ]
+  },
+  {
+    "word": "crawled",
+    "valid": true,
+    "phonetic": "/krɔːld/",
+    "definition": "爬行（过去式）",
+    "definition_en": "crawled",
+    "segments": [
+      { "text": "crawl", "type": "root", "phon": "krɔːl", "meaning": "爬行" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "crawling",
+    "valid": true,
+    "phonetic": "/ˈkrɔːlɪŋ/",
+    "definition": "爬行（进行式）",
+    "definition_en": "crawling",
+    "segments": [
+      { "text": "crawl", "type": "root", "phon": "krɔːl", "meaning": "爬行" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行式/动名词" }
+    ]
+  },
+  {
+    "word": "craze",
+    "valid": true,
+    "phonetic": "/kreɪz/",
+    "definition": "狂热；时尚",
+    "definition_en": "craze; fad",
+    "segments": [
+      { "text": "craze", "type": "root", "phon": "kreɪz", "meaning": "狂热；时尚" }
+    ]
+  },
+  {
+    "word": "create",
+    "valid": true,
+    "phonetic": "/kriˈeɪt/",
+    "definition": "创造；创建",
+    "definition_en": "to create",
+    "segments": [
+      { "text": "cre", "type": "root", "phon": "kri", "meaning": "生长；产生（creare）" },
+      { "text": "ate", "type": "suffix", "phon": "ˈeɪt", "meaning": "使…（动词）" }
+    ]
+  },
+  {
+    "word": "creates",
+    "valid": true,
+    "phonetic": "/kriˈeɪts/",
+    "definition": "创造（第三人称单数）",
+    "definition_en": "creates",
+    "segments": [
+      { "text": "cre", "type": "root", "phon": "kri", "meaning": "生长；产生（creare）" },
+      { "text": "ate", "type": "suffix", "phon": "ˈeɪt", "meaning": "使…（动词）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "creative",
+    "valid": true,
+    "phonetic": "/kriˈeɪtɪv/",
+    "definition": "有创造力的；创造性的",
+    "definition_en": "creative",
+    "segments": [
+      { "text": "cre", "type": "root", "phon": "kri", "meaning": "生长；产生（creare）" },
+      { "text": "at", "type": "root", "phon": "eɪt", "meaning": "创造（动词词干）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "有…性质的（形容词）" }
+    ]
+  },
+  {
+    "word": "credit",
+    "valid": true,
+    "phonetic": "/ˈkredɪt/",
+    "definition": "信用；赊账；荣誉",
+    "definition_en": "credit",
+    "segments": [
+      { "text": "cred", "type": "root", "phon": "ˈkred", "meaning": "相信（credere）" },
+      { "text": "it", "type": "suffix", "phon": "ɪt", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "creditor",
+    "valid": true,
+    "phonetic": "/ˈkredɪtə/",
+    "definition": "债权人",
+    "definition_en": "creditor",
+    "segments": [
+      { "text": "cred", "type": "root", "phon": "ˈkred", "meaning": "相信（credere）" },
+      { "text": "it", "type": "suffix", "phon": "ɪt", "meaning": "名词词干" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "做…的人" }
+    ]
+  },
+  {
+    "word": "credulous",
+    "valid": true,
+    "phonetic": "/ˈkredjʊləs/",
+    "definition": "轻信的；易受骗的",
+    "definition_en": "credulous; gullible",
+    "segments": [
+      { "text": "cred", "type": "root", "phon": "ˈkred", "meaning": "相信（credere）" },
+      { "text": "ul", "type": "connector", "phon": "jʊl", "meaning": "连接成分" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "充满…的（形容词）" }
+    ]
+  },
+  {
+    "word": "creeping",
+    "valid": true,
+    "phonetic": "/ˈkriːpɪŋ/",
+    "definition": "蔓延的；爬行（进行式）",
+    "definition_en": "creeping",
+    "segments": [
+      { "text": "creep", "type": "root", "phon": "kriːp", "meaning": "爬行；蔓延" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行式/动名词" }
+    ]
+  },
+  {
+    "word": "crest",
+    "valid": true,
+    "phonetic": "/krest/",
+    "definition": "顶峰；冠；浪尖",
+    "definition_en": "crest; top",
+    "segments": [
+      { "text": "crest", "type": "root", "phon": "krest", "meaning": "顶峰；冠" }
+    ]
+  },
+  {
+    "word": "crests",
+    "valid": true,
+    "phonetic": "/krests/",
+    "definition": "顶峰；浪尖（复数）",
+    "definition_en": "crests",
+    "segments": [
+      { "text": "crest", "type": "root", "phon": "krest", "meaning": "顶峰；冠" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "crevasse",
+    "valid": true,
+    "phonetic": "/krɪˈvæs/",
+    "definition": "（冰川或地面的）裂隙",
+    "definition_en": "crevasse; deep crack",
+    "segments": [
+      { "text": "crevasse", "type": "root", "phon": "krɪˈvæs", "meaning": "裂隙；冰隙" }
+    ]
+  },
+  {
+    "word": "cricket",
+    "valid": true,
+    "phonetic": "/ˈkrɪkɪt/",
+    "definition": "板球；蟋蟀",
+    "definition_en": "cricket",
+    "segments": [
+      { "text": "cricket", "type": "root", "phon": "ˈkrɪkɪt", "meaning": "板球；蟋蟀" }
+    ]
+  },
+  {
+    "word": "crime",
+    "valid": true,
+    "phonetic": "/kraɪm/",
+    "definition": "罪行；犯罪",
+    "definition_en": "crime",
+    "segments": [
+      { "text": "crime", "type": "root", "phon": "kraɪm", "meaning": "罪行（crimen）" }
+    ]
+  },
+  {
+    "word": "criminal",
+    "valid": true,
+    "phonetic": "/ˈkrɪmɪnl/",
+    "definition": "罪犯；犯罪的",
+    "definition_en": "criminal",
+    "segments": [
+      { "text": "crimin", "type": "root", "phon": "ˈkrɪmɪn", "meaning": "罪行（crimen/crimin-）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "与…有关的（形容词/名词）" }
+    ]
+  },
+  {
+    "word": "criminals",
+    "valid": true,
+    "phonetic": "/ˈkrɪmɪnlz/",
+    "definition": "罪犯（复数）",
+    "definition_en": "criminals",
+    "segments": [
+      { "text": "crimin", "type": "root", "phon": "ˈkrɪmɪn", "meaning": "罪行（crimen/crimin-）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "与…有关的（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "critical",
+    "valid": true,
+    "phonetic": "/ˈkrɪtɪkl/",
+    "definition": "批评的；关键的；危急的",
+    "definition_en": "critical",
+    "segments": [
+      { "text": "crit", "type": "root", "phon": "ˈkrɪt", "meaning": "判断；区分（krinein）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "…的（形容词）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "criticizing",
+    "valid": true,
+    "phonetic": "/ˈkrɪtɪsaɪzɪŋ/",
+    "definition": "批评（进行式）",
+    "definition_en": "criticizing",
+    "segments": [
+      { "text": "crit", "type": "root", "phon": "ˈkrɪt", "meaning": "判断；区分（krinein）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪ", "meaning": "…的" },
+      { "text": "iz", "type": "suffix", "phon": "saɪz", "meaning": "使…（动词化）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行式/动名词" }
+    ]
+  },
+  {
+    "word": "crockery",
+    "valid": true,
+    "phonetic": "/ˈkrɒkəri/",
+    "definition": "陶器；餐具",
+    "definition_en": "crockery; tableware",
+    "segments": [
+      { "text": "crock", "type": "root", "phon": "ˈkrɒk", "meaning": "瓦罐；陶器" },
+      { "text": "ery", "type": "suffix", "phon": "əri", "meaning": "…类物品（集合名词）" }
+    ]
+  },
+  {
+    "word": "crossing",
+    "valid": true,
+    "phonetic": "/ˈkrɒsɪŋ/",
+    "definition": "穿越；十字路口；横渡",
+    "definition_en": "crossing",
+    "segments": [
+      { "text": "cross", "type": "root", "phon": "krɒs", "meaning": "穿过；十字" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/名词" }
+    ]
+  },
+  {
+    "word": "crown",
+    "valid": true,
+    "phonetic": "/kraʊn/",
+    "definition": "王冠；顶部；加冕",
+    "definition_en": "crown",
+    "segments": [
+      { "text": "crown", "type": "root", "phon": "kraʊn", "meaning": "王冠；顶部" }
+    ]
+  },
+  {
+    "word": "crowning",
+    "valid": true,
+    "phonetic": "/ˈkraʊnɪŋ/",
+    "definition": "至高无上的；加冕",
+    "definition_en": "crowning",
+    "segments": [
+      { "text": "crown", "type": "root", "phon": "kraʊn", "meaning": "王冠；加冕" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行式/形容词" }
+    ]
+  },
+  {
+    "word": "crucial",
+    "valid": true,
+    "phonetic": "/ˈkruːʃl/",
+    "definition": "至关重要的；决定性的",
+    "definition_en": "crucial; decisive",
+    "segments": [
+      { "text": "cruc", "type": "root", "phon": "ˈkruːʃ", "meaning": "十字（crux/cruc-）" },
+      { "text": "ial", "type": "suffix", "phon": "l", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "crude",
+    "valid": true,
+    "phonetic": "/kruːd/",
+    "definition": "粗糙的；天然的；粗鲁的",
+    "definition_en": "crude; raw",
+    "segments": [
+      { "text": "crude", "type": "root", "phon": "kruːd", "meaning": "粗糙的；未加工的（crudus）" }
+    ]
+  }
+]

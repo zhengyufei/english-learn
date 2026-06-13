@@ -1,0 +1,399 @@
+[
+  {
+    "word": "exotic",
+    "valid": true,
+    "phonetic": "/ɪɡˈzɒtɪk/",
+    "definition": "异国的；奇异的",
+    "definition_en": "originating from a distant foreign country; strikingly unusual",
+    "segments": [
+      { "text": "exo", "type": "prefix", "phon": "ɪɡˈzɒ", "meaning": "外部的；外来的" },
+      { "text": "tic", "type": "suffix", "phon": "tɪk", "meaning": "形容词后缀，具有…性质的" }
+    ]
+  },
+  {
+    "word": "expand",
+    "valid": true,
+    "phonetic": "/ɪkˈspænd/",
+    "definition": "扩展；膨胀",
+    "definition_en": "to become or make larger",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "pand", "type": "root", "phon": "spænd", "meaning": "展开（拉丁 pandere）" }
+    ]
+  },
+  {
+    "word": "expanded",
+    "valid": true,
+    "phonetic": "/ɪkˈspændɪd/",
+    "definition": "扩展了的；已膨胀的",
+    "definition_en": "made larger; increased in size",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "pand", "type": "root", "phon": "spænd", "meaning": "展开（拉丁 pandere）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "expects",
+    "valid": true,
+    "phonetic": "/ɪkˈspekts/",
+    "definition": "期待；预期",
+    "definition_en": "regards as likely to happen",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "pect", "type": "root", "phon": "spekt", "meaning": "看（拉丁 spectare）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "expedition",
+    "valid": true,
+    "phonetic": "/ˌekspəˈdɪʃən/",
+    "definition": "远征；探险",
+    "definition_en": "a journey undertaken for a particular purpose",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "eks", "meaning": "向外" },
+      { "text": "ped", "type": "root", "phon": "pə", "meaning": "脚（拉丁 pes/pedis）" },
+      { "text": "it", "type": "connector", "phon": "ɪ", "meaning": "连接成分" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "expenses",
+    "valid": true,
+    "phonetic": "/ɪkˈspensɪz/",
+    "definition": "费用；开支",
+    "definition_en": "the costs incurred in doing something",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "pens", "type": "root", "phon": "spens", "meaning": "称量；花费（拉丁 pendere）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "experimented",
+    "valid": true,
+    "phonetic": "/ɪkˈsperɪmentɪd/",
+    "definition": "做了实验；尝试过",
+    "definition_en": "performed a scientific test or trial",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "peri", "type": "root", "phon": "sperɪ", "meaning": "尝试；经历（拉丁 periri）" },
+      { "text": "ment", "type": "suffix", "phon": "ment", "meaning": "名词后缀，表结果/手段" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "experiments",
+    "valid": true,
+    "phonetic": "/ɪkˈsperɪmənts/",
+    "definition": "实验；试验",
+    "definition_en": "scientific procedures to test a hypothesis",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "peri", "type": "root", "phon": "sperɪ", "meaning": "尝试；经历（拉丁 periri）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表结果/手段" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "experts",
+    "valid": true,
+    "phonetic": "/ˈekspɜːts/",
+    "definition": "专家",
+    "definition_en": "people with great knowledge or skill in a field",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ek", "meaning": "向外；彻底" },
+      { "text": "pert", "type": "root", "phon": "spɜːt", "meaning": "尝试；熟练（拉丁 periri）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "explains",
+    "valid": true,
+    "phonetic": "/ɪkˈspleɪnz/",
+    "definition": "解释；说明",
+    "definition_en": "makes something clear by describing it",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "plain", "type": "root", "phon": "spleɪn", "meaning": "平的；铺平（拉丁 planus）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "exploits",
+    "valid": true,
+    "phonetic": "/ɪkˈsplɔɪts/",
+    "definition": "利用；开发（动词）；功绩（名词）",
+    "definition_en": "makes use of; or notable deeds",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "ploit", "type": "root", "phon": "splɔɪt", "meaning": "折叠；运用（拉丁 plicare）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "exploration",
+    "valid": true,
+    "phonetic": "/ˌekspləˈreɪʃən/",
+    "definition": "探索；勘探",
+    "definition_en": "the act of exploring an unfamiliar area",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ek", "meaning": "向外" },
+      { "text": "plor", "type": "root", "phon": "splə", "meaning": "探查；呼喊（拉丁 plorare）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈreɪʃən", "meaning": "名词后缀，表行为/过程" }
+    ]
+  },
+  {
+    "word": "explorations",
+    "valid": true,
+    "phonetic": "/ˌekspləˈreɪʃənz/",
+    "definition": "探索；勘探（复数）",
+    "definition_en": "acts of exploring unfamiliar areas",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ek", "meaning": "向外" },
+      { "text": "plor", "type": "root", "phon": "splə", "meaning": "探查；呼喊（拉丁 plorare）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈreɪʃən", "meaning": "名词后缀，表行为/过程" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "explore",
+    "valid": true,
+    "phonetic": "/ɪkˈsplɔː/",
+    "definition": "探索；勘探",
+    "definition_en": "to travel through an area to learn about it",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "plore", "type": "root", "phon": "splɔː", "meaning": "探查；呼喊（拉丁 plorare）" }
+    ]
+  },
+  {
+    "word": "explored",
+    "valid": true,
+    "phonetic": "/ɪkˈsplɔːd/",
+    "definition": "探索了；勘探过",
+    "definition_en": "traveled through to learn about an area",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "plor", "type": "root", "phon": "splɔː", "meaning": "探查；呼喊（拉丁 plorare）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "exploring",
+    "valid": true,
+    "phonetic": "/ɪkˈsplɔːrɪŋ/",
+    "definition": "正在探索",
+    "definition_en": "traveling through to learn about an area",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "plor", "type": "root", "phon": "splɔːr", "meaning": "探查；呼喊（拉丁 plorare）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "expressing",
+    "valid": true,
+    "phonetic": "/ɪkˈspresɪŋ/",
+    "definition": "表达；表露",
+    "definition_en": "conveying a thought or feeling",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "press", "type": "root", "phon": "spres", "meaning": "压；挤（拉丁 premere/pressare）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "exquisite",
+    "valid": true,
+    "phonetic": "/ɪkˈskwɪzɪt/",
+    "definition": "精致的；精美的",
+    "definition_en": "extremely beautiful and delicate",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外；彻底" },
+      { "text": "quis", "type": "root", "phon": "skwɪz", "meaning": "寻求（拉丁 quaerere）" },
+      { "text": "ite", "type": "suffix", "phon": "ɪt", "meaning": "形容词/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "extend",
+    "valid": true,
+    "phonetic": "/ɪkˈstend/",
+    "definition": "延伸；扩展",
+    "definition_en": "to make longer or larger",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "tend", "type": "root", "phon": "stend", "meaning": "伸展（拉丁 tendere）" }
+    ]
+  },
+  {
+    "word": "extended",
+    "valid": true,
+    "phonetic": "/ɪkˈstendɪd/",
+    "definition": "延伸的；延长的",
+    "definition_en": "made longer or larger; prolonged",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "tend", "type": "root", "phon": "stend", "meaning": "伸展（拉丁 tendere）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "extends",
+    "valid": true,
+    "phonetic": "/ɪkˈstendz/",
+    "definition": "延伸；延长",
+    "definition_en": "makes longer or larger",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "tend", "type": "root", "phon": "stend", "meaning": "伸展（拉丁 tendere）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "extensively",
+    "valid": true,
+    "phonetic": "/ɪkˈstensɪvli/",
+    "definition": "广泛地；大量地",
+    "definition_en": "to a great extent; widely",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外" },
+      { "text": "tens", "type": "root", "phon": "stens", "meaning": "伸展（拉丁 tendere/tensus）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，表倾向" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "exterminate",
+    "valid": true,
+    "phonetic": "/ɪkˈstɜːmɪneɪt/",
+    "definition": "消灭；根除",
+    "definition_en": "to destroy completely",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外；彻底" },
+      { "text": "termin", "type": "root", "phon": "ˈstɜːmɪn", "meaning": "边界；界限（拉丁 terminus）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "exterminated",
+    "valid": true,
+    "phonetic": "/ɪkˈstɜːmɪneɪtɪd/",
+    "definition": "已消灭；根除了",
+    "definition_en": "destroyed completely",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向外；彻底" },
+      { "text": "termin", "type": "root", "phon": "ˈstɜːmɪn", "meaning": "边界；界限（拉丁 terminus）" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "extol",
+    "valid": true,
+    "phonetic": "/ɪkˈstəʊl/",
+    "definition": "颂扬；赞美",
+    "definition_en": "to praise enthusiastically",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪk", "meaning": "向上；向外" },
+      { "text": "tol", "type": "root", "phon": "stəʊl", "meaning": "举起；抬高（拉丁 tollere）" }
+    ]
+  },
+  {
+    "word": "extraordinarily",
+    "valid": true,
+    "phonetic": "/ɪkˌstrɔːdənˈerəli/",
+    "definition": "非常地；异常地",
+    "definition_en": "to a remarkable or unusual degree",
+    "segments": [
+      { "text": "extra", "type": "prefix", "phon": "ɪkˈstrɔː", "meaning": "超出；额外" },
+      { "text": "ordin", "type": "root", "phon": "dən", "meaning": "次序；常规（拉丁 ordo/ordinis）" },
+      { "text": "ar", "type": "suffix", "phon": "ˈer", "meaning": "形容词后缀，属于…的" },
+      { "text": "ily", "type": "suffix", "phon": "əli", "meaning": "副词后缀（-y→-ily）" }
+    ]
+  },
+  {
+    "word": "extravagant",
+    "valid": true,
+    "phonetic": "/ɪkˈstrævəɡənt/",
+    "definition": "奢侈的；铺张的",
+    "definition_en": "spending much more than is necessary",
+    "segments": [
+      { "text": "extra", "type": "prefix", "phon": "ɪkˈstræ", "meaning": "超出；之外" },
+      { "text": "vag", "type": "root", "phon": "və", "meaning": "漫游；游荡（拉丁 vagari）" },
+      { "text": "ant", "type": "suffix", "phon": "ɡənt", "meaning": "形容词后缀，具有…性质的" }
+    ]
+  },
+  {
+    "word": "extremes",
+    "valid": true,
+    "phonetic": "/ɪkˈstriːmz/",
+    "definition": "极端；极限",
+    "definition_en": "the most extreme points or conditions",
+    "segments": [
+      { "text": "extrem", "type": "root", "phon": "ɪkˈstriːm", "meaning": "最外的；极端（拉丁 extremus）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "extricating",
+    "valid": true,
+    "phonetic": "/ˈekstrɪkeɪtɪŋ/",
+    "definition": "使解脱；摆脱",
+    "definition_en": "freeing from a difficulty or entanglement",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ˈek", "meaning": "向外" },
+      { "text": "tric", "type": "root", "phon": "strɪk", "meaning": "纠缠；阻碍（拉丁 tricae）" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "fabricated",
+    "valid": true,
+    "phonetic": "/ˈfæbrɪkeɪtɪd/",
+    "definition": "捏造的；制造的",
+    "definition_en": "invented or manufactured",
+    "segments": [
+      { "text": "fabric", "type": "root", "phon": "ˈfæbrɪk", "meaning": "建造；工匠制品（拉丁 fabrica）" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "faced",
+    "valid": true,
+    "phonetic": "/feɪst/",
+    "definition": "面对了；遭遇",
+    "definition_en": "confronted or dealt with",
+    "segments": [
+      { "text": "fac", "type": "root", "phon": "feɪs", "meaning": "脸；面（拉丁 facies）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "facilitates",
+    "valid": true,
+    "phonetic": "/fəˈsɪlɪteɪts/",
+    "definition": "促进；使便利",
+    "definition_en": "makes an action or process easier",
+    "segments": [
+      { "text": "facil", "type": "root", "phon": "fəˈsɪl", "meaning": "容易（拉丁 facilis）" },
+      { "text": "it", "type": "connector", "phon": "ɪ", "meaning": "连接成分" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "facing",
+    "valid": true,
+    "phonetic": "/ˈfeɪsɪŋ/",
+    "definition": "面对；朝向",
+    "definition_en": "confronting or being positioned toward",
+    "segments": [
+      { "text": "fac", "type": "root", "phon": "ˈfeɪs", "meaning": "脸；面（拉丁 facies）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  }
+]

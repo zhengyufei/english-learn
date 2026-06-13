@@ -1,0 +1,372 @@
+[
+  {
+    "word": "gatherings",
+    "valid": true,
+    "phonetic": "/ˈɡæðərɪŋz/",
+    "definition": "聚会；集会",
+    "definition_en": "assemblies or meetings of people",
+    "segments": [
+      { "text": "gather", "type": "root", "phon": "ˈɡæðər", "meaning": "聚集" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词后缀，表行为或结果" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "gazing",
+    "valid": true,
+    "phonetic": "/ˈɡeɪzɪŋ/",
+    "definition": "凝视；注视",
+    "definition_en": "looking steadily and intently",
+    "segments": [
+      { "text": "gaz", "type": "root", "phon": "ɡeɪz", "meaning": "凝视" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "gear",
+    "valid": true,
+    "phonetic": "/ɡɪə/",
+    "definition": "齿轮；装备",
+    "definition_en": "a toothed wheel or equipment",
+    "segments": [
+      { "text": "gear", "type": "root", "phon": "ɡɪə", "meaning": "齿轮；装备" }
+    ]
+  },
+  {
+    "word": "generalized",
+    "valid": true,
+    "phonetic": "/ˈdʒenrəlaɪzd/",
+    "definition": "概括的；普遍化的",
+    "definition_en": "made general or widespread",
+    "segments": [
+      { "text": "gener", "type": "root", "phon": "ˈdʒenər", "meaning": "种类；产生" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，表……的" },
+      { "text": "iz", "type": "suffix", "phon": "aɪz", "meaning": "动词后缀，使……化" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "generally",
+    "valid": true,
+    "phonetic": "/ˈdʒenrəli/",
+    "definition": "通常；一般地",
+    "definition_en": "usually; in most cases",
+    "segments": [
+      { "text": "gener", "type": "root", "phon": "ˈdʒenər", "meaning": "种类；产生" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，表……的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "generate",
+    "valid": true,
+    "phonetic": "/ˈdʒenəreɪt/",
+    "definition": "产生；生成",
+    "definition_en": "to produce or create",
+    "segments": [
+      { "text": "gener", "type": "root", "phon": "ˈdʒenər", "meaning": "产生；生育" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使……" }
+    ]
+  },
+  {
+    "word": "generated",
+    "valid": true,
+    "phonetic": "/ˈdʒenəreɪtɪd/",
+    "definition": "产生了的；生成的",
+    "definition_en": "produced or created",
+    "segments": [
+      { "text": "gener", "type": "root", "phon": "ˈdʒenər", "meaning": "产生；生育" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使……" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "generating",
+    "valid": true,
+    "phonetic": "/ˈdʒenəreɪtɪŋ/",
+    "definition": "正在产生；生成中",
+    "definition_en": "producing or creating",
+    "segments": [
+      { "text": "gener", "type": "root", "phon": "ˈdʒenər", "meaning": "产生；生育" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使……" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "generation",
+    "valid": true,
+    "phonetic": "/ˌdʒenəˈreɪʃn/",
+    "definition": "一代人；产生",
+    "definition_en": "all people of one age group; production",
+    "segments": [
+      { "text": "gener", "type": "root", "phon": "ˈdʒenər", "meaning": "产生；生育" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使……" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，表行为或结果" }
+    ]
+  },
+  {
+    "word": "generous",
+    "valid": true,
+    "phonetic": "/ˈdʒenərəs/",
+    "definition": "慷慨的；大方的",
+    "definition_en": "willing to give freely",
+    "segments": [
+      { "text": "gener", "type": "root", "phon": "ˈdʒenər", "meaning": "出身高贵；产生" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀，富于……的" }
+    ]
+  },
+  {
+    "word": "gentle",
+    "valid": true,
+    "phonetic": "/ˈdʒentl/",
+    "definition": "温和的；轻柔的",
+    "definition_en": "mild and kind in manner",
+    "segments": [
+      { "text": "gentle", "type": "root", "phon": "ˈdʒentl", "meaning": "温和的" }
+    ]
+  },
+  {
+    "word": "genuine",
+    "valid": true,
+    "phonetic": "/ˈdʒenjuɪn/",
+    "definition": "真正的；真诚的",
+    "definition_en": "real; sincere",
+    "segments": [
+      { "text": "genuine", "type": "root", "phon": "ˈdʒenjuɪn", "meaning": "真正的" }
+    ]
+  },
+  {
+    "word": "genuinely",
+    "valid": true,
+    "phonetic": "/ˈdʒenjuɪnli/",
+    "definition": "真诚地；确实地",
+    "definition_en": "sincerely; truly",
+    "segments": [
+      { "text": "genuine", "type": "root", "phon": "ˈdʒenjuɪn", "meaning": "真正的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "geologically",
+    "valid": true,
+    "phonetic": "/ˌdʒiːəˈlɒdʒɪkli/",
+    "definition": "从地质学上",
+    "definition_en": "in terms of geology",
+    "segments": [
+      { "text": "geo", "type": "root", "phon": "dʒiːə", "meaning": "地球；土地" },
+      { "text": "log", "type": "root", "phon": "lɒdʒ", "meaning": "学问；言说" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，……的" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，……的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "geologist",
+    "valid": true,
+    "phonetic": "/dʒiˈɒlədʒɪst/",
+    "definition": "地质学家",
+    "definition_en": "an expert in geology",
+    "segments": [
+      { "text": "geo", "type": "root", "phon": "dʒiə", "meaning": "地球；土地" },
+      { "text": "log", "type": "root", "phon": "lɒdʒ", "meaning": "学问；言说" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "名词后缀，表人" }
+    ]
+  },
+  {
+    "word": "geologists",
+    "valid": true,
+    "phonetic": "/dʒiˈɒlədʒɪsts/",
+    "definition": "地质学家（复数）",
+    "definition_en": "experts in geology",
+    "segments": [
+      { "text": "geo", "type": "root", "phon": "dʒiə", "meaning": "地球；土地" },
+      { "text": "log", "type": "root", "phon": "lɒdʒ", "meaning": "学问；言说" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "名词后缀，表人" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "gifted",
+    "valid": true,
+    "phonetic": "/ˈɡɪftɪd/",
+    "definition": "有天赋的",
+    "definition_en": "having great natural ability",
+    "segments": [
+      { "text": "gift", "type": "root", "phon": "ɡɪft", "meaning": "礼物；天赋" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词后缀，具有……的" }
+    ]
+  },
+  {
+    "word": "gifts",
+    "valid": true,
+    "phonetic": "/ɡɪfts/",
+    "definition": "礼物；天赋（复数）",
+    "definition_en": "presents; natural abilities",
+    "segments": [
+      { "text": "gift", "type": "root", "phon": "ɡɪft", "meaning": "礼物；天赋" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "gigantic",
+    "valid": true,
+    "phonetic": "/dʒaɪˈɡæntɪk/",
+    "definition": "巨大的",
+    "definition_en": "enormous; very large",
+    "segments": [
+      { "text": "gigant", "type": "root", "phon": "dʒaɪˈɡænt", "meaning": "巨人" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "gin",
+    "valid": true,
+    "phonetic": "/dʒɪn/",
+    "definition": "杜松子酒",
+    "definition_en": "a clear alcoholic spirit",
+    "segments": [
+      { "text": "gin", "type": "root", "phon": "dʒɪn", "meaning": "杜松子酒" }
+    ]
+  },
+  {
+    "word": "gist",
+    "valid": true,
+    "phonetic": "/dʒɪst/",
+    "definition": "要点；主旨",
+    "definition_en": "the main point or essence",
+    "segments": [
+      { "text": "gist", "type": "root", "phon": "dʒɪst", "meaning": "要点；主旨" }
+    ]
+  },
+  {
+    "word": "glances",
+    "valid": true,
+    "phonetic": "/ˈɡlɑːnsɪz/",
+    "definition": "一瞥；扫视",
+    "definition_en": "quick looks",
+    "segments": [
+      { "text": "glance", "type": "root", "phon": "ɡlɑːns", "meaning": "瞥一眼" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "glared",
+    "valid": true,
+    "phonetic": "/ɡleəd/",
+    "definition": "怒视；闪耀",
+    "definition_en": "stared angrily; shone harshly",
+    "segments": [
+      { "text": "glar", "type": "root", "phon": "ɡleə", "meaning": "怒视；强光" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "gleam",
+    "valid": true,
+    "phonetic": "/ɡliːm/",
+    "definition": "微光；闪光",
+    "definition_en": "a faint or brief light",
+    "segments": [
+      { "text": "gleam", "type": "root", "phon": "ɡliːm", "meaning": "微光；闪光" }
+    ]
+  },
+  {
+    "word": "gliders",
+    "valid": true,
+    "phonetic": "/ˈɡlaɪdəz/",
+    "definition": "滑翔机（复数）",
+    "definition_en": "engineless aircraft",
+    "segments": [
+      { "text": "glid", "type": "root", "phon": "ɡlaɪd", "meaning": "滑行；滑翔" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表物或人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "glimpsed",
+    "valid": true,
+    "phonetic": "/ɡlɪmpst/",
+    "definition": "瞥见",
+    "definition_en": "saw briefly",
+    "segments": [
+      { "text": "glimpse", "type": "root", "phon": "ɡlɪmps", "meaning": "瞥见" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "glint",
+    "valid": true,
+    "phonetic": "/ɡlɪnt/",
+    "definition": "闪光；闪烁",
+    "definition_en": "a small flash of light",
+    "segments": [
+      { "text": "glint", "type": "root", "phon": "ɡlɪnt", "meaning": "闪光" }
+    ]
+  },
+  {
+    "word": "glinting",
+    "valid": true,
+    "phonetic": "/ˈɡlɪntɪŋ/",
+    "definition": "闪烁；闪光",
+    "definition_en": "flashing with light",
+    "segments": [
+      { "text": "glint", "type": "root", "phon": "ɡlɪnt", "meaning": "闪光" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "global",
+    "valid": true,
+    "phonetic": "/ˈɡləʊbl/",
+    "definition": "全球的；全局的",
+    "definition_en": "relating to the whole world",
+    "segments": [
+      { "text": "glob", "type": "root", "phon": "ɡləʊb", "meaning": "球；地球" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "gloomy",
+    "valid": true,
+    "phonetic": "/ˈɡluːmi/",
+    "definition": "阴暗的；忧郁的",
+    "definition_en": "dark or depressing",
+    "segments": [
+      { "text": "gloom", "type": "root", "phon": "ɡluːm", "meaning": "阴暗；忧郁" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀，多……的" }
+    ]
+  },
+  {
+    "word": "glorious",
+    "valid": true,
+    "phonetic": "/ˈɡlɔːriəs/",
+    "definition": "光辉的；壮丽的",
+    "definition_en": "having great beauty or splendor",
+    "segments": [
+      { "text": "glor", "type": "root", "phon": "ɡlɔːr", "meaning": "荣耀" },
+      { "text": "i", "type": "connector", "phon": "i", "meaning": "连接元音" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀，富于……的" }
+    ]
+  },
+  {
+    "word": "gloves",
+    "valid": true,
+    "phonetic": "/ɡlʌvz/",
+    "definition": "手套（复数）",
+    "definition_en": "coverings for the hands",
+    "segments": [
+      { "text": "glove", "type": "root", "phon": "ɡlʌv", "meaning": "手套" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "glow",
+    "valid": true,
+    "phonetic": "/ɡləʊ/",
+    "definition": "发光；灼热",
+    "definition_en": "a steady soft light",
+    "segments": [
+      { "text": "glow", "type": "root", "phon": "ɡləʊ", "meaning": "发光" }
+    ]
+  }
+]

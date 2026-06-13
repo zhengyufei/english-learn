@@ -1,0 +1,392 @@
+[
+  {
+    "word": "dense",
+    "valid": true,
+    "phonetic": "/dens/",
+    "definition": "密集的；浓密的",
+    "definition_en": "closely packed together; thick",
+    "segments": [
+      { "text": "dense", "type": "root", "phon": "dens", "meaning": "密集的" }
+    ]
+  },
+  {
+    "word": "departed",
+    "valid": true,
+    "phonetic": "/dɪˈpɑːtɪd/",
+    "definition": "离开了；已故的",
+    "definition_en": "left; deceased",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "离开" },
+      { "text": "part", "type": "root", "phon": "ˈpɑːt", "meaning": "分开" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "department",
+    "valid": true,
+    "phonetic": "/dɪˈpɑːtmənt/",
+    "definition": "部门；系",
+    "definition_en": "a division of an organization",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "分离" },
+      { "text": "part", "type": "root", "phon": "ˈpɑːt", "meaning": "部分" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "departments",
+    "valid": true,
+    "phonetic": "/dɪˈpɑːtmənts/",
+    "definition": "部门（复数）",
+    "definition_en": "divisions of an organization (plural)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "分离" },
+      { "text": "part", "type": "root", "phon": "ˈpɑːt", "meaning": "部分" },
+      { "text": "ment", "type": "suffix", "phon": "mən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "departure",
+    "valid": true,
+    "phonetic": "/dɪˈpɑːtʃə/",
+    "definition": "离开；出发",
+    "definition_en": "the act of leaving",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "离开" },
+      { "text": "part", "type": "root", "phon": "ˈpɑː" , "meaning": "分开" },
+      { "text": "ure", "type": "suffix", "phon": "tʃə", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "depended",
+    "valid": true,
+    "phonetic": "/dɪˈpendɪd/",
+    "definition": "依赖；取决于（过去式）",
+    "definition_en": "relied on (past tense)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "pend", "type": "root", "phon": "ˈpend", "meaning": "悬挂" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "depending",
+    "valid": true,
+    "phonetic": "/dɪˈpendɪŋ/",
+    "definition": "依赖；取决于（现在分词）",
+    "definition_en": "relying on (present participle)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "pend", "type": "root", "phon": "ˈpend", "meaning": "悬挂" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "depict",
+    "valid": true,
+    "phonetic": "/dɪˈpɪkt/",
+    "definition": "描绘；描述",
+    "definition_en": "to represent or portray",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "完全地" },
+      { "text": "pict", "type": "root", "phon": "ˈpɪkt", "meaning": "画" }
+    ]
+  },
+  {
+    "word": "depicted",
+    "valid": true,
+    "phonetic": "/dɪˈpɪktɪd/",
+    "definition": "描绘了（过去式）",
+    "definition_en": "portrayed (past tense)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "完全地" },
+      { "text": "pict", "type": "root", "phon": "ˈpɪkt", "meaning": "画" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "deposited",
+    "valid": true,
+    "phonetic": "/dɪˈpɒzɪtɪd/",
+    "definition": "存放；沉积（过去式）",
+    "definition_en": "placed or stored (past tense)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "posit", "type": "root", "phon": "ˈpɒzɪt", "meaning": "放置" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "deposits",
+    "valid": true,
+    "phonetic": "/dɪˈpɒzɪts/",
+    "definition": "存款；沉积物（复数）",
+    "definition_en": "amounts deposited; sediments (plural)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "posit", "type": "root", "phon": "ˈpɒzɪt", "meaning": "放置" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "deprived",
+    "valid": true,
+    "phonetic": "/dɪˈpraɪvd/",
+    "definition": "剥夺了；贫困的",
+    "definition_en": "deprived; lacking necessities",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "完全地/去除" },
+      { "text": "priv", "type": "root", "phon": "ˈpraɪv", "meaning": "夺取" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "derrick",
+    "valid": true,
+    "phonetic": "/ˈderɪk/",
+    "definition": "井架；起重机",
+    "definition_en": "a tower over an oil well; a hoisting crane",
+    "segments": [
+      { "text": "derrick", "type": "root", "phon": "ˈderɪk", "meaning": "井架/起重机" }
+    ]
+  },
+  {
+    "word": "descendants",
+    "valid": true,
+    "phonetic": "/dɪˈsendənts/",
+    "definition": "后裔；子孙",
+    "definition_en": "offspring; people descended from an ancestor",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "scend", "type": "root", "phon": "ˈsend", "meaning": "爬/攀" },
+      { "text": "ant", "type": "suffix", "phon": "ən", "meaning": "表人后缀" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "descends",
+    "valid": true,
+    "phonetic": "/dɪˈsendz/",
+    "definition": "下降；下来",
+    "definition_en": "moves downward",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "scend", "type": "root", "phon": "ˈsend", "meaning": "爬/攀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "descent",
+    "valid": true,
+    "phonetic": "/dɪˈsent/",
+    "definition": "下降；血统",
+    "definition_en": "a downward movement; ancestry",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "scent", "type": "root", "phon": "ˈsent", "meaning": "爬/攀" }
+    ]
+  },
+  {
+    "word": "descents",
+    "valid": true,
+    "phonetic": "/dɪˈsents/",
+    "definition": "下降（复数）",
+    "definition_en": "downward movements (plural)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "scent", "type": "root", "phon": "ˈsent", "meaning": "爬/攀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "descriptions",
+    "valid": true,
+    "phonetic": "/dɪˈskrɪpʃənz/",
+    "definition": "描述；说明（复数）",
+    "definition_en": "accounts describing something (plural)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下/完全" },
+      { "text": "script", "type": "root", "phon": "ˈskrɪp", "meaning": "写" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "desertion",
+    "valid": true,
+    "phonetic": "/dɪˈzɜːʃən/",
+    "definition": "遗弃；开小差",
+    "definition_en": "the act of abandoning",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "离开/去除" },
+      { "text": "sert", "type": "root", "phon": "ˈzɜː", "meaning": "连接/排列（此处指脱离）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "deserts",
+    "valid": true,
+    "phonetic": "/ˈdezəts/",
+    "definition": "沙漠（复数）",
+    "definition_en": "arid regions (plural)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "ˈde", "meaning": "去除/分离" },
+      { "text": "sert", "type": "root", "phon": "zət", "meaning": "连接/排列（荒弃之地）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "designer",
+    "valid": true,
+    "phonetic": "/dɪˈzaɪnə/",
+    "definition": "设计师",
+    "definition_en": "a person who designs things",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下/出" },
+      { "text": "sign", "type": "root", "phon": "ˈzaɪn", "meaning": "标记/符号" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表人后缀" }
+    ]
+  },
+  {
+    "word": "designing",
+    "valid": true,
+    "phonetic": "/dɪˈzaɪnɪŋ/",
+    "definition": "设计（现在分词）；有心计的",
+    "definition_en": "creating designs; scheming",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下/出" },
+      { "text": "sign", "type": "root", "phon": "ˈzaɪn", "meaning": "标记/符号" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "desirable",
+    "valid": true,
+    "phonetic": "/dɪˈzaɪərəbl/",
+    "definition": "可取的；令人向往的",
+    "definition_en": "worth having or wanting",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "强调" },
+      { "text": "sir", "type": "root", "phon": "ˈzaɪər", "meaning": "渴望（来自星辰）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "desires",
+    "valid": true,
+    "phonetic": "/dɪˈzaɪəz/",
+    "definition": "欲望；渴望（复数/三单）",
+    "definition_en": "strong wishes; wants",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "强调" },
+      { "text": "sire", "type": "root", "phon": "ˈzaɪə", "meaning": "渴望（来自星辰）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/三单" }
+    ]
+  },
+  {
+    "word": "despise",
+    "valid": true,
+    "phonetic": "/dɪˈspaɪz/",
+    "definition": "鄙视；蔑视",
+    "definition_en": "to feel contempt for",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "spise", "type": "root", "phon": "ˈspaɪz", "meaning": "看" }
+    ]
+  },
+  {
+    "word": "destination",
+    "valid": true,
+    "phonetic": "/ˌdestɪˈneɪʃən/",
+    "definition": "目的地",
+    "definition_en": "the place to which one is going",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "ˌde", "meaning": "完全地" },
+      { "text": "stin", "type": "root", "phon": "stɪ", "meaning": "站立/确定" },
+      { "text": "ation", "type": "suffix", "phon": "ˈneɪʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "destroying",
+    "valid": true,
+    "phonetic": "/dɪˈstrɔɪɪŋ/",
+    "definition": "破坏；摧毁（现在分词）",
+    "definition_en": "demolishing; ruining (present participle)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下/相反" },
+      { "text": "stroy", "type": "root", "phon": "ˈstrɔɪ", "meaning": "建造（此处指拆毁）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "destructive",
+    "valid": true,
+    "phonetic": "/dɪˈstrʌktɪv/",
+    "definition": "破坏性的",
+    "definition_en": "causing great damage",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "相反/拆毁" },
+      { "text": "struct", "type": "root", "phon": "ˈstrʌkt", "meaning": "建造" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "detail",
+    "valid": true,
+    "phonetic": "/ˈdiːteɪl/",
+    "definition": "细节",
+    "definition_en": "a small individual feature",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "ˈdiː", "meaning": "分开" },
+      { "text": "tail", "type": "root", "phon": "teɪl", "meaning": "切割" }
+    ]
+  },
+  {
+    "word": "detailed",
+    "valid": true,
+    "phonetic": "/ˈdiːteɪld/",
+    "definition": "详细的",
+    "definition_en": "having many details",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "ˈdiː", "meaning": "分开" },
+      { "text": "tail", "type": "root", "phon": "teɪl", "meaning": "切割" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "形容词/过去分词" }
+    ]
+  },
+  {
+    "word": "details",
+    "valid": true,
+    "phonetic": "/ˈdiːteɪlz/",
+    "definition": "细节（复数）",
+    "definition_en": "small individual features (plural)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "ˈdiː", "meaning": "分开" },
+      { "text": "tail", "type": "root", "phon": "teɪl", "meaning": "切割" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "deteriorates",
+    "valid": true,
+    "phonetic": "/dɪˈtɪəriəreɪts/",
+    "definition": "恶化；变坏",
+    "definition_en": "becomes worse",
+    "segments": [
+      { "text": "deterior", "type": "root", "phon": "dɪˈtɪəriə", "meaning": "更坏（拉丁 deterior 较差）" },
+      { "text": "ate", "type": "suffix", "phon": "reɪt", "meaning": "动词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "determine",
+    "valid": true,
+    "phonetic": "/dɪˈtɜːmɪn/",
+    "definition": "决定；确定",
+    "definition_en": "to decide or establish",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "完全地" },
+      { "text": "termine", "type": "root", "phon": "ˈtɜːmɪn", "meaning": "界限/终点" }
+    ]
+  }
+]

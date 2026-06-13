@@ -1,0 +1,14 @@
+{
+  "name": "english-learn",
+  "version": "0.1.0",
+  "description": "英语单词词根学习工具 —— 本地网页应用，单词按词根/词缀拆解并彩色高亮",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2"
+  }
+}

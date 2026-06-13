@@ -1,0 +1,382 @@
+[
+  {
+    "word": "argued",
+    "valid": true,
+    "phonetic": "/ˈɑːɡjuːd/",
+    "definition": "争论；论证（过去式）",
+    "definition_en": "past tense of argue; debated or reasoned",
+    "segments": [
+      { "text": "argu", "type": "root", "phon": "ˈɑːɡjuː", "meaning": "争论；论证" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "arid",
+    "valid": true,
+    "phonetic": "/ˈærɪd/",
+    "definition": "干旱的；贫瘠的",
+    "definition_en": "very dry; lacking moisture",
+    "segments": [
+      { "text": "arid", "type": "root", "phon": "ˈærɪd", "meaning": "干旱的" }
+    ]
+  },
+  {
+    "word": "arisen",
+    "valid": true,
+    "phonetic": "/əˈrɪzn/",
+    "definition": "出现；产生（过去分词）",
+    "definition_en": "past participle of arise; come into being",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "向上；出（古英语前缀）" },
+      { "text": "ris", "type": "root", "phon": "ˈrɪz", "meaning": "升起" },
+      { "text": "en", "type": "suffix", "phon": "n", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "arises",
+    "valid": true,
+    "phonetic": "/əˈraɪzɪz/",
+    "definition": "出现；产生（第三人称单数）",
+    "definition_en": "comes into being; occurs (third person singular)",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "向上；出（古英语前缀）" },
+      { "text": "ris", "type": "root", "phon": "ˈraɪz", "meaning": "升起" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "aristocrat",
+    "valid": true,
+    "phonetic": "/ˈærɪstəkræt/",
+    "definition": "贵族",
+    "definition_en": "a member of the aristocracy; a noble",
+    "segments": [
+      { "text": "aristo", "type": "root", "phon": "ˈærɪstə", "meaning": "最好的；优秀的（希腊语）" },
+      { "text": "crat", "type": "root", "phon": "kræt", "meaning": "统治；权力" }
+    ]
+  },
+  {
+    "word": "ark",
+    "valid": true,
+    "phonetic": "/ɑːk/",
+    "definition": "方舟；箱柜",
+    "definition_en": "a large boat or chest (esp. Noah's ark)",
+    "segments": [
+      { "text": "ark", "type": "root", "phon": "ɑːk", "meaning": "方舟" }
+    ]
+  },
+  {
+    "word": "armament",
+    "valid": true,
+    "phonetic": "/ˈɑːməmənt/",
+    "definition": "军备；武器装备",
+    "definition_en": "military weapons and equipment",
+    "segments": [
+      { "text": "arm", "type": "root", "phon": "ˈɑːm", "meaning": "武装；武器" },
+      { "text": "a", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（结果/状态）" }
+    ]
+  },
+  {
+    "word": "armies",
+    "valid": true,
+    "phonetic": "/ˈɑːmiz/",
+    "definition": "军队（复数）",
+    "definition_en": "plural of army; military forces",
+    "segments": [
+      { "text": "armi", "type": "root", "phon": "ˈɑːmi", "meaning": "军队" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "arms",
+    "valid": true,
+    "phonetic": "/ɑːmz/",
+    "definition": "手臂；武器（复数）",
+    "definition_en": "plural of arm; weapons",
+    "segments": [
+      { "text": "arm", "type": "root", "phon": "ɑːm", "meaning": "手臂；武器" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "arouse",
+    "valid": true,
+    "phonetic": "/əˈraʊz/",
+    "definition": "唤起；激起",
+    "definition_en": "to evoke or stir up a feeling",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "加强语气（前缀）" },
+      { "text": "rouse", "type": "root", "phon": "raʊz", "meaning": "唤醒；激起" }
+    ]
+  },
+  {
+    "word": "aroused",
+    "valid": true,
+    "phonetic": "/əˈraʊzd/",
+    "definition": "唤起；激起（过去式）",
+    "definition_en": "past tense of arouse; stirred up",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "加强语气（前缀）" },
+      { "text": "rouse", "type": "root", "phon": "raʊz", "meaning": "唤醒；激起" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "arranging",
+    "valid": true,
+    "phonetic": "/əˈreɪndʒɪŋ/",
+    "definition": "安排；整理（现在分词）",
+    "definition_en": "present participle of arrange; organizing",
+    "segments": [
+      { "text": "ar", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "rang", "type": "root", "phon": "ˈreɪndʒ", "meaning": "排列；行列" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "arrows",
+    "valid": true,
+    "phonetic": "/ˈærəʊz/",
+    "definition": "箭；箭头（复数）",
+    "definition_en": "plural of arrow",
+    "segments": [
+      { "text": "arrow", "type": "root", "phon": "ˈærəʊ", "meaning": "箭" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "arsenic",
+    "valid": true,
+    "phonetic": "/ˈɑːsnɪk/",
+    "definition": "砷；砒霜",
+    "definition_en": "a toxic chemical element (As)",
+    "segments": [
+      { "text": "arsenic", "type": "root", "phon": "ˈɑːsnɪk", "meaning": "砷" }
+    ]
+  },
+  {
+    "word": "artificial",
+    "valid": true,
+    "phonetic": "/ˌɑːtɪˈfɪʃl/",
+    "definition": "人造的；人工的",
+    "definition_en": "made by humans; not natural",
+    "segments": [
+      { "text": "arti", "type": "root", "phon": "ˌɑːtɪ", "meaning": "技艺；技巧（拉丁语 ars/arti）" },
+      { "text": "fic", "type": "root", "phon": "ˈfɪ", "meaning": "做；制造（fac/fic）" },
+      { "text": "ial", "type": "suffix", "phon": "ʃl", "meaning": "形容词后缀（…的）" }
+    ]
+  },
+  {
+    "word": "artistic",
+    "valid": true,
+    "phonetic": "/ɑːˈtɪstɪk/",
+    "definition": "艺术的；有艺术性的",
+    "definition_en": "relating to art; skilled in art",
+    "segments": [
+      { "text": "art", "type": "root", "phon": "ɑːt", "meaning": "艺术" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "从事…的人" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀（…的）" }
+    ]
+  },
+  {
+    "word": "artists",
+    "valid": true,
+    "phonetic": "/ˈɑːtɪsts/",
+    "definition": "艺术家（复数）",
+    "definition_en": "plural of artist",
+    "segments": [
+      { "text": "art", "type": "root", "phon": "ˈɑːt", "meaning": "艺术" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "从事…的人" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "arts",
+    "valid": true,
+    "phonetic": "/ɑːts/",
+    "definition": "艺术；文科（复数）",
+    "definition_en": "plural of art",
+    "segments": [
+      { "text": "art", "type": "root", "phon": "ɑːt", "meaning": "艺术" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "ascertain",
+    "valid": true,
+    "phonetic": "/ˌæsəˈteɪn/",
+    "definition": "查明；确定",
+    "definition_en": "to find out for certain; to determine",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "certain", "type": "root", "phon": "ˈseɪn", "meaning": "确定的（cert=确定）" }
+    ]
+  },
+  {
+    "word": "ascertained",
+    "valid": true,
+    "phonetic": "/ˌæsəˈteɪnd/",
+    "definition": "查明；确定（过去式）",
+    "definition_en": "past tense of ascertain; determined",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "certain", "type": "root", "phon": "ˈseɪn", "meaning": "确定的（cert=确定）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "ashore",
+    "valid": true,
+    "phonetic": "/əˈʃɔː/",
+    "definition": "上岸；在岸上",
+    "definition_en": "to or on the shore",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "在…（方位前缀 on/to）" },
+      { "text": "shore", "type": "root", "phon": "ˈʃɔː", "meaning": "岸；海滨" }
+    ]
+  },
+  {
+    "word": "ashtray",
+    "valid": true,
+    "phonetic": "/ˈæʃtreɪ/",
+    "definition": "烟灰缸",
+    "definition_en": "a receptacle for cigarette ash",
+    "segments": [
+      { "text": "ash", "type": "root", "phon": "ˈæʃ", "meaning": "灰；灰烬" },
+      { "text": "tray", "type": "root", "phon": "treɪ", "meaning": "托盘" }
+    ]
+  },
+  {
+    "word": "ashtrays",
+    "valid": true,
+    "phonetic": "/ˈæʃtreɪz/",
+    "definition": "烟灰缸（复数）",
+    "definition_en": "plural of ashtray",
+    "segments": [
+      { "text": "ash", "type": "root", "phon": "ˈæʃ", "meaning": "灰；灰烬" },
+      { "text": "tray", "type": "root", "phon": "treɪ", "meaning": "托盘" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "aspect",
+    "valid": true,
+    "phonetic": "/ˈæspekt/",
+    "definition": "方面；外观",
+    "definition_en": "a particular part or feature; appearance",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ˈæ", "meaning": "ad-变体，朝向" },
+      { "text": "spect", "type": "root", "phon": "spekt", "meaning": "看（spect=看）" }
+    ]
+  },
+  {
+    "word": "assailed",
+    "valid": true,
+    "phonetic": "/əˈseɪld/",
+    "definition": "攻击；困扰（过去式）",
+    "definition_en": "past tense of assail; attacked violently",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "sail", "type": "root", "phon": "ˈseɪl", "meaning": "跳；冲（sal/sail=跳）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "assemble",
+    "valid": true,
+    "phonetic": "/əˈsembl/",
+    "definition": "集合；装配",
+    "definition_en": "to gather together; to put together",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "semble", "type": "root", "phon": "ˈsembl", "meaning": "一起；相似（simul=一起）" }
+    ]
+  },
+  {
+    "word": "assiduously",
+    "valid": true,
+    "phonetic": "/əˈsɪdjuəsli/",
+    "definition": "勤勉地；专心地",
+    "definition_en": "with great care and perseverance",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "sid", "type": "root", "phon": "ˈsɪd", "meaning": "坐（sed/sid=坐）" },
+      { "text": "u", "type": "connector", "phon": "ju", "meaning": "连接音" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀（…的）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀（…地）" }
+    ]
+  },
+  {
+    "word": "assign",
+    "valid": true,
+    "phonetic": "/əˈsaɪn/",
+    "definition": "分配；指派",
+    "definition_en": "to allocate or appoint",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "sign", "type": "root", "phon": "ˈsaɪn", "meaning": "标记；记号（sign=标记）" }
+    ]
+  },
+  {
+    "word": "assist",
+    "valid": true,
+    "phonetic": "/əˈsɪst/",
+    "definition": "帮助；协助",
+    "definition_en": "to help or aid",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "sist", "type": "root", "phon": "ˈsɪst", "meaning": "站立（sist=站）" }
+    ]
+  },
+  {
+    "word": "assistance",
+    "valid": true,
+    "phonetic": "/əˈsɪstəns/",
+    "definition": "帮助；援助",
+    "definition_en": "help or support",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "sist", "type": "root", "phon": "ˈsɪst", "meaning": "站立（sist=站）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀（状态/行为）" }
+    ]
+  },
+  {
+    "word": "associate",
+    "valid": true,
+    "phonetic": "/əˈsəʊsieɪt/",
+    "definition": "联系；交往；伙伴",
+    "definition_en": "to connect; a partner or colleague",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "soci", "type": "root", "phon": "ˈsəʊsi", "meaning": "同伴；社会（soci=伙伴）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀（使…）" }
+    ]
+  },
+  {
+    "word": "associated",
+    "valid": true,
+    "phonetic": "/əˈsəʊsieɪtɪd/",
+    "definition": "相关的；联合的（过去式/分词）",
+    "definition_en": "connected or linked (past/adj.)",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "soci", "type": "root", "phon": "ˈsəʊsi", "meaning": "同伴；社会（soci=伙伴）" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀（使…）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "associations",
+    "valid": true,
+    "phonetic": "/əˌsəʊsiˈeɪʃnz/",
+    "definition": "协会；联系（复数）",
+    "definition_en": "plural of association; organizations or connections",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "ad-变体，朝向" },
+      { "text": "soci", "type": "root", "phon": "ˌsəʊsi", "meaning": "同伴；社会（soci=伙伴）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "名词后缀（行为/结果）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

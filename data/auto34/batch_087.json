@@ -1,0 +1,386 @@
+[
+  {
+    "word": "regular",
+    "valid": true,
+    "phonetic": "/ˈreɡjʊlə/",
+    "definition": "规则的；定期的",
+    "definition_en": "happening at consistent intervals; normal",
+    "segments": [
+      { "text": "regul", "type": "root", "phon": "ˈreɡjʊl", "meaning": "规则（reg=统治/规则）" },
+      { "text": "ar", "type": "suffix", "phon": "ə", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "regularity",
+    "valid": true,
+    "phonetic": "/ˌreɡjʊˈlærɪti/",
+    "definition": "规律性；规则性",
+    "definition_en": "the quality of being regular or consistent",
+    "segments": [
+      { "text": "regul", "type": "root", "phon": "ˌreɡjʊl", "meaning": "规则" },
+      { "text": "ar", "type": "suffix", "phon": "ˈlær", "meaning": "形容词后缀" },
+      { "text": "ity", "type": "suffix", "phon": "ɪti", "meaning": "名词后缀，表性质" }
+    ]
+  },
+  {
+    "word": "regulation",
+    "valid": true,
+    "phonetic": "/ˌreɡjʊˈleɪʃən/",
+    "definition": "规章；管理；调节",
+    "definition_en": "a rule or the act of controlling something",
+    "segments": [
+      { "text": "regul", "type": "root", "phon": "ˌreɡjʊl", "meaning": "规则/管理" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀，表动作/结果" }
+    ]
+  },
+  {
+    "word": "regulations",
+    "valid": true,
+    "phonetic": "/ˌreɡjʊˈleɪʃənz/",
+    "definition": "规章；条例（复数）",
+    "definition_en": "rules made by an authority (plural)",
+    "segments": [
+      { "text": "regul", "type": "root", "phon": "ˌreɡjʊl", "meaning": "规则/管理" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "reid",
+    "valid": false,
+    "reason": "proper noun / surname"
+  },
+  {
+    "word": "reinforced",
+    "valid": true,
+    "phonetic": "/ˌriːɪnˈfɔːst/",
+    "definition": "加固的；强化的",
+    "definition_en": "made stronger by adding support",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌriː", "meaning": "再次/反复" },
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内/使" },
+      { "text": "force", "type": "root", "phon": "fɔːs", "meaning": "力量" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rejected",
+    "valid": true,
+    "phonetic": "/rɪˈdʒektɪd/",
+    "definition": "拒绝的；被驳回的",
+    "definition_en": "refused or dismissed",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "向后/反" },
+      { "text": "ject", "type": "root", "phon": "dʒekt", "meaning": "投掷（ject=投）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rejuvenated",
+    "valid": true,
+    "phonetic": "/rɪˈdʒuːvəneɪtɪd/",
+    "definition": "恢复活力的；返老还童的",
+    "definition_en": "made to feel or look young and fresh again",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次" },
+      { "text": "juven", "type": "root", "phon": "ˈdʒuːvən", "meaning": "年轻（juven=年轻）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "relate",
+    "valid": true,
+    "phonetic": "/rɪˈleɪt/",
+    "definition": "联系；叙述；有关",
+    "definition_en": "to make or show a connection between things",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回/再" },
+      { "text": "late", "type": "root", "phon": "leɪt", "meaning": "携带/带回（lat=带）" }
+    ]
+  },
+  {
+    "word": "relates",
+    "valid": true,
+    "phonetic": "/rɪˈleɪts/",
+    "definition": "联系；有关（第三人称单数）",
+    "definition_en": "connects or pertains (third person singular)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回/再" },
+      { "text": "late", "type": "root", "phon": "leɪt", "meaning": "携带/带回" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "relating",
+    "valid": true,
+    "phonetic": "/rɪˈleɪtɪŋ/",
+    "definition": "联系；有关（现在分词）",
+    "definition_en": "connecting or pertaining (present participle)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回/再" },
+      { "text": "lat", "type": "root", "phon": "leɪt", "meaning": "携带/带回" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "relationship",
+    "valid": true,
+    "phonetic": "/rɪˈleɪʃənʃɪp/",
+    "definition": "关系；联系",
+    "definition_en": "the way two or more things are connected",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回/再" },
+      { "text": "lat", "type": "root", "phon": "leɪ", "meaning": "携带/带回" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "ship", "type": "suffix", "phon": "ʃɪp", "meaning": "名词后缀，表状态/关系" }
+    ]
+  },
+  {
+    "word": "relatively",
+    "valid": true,
+    "phonetic": "/ˈrelətɪvli/",
+    "definition": "相对地；比较地",
+    "definition_en": "in comparison to something else",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˈre", "meaning": "回/再" },
+      { "text": "lat", "type": "root", "phon": "lət", "meaning": "携带/带回" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "relaxation",
+    "valid": true,
+    "phonetic": "/ˌriːlækˈseɪʃən/",
+    "definition": "放松；消遣",
+    "definition_en": "the state of being relaxed; recreation",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌriː", "meaning": "再/加强" },
+      { "text": "lax", "type": "root", "phon": "læk", "meaning": "松弛（lax=松）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈseɪʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "relaxes",
+    "valid": true,
+    "phonetic": "/rɪˈlæksɪz/",
+    "definition": "放松（第三人称单数）",
+    "definition_en": "becomes less tense (third person singular)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再/加强" },
+      { "text": "lax", "type": "root", "phon": "læks", "meaning": "松弛" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "releases",
+    "valid": true,
+    "phonetic": "/rɪˈliːsɪz/",
+    "definition": "释放；发布（第三人称单数/复数）",
+    "definition_en": "lets go or makes available",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "向后/反" },
+      { "text": "lease", "type": "root", "phon": "liːs", "meaning": "放松/松开（lax/laxare）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "relevant",
+    "valid": true,
+    "phonetic": "/ˈreləvənt/",
+    "definition": "相关的；有意义的",
+    "definition_en": "closely connected to the matter at hand",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˈre", "meaning": "再/加强" },
+      { "text": "lev", "type": "root", "phon": "lə", "meaning": "举起/减轻（lev=轻/举）" },
+      { "text": "ant", "type": "suffix", "phon": "vənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "relied",
+    "valid": true,
+    "phonetic": "/rɪˈlaɪd/",
+    "definition": "依赖；依靠（过去式）",
+    "definition_en": "depended on (past tense)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再/回" },
+      { "text": "li", "type": "root", "phon": "laɪ", "meaning": "捆绑/依靠（lig=绑）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "relief",
+    "valid": true,
+    "phonetic": "/rɪˈliːf/",
+    "definition": "宽慰；缓解；救济",
+    "definition_en": "the easing of pain, distress, or burden",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再/回" },
+      { "text": "lief", "type": "root", "phon": "liːf", "meaning": "举起/减轻（lev=轻）" }
+    ]
+  },
+  {
+    "word": "relieved",
+    "valid": true,
+    "phonetic": "/rɪˈliːvd/",
+    "definition": "宽慰的；松了一口气的",
+    "definition_en": "feeling reassured after anxiety",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再/回" },
+      { "text": "liev", "type": "root", "phon": "liːv", "meaning": "举起/减轻（lev=轻）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "religious",
+    "valid": true,
+    "phonetic": "/rɪˈlɪdʒəs/",
+    "definition": "宗教的；虔诚的",
+    "definition_en": "relating to or believing in religion",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再/加强" },
+      { "text": "lig", "type": "root", "phon": "ˈlɪdʒ", "meaning": "捆绑（lig=绑）" },
+      { "text": "ious", "type": "suffix", "phon": "əs", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "reluctantly",
+    "valid": true,
+    "phonetic": "/rɪˈlʌktəntli/",
+    "definition": "不情愿地；勉强地",
+    "definition_en": "in an unwilling manner",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "反/对抗" },
+      { "text": "luct", "type": "root", "phon": "ˈlʌkt", "meaning": "挣扎/斗争（luct=斗）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "remaking",
+    "valid": true,
+    "phonetic": "/ˌriːˈmeɪkɪŋ/",
+    "definition": "重做；重制（现在分词）",
+    "definition_en": "making again (present participle)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌriː", "meaning": "再次" },
+      { "text": "mak", "type": "root", "phon": "meɪk", "meaning": "制作" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "remedy",
+    "valid": true,
+    "phonetic": "/ˈremədi/",
+    "definition": "疗法；补救办法",
+    "definition_en": "a cure or means of correcting something",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˈre", "meaning": "再/加强" },
+      { "text": "medy", "type": "root", "phon": "mədi", "meaning": "治疗（med=治）" }
+    ]
+  },
+  {
+    "word": "reminiscence",
+    "valid": true,
+    "phonetic": "/ˌremɪˈnɪsəns/",
+    "definition": "回忆；往事；追忆",
+    "definition_en": "a recollection of a past event",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌre", "meaning": "再/回" },
+      { "text": "mini", "type": "root", "phon": "mɪˈnɪ", "meaning": "记忆/想（min=记/想）" },
+      { "text": "sc", "type": "suffix", "phon": "s", "meaning": "起始动词词缀（始动）" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "remotest",
+    "valid": true,
+    "phonetic": "/rɪˈməʊtɪst/",
+    "definition": "最遥远的；最细微的（最高级）",
+    "definition_en": "most distant or slightest (superlative)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "向后/离开" },
+      { "text": "mote", "type": "root", "phon": "məʊt", "meaning": "移动（mot=动）" },
+      { "text": "st", "type": "suffix", "phon": "ɪst", "meaning": "最高级后缀" }
+    ]
+  },
+  {
+    "word": "rendered",
+    "valid": true,
+    "phonetic": "/ˈrendəd/",
+    "definition": "使得；提供；呈现（过去式）",
+    "definition_en": "caused to become; provided (past tense)",
+    "segments": [
+      { "text": "render", "type": "root", "phon": "ˈrendə", "meaning": "给予/呈现" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rendezvous",
+    "valid": true,
+    "phonetic": "/ˈrɒndɪvuː/",
+    "definition": "约会；集合地点",
+    "definition_en": "a meeting at an agreed time and place",
+    "segments": [
+      { "text": "rendezvous", "type": "root", "phon": "ˈrɒndɪvuː", "meaning": "约会（源自法语，整词）" }
+    ]
+  },
+  {
+    "word": "renew",
+    "valid": true,
+    "phonetic": "/rɪˈnjuː/",
+    "definition": "更新；续订；恢复",
+    "definition_en": "to make new again or extend the period of",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次" },
+      { "text": "new", "type": "root", "phon": "njuː", "meaning": "新" }
+    ]
+  },
+  {
+    "word": "renewed",
+    "valid": true,
+    "phonetic": "/rɪˈnjuːd/",
+    "definition": "更新的；恢复的（过去式）",
+    "definition_en": "made new or restored again (past tense)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次" },
+      { "text": "new", "type": "root", "phon": "njuː", "meaning": "新" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rented",
+    "valid": true,
+    "phonetic": "/ˈrentɪd/",
+    "definition": "租用的（过去式）",
+    "definition_en": "paid to use temporarily (past tense)",
+    "segments": [
+      { "text": "rent", "type": "root", "phon": "ˈrent", "meaning": "租金/租用" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "reopen",
+    "valid": true,
+    "phonetic": "/ˌriːˈəʊpən/",
+    "definition": "重新开放；重启",
+    "definition_en": "to open again",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌriː", "meaning": "再次" },
+      { "text": "open", "type": "root", "phon": "ˈəʊpən", "meaning": "打开" }
+    ]
+  },
+  {
+    "word": "reopened",
+    "valid": true,
+    "phonetic": "/ˌriːˈəʊpənd/",
+    "definition": "重新开放的（过去式）",
+    "definition_en": "opened again (past tense)",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "ˌriː", "meaning": "再次" },
+      { "text": "open", "type": "root", "phon": "ˈəʊpən", "meaning": "打开" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

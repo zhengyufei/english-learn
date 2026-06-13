@@ -1,0 +1,380 @@
+[
+  {
+    "word": "pretended",
+    "valid": true,
+    "phonetic": "/prɪˈtendɪd/",
+    "definition": "假装（过去式）",
+    "definition_en": "feigned; made believe (past tense)",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "前；在前" },
+      { "text": "tend", "type": "root", "phon": "tend", "meaning": "伸展；趋向" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "pretentious",
+    "valid": true,
+    "phonetic": "/prɪˈtenʃəs/",
+    "definition": "自命不凡的；炫耀的",
+    "definition_en": "attempting to impress by affecting greater importance",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "前；在前" },
+      { "text": "tent", "type": "root", "phon": "ten", "meaning": "伸展；趋向（tend）" },
+      { "text": "ious", "type": "suffix", "phon": "ʃəs", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "prevailing",
+    "valid": true,
+    "phonetic": "/prɪˈveɪlɪŋ/",
+    "definition": "盛行的；占优势的",
+    "definition_en": "existing or most common at a particular time",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "前；先于" },
+      { "text": "vail", "type": "root", "phon": "veɪl", "meaning": "强；有力（val=强）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "prevents",
+    "valid": true,
+    "phonetic": "/prɪˈvents/",
+    "definition": "阻止；预防（第三人称单数）",
+    "definition_en": "stops something from happening (3rd person sing.)",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "前；预先" },
+      { "text": "vent", "type": "root", "phon": "vent", "meaning": "来（ven=来）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "previously",
+    "valid": true,
+    "phonetic": "/ˈpriːviəsli/",
+    "definition": "以前；先前地",
+    "definition_en": "at an earlier time; before now",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "priː", "meaning": "前；先于" },
+      { "text": "vi", "type": "root", "phon": "vi", "meaning": "路；道（via=路）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "…的（形容词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "…地（副词）" }
+    ]
+  },
+  {
+    "word": "prey",
+    "valid": true,
+    "phonetic": "/preɪ/",
+    "definition": "猎物；捕食",
+    "definition_en": "an animal hunted by another for food",
+    "segments": [
+      { "text": "prey", "type": "root", "phon": "preɪ", "meaning": "猎物" }
+    ]
+  },
+  {
+    "word": "prices",
+    "valid": true,
+    "phonetic": "/ˈpraɪsɪz/",
+    "definition": "价格（复数）",
+    "definition_en": "amounts of money for which things are sold (plural)",
+    "segments": [
+      { "text": "price", "type": "root", "phon": "praɪs", "meaning": "价格" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "priest",
+    "valid": true,
+    "phonetic": "/priːst/",
+    "definition": "牧师；神父",
+    "definition_en": "a person authorized to perform religious rites",
+    "segments": [
+      { "text": "priest", "type": "root", "phon": "priːst", "meaning": "牧师；神父" }
+    ]
+  },
+  {
+    "word": "priests",
+    "valid": true,
+    "phonetic": "/priːsts/",
+    "definition": "牧师；神父（复数）",
+    "definition_en": "priests (plural)",
+    "segments": [
+      { "text": "priest", "type": "root", "phon": "priːst", "meaning": "牧师；神父" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "primitive",
+    "valid": true,
+    "phonetic": "/ˈprɪmɪtɪv/",
+    "definition": "原始的；早期的",
+    "definition_en": "relating to an early stage of development",
+    "segments": [
+      { "text": "prim", "type": "root", "phon": "prɪm", "meaning": "首要；第一（prim=第一）" },
+      { "text": "itive", "type": "suffix", "phon": "ɪtɪv", "meaning": "具有…性质的" }
+    ]
+  },
+  {
+    "word": "prince",
+    "valid": true,
+    "phonetic": "/prɪns/",
+    "definition": "王子；亲王",
+    "definition_en": "a son or close male relative of a monarch",
+    "segments": [
+      { "text": "prince", "type": "root", "phon": "prɪns", "meaning": "王子" }
+    ]
+  },
+  {
+    "word": "princes",
+    "valid": true,
+    "phonetic": "/ˈprɪnsɪz/",
+    "definition": "王子（复数）",
+    "definition_en": "princes (plural)",
+    "segments": [
+      { "text": "prince", "type": "root", "phon": "prɪns", "meaning": "王子" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "principle",
+    "valid": true,
+    "phonetic": "/ˈprɪnsəpl/",
+    "definition": "原则；原理",
+    "definition_en": "a fundamental truth or proposition",
+    "segments": [
+      { "text": "prin", "type": "root", "phon": "prɪn", "meaning": "首要；第一（prim=第一）" },
+      { "text": "cip", "type": "root", "phon": "sə", "meaning": "拿；取（cap=拿）" },
+      { "text": "le", "type": "suffix", "phon": "pl", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "principles",
+    "valid": true,
+    "phonetic": "/ˈprɪnsəplz/",
+    "definition": "原则；原理（复数）",
+    "definition_en": "principles (plural)",
+    "segments": [
+      { "text": "prin", "type": "root", "phon": "prɪn", "meaning": "首要；第一（prim=第一）" },
+      { "text": "cip", "type": "root", "phon": "sə", "meaning": "拿；取（cap=拿）" },
+      { "text": "le", "type": "suffix", "phon": "pl", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "print",
+    "valid": true,
+    "phonetic": "/prɪnt/",
+    "definition": "印刷；印记",
+    "definition_en": "to produce text or images on paper by machine",
+    "segments": [
+      { "text": "print", "type": "root", "phon": "prɪnt", "meaning": "印刷；压印" }
+    ]
+  },
+  {
+    "word": "printed",
+    "valid": true,
+    "phonetic": "/ˈprɪntɪd/",
+    "definition": "印刷的；印好的",
+    "definition_en": "produced in print (past/adjective)",
+    "segments": [
+      { "text": "print", "type": "root", "phon": "prɪnt", "meaning": "印刷；压印" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "printing",
+    "valid": true,
+    "phonetic": "/ˈprɪntɪŋ/",
+    "definition": "印刷；印刷术",
+    "definition_en": "the act or process of producing printed material",
+    "segments": [
+      { "text": "print", "type": "root", "phon": "prɪnt", "meaning": "印刷；压印" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "prints",
+    "valid": true,
+    "phonetic": "/prɪnts/",
+    "definition": "印刷品；印记（复数）",
+    "definition_en": "printed copies or marks (plural)",
+    "segments": [
+      { "text": "print", "type": "root", "phon": "prɪnt", "meaning": "印刷；压印" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "priorities",
+    "valid": true,
+    "phonetic": "/praɪˈɒrətiz/",
+    "definition": "优先事项（复数）",
+    "definition_en": "things regarded as most important (plural)",
+    "segments": [
+      { "text": "prior", "type": "root", "phon": "praɪˈɒr", "meaning": "在先的；优先（prior=在前）" },
+      { "text": "iti", "type": "suffix", "phon": "ət", "meaning": "…性（名词后缀-ity变体）" },
+      { "text": "es", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pristine",
+    "valid": true,
+    "phonetic": "/ˈprɪstiːn/",
+    "definition": "原始的；崭新的；纯净的",
+    "definition_en": "in its original, unspoiled condition",
+    "segments": [
+      { "text": "pristine", "type": "root", "phon": "ˈprɪstiːn", "meaning": "原始的；纯净的" }
+    ]
+  },
+  {
+    "word": "privacy",
+    "valid": true,
+    "phonetic": "/ˈprɪvəsi/",
+    "definition": "隐私；私密",
+    "definition_en": "the state of being free from public attention",
+    "segments": [
+      { "text": "priv", "type": "root", "phon": "prɪv", "meaning": "私人的；分离（priv=私）" },
+      { "text": "acy", "type": "suffix", "phon": "əsi", "meaning": "…状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "privilege",
+    "valid": true,
+    "phonetic": "/ˈprɪvəlɪdʒ/",
+    "definition": "特权；优待",
+    "definition_en": "a special right or advantage",
+    "segments": [
+      { "text": "privi", "type": "root", "phon": "prɪvə", "meaning": "私人的（priv=私）" },
+      { "text": "lege", "type": "root", "phon": "lɪdʒ", "meaning": "法律；法（leg=法）" }
+    ]
+  },
+  {
+    "word": "prizefighter",
+    "valid": true,
+    "phonetic": "/ˈpraɪzfaɪtə/",
+    "definition": "职业拳击手",
+    "definition_en": "a professional boxer",
+    "segments": [
+      { "text": "prize", "type": "root", "phon": "praɪz", "meaning": "奖金；奖品" },
+      { "text": "fight", "type": "root", "phon": "faɪt", "meaning": "打；搏斗" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "…的人" }
+    ]
+  },
+  {
+    "word": "prizefighters",
+    "valid": true,
+    "phonetic": "/ˈpraɪzfaɪtəz/",
+    "definition": "职业拳击手（复数）",
+    "definition_en": "professional boxers (plural)",
+    "segments": [
+      { "text": "prize", "type": "root", "phon": "praɪz", "meaning": "奖金；奖品" },
+      { "text": "fight", "type": "root", "phon": "faɪt", "meaning": "打；搏斗" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "probability",
+    "valid": true,
+    "phonetic": "/ˌprɒbəˈbɪləti/",
+    "definition": "概率；可能性",
+    "definition_en": "the likelihood of something happening",
+    "segments": [
+      { "text": "prob", "type": "root", "phon": "prɒb", "meaning": "证明；可信（prob=证明）" },
+      { "text": "abil", "type": "suffix", "phon": "əˈbɪl", "meaning": "能…的（-able变体）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "…性（名词后缀）" }
+    ]
+  },
+  {
+    "word": "proceed",
+    "valid": true,
+    "phonetic": "/prəˈsiːd/",
+    "definition": "继续进行；前进",
+    "definition_en": "to begin or continue a course of action",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "ceed", "type": "root", "phon": "siːd", "meaning": "走；行（ced/cess=走）" }
+    ]
+  },
+  {
+    "word": "proceeded",
+    "valid": true,
+    "phonetic": "/prəˈsiːdɪd/",
+    "definition": "继续进行（过去式）",
+    "definition_en": "began or continued (past tense)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "ceed", "type": "root", "phon": "siːd", "meaning": "走；行（ced/cess=走）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "proceeds",
+    "valid": true,
+    "phonetic": "/ˈprəʊsiːdz/",
+    "definition": "收益；进项；继续进行（第三人称单数）",
+    "definition_en": "money obtained; or continues (3rd person sing.)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prəʊ", "meaning": "向前" },
+      { "text": "ceed", "type": "root", "phon": "siːd", "meaning": "走；行（ced/cess=走）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "processes",
+    "valid": true,
+    "phonetic": "/ˈprəʊsesɪz/",
+    "definition": "过程；工序（复数）",
+    "definition_en": "series of actions or operations (plural)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prəʊ", "meaning": "向前" },
+      { "text": "cess", "type": "root", "phon": "ses", "meaning": "走；行（cess=走）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "procession",
+    "valid": true,
+    "phonetic": "/prəˈseʃn/",
+    "definition": "队伍；行列；游行",
+    "definition_en": "a line of people or vehicles moving forward",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "cess", "type": "root", "phon": "se", "meaning": "走；行（cess=走）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "…的行为/状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "produces",
+    "valid": true,
+    "phonetic": "/prəˈdjuːsɪz/",
+    "definition": "生产；制造（第三人称单数）",
+    "definition_en": "makes or manufactures (3rd person sing.)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "duce", "type": "root", "phon": "djuːs", "meaning": "引导；带领（duc=引导）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "producing",
+    "valid": true,
+    "phonetic": "/prəˈdjuːsɪŋ/",
+    "definition": "生产；制造（现在分词）",
+    "definition_en": "making or manufacturing (present participle)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "duc", "type": "root", "phon": "djuːs", "meaning": "引导；带领（duc=引导）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "product",
+    "valid": true,
+    "phonetic": "/ˈprɒdʌkt/",
+    "definition": "产品；产物",
+    "definition_en": "an article or substance manufactured for sale",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prɒ", "meaning": "向前" },
+      { "text": "duct", "type": "root", "phon": "dʌkt", "meaning": "引导；带领（duc=引导）" }
+    ]
+  }
+]

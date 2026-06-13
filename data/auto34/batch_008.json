@@ -1,0 +1,361 @@
+[
+  {
+    "word": "attraction",
+    "valid": true,
+    "phonetic": "/əˈtrækʃən/",
+    "definition": "吸引；吸引力；有吸引力的事物",
+    "definition_en": "the action or power of evoking interest or liking",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的同化形式）" },
+      { "text": "tract", "type": "root", "phon": "trækt", "meaning": "拉、拽" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，表示动作或状态" }
+    ]
+  },
+  {
+    "word": "attracts",
+    "valid": true,
+    "phonetic": "/əˈtrækts/",
+    "definition": "吸引（第三人称单数）",
+    "definition_en": "draws in by appeal (third person singular)",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的同化形式）" },
+      { "text": "tract", "type": "root", "phon": "trækt", "meaning": "拉、拽" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "attributes",
+    "valid": true,
+    "phonetic": "/əˈtrɪbjuːts/",
+    "definition": "属性；特质；归因于",
+    "definition_en": "qualities or features; to ascribe to a cause",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的同化形式）" },
+      { "text": "tribut", "type": "root", "phon": "trɪbjuːt", "meaning": "分配、给予" },
+      { "text": "es", "type": "suffix", "phon": "s", "meaning": "复数或第三人称单数" }
+    ]
+  },
+  {
+    "word": "audiences",
+    "valid": true,
+    "phonetic": "/ˈɔːdiənsɪz/",
+    "definition": "观众；听众（复数）",
+    "definition_en": "groups of listeners or spectators",
+    "segments": [
+      { "text": "audi", "type": "root", "phon": "ɔːdi", "meaning": "听" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀，表示状态或集合" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "auditory",
+    "valid": true,
+    "phonetic": "/ˈɔːdɪtəri/",
+    "definition": "听觉的",
+    "definition_en": "relating to the sense of hearing",
+    "segments": [
+      { "text": "audit", "type": "root", "phon": "ɔːdɪt", "meaning": "听" },
+      { "text": "ory", "type": "suffix", "phon": "əri", "meaning": "形容词后缀，表示与…相关" }
+    ]
+  },
+  {
+    "word": "aunts",
+    "valid": true,
+    "phonetic": "/ɑːnts/",
+    "definition": "姑姑、姨母、婶婶（复数）",
+    "definition_en": "sisters of one's parent (plural)",
+    "segments": [
+      { "text": "aunt", "type": "root", "phon": "ɑːnt", "meaning": "姑姑、姨母" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "author",
+    "valid": true,
+    "phonetic": "/ˈɔːθə/",
+    "definition": "作者；作家",
+    "definition_en": "a writer of a book or article",
+    "segments": [
+      { "text": "author", "type": "root", "phon": "ɔːθə", "meaning": "作者、创作者" }
+    ]
+  },
+  {
+    "word": "authoritarian",
+    "valid": true,
+    "phonetic": "/ɔːˌθɒrɪˈteəriən/",
+    "definition": "独裁的；专制主义者",
+    "definition_en": "favouring strict obedience to authority",
+    "segments": [
+      { "text": "author", "type": "root", "phon": "ɔːθɒr", "meaning": "权威、来源" },
+      { "text": "it", "type": "connector", "phon": "ɪ", "meaning": "连接成分" },
+      { "text": "arian", "type": "suffix", "phon": "teəriən", "meaning": "表示信奉者或相关的人" }
+    ]
+  },
+  {
+    "word": "automatic",
+    "valid": true,
+    "phonetic": "/ˌɔːtəˈmætɪk/",
+    "definition": "自动的",
+    "definition_en": "working by itself with little human control",
+    "segments": [
+      { "text": "auto", "type": "prefix", "phon": "ɔːtə", "meaning": "自己、自动" },
+      { "text": "mat", "type": "root", "phon": "mæt", "meaning": "运动、思考（源于希腊语）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "automatically",
+    "valid": true,
+    "phonetic": "/ˌɔːtəˈmætɪkli/",
+    "definition": "自动地",
+    "definition_en": "in an automatic manner",
+    "segments": [
+      { "text": "auto", "type": "prefix", "phon": "ɔːtə", "meaning": "自己、自动" },
+      { "text": "mat", "type": "root", "phon": "mæt", "meaning": "运动、思考（源于希腊语）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "ə", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "autonomously",
+    "valid": true,
+    "phonetic": "/ɔːˈtɒnəməsli/",
+    "definition": "自主地；独立地",
+    "definition_en": "in a self-governing manner",
+    "segments": [
+      { "text": "auto", "type": "prefix", "phon": "ɔː", "meaning": "自己、自我" },
+      { "text": "nom", "type": "root", "phon": "tɒnəm", "meaning": "法则、治理" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "avenging",
+    "valid": true,
+    "phonetic": "/əˈvendʒɪŋ/",
+    "definition": "复仇；报仇（现在分词）",
+    "definition_en": "inflicting punishment in retaliation",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "加强或方向（源于ad-）" },
+      { "text": "veng", "type": "root", "phon": "vendʒ", "meaning": "惩罚、报复" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "averages",
+    "valid": true,
+    "phonetic": "/ˈævərɪdʒɪz/",
+    "definition": "平均数；平均（复数/第三人称单数）",
+    "definition_en": "mean values (plural or third person singular)",
+    "segments": [
+      { "text": "average", "type": "root", "phon": "ævərɪdʒ", "meaning": "平均、平均数" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数或第三人称单数" }
+    ]
+  },
+  {
+    "word": "await",
+    "valid": true,
+    "phonetic": "/əˈweɪt/",
+    "definition": "等待；等候",
+    "definition_en": "to wait for something",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "朝向、加强（源于ad-）" },
+      { "text": "wait", "type": "root", "phon": "weɪt", "meaning": "等待" }
+    ]
+  },
+  {
+    "word": "awakening",
+    "valid": true,
+    "phonetic": "/əˈweɪkənɪŋ/",
+    "definition": "觉醒；醒来；唤醒",
+    "definition_en": "the act of waking up or becoming aware",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "加强（古英语前缀）" },
+      { "text": "wak", "type": "root", "phon": "weɪk", "meaning": "醒、唤醒" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "动词化后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "baa",
+    "valid": false,
+    "reason": "拟声词/非语素，羊叫声噪声"
+  },
+  {
+    "word": "babies",
+    "valid": true,
+    "phonetic": "/ˈbeɪbiz/",
+    "definition": "婴儿（复数）",
+    "definition_en": "very young children (plural)",
+    "segments": [
+      { "text": "babi", "type": "root", "phon": "beɪbi", "meaning": "婴儿（baby的变体拼写）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "background",
+    "valid": true,
+    "phonetic": "/ˈbækɡraʊnd/",
+    "definition": "背景；出身背景",
+    "definition_en": "the area or scene behind the main object",
+    "segments": [
+      { "text": "back", "type": "root", "phon": "bæk", "meaning": "后面、背后" },
+      { "text": "ground", "type": "root", "phon": "ɡraʊnd", "meaning": "地面、基础" }
+    ]
+  },
+  {
+    "word": "backwater",
+    "valid": true,
+    "phonetic": "/ˈbækˌwɔːtə/",
+    "definition": "回水；闭塞落后的地方",
+    "definition_en": "a stagnant or isolated, backward place",
+    "segments": [
+      { "text": "back", "type": "root", "phon": "bæk", "meaning": "后面、滞留" },
+      { "text": "water", "type": "root", "phon": "wɔːtə", "meaning": "水" }
+    ]
+  },
+  {
+    "word": "backyard",
+    "valid": true,
+    "phonetic": "/ˌbækˈjɑːd/",
+    "definition": "后院",
+    "definition_en": "a yard at the back of a house",
+    "segments": [
+      { "text": "back", "type": "root", "phon": "bæk", "meaning": "后面、背后" },
+      { "text": "yard", "type": "root", "phon": "jɑːd", "meaning": "院子" }
+    ]
+  },
+  {
+    "word": "bacteria",
+    "valid": true,
+    "phonetic": "/bækˈtɪəriə/",
+    "definition": "细菌（复数）",
+    "definition_en": "microscopic single-celled organisms (plural)",
+    "segments": [
+      { "text": "bacteri", "type": "root", "phon": "bæktɪəri", "meaning": "细菌、小杆（源于希腊语）" },
+      { "text": "a", "type": "suffix", "phon": "ə", "meaning": "复数后缀（源于拉丁/希腊）" }
+    ]
+  },
+  {
+    "word": "baggage",
+    "valid": true,
+    "phonetic": "/ˈbæɡɪdʒ/",
+    "definition": "行李",
+    "definition_en": "luggage; personal belongings carried while travelling",
+    "segments": [
+      { "text": "bag", "type": "root", "phon": "bæɡ", "meaning": "袋、包" },
+      { "text": "gage", "type": "suffix", "phon": "ɪdʒ", "meaning": "名词后缀，表示集合（-age变体）" }
+    ]
+  },
+  {
+    "word": "bake",
+    "valid": true,
+    "phonetic": "/beɪk/",
+    "definition": "烘烤；烘焙",
+    "definition_en": "to cook food by dry heat in an oven",
+    "segments": [
+      { "text": "bake", "type": "root", "phon": "beɪk", "meaning": "烘、烤" }
+    ]
+  },
+  {
+    "word": "baked",
+    "valid": true,
+    "phonetic": "/beɪkt/",
+    "definition": "烘烤的；烘烤过（过去式/分词）",
+    "definition_en": "cooked by dry heat (past tense or participle)",
+    "segments": [
+      { "text": "bak", "type": "root", "phon": "beɪk", "meaning": "烘、烤" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "baking",
+    "valid": true,
+    "phonetic": "/ˈbeɪkɪŋ/",
+    "definition": "烘烤；烘焙（动名词）",
+    "definition_en": "the act of cooking by dry heat",
+    "segments": [
+      { "text": "bak", "type": "root", "phon": "beɪk", "meaning": "烘、烤" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词" }
+    ]
+  },
+  {
+    "word": "bala",
+    "valid": false,
+    "reason": "OCR噪声/非英语单词"
+  },
+  {
+    "word": "balance",
+    "valid": true,
+    "phonetic": "/ˈbæləns/",
+    "definition": "平衡；天平；余额",
+    "definition_en": "a state of equilibrium; a weighing device",
+    "segments": [
+      { "text": "balance", "type": "root", "phon": "bæləns", "meaning": "平衡（源于拉丁bilanx，双盘天平）" }
+    ]
+  },
+  {
+    "word": "balanced",
+    "valid": true,
+    "phonetic": "/ˈbælənst/",
+    "definition": "平衡的；均衡的",
+    "definition_en": "kept in or having equilibrium",
+    "segments": [
+      { "text": "balanc", "type": "root", "phon": "bæləns", "meaning": "平衡" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "balcony",
+    "valid": true,
+    "phonetic": "/ˈbælkəni/",
+    "definition": "阳台；楼座",
+    "definition_en": "a platform projecting from the wall of a building",
+    "segments": [
+      { "text": "balcony", "type": "root", "phon": "bælkəni", "meaning": "阳台（源于意大利语balcone）" }
+    ]
+  },
+  {
+    "word": "ballads",
+    "valid": true,
+    "phonetic": "/ˈbælədz/",
+    "definition": "歌谣；民谣（复数）",
+    "definition_en": "poems or songs telling a story (plural)",
+    "segments": [
+      { "text": "ballad", "type": "root", "phon": "bæləd", "meaning": "歌谣、民谣" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "ballast",
+    "valid": true,
+    "phonetic": "/ˈbæləst/",
+    "definition": "压舱物；道砟",
+    "definition_en": "heavy material used to stabilize a ship or structure",
+    "segments": [
+      { "text": "ballast", "type": "root", "phon": "bæləst", "meaning": "压舱物（源于古斯堪的纳维亚语）" }
+    ]
+  },
+  {
+    "word": "ballet",
+    "valid": true,
+    "phonetic": "/ˈbæleɪ/",
+    "definition": "芭蕾舞",
+    "definition_en": "an artistic dance form performed to music",
+    "segments": [
+      { "text": "ballet", "type": "root", "phon": "bæleɪ", "meaning": "芭蕾（源于意大利语balletto，小舞蹈）" }
+    ]
+  },
+  {
+    "word": "balls",
+    "valid": true,
+    "phonetic": "/bɔːlz/",
+    "definition": "球（复数）",
+    "definition_en": "round objects used in games (plural)",
+    "segments": [
+      { "text": "ball", "type": "root", "phon": "bɔːl", "meaning": "球" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

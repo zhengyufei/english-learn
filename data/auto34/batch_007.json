@@ -1,0 +1,383 @@
+[
+  {
+    "word": "assume",
+    "valid": true,
+    "phonetic": "/əˈsjuːm/",
+    "definition": "假定；承担",
+    "definition_en": "to suppose to be the case; to take on",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "sume", "type": "root", "phon": "sjuːm", "meaning": "拿取（sum-=取）" }
+    ]
+  },
+  {
+    "word": "assumed",
+    "valid": true,
+    "phonetic": "/əˈsjuːmd/",
+    "definition": "假定的；假装的",
+    "definition_en": "supposed; pretended",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "sum", "type": "root", "phon": "sjuːm", "meaning": "拿取" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "assumes",
+    "valid": true,
+    "phonetic": "/əˈsjuːmz/",
+    "definition": "假定（第三人称单数）",
+    "definition_en": "supposes (third person singular)",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "sume", "type": "root", "phon": "sjuːm", "meaning": "拿取" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "assuming",
+    "valid": true,
+    "phonetic": "/əˈsjuːmɪŋ/",
+    "definition": "假设；假定（现在分词）",
+    "definition_en": "supposing (present participle)",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "sum", "type": "root", "phon": "sjuːm", "meaning": "拿取" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "assumption",
+    "valid": true,
+    "phonetic": "/əˈsʌmpʃən/",
+    "definition": "假设；假定",
+    "definition_en": "a thing that is accepted as true without proof",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "sumpt", "type": "root", "phon": "sʌmpt", "meaning": "拿取（sum-的变体）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "assurance",
+    "valid": true,
+    "phonetic": "/əˈʃʊərəns/",
+    "definition": "保证；确信",
+    "definition_en": "a positive declaration; confidence",
+    "segments": [
+      { "text": "as", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "sur", "type": "root", "phon": "ʃʊər", "meaning": "确定，安全（sure）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀，表状态/行为" }
+    ]
+  },
+  {
+    "word": "asterisk",
+    "valid": true,
+    "phonetic": "/ˈæstərɪsk/",
+    "definition": "星号（*）",
+    "definition_en": "the symbol (*)",
+    "segments": [
+      { "text": "aster", "type": "root", "phon": "æstər", "meaning": "星（希腊词根aster=星）" },
+      { "text": "isk", "type": "suffix", "phon": "ɪsk", "meaning": "小词后缀，表小" }
+    ]
+  },
+  {
+    "word": "astonishing",
+    "valid": true,
+    "phonetic": "/əˈstɒnɪʃɪŋ/",
+    "definition": "令人惊讶的",
+    "definition_en": "extremely surprising",
+    "segments": [
+      { "text": "astonish", "type": "root", "phon": "əˈstɒnɪʃ", "meaning": "使惊讶" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "astonishment",
+    "valid": true,
+    "phonetic": "/əˈstɒnɪʃmənt/",
+    "definition": "惊讶；惊愕",
+    "definition_en": "great surprise",
+    "segments": [
+      { "text": "astonish", "type": "root", "phon": "əˈstɒnɪʃ", "meaning": "使惊讶" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "astound",
+    "valid": true,
+    "phonetic": "/əˈstaʊnd/",
+    "definition": "使震惊",
+    "definition_en": "to shock or greatly surprise",
+    "segments": [
+      { "text": "astound", "type": "root", "phon": "əˈstaʊnd", "meaning": "使震惊" }
+    ]
+  },
+  {
+    "word": "astounded",
+    "valid": true,
+    "phonetic": "/əˈstaʊndɪd/",
+    "definition": "震惊的",
+    "definition_en": "greatly shocked or surprised",
+    "segments": [
+      { "text": "astound", "type": "root", "phon": "əˈstaʊnd", "meaning": "使震惊" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "astride",
+    "valid": true,
+    "phonetic": "/əˈstraɪd/",
+    "definition": "跨骑着；叉开腿地",
+    "definition_en": "with a leg on each side",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "处于…状态（古英语on-）" },
+      { "text": "stride", "type": "root", "phon": "straɪd", "meaning": "跨步" }
+    ]
+  },
+  {
+    "word": "astronomer",
+    "valid": true,
+    "phonetic": "/əˈstrɒnəmə/",
+    "definition": "天文学家",
+    "definition_en": "a scientist who studies the stars and planets",
+    "segments": [
+      { "text": "astro", "type": "root", "phon": "ˈæstrə", "meaning": "星，天体（希腊astro=星）" },
+      { "text": "nom", "type": "root", "phon": "nəm", "meaning": "规律，法则（nom=法则）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "人，从事者" }
+    ]
+  },
+  {
+    "word": "astronomers",
+    "valid": true,
+    "phonetic": "/əˈstrɒnəməz/",
+    "definition": "天文学家（复数）",
+    "definition_en": "scientists who study the stars (plural)",
+    "segments": [
+      { "text": "astro", "type": "root", "phon": "ˈæstrə", "meaning": "星，天体" },
+      { "text": "nom", "type": "root", "phon": "nəm", "meaning": "规律，法则" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "人，从事者" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "astronomical",
+    "valid": true,
+    "phonetic": "/ˌæstrəˈnɒmɪkəl/",
+    "definition": "天文的；极巨大的",
+    "definition_en": "relating to astronomy; extremely large",
+    "segments": [
+      { "text": "astro", "type": "root", "phon": "ˌæstrə", "meaning": "星，天体" },
+      { "text": "nom", "type": "root", "phon": "nɒm", "meaning": "规律，法则" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，关于…的" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "astronomy",
+    "valid": true,
+    "phonetic": "/əˈstrɒnəmi/",
+    "definition": "天文学",
+    "definition_en": "the scientific study of the stars and planets",
+    "segments": [
+      { "text": "astro", "type": "root", "phon": "ˈæstrə", "meaning": "星，天体" },
+      { "text": "nom", "type": "root", "phon": "nəm", "meaning": "规律，法则" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀，表学科" }
+    ]
+  },
+  {
+    "word": "athlete",
+    "valid": true,
+    "phonetic": "/ˈæθliːt/",
+    "definition": "运动员",
+    "definition_en": "a person who is good at sports",
+    "segments": [
+      { "text": "athlete", "type": "root", "phon": "ˈæθliːt", "meaning": "运动员（希腊athlon=竞赛）" }
+    ]
+  },
+  {
+    "word": "atmospheres",
+    "valid": true,
+    "phonetic": "/ˈætməsfɪəz/",
+    "definition": "大气；氛围（复数）",
+    "definition_en": "the layers of gases around a planet; moods (plural)",
+    "segments": [
+      { "text": "atmo", "type": "root", "phon": "ˈætmə", "meaning": "蒸气，气（希腊atmos=蒸气）" },
+      { "text": "spher", "type": "root", "phon": "sfɪə", "meaning": "球，球体（sphere=球）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "atoms",
+    "valid": true,
+    "phonetic": "/ˈætəmz/",
+    "definition": "原子（复数）",
+    "definition_en": "the smallest particles of an element (plural)",
+    "segments": [
+      { "text": "atom", "type": "root", "phon": "ˈætəm", "meaning": "原子（希腊atomos=不可分的）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "attaching",
+    "valid": true,
+    "phonetic": "/əˈtætʃɪŋ/",
+    "definition": "附上；连接（现在分词）",
+    "definition_en": "fastening or joining (present participle)",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tach", "type": "root", "phon": "tætʃ", "meaning": "钉，桩，固定（tach=固定）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "attacking",
+    "valid": true,
+    "phonetic": "/əˈtækɪŋ/",
+    "definition": "攻击（现在分词）",
+    "definition_en": "assaulting (present participle)",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tack", "type": "root", "phon": "tæk", "meaning": "钉，固定（同tach）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "attain",
+    "valid": true,
+    "phonetic": "/əˈteɪn/",
+    "definition": "达到；获得",
+    "definition_en": "to achieve or reach",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tain", "type": "root", "phon": "teɪn", "meaning": "触及，达到（tang/ting=触）" }
+    ]
+  },
+  {
+    "word": "attained",
+    "valid": true,
+    "phonetic": "/əˈteɪnd/",
+    "definition": "达到；获得（过去式）",
+    "definition_en": "achieved or reached (past tense)",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tain", "type": "root", "phon": "teɪn", "meaning": "触及，达到" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "attaining",
+    "valid": true,
+    "phonetic": "/əˈteɪnɪŋ/",
+    "definition": "达到；获得（现在分词）",
+    "definition_en": "achieving or reaching (present participle)",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tain", "type": "root", "phon": "teɪn", "meaning": "触及，达到" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "attainment",
+    "valid": true,
+    "phonetic": "/əˈteɪnmənt/",
+    "definition": "成就；达到",
+    "definition_en": "an achievement; the act of attaining",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tain", "type": "root", "phon": "teɪn", "meaning": "触及，达到" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表结果/行为" }
+    ]
+  },
+  {
+    "word": "attempted",
+    "valid": true,
+    "phonetic": "/əˈtemptɪd/",
+    "definition": "尝试（过去式）",
+    "definition_en": "tried (past tense)",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tempt", "type": "root", "phon": "tempt", "meaning": "试，尝试（tempt=试探）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "attempting",
+    "valid": true,
+    "phonetic": "/əˈtemptɪŋ/",
+    "definition": "尝试（现在分词）",
+    "definition_en": "trying (present participle)",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tempt", "type": "root", "phon": "tempt", "meaning": "试，尝试" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "attempts",
+    "valid": true,
+    "phonetic": "/əˈtempts/",
+    "definition": "尝试（复数/第三人称单数）",
+    "definition_en": "tries; efforts (plural)",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tempt", "type": "root", "phon": "tempt", "meaning": "试，尝试" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "attendance",
+    "valid": true,
+    "phonetic": "/əˈtendəns/",
+    "definition": "出席；出席人数",
+    "definition_en": "the act of being present; the number present",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tend", "type": "root", "phon": "tend", "meaning": "伸展，朝向（tend=伸）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀，表状态/行为" }
+    ]
+  },
+  {
+    "word": "attended",
+    "valid": true,
+    "phonetic": "/əˈtendɪd/",
+    "definition": "出席；参加（过去式）",
+    "definition_en": "was present at (past tense)",
+    "segments": [
+      { "text": "at", "type": "prefix", "phon": "ə", "meaning": "向，朝（ad-的变体）" },
+      { "text": "tend", "type": "root", "phon": "tend", "meaning": "伸展，朝向" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "attic",
+    "valid": true,
+    "phonetic": "/ˈætɪk/",
+    "definition": "阁楼；顶楼",
+    "definition_en": "a room just below the roof of a house",
+    "segments": [
+      { "text": "attic", "type": "root", "phon": "ˈætɪk", "meaning": "阁楼" }
+    ]
+  },
+  {
+    "word": "attics",
+    "valid": true,
+    "phonetic": "/ˈætɪks/",
+    "definition": "阁楼（复数）",
+    "definition_en": "rooms just below the roof (plural)",
+    "segments": [
+      { "text": "attic", "type": "root", "phon": "ˈætɪk", "meaning": "阁楼" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "attitude",
+    "valid": true,
+    "phonetic": "/ˈætɪtjuːd/",
+    "definition": "态度；看法",
+    "definition_en": "a way of thinking or feeling about something",
+    "segments": [
+      { "text": "attitude", "type": "root", "phon": "ˈætɪtjuːd", "meaning": "态度（源自apt=适合）" }
+    ]
+  }
+]

@@ -1,0 +1,370 @@
+[
+  {
+    "word": "morality",
+    "valid": true,
+    "phonetic": "/məˈræləti/",
+    "definition": "道德；道德观念",
+    "definition_en": "principles concerning right and wrong behaviour",
+    "segments": [
+      { "text": "mor", "type": "root", "phon": "məˈr", "meaning": "习俗、道德" },
+      { "text": "al", "type": "suffix", "phon": "æl", "meaning": "形容词后缀，关于…的" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀，表性质状态" }
+    ]
+  },
+  {
+    "word": "mortally",
+    "valid": true,
+    "phonetic": "/ˈmɔːtəli/",
+    "definition": "致命地；极度地",
+    "definition_en": "in a way that causes death; fatally",
+    "segments": [
+      { "text": "mort", "type": "root", "phon": "ˈmɔːt", "meaning": "死亡" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，关于…的" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "mortgages",
+    "valid": true,
+    "phonetic": "/ˈmɔːɡɪdʒɪz/",
+    "definition": "抵押贷款（复数）",
+    "definition_en": "legal agreements to borrow money to buy property",
+    "segments": [
+      { "text": "mort", "type": "root", "phon": "ˈmɔːt", "meaning": "死亡（终止）" },
+      { "text": "gage", "type": "root", "phon": "ɡɪdʒ", "meaning": "抵押、保证" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "mosquito",
+    "valid": true,
+    "phonetic": "/məˈskiːtəʊ/",
+    "definition": "蚊子",
+    "definition_en": "a small flying insect that bites and sucks blood",
+    "segments": [
+      { "text": "mosquito", "type": "root", "phon": "məˈskiːtəʊ", "meaning": "蚊子" }
+    ]
+  },
+  {
+    "word": "mosquitoes",
+    "valid": true,
+    "phonetic": "/məˈskiːtəʊz/",
+    "definition": "蚊子（复数）",
+    "definition_en": "small flying insects that bite and suck blood",
+    "segments": [
+      { "text": "mosquito", "type": "root", "phon": "məˈskiːtəʊ", "meaning": "蚊子" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "mostly",
+    "valid": true,
+    "phonetic": "/ˈməʊstli/",
+    "definition": "大部分；通常",
+    "definition_en": "mainly; for the most part",
+    "segments": [
+      { "text": "most", "type": "root", "phon": "ˈməʊst", "meaning": "最多、大部分" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "moth",
+    "valid": true,
+    "phonetic": "/mɒθ/",
+    "definition": "蛾",
+    "definition_en": "an insect like a butterfly that flies at night",
+    "segments": [
+      { "text": "moth", "type": "root", "phon": "mɒθ", "meaning": "蛾" }
+    ]
+  },
+  {
+    "word": "moths",
+    "valid": true,
+    "phonetic": "/mɒθs/",
+    "definition": "蛾（复数）",
+    "definition_en": "insects like butterflies that fly at night",
+    "segments": [
+      { "text": "moth", "type": "root", "phon": "mɒθ", "meaning": "蛾" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "motionless",
+    "valid": true,
+    "phonetic": "/ˈməʊʃənləs/",
+    "definition": "静止的；一动不动的",
+    "definition_en": "not moving at all",
+    "segments": [
+      { "text": "mot", "type": "root", "phon": "ˈməʊ", "meaning": "移动" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，表动作或状态" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "没有…的" }
+    ]
+  },
+  {
+    "word": "motivated",
+    "valid": true,
+    "phonetic": "/ˈməʊtɪveɪtɪd/",
+    "definition": "有动力的；积极的",
+    "definition_en": "having a strong desire to do something",
+    "segments": [
+      { "text": "mot", "type": "root", "phon": "ˈməʊt", "meaning": "移动" },
+      { "text": "iv", "type": "suffix", "phon": "ɪv", "meaning": "形容词/名词后缀" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "motive",
+    "valid": true,
+    "phonetic": "/ˈməʊtɪv/",
+    "definition": "动机；目的",
+    "definition_en": "a reason for doing something",
+    "segments": [
+      { "text": "mot", "type": "root", "phon": "ˈməʊt", "meaning": "移动" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "名词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "motives",
+    "valid": true,
+    "phonetic": "/ˈməʊtɪvz/",
+    "definition": "动机（复数）",
+    "definition_en": "reasons for doing something",
+    "segments": [
+      { "text": "mot", "type": "root", "phon": "ˈməʊt", "meaning": "移动" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "名词/形容词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "motor",
+    "valid": true,
+    "phonetic": "/ˈməʊtə/",
+    "definition": "发动机；马达",
+    "definition_en": "a machine that produces movement or power",
+    "segments": [
+      { "text": "mot", "type": "root", "phon": "ˈməʊt", "meaning": "移动" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表执行者/装置" }
+    ]
+  },
+  {
+    "word": "motorboat",
+    "valid": true,
+    "phonetic": "/ˈməʊtəbəʊt/",
+    "definition": "摩托艇；汽艇",
+    "definition_en": "a boat driven by an engine",
+    "segments": [
+      { "text": "mot", "type": "root", "phon": "ˈməʊt", "meaning": "移动" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表装置" },
+      { "text": "boat", "type": "root", "phon": "bəʊt", "meaning": "船、艇" }
+    ]
+  },
+  {
+    "word": "motorways",
+    "valid": true,
+    "phonetic": "/ˈməʊtəweɪz/",
+    "definition": "高速公路（复数）",
+    "definition_en": "wide roads for fast long-distance traffic",
+    "segments": [
+      { "text": "mot", "type": "root", "phon": "ˈməʊt", "meaning": "移动" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表装置" },
+      { "text": "way", "type": "root", "phon": "weɪ", "meaning": "路、道路" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "mountainside",
+    "valid": true,
+    "phonetic": "/ˈmaʊntɪnsaɪd/",
+    "definition": "山坡；山腰",
+    "definition_en": "the sloping side of a mountain",
+    "segments": [
+      { "text": "mountain", "type": "root", "phon": "ˈmaʊntɪn", "meaning": "山" },
+      { "text": "side", "type": "root", "phon": "saɪd", "meaning": "侧面、边" }
+    ]
+  },
+  {
+    "word": "mounted",
+    "valid": true,
+    "phonetic": "/ˈmaʊntɪd/",
+    "definition": "骑上；安装；增加（过去式）",
+    "definition_en": "got on; fixed in place; increased",
+    "segments": [
+      { "text": "mount", "type": "root", "phon": "ˈmaʊnt", "meaning": "登上、安装" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "mounting",
+    "valid": true,
+    "phonetic": "/ˈmaʊntɪŋ/",
+    "definition": "增加的；安装",
+    "definition_en": "increasing; the act of fixing in place",
+    "segments": [
+      { "text": "mount", "type": "root", "phon": "ˈmaʊnt", "meaning": "登上、安装" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "mounts",
+    "valid": true,
+    "phonetic": "/maʊnts/",
+    "definition": "登上；安装；增加（第三人称单数）",
+    "definition_en": "gets on; fixes; increases",
+    "segments": [
+      { "text": "mount", "type": "root", "phon": "maʊnt", "meaning": "登上、安装" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "mower",
+    "valid": true,
+    "phonetic": "/ˈməʊə/",
+    "definition": "割草机",
+    "definition_en": "a machine for cutting grass",
+    "segments": [
+      { "text": "mow", "type": "root", "phon": "ˈməʊ", "meaning": "割（草）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表执行者/装置" }
+    ]
+  },
+  {
+    "word": "mowers",
+    "valid": true,
+    "phonetic": "/ˈməʊəz/",
+    "definition": "割草机（复数）",
+    "definition_en": "machines for cutting grass",
+    "segments": [
+      { "text": "mow", "type": "root", "phon": "ˈməʊ", "meaning": "割（草）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表装置" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "mud",
+    "valid": true,
+    "phonetic": "/mʌd/",
+    "definition": "泥；泥浆",
+    "definition_en": "wet soft earth",
+    "segments": [
+      { "text": "mud", "type": "root", "phon": "mʌd", "meaning": "泥" }
+    ]
+  },
+  {
+    "word": "muffled",
+    "valid": true,
+    "phonetic": "/ˈmʌfəld/",
+    "definition": "压低的；闷声的（过去式/分词）",
+    "definition_en": "made quieter or less clear",
+    "segments": [
+      { "text": "muffle", "type": "root", "phon": "ˈmʌfəl", "meaning": "捂住、消音" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/分词后缀" }
+    ]
+  },
+  {
+    "word": "multimedia",
+    "valid": true,
+    "phonetic": "/ˌmʌltiˈmiːdiə/",
+    "definition": "多媒体",
+    "definition_en": "using several forms of media at once",
+    "segments": [
+      { "text": "multi", "type": "prefix", "phon": "ˌmʌlti", "meaning": "多、许多" },
+      { "text": "media", "type": "root", "phon": "ˈmiːdiə", "meaning": "媒介、媒体" }
+    ]
+  },
+  {
+    "word": "multiplied",
+    "valid": true,
+    "phonetic": "/ˈmʌltɪplaɪd/",
+    "definition": "繁殖；相乘；增多（过去式）",
+    "definition_en": "increased greatly; multiplied numbers",
+    "segments": [
+      { "text": "multi", "type": "prefix", "phon": "ˈmʌltɪ", "meaning": "多、许多" },
+      { "text": "pli", "type": "root", "phon": "plaɪ", "meaning": "折叠、倍" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "multiply",
+    "valid": true,
+    "phonetic": "/ˈmʌltɪplaɪ/",
+    "definition": "繁殖；相乘；增多",
+    "definition_en": "to increase greatly; to multiply numbers",
+    "segments": [
+      { "text": "multi", "type": "prefix", "phon": "ˈmʌltɪ", "meaning": "多、许多" },
+      { "text": "ply", "type": "root", "phon": "plaɪ", "meaning": "折叠、倍" }
+    ]
+  },
+  {
+    "word": "mumble",
+    "valid": true,
+    "phonetic": "/ˈmʌmbl/",
+    "definition": "咕哝；含糊地说",
+    "definition_en": "to speak unclearly and quietly",
+    "segments": [
+      { "text": "mumble", "type": "root", "phon": "ˈmʌmbl", "meaning": "咕哝、含糊地说" }
+    ]
+  },
+  {
+    "word": "mumbling",
+    "valid": true,
+    "phonetic": "/ˈmʌmblɪŋ/",
+    "definition": "咕哝；含糊地说（进行式）",
+    "definition_en": "speaking unclearly and quietly",
+    "segments": [
+      { "text": "mumbl", "type": "root", "phon": "ˈmʌmbl", "meaning": "咕哝、含糊地说" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "muscle",
+    "valid": true,
+    "phonetic": "/ˈmʌsl/",
+    "definition": "肌肉",
+    "definition_en": "body tissue that produces movement",
+    "segments": [
+      { "text": "muscle", "type": "root", "phon": "ˈmʌsl", "meaning": "肌肉" }
+    ]
+  },
+  {
+    "word": "muscles",
+    "valid": true,
+    "phonetic": "/ˈmʌslz/",
+    "definition": "肌肉（复数）",
+    "definition_en": "body tissues that produce movement",
+    "segments": [
+      { "text": "muscle", "type": "root", "phon": "ˈmʌsl", "meaning": "肌肉" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "mushroom",
+    "valid": true,
+    "phonetic": "/ˈmʌʃruːm/",
+    "definition": "蘑菇",
+    "definition_en": "a fungus with a stem and round top, often edible",
+    "segments": [
+      { "text": "mushroom", "type": "root", "phon": "ˈmʌʃruːm", "meaning": "蘑菇" }
+    ]
+  },
+  {
+    "word": "muster",
+    "valid": true,
+    "phonetic": "/ˈmʌstə/",
+    "definition": "召集；鼓起（勇气）",
+    "definition_en": "to gather together; to summon up",
+    "segments": [
+      { "text": "muster", "type": "root", "phon": "ˈmʌstə", "meaning": "召集、聚集" }
+    ]
+  },
+  {
+    "word": "mustered",
+    "valid": true,
+    "phonetic": "/ˈmʌstəd/",
+    "definition": "召集；鼓起（过去式）",
+    "definition_en": "gathered together; summoned up",
+    "segments": [
+      { "text": "muster", "type": "root", "phon": "ˈmʌstə", "meaning": "召集、聚集" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  }
+]

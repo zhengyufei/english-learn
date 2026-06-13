@@ -1,0 +1,376 @@
+[
+  {
+    "word": "scurrying",
+    "valid": true,
+    "phonetic": "/ˈskʌriɪŋ/",
+    "definition": "急匆匆地跑；快速奔忙",
+    "definition_en": "moving hurriedly with short quick steps",
+    "segments": [
+      { "text": "scurry", "type": "root", "phon": "ˈskʌri", "meaning": "急跑；快步奔忙" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "sealed",
+    "valid": true,
+    "phonetic": "/siːld/",
+    "definition": "密封的；已封口的",
+    "definition_en": "closed tightly so nothing can get in or out",
+    "segments": [
+      { "text": "seal", "type": "root", "phon": "siːl", "meaning": "密封；封口" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "sealing",
+    "valid": true,
+    "phonetic": "/ˈsiːlɪŋ/",
+    "definition": "密封；封口（动作）",
+    "definition_en": "the act of closing something tightly",
+    "segments": [
+      { "text": "seal", "type": "root", "phon": "siːl", "meaning": "密封；封口" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "seaman",
+    "valid": true,
+    "phonetic": "/ˈsiːmən/",
+    "definition": "海员；水手",
+    "definition_en": "a sailor; a person who works on a ship",
+    "segments": [
+      { "text": "sea", "type": "root", "phon": "siː", "meaning": "海" },
+      { "text": "man", "type": "root", "phon": "mən", "meaning": "人；男人" }
+    ]
+  },
+  {
+    "word": "seasick",
+    "valid": true,
+    "phonetic": "/ˈsiːsɪk/",
+    "definition": "晕船的",
+    "definition_en": "feeling ill because of a ship's movement",
+    "segments": [
+      { "text": "sea", "type": "root", "phon": "siː", "meaning": "海" },
+      { "text": "sick", "type": "root", "phon": "sɪk", "meaning": "生病的；恶心的" }
+    ]
+  },
+  {
+    "word": "seaward",
+    "valid": true,
+    "phonetic": "/ˈsiːwəd/",
+    "definition": "向海的；朝海方向",
+    "definition_en": "towards the sea",
+    "segments": [
+      { "text": "sea", "type": "root", "phon": "siː", "meaning": "海" },
+      { "text": "ward", "type": "suffix", "phon": "wəd", "meaning": "朝……方向" }
+    ]
+  },
+  {
+    "word": "secondly",
+    "valid": true,
+    "phonetic": "/ˈsekəndli/",
+    "definition": "其次；第二点",
+    "definition_en": "used to introduce a second point",
+    "segments": [
+      { "text": "second", "type": "root", "phon": "ˈsekənd", "meaning": "第二的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "secrecy",
+    "valid": true,
+    "phonetic": "/ˈsiːkrəsi/",
+    "definition": "保密；秘密状态",
+    "definition_en": "the state of keeping things secret",
+    "segments": [
+      { "text": "secre", "type": "root", "phon": "ˈsiːkrə", "meaning": "秘密（源自secret）" },
+      { "text": "cy", "type": "suffix", "phon": "si", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "secretive",
+    "valid": true,
+    "phonetic": "/ˈsiːkrətɪv/",
+    "definition": "守口如瓶的；遮遮掩掩的",
+    "definition_en": "inclined to conceal one's thoughts or activities",
+    "segments": [
+      { "text": "secret", "type": "root", "phon": "ˈsiːkrət", "meaning": "秘密" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，表倾向" }
+    ]
+  },
+  {
+    "word": "secrets",
+    "valid": true,
+    "phonetic": "/ˈsiːkrəts/",
+    "definition": "秘密（复数）",
+    "definition_en": "pieces of information kept hidden",
+    "segments": [
+      { "text": "secret", "type": "root", "phon": "ˈsiːkrət", "meaning": "秘密" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "sects",
+    "valid": true,
+    "phonetic": "/sekts/",
+    "definition": "教派；宗派（复数）",
+    "definition_en": "groups with distinct religious beliefs",
+    "segments": [
+      { "text": "sect", "type": "root", "phon": "sekt", "meaning": "教派；派别" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "secure",
+    "valid": true,
+    "phonetic": "/sɪˈkjʊə/",
+    "definition": "安全的；牢固的；使安全",
+    "definition_en": "safe; firmly fixed; to make safe",
+    "segments": [
+      { "text": "se", "type": "prefix", "phon": "sɪ", "meaning": "离开；无（se-）" },
+      { "text": "cure", "type": "root", "phon": "ˈkjʊə", "meaning": "忧虑；关切（cura）" }
+    ]
+  },
+  {
+    "word": "securing",
+    "valid": true,
+    "phonetic": "/sɪˈkjʊərɪŋ/",
+    "definition": "固定；获得；保护（动作）",
+    "definition_en": "making safe or obtaining something",
+    "segments": [
+      { "text": "se", "type": "prefix", "phon": "sɪ", "meaning": "离开；无（se-）" },
+      { "text": "cur", "type": "root", "phon": "ˈkjʊər", "meaning": "忧虑；关切（cura）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "security",
+    "valid": true,
+    "phonetic": "/sɪˈkjʊərəti/",
+    "definition": "安全；保障；保安",
+    "definition_en": "the state of being safe; protection",
+    "segments": [
+      { "text": "se", "type": "prefix", "phon": "sɪ", "meaning": "离开；无（se-）" },
+      { "text": "cur", "type": "root", "phon": "ˈkjʊər", "meaning": "忧虑；关切（cura）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "sediment",
+    "valid": true,
+    "phonetic": "/ˈsedɪmənt/",
+    "definition": "沉淀物；沉积物",
+    "definition_en": "matter that settles to the bottom of a liquid",
+    "segments": [
+      { "text": "sedi", "type": "root", "phon": "ˈsedɪ", "meaning": "坐下；沉降（sed=坐）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表结果物" }
+    ]
+  },
+  {
+    "word": "seeds",
+    "valid": true,
+    "phonetic": "/siːdz/",
+    "definition": "种子（复数）",
+    "definition_en": "small parts of plants from which new plants grow",
+    "segments": [
+      { "text": "seed", "type": "root", "phon": "siːd", "meaning": "种子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "seemingly",
+    "valid": true,
+    "phonetic": "/ˈsiːmɪŋli/",
+    "definition": "看似；表面上",
+    "definition_en": "in appearance; apparently",
+    "segments": [
+      { "text": "seem", "type": "root", "phon": "siːm", "meaning": "似乎；看起来" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词性现在分词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "seer",
+    "valid": true,
+    "phonetic": "/sɪə/",
+    "definition": "先知；预言者；能看见的人",
+    "definition_en": "a person who can see the future; a prophet",
+    "segments": [
+      { "text": "see", "type": "root", "phon": "siː", "meaning": "看见" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表施事者" }
+    ]
+  },
+  {
+    "word": "seize",
+    "valid": true,
+    "phonetic": "/siːz/",
+    "definition": "抓住；夺取；抓获",
+    "definition_en": "to take hold of suddenly and forcibly",
+    "segments": [
+      { "text": "seize", "type": "root", "phon": "siːz", "meaning": "抓住；夺取" }
+    ]
+  },
+  {
+    "word": "selected",
+    "valid": true,
+    "phonetic": "/sɪˈlektɪd/",
+    "definition": "挑选出的；被选中的",
+    "definition_en": "chosen carefully from a group",
+    "segments": [
+      { "text": "se", "type": "prefix", "phon": "sɪ", "meaning": "分开；离开（se-）" },
+      { "text": "lect", "type": "root", "phon": "lekt", "meaning": "选；挑（leg/lect=挑选）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "selection",
+    "valid": true,
+    "phonetic": "/sɪˈlekʃn/",
+    "definition": "选择；挑选；精选物",
+    "definition_en": "the act of choosing; a chosen set",
+    "segments": [
+      { "text": "se", "type": "prefix", "phon": "sɪ", "meaning": "分开；离开（se-）" },
+      { "text": "lect", "type": "root", "phon": "lek", "meaning": "选；挑（leg/lect=挑选）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，表行为/结果" }
+    ]
+  },
+  {
+    "word": "selects",
+    "valid": true,
+    "phonetic": "/sɪˈlekts/",
+    "definition": "挑选；选择（第三人称单数）",
+    "definition_en": "chooses carefully from a group",
+    "segments": [
+      { "text": "se", "type": "prefix", "phon": "sɪ", "meaning": "分开；离开（se-）" },
+      { "text": "lect", "type": "root", "phon": "lekt", "meaning": "选；挑（leg/lect=挑选）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "selfish",
+    "valid": true,
+    "phonetic": "/ˈselfɪʃ/",
+    "definition": "自私的",
+    "definition_en": "caring only about oneself",
+    "segments": [
+      { "text": "self", "type": "root", "phon": "self", "meaning": "自己" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "形容词后缀，表性质" }
+    ]
+  },
+  {
+    "word": "seller",
+    "valid": true,
+    "phonetic": "/ˈselə/",
+    "definition": "卖主；销售者",
+    "definition_en": "a person who sells something",
+    "segments": [
+      { "text": "sell", "type": "root", "phon": "sel", "meaning": "卖；出售" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表施事者" }
+    ]
+  },
+  {
+    "word": "selves",
+    "valid": true,
+    "phonetic": "/selvz/",
+    "definition": "自我；本身（self的复数）",
+    "definition_en": "plural of self",
+    "segments": [
+      { "text": "sel", "type": "root", "phon": "sel", "meaning": "自己（self，复数变体）" },
+      { "text": "ves", "type": "suffix", "phon": "vz", "meaning": "复数后缀（-f变-ves）" }
+    ]
+  },
+  {
+    "word": "sensation",
+    "valid": true,
+    "phonetic": "/senˈseɪʃn/",
+    "definition": "感觉；知觉；轰动",
+    "definition_en": "a physical feeling; a great excitement",
+    "segments": [
+      { "text": "sens", "type": "root", "phon": "sen", "meaning": "感觉（sens=感觉）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈseɪʃn", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "sensations",
+    "valid": true,
+    "phonetic": "/senˈseɪʃnz/",
+    "definition": "感觉；知觉（复数）",
+    "definition_en": "physical feelings; plural of sensation",
+    "segments": [
+      { "text": "sens", "type": "root", "phon": "sen", "meaning": "感觉（sens=感觉）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈseɪʃn", "meaning": "名词后缀，表行为/状态" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "sensed",
+    "valid": true,
+    "phonetic": "/senst/",
+    "definition": "感觉到；察觉到",
+    "definition_en": "perceived or felt something",
+    "segments": [
+      { "text": "sens", "type": "root", "phon": "sen", "meaning": "感觉（sens=感觉）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "sensitivity",
+    "valid": true,
+    "phonetic": "/ˌsensɪˈtɪvəti/",
+    "definition": "敏感性；灵敏度；体贴",
+    "definition_en": "the quality of being sensitive",
+    "segments": [
+      { "text": "sens", "type": "root", "phon": "sen", "meaning": "感觉（sens=感觉）" },
+      { "text": "it", "type": "connector", "phon": "ɪ", "meaning": "连接成分（源自-it-）" },
+      { "text": "iv", "type": "suffix", "phon": "ɪ", "meaning": "形容词后缀（-ive）" },
+      { "text": "ity", "type": "suffix", "phon": "ˈtɪvəti", "meaning": "名词后缀，表性质" }
+    ]
+  },
+  {
+    "word": "sensor",
+    "valid": true,
+    "phonetic": "/ˈsensə/",
+    "definition": "传感器；感应器",
+    "definition_en": "a device that detects and responds to signals",
+    "segments": [
+      { "text": "sens", "type": "root", "phon": "sen", "meaning": "感觉（sens=感觉）" },
+      { "text": "or", "type": "suffix", "phon": "sə", "meaning": "名词后缀，表施事物/装置" }
+    ]
+  },
+  {
+    "word": "sensors",
+    "valid": true,
+    "phonetic": "/ˈsensəz/",
+    "definition": "传感器（复数）",
+    "definition_en": "devices that detect signals; plural of sensor",
+    "segments": [
+      { "text": "sens", "type": "root", "phon": "sen", "meaning": "感觉（sens=感觉）" },
+      { "text": "or", "type": "suffix", "phon": "sə", "meaning": "名词后缀，表装置" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "sentiment",
+    "valid": true,
+    "phonetic": "/ˈsentɪmənt/",
+    "definition": "情感；情绪；观点",
+    "definition_en": "a feeling or opinion, often tender",
+    "segments": [
+      { "text": "senti", "type": "root", "phon": "ˈsentɪ", "meaning": "感觉；感受（sent=感觉）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表结果/状态" }
+    ]
+  },
+  {
+    "word": "sentimentally",
+    "valid": true,
+    "phonetic": "/ˌsentɪˈmentəli/",
+    "definition": "感伤地；多愁善感地",
+    "definition_en": "in a way showing tender emotion",
+    "segments": [
+      { "text": "senti", "type": "root", "phon": "ˌsentɪ", "meaning": "感觉；感受（sent=感觉）" },
+      { "text": "ment", "type": "suffix", "phon": "ˈmen", "meaning": "名词后缀，表状态" },
+      { "text": "al", "type": "suffix", "phon": "tə", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  }
+]

@@ -1,0 +1,401 @@
+[
+  {
+    "word": "confidently",
+    "valid": true,
+    "phonetic": "/ˈkɒnfɪdəntli/",
+    "definition": "自信地",
+    "definition_en": "in a self-assured manner",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；加强" },
+      { "text": "fid", "type": "root", "phon": "fɪd", "meaning": "信任" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "confines",
+    "valid": true,
+    "phonetic": "/ˈkɒnfaɪnz/",
+    "definition": "界限；范围",
+    "definition_en": "the limits or boundaries of something",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "fin", "type": "root", "phon": "faɪn", "meaning": "边界；终点" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "confirmed",
+    "valid": true,
+    "phonetic": "/kənˈfɜːmd/",
+    "definition": "证实的；确认了的",
+    "definition_en": "established as true; verified",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "加强语气" },
+      { "text": "firm", "type": "root", "phon": "fɜːm", "meaning": "坚定；牢固" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "confirms",
+    "valid": true,
+    "phonetic": "/kənˈfɜːmz/",
+    "definition": "证实；确认",
+    "definition_en": "establishes as true; verifies",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "加强语气" },
+      { "text": "firm", "type": "root", "phon": "fɜːm", "meaning": "坚定；牢固" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "conflict",
+    "valid": true,
+    "phonetic": "/ˈkɒnflɪkt/",
+    "definition": "冲突；争斗",
+    "definition_en": "a serious disagreement or clash",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "flict", "type": "root", "phon": "flɪkt", "meaning": "打击；撞击" }
+    ]
+  },
+  {
+    "word": "confront",
+    "valid": true,
+    "phonetic": "/kənˈfrʌnt/",
+    "definition": "面对；对抗",
+    "definition_en": "to face or deal with a difficult situation",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "front", "type": "root", "phon": "frʌnt", "meaning": "前面；额" }
+    ]
+  },
+  {
+    "word": "confronted",
+    "valid": true,
+    "phonetic": "/kənˈfrʌntɪd/",
+    "definition": "面对了；对抗了",
+    "definition_en": "faced or dealt with a difficult situation",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "front", "type": "root", "phon": "frʌnt", "meaning": "前面；额" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "confusing",
+    "valid": true,
+    "phonetic": "/kənˈfjuːzɪŋ/",
+    "definition": "令人困惑的",
+    "definition_en": "difficult to understand; bewildering",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "一起；加强" },
+      { "text": "fus", "type": "root", "phon": "fjuːz", "meaning": "倾倒；混合" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "confusion",
+    "valid": true,
+    "phonetic": "/kənˈfjuːʒən/",
+    "definition": "困惑；混乱",
+    "definition_en": "a state of being bewildered or disordered",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "一起；加强" },
+      { "text": "fus", "type": "root", "phon": "fjuː", "meaning": "倾倒；混合" },
+      { "text": "ion", "type": "suffix", "phon": "ʒən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "congratulating",
+    "valid": true,
+    "phonetic": "/kənˈɡrætʃʊleɪtɪŋ/",
+    "definition": "祝贺",
+    "definition_en": "expressing praise for an achievement",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；加强" },
+      { "text": "gratul", "type": "root", "phon": "ɡrætʃʊl", "meaning": "感谢；高兴（grat=愉悦）" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "conjuring",
+    "valid": true,
+    "phonetic": "/ˈkʌndʒərɪŋ/",
+    "definition": "变戏法；念咒召唤",
+    "definition_en": "performing magic tricks; summoning",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kʌn", "meaning": "共同；一起" },
+      { "text": "jur", "type": "root", "phon": "dʒər", "meaning": "发誓；法律（jur=誓）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "connection",
+    "valid": true,
+    "phonetic": "/kəˈnekʃən/",
+    "definition": "联系；连接",
+    "definition_en": "a relationship or link between things",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kə", "meaning": "共同；一起" },
+      { "text": "nect", "type": "root", "phon": "nek", "meaning": "捆绑；连接（nect=系）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "conquerors",
+    "valid": true,
+    "phonetic": "/ˈkɒŋkərəz/",
+    "definition": "征服者（复数）",
+    "definition_en": "people who conquer; victors",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒŋ", "meaning": "共同；加强" },
+      { "text": "quer", "type": "root", "phon": "kər", "meaning": "寻求；获得（quer=求）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "表人后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "conscientious",
+    "valid": true,
+    "phonetic": "/ˌkɒnʃiˈenʃəs/",
+    "definition": "认真的；尽责的",
+    "definition_en": "diligent and careful in one's duties",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；加强" },
+      { "text": "sci", "type": "root", "phon": "ʃi", "meaning": "知道（sci=知）" },
+      { "text": "ent", "type": "suffix", "phon": "en", "meaning": "形容词/名词后缀" },
+      { "text": "ious", "type": "suffix", "phon": "ʃəs", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "consciousness",
+    "valid": true,
+    "phonetic": "/ˈkɒnʃəsnəs/",
+    "definition": "意识；知觉",
+    "definition_en": "the state of being awake and aware",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；加强" },
+      { "text": "sci", "type": "root", "phon": "ʃ", "meaning": "知道（sci=知）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "conscripted",
+    "valid": true,
+    "phonetic": "/kənˈskrɪptɪd/",
+    "definition": "被征召入伍的",
+    "definition_en": "enlisted compulsorily for military service",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；加强" },
+      { "text": "script", "type": "root", "phon": "skrɪpt", "meaning": "写（script=写）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "consequence",
+    "valid": true,
+    "phonetic": "/ˈkɒnsɪkwəns/",
+    "definition": "结果；后果",
+    "definition_en": "a result or effect of an action",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "sequ", "type": "root", "phon": "sɪkw", "meaning": "跟随（sequ=随）" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "consequences",
+    "valid": true,
+    "phonetic": "/ˈkɒnsɪkwənsɪz/",
+    "definition": "结果；后果（复数）",
+    "definition_en": "results or effects of an action",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "sequ", "type": "root", "phon": "sɪkw", "meaning": "跟随（sequ=随）" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "consequently",
+    "valid": true,
+    "phonetic": "/ˈkɒnsɪkwəntli/",
+    "definition": "因此；所以",
+    "definition_en": "as a result; therefore",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "sequ", "type": "root", "phon": "sɪkw", "meaning": "跟随（sequ=随）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "conserved",
+    "valid": true,
+    "phonetic": "/kənˈsɜːvd/",
+    "definition": "保存了的；保护了的",
+    "definition_en": "protected from loss or harm; kept",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；加强" },
+      { "text": "serv", "type": "root", "phon": "sɜːv", "meaning": "保持；守护（serv=守）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "considerable",
+    "valid": true,
+    "phonetic": "/kənˈsɪdərəbl/",
+    "definition": "相当大的；可观的",
+    "definition_en": "notably large in size or amount",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；加强" },
+      { "text": "sider", "type": "root", "phon": "sɪdər", "meaning": "星辰；观察（sider=星）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的形容词后缀" }
+    ]
+  },
+  {
+    "word": "consideration",
+    "valid": true,
+    "phonetic": "/kənˌsɪdəˈreɪʃən/",
+    "definition": "考虑；体谅",
+    "definition_en": "careful thought; thoughtfulness",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；加强" },
+      { "text": "sider", "type": "root", "phon": "sɪdə", "meaning": "星辰；观察（sider=星）" },
+      { "text": "ation", "type": "suffix", "phon": "reɪʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "considerations",
+    "valid": true,
+    "phonetic": "/kənˌsɪdəˈreɪʃənz/",
+    "definition": "考虑因素（复数）",
+    "definition_en": "factors taken into account",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；加强" },
+      { "text": "sider", "type": "root", "phon": "sɪdə", "meaning": "星辰；观察（sider=星）" },
+      { "text": "ation", "type": "suffix", "phon": "reɪʃən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "considers",
+    "valid": true,
+    "phonetic": "/kənˈsɪdəz/",
+    "definition": "考虑；认为",
+    "definition_en": "thinks about carefully; regards as",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；加强" },
+      { "text": "sider", "type": "root", "phon": "sɪdə", "meaning": "星辰；观察（sider=星）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "consists",
+    "valid": true,
+    "phonetic": "/kənˈsɪsts/",
+    "definition": "由…组成",
+    "definition_en": "is made up of; comprises",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "sist", "type": "root", "phon": "sɪst", "meaning": "站立（sist=立）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "console",
+    "valid": true,
+    "phonetic": "/kənˈsəʊl/",
+    "definition": "安慰",
+    "definition_en": "to comfort someone in distress",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；加强" },
+      { "text": "sole", "type": "root", "phon": "səʊl", "meaning": "安慰（sol=慰）" }
+    ]
+  },
+  {
+    "word": "consoled",
+    "valid": true,
+    "phonetic": "/kənˈsəʊld/",
+    "definition": "安慰了",
+    "definition_en": "comforted someone in distress",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；加强" },
+      { "text": "sol", "type": "root", "phon": "səʊl", "meaning": "安慰（sol=慰）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "conspire",
+    "valid": true,
+    "phonetic": "/kənˈspaɪə/",
+    "definition": "密谋；共谋",
+    "definition_en": "to plot secretly together",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "spire", "type": "root", "phon": "spaɪə", "meaning": "呼吸（spir=呼吸）" }
+    ]
+  },
+  {
+    "word": "constable",
+    "valid": true,
+    "phonetic": "/ˈkʌnstəbl/",
+    "definition": "警官；警察",
+    "definition_en": "a police officer of the lowest rank",
+    "segments": [
+      { "text": "constable", "type": "root", "phon": "kʌnstəbl", "meaning": "警官（源自count of the stable）" }
+    ]
+  },
+  {
+    "word": "constantly",
+    "valid": true,
+    "phonetic": "/ˈkɒnstəntli/",
+    "definition": "不断地；经常地",
+    "definition_en": "continuously; all the time",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；加强" },
+      { "text": "stant", "type": "root", "phon": "stənt", "meaning": "站立（sta=立）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "constitute",
+    "valid": true,
+    "phonetic": "/ˈkɒnstɪtjuːt/",
+    "definition": "构成；组成",
+    "definition_en": "to make up or form a whole",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "stitut", "type": "root", "phon": "stɪtjuː", "meaning": "设立；站立（statut=立）" },
+      { "text": "e", "type": "suffix", "phon": "t", "meaning": "动词词尾" }
+    ]
+  },
+  {
+    "word": "constructing",
+    "valid": true,
+    "phonetic": "/kənˈstrʌktɪŋ/",
+    "definition": "建造；构造",
+    "definition_en": "building or putting together",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "struct", "type": "root", "phon": "strʌkt", "meaning": "建造（struct=建）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "constructively",
+    "valid": true,
+    "phonetic": "/kənˈstrʌktɪvli/",
+    "definition": "建设性地",
+    "definition_en": "in a helpful, productive manner",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "struct", "type": "root", "phon": "strʌkt", "meaning": "建造（struct=建）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  }
+]

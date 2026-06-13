@@ -1,0 +1,393 @@
+[
+  {
+    "word": "predicts",
+    "valid": true,
+    "phonetic": "/prɪˈdɪkts/",
+    "definition": "预测；预言",
+    "definition_en": "says what will happen in the future",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "前；预先" },
+      { "text": "dict", "type": "root", "phon": "dɪk", "meaning": "说" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "predominant",
+    "valid": true,
+    "phonetic": "/prɪˈdɒmɪnənt/",
+    "definition": "占主导地位的；主要的",
+    "definition_en": "most common or strongest",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在…之前；超过" },
+      { "text": "domin", "type": "root", "phon": "ˈdɒmɪn", "meaning": "支配；统治" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "preference",
+    "valid": true,
+    "phonetic": "/ˈprefrəns/",
+    "definition": "偏爱；偏好",
+    "definition_en": "a greater liking for one thing over another",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前；优先" },
+      { "text": "fer", "type": "root", "phon": "fr", "meaning": "拿；带" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "…状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "preferential",
+    "valid": true,
+    "phonetic": "/ˌprefəˈrenʃl/",
+    "definition": "优惠的；优先的",
+    "definition_en": "giving an advantage to a particular person or group",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˌpre", "meaning": "在前；优先" },
+      { "text": "fer", "type": "root", "phon": "fə", "meaning": "拿；带" },
+      { "text": "ential", "type": "suffix", "phon": "ˈrenʃl", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "preferring",
+    "valid": true,
+    "phonetic": "/prɪˈfɜːrɪŋ/",
+    "definition": "更喜欢；偏爱（现在分词）",
+    "definition_en": "liking one thing better than another",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前；优先" },
+      { "text": "fer", "type": "root", "phon": "ˈfɜːr", "meaning": "拿；带" },
+      { "text": "ring", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词（重复辅音）" }
+    ]
+  },
+  {
+    "word": "prehistoric",
+    "valid": true,
+    "phonetic": "/ˌpriːhɪˈstɒrɪk/",
+    "definition": "史前的",
+    "definition_en": "relating to the time before recorded history",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˌpriː", "meaning": "在…之前" },
+      { "text": "histor", "type": "root", "phon": "hɪˈstɒr", "meaning": "历史" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "prejudice",
+    "valid": true,
+    "phonetic": "/ˈpredʒudɪs/",
+    "definition": "偏见；成见",
+    "definition_en": "an unfair opinion formed without enough knowledge",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˈpre", "meaning": "预先" },
+      { "text": "jud", "type": "root", "phon": "dʒu", "meaning": "判断" },
+      { "text": "ice", "type": "suffix", "phon": "dɪs", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "prejudiced",
+    "valid": true,
+    "phonetic": "/ˈpredʒudɪst/",
+    "definition": "有偏见的",
+    "definition_en": "having an unfair opinion about someone or something",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˈpre", "meaning": "预先" },
+      { "text": "jud", "type": "root", "phon": "dʒu", "meaning": "判断" },
+      { "text": "ic", "type": "suffix", "phon": "dɪ", "meaning": "名词/动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "st", "meaning": "…的（过去分词形容词）" }
+    ]
+  },
+  {
+    "word": "prejudices",
+    "valid": true,
+    "phonetic": "/ˈpredʒudɪsɪz/",
+    "definition": "偏见（复数）",
+    "definition_en": "unfair opinions formed without enough knowledge",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˈpre", "meaning": "预先" },
+      { "text": "jud", "type": "root", "phon": "dʒu", "meaning": "判断" },
+      { "text": "ice", "type": "suffix", "phon": "dɪs", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "preliminary",
+    "valid": true,
+    "phonetic": "/prɪˈlɪmɪnəri/",
+    "definition": "初步的；预备的",
+    "definition_en": "coming before the main part as preparation",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在…之前" },
+      { "text": "limin", "type": "root", "phon": "ˈlɪmɪn", "meaning": "门槛；界限" },
+      { "text": "ary", "type": "suffix", "phon": "əri", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "prelude",
+    "valid": true,
+    "phonetic": "/ˈpreljuːd/",
+    "definition": "前奏；序幕",
+    "definition_en": "an action or event that comes before a more important one",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˈprel", "meaning": "在…之前" },
+      { "text": "lude", "type": "root", "phon": "juːd", "meaning": "玩；演奏" }
+    ]
+  },
+  {
+    "word": "premises",
+    "valid": true,
+    "phonetic": "/ˈpremɪsɪz/",
+    "definition": "房屋及其周围土地；经营场所",
+    "definition_en": "the buildings and land that a business occupies",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˈpre", "meaning": "在前" },
+      { "text": "mis", "type": "root", "phon": "mɪs", "meaning": "送；放" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "premium",
+    "valid": true,
+    "phonetic": "/ˈpriːmiəm/",
+    "definition": "保险费；额外费用；高级的",
+    "definition_en": "an extra amount paid, or of high quality",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˈpriː", "meaning": "在前" },
+      { "text": "mium", "type": "root", "phon": "miəm", "meaning": "取得；买" }
+    ]
+  },
+  {
+    "word": "preparations",
+    "valid": true,
+    "phonetic": "/ˌprepəˈreɪʃnz/",
+    "definition": "准备工作（复数）",
+    "definition_en": "things done to get ready for an event",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˌpre", "meaning": "预先" },
+      { "text": "par", "type": "root", "phon": "pə", "meaning": "准备；安排" },
+      { "text": "ation", "type": "suffix", "phon": "ˈreɪʃn", "meaning": "…行为/状态（名词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "preponderance",
+    "valid": true,
+    "phonetic": "/prɪˈpɒndərəns/",
+    "definition": "（数量、力量上的）优势；占多数",
+    "definition_en": "the fact of being greater in number or importance",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前；超过" },
+      { "text": "ponder", "type": "root", "phon": "ˈpɒndər", "meaning": "称重；衡量" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "…状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "preposterous",
+    "valid": true,
+    "phonetic": "/prɪˈpɒstərəs/",
+    "definition": "荒谬的；反常的",
+    "definition_en": "completely unreasonable or absurd",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前" },
+      { "text": "poster", "type": "root", "phon": "ˈpɒstər", "meaning": "在后" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "prescribe",
+    "valid": true,
+    "phonetic": "/prɪˈskraɪb/",
+    "definition": "开（药方）；规定",
+    "definition_en": "to tell someone to use a medicine or treatment; to lay down a rule",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先" },
+      { "text": "scribe", "type": "root", "phon": "skraɪb", "meaning": "写" }
+    ]
+  },
+  {
+    "word": "prescribed",
+    "valid": true,
+    "phonetic": "/prɪˈskraɪbd/",
+    "definition": "开（药方）；规定（过去式/分词）",
+    "definition_en": "told someone to use; officially laid down",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先" },
+      { "text": "scrib", "type": "root", "phon": "skraɪb", "meaning": "写" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "presence",
+    "valid": true,
+    "phonetic": "/ˈprezns/",
+    "definition": "出席；存在；气派",
+    "definition_en": "the state of being present in a place",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˈpre", "meaning": "在前" },
+      { "text": "s", "type": "root", "phon": "z", "meaning": "存在（esse）" },
+      { "text": "ence", "type": "suffix", "phon": "ns", "meaning": "…状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "presentation",
+    "valid": true,
+    "phonetic": "/ˌpreznˈteɪʃn/",
+    "definition": "展示；演示；陈述",
+    "definition_en": "the act of showing or explaining something to a group",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˌpre", "meaning": "在前" },
+      { "text": "sent", "type": "root", "phon": "zn", "meaning": "在场；呈现" },
+      { "text": "ation", "type": "suffix", "phon": "ˈteɪʃn", "meaning": "…行为/状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "presenting",
+    "valid": true,
+    "phonetic": "/prɪˈzentɪŋ/",
+    "definition": "呈现；提出；介绍（现在分词）",
+    "definition_en": "giving, showing, or introducing something",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前" },
+      { "text": "sent", "type": "root", "phon": "ˈzent", "meaning": "在场；呈现" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "preservation",
+    "valid": true,
+    "phonetic": "/ˌprezəˈveɪʃn/",
+    "definition": "保存；保护",
+    "definition_en": "the act of keeping something in good condition",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˌpre", "meaning": "预先" },
+      { "text": "serv", "type": "root", "phon": "zə", "meaning": "保持；守护" },
+      { "text": "ation", "type": "suffix", "phon": "ˈveɪʃn", "meaning": "…行为/状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "preserving",
+    "valid": true,
+    "phonetic": "/prɪˈzɜːvɪŋ/",
+    "definition": "保存；保护（现在分词）",
+    "definition_en": "keeping something safe or in good condition",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先" },
+      { "text": "serv", "type": "root", "phon": "ˈzɜːv", "meaning": "保持；守护" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "preside",
+    "valid": true,
+    "phonetic": "/prɪˈzaɪd/",
+    "definition": "主持；担任主席",
+    "definition_en": "to be in charge of a meeting or event",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前" },
+      { "text": "side", "type": "root", "phon": "ˈzaɪd", "meaning": "坐" }
+    ]
+  },
+  {
+    "word": "presided",
+    "valid": true,
+    "phonetic": "/prɪˈzaɪdɪd/",
+    "definition": "主持；担任主席（过去式/分词）",
+    "definition_en": "was in charge of a meeting or event",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前" },
+      { "text": "sid", "type": "root", "phon": "ˈzaɪd", "meaning": "坐" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "president",
+    "valid": true,
+    "phonetic": "/ˈprezɪdənt/",
+    "definition": "总统；主席；会长",
+    "definition_en": "the leader of a country, organization, or meeting",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "ˈpre", "meaning": "在前" },
+      { "text": "sid", "type": "root", "phon": "zɪd", "meaning": "坐" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "…的人（名词后缀）" }
+    ]
+  },
+  {
+    "word": "pressing",
+    "valid": true,
+    "phonetic": "/ˈpresɪŋ/",
+    "definition": "紧迫的；按压（现在分词）",
+    "definition_en": "needing immediate attention; pushing firmly",
+    "segments": [
+      { "text": "press", "type": "root", "phon": "ˈpres", "meaning": "压；按" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "pressures",
+    "valid": true,
+    "phonetic": "/ˈpreʃəz/",
+    "definition": "压力（复数）",
+    "definition_en": "forces or demands that cause difficulty",
+    "segments": [
+      { "text": "press", "type": "root", "phon": "ˈpre", "meaning": "压；按" },
+      { "text": "ure", "type": "suffix", "phon": "ʃə", "meaning": "…行为/状态（名词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "prestige",
+    "valid": true,
+    "phonetic": "/preˈstiːʒ/",
+    "definition": "声望；威望",
+    "definition_en": "respect and admiration gained through achievement",
+    "segments": [
+      { "text": "prestige", "type": "root", "phon": "preˈstiːʒ", "meaning": "声望；威望" }
+    ]
+  },
+  {
+    "word": "presume",
+    "valid": true,
+    "phonetic": "/prɪˈzjuːm/",
+    "definition": "推测；假定；冒昧",
+    "definition_en": "to suppose something is true without proof",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先" },
+      { "text": "sume", "type": "root", "phon": "ˈzjuːm", "meaning": "取；拿" }
+    ]
+  },
+  {
+    "word": "presumed",
+    "valid": true,
+    "phonetic": "/prɪˈzjuːmd/",
+    "definition": "推测；假定（过去式/分词）",
+    "definition_en": "supposed something to be true without proof",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先" },
+      { "text": "sum", "type": "root", "phon": "ˈzjuːm", "meaning": "取；拿" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "presuming",
+    "valid": true,
+    "phonetic": "/prɪˈzjuːmɪŋ/",
+    "definition": "推测；假定（现在分词）",
+    "definition_en": "supposing something to be true without proof",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先" },
+      { "text": "sum", "type": "root", "phon": "ˈzjuːm", "meaning": "取；拿" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "presumptuous",
+    "valid": true,
+    "phonetic": "/prɪˈzʌmptʃuəs/",
+    "definition": "放肆的；冒昧的；自以为是的",
+    "definition_en": "too confident or bold in a disrespectful way",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先" },
+      { "text": "sumpt", "type": "root", "phon": "ˈzʌmptʃu", "meaning": "取；拿" },
+      { "text": "uous", "type": "suffix", "phon": "əs", "meaning": "…的（形容词后缀）" }
+    ]
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "word": "speculative",
+    "valid": true,
+    "phonetic": "/ˈspekjʊlətɪv/",
+    "definition": "推测的；投机的",
+    "definition_en": "based on conjecture or guesswork; risky in hope of gain",
+    "segments": [
+      { "text": "specul", "type": "root", "phon": "ˈspekjʊl", "meaning": "看，观察（spect 的变体）" },
+      { "text": "at", "type": "suffix", "phon": "ət", "meaning": "构成动词" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "……性质的（形容词）" }
+    ]
+  },
+  {
+    "word": "speeding",
+    "valid": true,
+    "phonetic": "/ˈspiːdɪŋ/",
+    "definition": "超速行驶；疾行",
+    "definition_en": "driving faster than the legal limit; moving quickly",
+    "segments": [
+      { "text": "speed", "type": "root", "phon": "spiːd", "meaning": "速度，疾行" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "speedy",
+    "valid": true,
+    "phonetic": "/ˈspiːdi/",
+    "definition": "快速的，迅速的",
+    "definition_en": "done quickly; rapid",
+    "segments": [
+      { "text": "speed", "type": "root", "phon": "spiːd", "meaning": "速度" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "spelling",
+    "valid": true,
+    "phonetic": "/ˈspelɪŋ/",
+    "definition": "拼写，拼法",
+    "definition_en": "the way a word is spelled",
+    "segments": [
+      { "text": "spell", "type": "root", "phon": "spel", "meaning": "拼写" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "构成名词/动名词" }
+    ]
+  },
+  {
+    "word": "sphere",
+    "valid": true,
+    "phonetic": "/sfɪə/",
+    "definition": "球体；领域",
+    "definition_en": "a round solid figure; a field or domain",
+    "segments": [
+      { "text": "sphere", "type": "root", "phon": "sfɪə", "meaning": "球，球体（希腊语 sphaira）" }
+    ]
+  },
+  {
+    "word": "spheres",
+    "valid": true,
+    "phonetic": "/sfɪəz/",
+    "definition": "球体（复数）；领域",
+    "definition_en": "round solid figures; fields or domains",
+    "segments": [
+      { "text": "sphere", "type": "root", "phon": "sfɪə", "meaning": "球，球体" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "spider",
+    "valid": true,
+    "phonetic": "/ˈspaɪdə/",
+    "definition": "蜘蛛",
+    "definition_en": "an eight-legged arachnid that spins webs",
+    "segments": [
+      { "text": "spider", "type": "root", "phon": "ˈspaɪdə", "meaning": "蜘蛛" }
+    ]
+  },
+  {
+    "word": "spiders",
+    "valid": true,
+    "phonetic": "/ˈspaɪdəz/",
+    "definition": "蜘蛛（复数）",
+    "definition_en": "eight-legged arachnids that spin webs",
+    "segments": [
+      { "text": "spider", "type": "root", "phon": "ˈspaɪdə", "meaning": "蜘蛛" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "spiral",
+    "valid": true,
+    "phonetic": "/ˈspaɪrəl/",
+    "definition": "螺旋（形）的；螺旋线",
+    "definition_en": "winding in a continuous curve; a spiral curve",
+    "segments": [
+      { "text": "spir", "type": "root", "phon": "ˈspaɪr", "meaning": "螺旋，盘绕（拉丁 spira）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "spire",
+    "valid": true,
+    "phonetic": "/spaɪə/",
+    "definition": "（教堂的）尖顶，尖塔",
+    "definition_en": "a tall pointed structure on top of a tower",
+    "segments": [
+      { "text": "spire", "type": "root", "phon": "spaɪə", "meaning": "尖顶，尖塔" }
+    ]
+  },
+  {
+    "word": "spiritual",
+    "valid": true,
+    "phonetic": "/ˈspɪrɪtʃuəl/",
+    "definition": "精神的；心灵的",
+    "definition_en": "relating to the spirit or soul",
+    "segments": [
+      { "text": "spirit", "type": "root", "phon": "ˈspɪrɪt", "meaning": "精神，灵魂（拉丁 spiritus 呼吸）" },
+      { "text": "u", "type": "connector", "phon": "u", "meaning": "连接元音" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "spiteful",
+    "valid": true,
+    "phonetic": "/ˈspaɪtfʊl/",
+    "definition": "怀恨的，恶意的",
+    "definition_en": "showing a desire to hurt or annoy someone",
+    "segments": [
+      { "text": "spite", "type": "root", "phon": "spaɪt", "meaning": "怨恨，恶意" },
+      { "text": "ful", "type": "suffix", "phon": "fʊl", "meaning": "充满……的（形容词）" }
+    ]
+  },
+  {
+    "word": "spoils",
+    "valid": true,
+    "phonetic": "/spɔɪlz/",
+    "definition": "战利品；糟蹋（动词第三人称单数）",
+    "definition_en": "stolen goods or plunder; (verb) ruins",
+    "segments": [
+      { "text": "spoil", "type": "root", "phon": "spɔɪl", "meaning": "战利品；糟蹋" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "spokes",
+    "valid": true,
+    "phonetic": "/spəʊks/",
+    "definition": "车轮辐条（复数）",
+    "definition_en": "the rods connecting a wheel's centre to its rim",
+    "segments": [
+      { "text": "spoke", "type": "root", "phon": "spəʊk", "meaning": "辐条" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "spokesmen",
+    "valid": true,
+    "phonetic": "/ˈspəʊksmən/",
+    "definition": "发言人（男，复数）",
+    "definition_en": "men who speak on behalf of others",
+    "segments": [
+      { "text": "spokes", "type": "root", "phon": "spəʊks", "meaning": "代言（speak 的过去式 spoke 加属格 s）" },
+      { "text": "men", "type": "root", "phon": "mən", "meaning": "男人们（man 的复数）" }
+    ]
+  },
+  {
+    "word": "spokeswoman",
+    "valid": true,
+    "phonetic": "/ˈspəʊkswʊmən/",
+    "definition": "女发言人",
+    "definition_en": "a woman who speaks on behalf of others",
+    "segments": [
+      { "text": "spokes", "type": "root", "phon": "spəʊks", "meaning": "代言（spoke 加属格 s）" },
+      { "text": "woman", "type": "root", "phon": "wʊmən", "meaning": "女人" }
+    ]
+  },
+  {
+    "word": "sporting",
+    "valid": true,
+    "phonetic": "/ˈspɔːtɪŋ/",
+    "definition": "体育运动的；有运动家风度的",
+    "definition_en": "relating to sport; fair and generous",
+    "segments": [
+      { "text": "sport", "type": "root", "phon": "spɔːt", "meaning": "运动" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "……的（形容词/分词）" }
+    ]
+  },
+  {
+    "word": "spotted",
+    "valid": true,
+    "phonetic": "/ˈspɒtɪd/",
+    "definition": "有斑点的；发现了（过去式）",
+    "definition_en": "marked with spots; (verb) saw or noticed",
+    "segments": [
+      { "text": "spot", "type": "root", "phon": "spɒt", "meaning": "斑点；发现" },
+      { "text": "t", "type": "connector", "phon": "t", "meaning": "重复辅音（拼写变化）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "sprays",
+    "valid": true,
+    "phonetic": "/spreɪz/",
+    "definition": "喷雾；喷洒（第三人称单数）",
+    "definition_en": "fine droplets of liquid; (verb) scatters liquid",
+    "segments": [
+      { "text": "spray", "type": "root", "phon": "spreɪ", "meaning": "喷雾，喷洒" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "spread",
+    "valid": true,
+    "phonetic": "/spred/",
+    "definition": "传播；展开；铺开",
+    "definition_en": "to open out or extend; to distribute widely",
+    "segments": [
+      { "text": "spread", "type": "root", "phon": "spred", "meaning": "传播，展开" }
+    ]
+  },
+  {
+    "word": "springy",
+    "valid": true,
+    "phonetic": "/ˈsprɪŋi/",
+    "definition": "有弹性的，富有弹力的",
+    "definition_en": "elastic; bouncing back when pressed",
+    "segments": [
+      { "text": "spring", "type": "root", "phon": "sprɪŋ", "meaning": "弹簧，弹力" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "squad",
+    "valid": true,
+    "phonetic": "/skwɒd/",
+    "definition": "小队，班；（运动）队",
+    "definition_en": "a small group of people working as a team",
+    "segments": [
+      { "text": "squad", "type": "root", "phon": "skwɒd", "meaning": "小队，班" }
+    ]
+  },
+  {
+    "word": "squall",
+    "valid": true,
+    "phonetic": "/skwɔːl/",
+    "definition": "狂风，暴风；尖叫",
+    "definition_en": "a sudden violent gust of wind; a loud cry",
+    "segments": [
+      { "text": "squall", "type": "root", "phon": "skwɔːl", "meaning": "狂风；尖叫" }
+    ]
+  },
+  {
+    "word": "squeaks",
+    "valid": true,
+    "phonetic": "/skwiːks/",
+    "definition": "吱吱声（复数）；发出吱吱声",
+    "definition_en": "short high-pitched sounds; (verb) makes such a sound",
+    "segments": [
+      { "text": "squeak", "type": "root", "phon": "skwiːk", "meaning": "吱吱声" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "squeeze",
+    "valid": true,
+    "phonetic": "/skwiːz/",
+    "definition": "挤压，捏",
+    "definition_en": "to press firmly together",
+    "segments": [
+      { "text": "squeeze", "type": "root", "phon": "skwiːz", "meaning": "挤压" }
+    ]
+  },
+  {
+    "word": "squint",
+    "valid": true,
+    "phonetic": "/skwɪnt/",
+    "definition": "眯眼看；斜视",
+    "definition_en": "to look with partly closed eyes",
+    "segments": [
+      { "text": "squint", "type": "root", "phon": "skwɪnt", "meaning": "眯眼看，斜视" }
+    ]
+  },
+  {
+    "word": "squinting",
+    "valid": true,
+    "phonetic": "/ˈskwɪntɪŋ/",
+    "definition": "眯眼看（进行时）",
+    "definition_en": "looking with partly closed eyes",
+    "segments": [
+      { "text": "squint", "type": "root", "phon": "skwɪnt", "meaning": "眯眼看" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "squirrel",
+    "valid": true,
+    "phonetic": "/ˈskwɪrəl/",
+    "definition": "松鼠",
+    "definition_en": "a small bushy-tailed tree-dwelling rodent",
+    "segments": [
+      { "text": "squirrel", "type": "root", "phon": "ˈskwɪrəl", "meaning": "松鼠" }
+    ]
+  },
+  {
+    "word": "squirrels",
+    "valid": true,
+    "phonetic": "/ˈskwɪrəlz/",
+    "definition": "松鼠（复数）",
+    "definition_en": "small bushy-tailed tree-dwelling rodents",
+    "segments": [
+      { "text": "squirrel", "type": "root", "phon": "ˈskwɪrəl", "meaning": "松鼠" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "sta",
+    "valid": false,
+    "reason": "OCR 噪声，非完整单词"
+  },
+  {
+    "word": "stack",
+    "valid": true,
+    "phonetic": "/stæk/",
+    "definition": "堆，垛；堆叠",
+    "definition_en": "a pile of objects; to arrange in a pile",
+    "segments": [
+      { "text": "stack", "type": "root", "phon": "stæk", "meaning": "堆，垛" }
+    ]
+  },
+  {
+    "word": "stacked",
+    "valid": true,
+    "phonetic": "/stækt/",
+    "definition": "堆叠的；堆放了（过去式）",
+    "definition_en": "arranged in a pile; (verb) piled up",
+    "segments": [
+      { "text": "stack", "type": "root", "phon": "stæk", "meaning": "堆，堆叠" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "staffs",
+    "valid": true,
+    "phonetic": "/stɑːfs/",
+    "definition": "全体职员（复数）；杖（复数）",
+    "definition_en": "groups of employees; (or) sticks/poles",
+    "segments": [
+      { "text": "staff", "type": "root", "phon": "stɑːf", "meaning": "职员；杖" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  }
+]

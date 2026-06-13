@@ -1,0 +1,6818 @@
+[
+{
+"word": "the",
+"count": 1507
+},
+{
+"word": "a",
+"count": 1203
+},
+{
+"word": "i",
+"count": 767
+},
+{
+"word": "he",
+"count": 690
+},
+{
+"word": "you",
+"count": 600
+},
+{
+"word": "to",
+"count": 572
+},
+{
+"word": "is",
+"count": 548
+},
+{
+"word": "lesson",
+"count": 435
+},
+{
+"word": "it",
+"count": 432
+},
+{
+"word": "and",
+"count": 418
+},
+{
+"word": "this",
+"count": 417
+},
+{
+"word": "she",
+"count": 348
+},
+{
+"word": "what",
+"count": 340
+},
+{
+"word": "on",
+"count": 322
+},
+{
+"word": "in",
+"count": 293
+},
+{
+"word": "have",
+"count": 283
+},
+{
+"word": "are",
+"count": 265
+},
+{
+"word": "they",
+"count": 256
+},
+{
+"word": "that",
+"count": 251
+},
+{
+"word": "do",
+"count": 234
+},
+{
+"word": "at",
+"count": 232
+},
+{
+"word": "answer",
+"count": 202
+},
+{
+"word": "be",
+"count": 191
+},
+{
+"word": "these",
+"count": 187
+},
+{
+"word": "we",
+"count": 182
+},
+{
+"word": "new",
+"count": 180
+},
+{
+"word": "can",
+"count": 163
+},
+{
+"word": "questions",
+"count": 159
+},
+{
+"word": "did",
+"count": 157
+},
+{
+"word": "there",
+"count": 156
+},
+{
+"word": "my",
+"count": 154
+},
+{
+"word": "listen",
+"count": 153
+},
+{
+"word": "me",
+"count": 150
+},
+{
+"word": "any",
+"count": 144
+},
+{
+"word": "of",
+"count": 140
+},
+{
+"word": "but",
+"count": 139
+},
+{
+"word": "must",
+"count": 139
+},
+{
+"word": "tape",
+"count": 138
+},
+{
+"word": "was",
+"count": 138
+},
+{
+"word": "some",
+"count": 127
+},
+{
+"word": "words",
+"count": 127
+},
+{
+"word": "her",
+"count": 126
+},
+{
+"word": "expressions",
+"count": 117
+},
+{
+"word": "an",
+"count": 115
+},
+{
+"word": "got",
+"count": 115
+},
+{
+"word": "example",
+"count": 112
+},
+{
+"word": "your",
+"count": 107
+},
+{
+"word": "yesterday",
+"count": 106
+},
+{
+"word": "yes",
+"count": 103
+},
+{
+"word": "then",
+"count": 95
+},
+{
+"word": "him",
+"count": 90
+},
+{
+"word": "his",
+"count": 90
+},
+{
+"word": "like",
+"count": 90
+},
+{
+"word": "sentences",
+"count": 90
+},
+{
+"word": "very",
+"count": 89
+},
+{
+"word": "think",
+"count": 88
+},
+{
+"word": "want",
+"count": 88
+},
+{
+"word": "when",
+"count": 87
+},
+{
+"word": "no",
+"count": 85
+},
+{
+"word": "question",
+"count": 84
+},
+{
+"word": "not",
+"count": 83
+},
+{
+"word": "one",
+"count": 82
+},
+{
+"word": "see",
+"count": 80
+},
+{
+"word": "come",
+"count": 79
+},
+{
+"word": "or",
+"count": 79
+},
+{
+"word": "text",
+"count": 77
+},
+{
+"word": "does",
+"count": 75
+},
+{
+"word": "don",
+"count": 75
+},
+{
+"word": "written",
+"count": 74
+},
+{
+"word": "car",
+"count": 73
+},
+{
+"word": "go",
+"count": 73
+},
+{
+"word": "going",
+"count": 73
+},
+{
+"word": "exercises",
+"count": 72
+},
+{
+"word": "as",
+"count": 70
+},
+{
+"word": "from",
+"count": 69
+},
+{
+"word": "had",
+"count": 69
+},
+{
+"word": "write",
+"count": 67
+},
+{
+"word": "for",
+"count": 66
+},
+{
+"word": "will",
+"count": 66
+},
+{
+"word": "were",
+"count": 65
+},
+{
+"word": "last",
+"count": 64
+},
+{
+"word": "man",
+"count": 64
+},
+{
+"word": "anyone",
+"count": 62
+},
+{
+"word": "if",
+"count": 62
+},
+{
+"word": "by",
+"count": 61
+},
+{
+"word": "morning",
+"count": 61
+},
+{
+"word": "please",
+"count": 61
+},
+{
+"word": "here",
+"count": 59
+},
+{
+"word": "has",
+"count": 58
+},
+{
+"word": "them",
+"count": 57
+},
+{
+"word": "ago",
+"count": 56
+},
+{
+"word": "penny",
+"count": 56
+},
+{
+"word": "yet",
+"count": 56
+},
+{
+"word": "day",
+"count": 55
+},
+{
+"word": "using",
+"count": 55
+},
+{
+"word": "about",
+"count": 54
+},
+{
+"word": "been",
+"count": 54
+},
+{
+"word": "home",
+"count": 54
+},
+{
+"word": "book",
+"count": 53
+},
+{
+"word": "doing",
+"count": 53
+},
+{
+"word": "tom",
+"count": 53
+},
+{
+"word": "who",
+"count": 53
+},
+{
+"word": "tell",
+"count": 52
+},
+{
+"word": "too",
+"count": 52
+},
+{
+"word": "two",
+"count": 52
+},
+{
+"word": "table",
+"count": 50
+},
+{
+"word": "where",
+"count": 50
+},
+{
+"word": "why",
+"count": 50
+},
+{
+"word": "year",
+"count": 50
+},
+{
+"word": "how",
+"count": 48
+},
+{
+"word": "read",
+"count": 46
+},
+{
+"word": "all",
+"count": 45
+},
+{
+"word": "doctor",
+"count": 44
+},
+{
+"word": "get",
+"count": 44
+},
+{
+"word": "give",
+"count": 44
+},
+{
+"word": "may",
+"count": 44
+},
+{
+"word": "am",
+"count": 43
+},
+{
+"word": "time",
+"count": 43
+},
+{
+"word": "bed",
+"count": 42
+},
+{
+"word": "now",
+"count": 42
+},
+{
+"word": "which",
+"count": 42
+},
+{
+"word": "children",
+"count": 41
+},
+{
+"word": "examples",
+"count": 41
+},
+{
+"word": "look",
+"count": 41
+},
+{
+"word": "take",
+"count": 41
+},
+{
+"word": "room",
+"count": 40
+},
+{
+"word": "say",
+"count": 40
+},
+{
+"word": "up",
+"count": 40
+},
+{
+"word": "make",
+"count": 39
+},
+{
+"word": "our",
+"count": 39
+},
+{
+"word": "with",
+"count": 39
+},
+{
+"word": "coffee",
+"count": 37
+},
+{
+"word": "old",
+"count": 37
+},
+{
+"word": "week",
+"count": 37
+},
+{
+"word": "put",
+"count": 36
+},
+{
+"word": "lady",
+"count": 35
+},
+{
+"word": "said",
+"count": 35
+},
+{
+"word": "buy",
+"count": 34
+},
+{
+"word": "milk",
+"count": 34
+},
+{
+"word": "complete",
+"count": 33
+},
+{
+"word": "off",
+"count": 33
+},
+{
+"word": "so",
+"count": 33
+},
+{
+"word": "answers",
+"count": 32
+},
+{
+"word": "books",
+"count": 32
+},
+{
+"word": "coat",
+"count": 32
+},
+{
+"word": "every",
+"count": 32
+},
+{
+"word": "next",
+"count": 32
+},
+{
+"word": "clock",
+"count": 31
+},
+{
+"word": "know",
+"count": 31
+},
+{
+"word": "tired",
+"count": 31
+},
+{
+"word": "today",
+"count": 31
+},
+{
+"word": "tomorrow",
+"count": 31
+},
+{
+"word": "went",
+"count": 31
+},
+{
+"word": "after",
+"count": 30
+},
+{
+"word": "door",
+"count": 30
+},
+{
+"word": "evening",
+"count": 30
+},
+{
+"word": "house",
+"count": 30
+},
+{
+"word": "tea",
+"count": 30
+},
+{
+"word": "well",
+"count": 30
+},
+{
+"word": "woman",
+"count": 30
+},
+{
+"word": "again",
+"count": 29
+},
+{
+"word": "boss",
+"count": 29
+},
+{
+"word": "ever",
+"count": 29
+},
+{
+"word": "shop",
+"count": 29
+},
+{
+"word": "small",
+"count": 29
+},
+{
+"word": "thank",
+"count": 29
+},
+{
+"word": "always",
+"count": 28
+},
+{
+"word": "good",
+"count": 28
+},
+{
+"word": "much",
+"count": 28
+},
+{
+"word": "shirt",
+"count": 28
+},
+{
+"word": "television",
+"count": 28
+},
+{
+"word": "their",
+"count": 28
+},
+{
+"word": "type",
+"count": 28
+},
+{
+"word": "afternoon",
+"count": 27
+},
+{
+"word": "assistant",
+"count": 27
+},
+{
+"word": "before",
+"count": 27
+},
+{
+"word": "fra",
+"count": 27
+},
+{
+"word": "miss",
+"count": 27
+},
+{
+"word": "reading",
+"count": 27
+},
+{
+"word": "wife",
+"count": 27
+},
+{
+"word": "cold",
+"count": 26
+},
+{
+"word": "garden",
+"count": 26
+},
+{
+"word": "hat",
+"count": 26
+},
+{
+"word": "month",
+"count": 26
+},
+{
+"word": "nice",
+"count": 26
+},
+{
+"word": "told",
+"count": 26
+},
+{
+"word": "window",
+"count": 26
+},
+{
+"word": "blue",
+"count": 25
+},
+{
+"word": "could",
+"count": 25
+},
+{
+"word": "haven",
+"count": 25
+},
+{
+"word": "night",
+"count": 25
+},
+{
+"word": "school",
+"count": 25
+},
+{
+"word": "sure",
+"count": 25
+},
+{
+"word": "those",
+"count": 25
+},
+{
+"word": "clean",
+"count": 24
+},
+{
+"word": "dress",
+"count": 24
+},
+{
+"word": "eat",
+"count": 24
+},
+{
+"word": "five",
+"count": 24
+},
+{
+"word": "french",
+"count": 24
+},
+{
+"word": "hour",
+"count": 24
+},
+{
+"word": "letter",
+"count": 24
+},
+{
+"word": "matter",
+"count": 24
+},
+{
+"word": "meet",
+"count": 24
+},
+{
+"word": "money",
+"count": 24
+},
+{
+"word": "near",
+"count": 24
+},
+{
+"word": "prep",
+"count": 24
+},
+{
+"word": "sir",
+"count": 24
+},
+{
+"word": "work",
+"count": 24
+},
+{
+"word": "arrived",
+"count": 23
+},
+{
+"word": "change",
+"count": 23
+},
+{
+"word": "just",
+"count": 23
+},
+{
+"word": "met",
+"count": 23
+},
+{
+"word": "mother",
+"count": 23
+},
+{
+"word": "served",
+"count": 23
+},
+{
+"word": "than",
+"count": 23
+},
+{
+"word": "usually",
+"count": 23
+},
+{
+"word": "cupboard",
+"count": 22
+},
+{
+"word": "dinner",
+"count": 22
+},
+{
+"word": "late",
+"count": 22
+},
+{
+"word": "left",
+"count": 22
+},
+{
+"word": "office",
+"count": 22
+},
+{
+"word": "red",
+"count": 22
+},
+{
+"word": "shoes",
+"count": 22
+},
+{
+"word": "stay",
+"count": 22
+},
+{
+"word": "telephone",
+"count": 22
+},
+{
+"word": "air",
+"count": 21
+},
+{
+"word": "bought",
+"count": 21
+},
+{
+"word": "early",
+"count": 21
+},
+{
+"word": "floor",
+"count": 21
+},
+{
+"word": "glasses",
+"count": 21
+},
+{
+"word": "leave",
+"count": 21
+},
+{
+"word": "out",
+"count": 21
+},
+{
+"word": "river",
+"count": 21
+},
+{
+"word": "says",
+"count": 21
+},
+{
+"word": "swedish",
+"count": 21
+},
+{
+"word": "umbrella",
+"count": 21
+},
+{
+"word": "us",
+"count": 21
+},
+{
+"word": "already",
+"count": 20
+},
+{
+"word": "behind",
+"count": 20
+},
+{
+"word": "better",
+"count": 20
+},
+{
+"word": "box",
+"count": 20
+},
+{
+"word": "bus",
+"count": 20
+},
+{
+"word": "butcher",
+"count": 20
+},
+{
+"word": "cup",
+"count": 20
+},
+{
+"word": "ere",
+"count": 20
+},
+{
+"word": "expensive",
+"count": 20
+},
+{
+"word": "homework",
+"count": 20
+},
+{
+"word": "into",
+"count": 20
+},
+{
+"word": "long",
+"count": 20
+},
+{
+"word": "right",
+"count": 20
+},
+{
+"word": "teacher",
+"count": 20
+},
+{
+"word": "white",
+"count": 20
+},
+{
+"word": "bread",
+"count": 19
+},
+{
+"word": "empty",
+"count": 19
+},
+{
+"word": "english",
+"count": 19
+},
+{
+"word": "glass",
+"count": 19
+},
+{
+"word": "less",
+"count": 19
+},
+{
+"word": "lunch",
+"count": 19
+},
+{
+"word": "pen",
+"count": 19
+},
+{
+"word": "train",
+"count": 19
+},
+{
+"word": "wants",
+"count": 19
+},
+{
+"word": "across",
+"count": 18
+},
+{
+"word": "attendant",
+"count": 18
+},
+{
+"word": "comes",
+"count": 18
+},
+{
+"word": "difficult",
+"count": 18
+},
+{
+"word": "fat",
+"count": 18
+},
+{
+"word": "father",
+"count": 18
+},
+{
+"word": "husband",
+"count": 18
+},
+{
+"word": "large",
+"count": 18
+},
+{
+"word": "let",
+"count": 18
+},
+{
+"word": "made",
+"count": 18
+},
+{
+"word": "saw",
+"count": 18
+},
+{
+"word": "shut",
+"count": 18
+},
+{
+"word": "water",
+"count": 18
+},
+{
+"word": "another",
+"count": 17
+},
+{
+"word": "ate",
+"count": 17
+},
+{
+"word": "bookcase",
+"count": 17
+},
+{
+"word": "film",
+"count": 17
+},
+{
+"word": "holiday",
+"count": 17
+},
+{
+"word": "hundred",
+"count": 17
+},
+{
+"word": "news",
+"count": 17
+},
+{
+"word": "over",
+"count": 17
+},
+{
+"word": "shelf",
+"count": 17
+},
+{
+"word": "anything",
+"count": 16
+},
+{
+"word": "bird",
+"count": 16
+},
+{
+"word": "boy",
+"count": 16
+},
+{
+"word": "days",
+"count": 16
+},
+{
+"word": "front",
+"count": 16
+},
+{
+"word": "german",
+"count": 16
+},
+{
+"word": "need",
+"count": 16
+},
+{
+"word": "open",
+"count": 16
+},
+{
+"word": "policeman",
+"count": 16
+},
+{
+"word": "six",
+"count": 16
+},
+{
+"word": "stereo",
+"count": 16
+},
+{
+"word": "way",
+"count": 16
+},
+{
+"word": "would",
+"count": 16
+},
+{
+"word": "afraid",
+"count": 15
+},
+{
+"word": "ann",
+"count": 15
+},
+{
+"word": "big",
+"count": 15
+},
+{
+"word": "bottle",
+"count": 15
+},
+{
+"word": "cars",
+"count": 15
+},
+{
+"word": "dog",
+"count": 15
+},
+{
+"word": "hard",
+"count": 15
+},
+{
+"word": "ill",
+"count": 15
+},
+{
+"word": "paint",
+"count": 15
+},
+{
+"word": "short",
+"count": 15
+},
+{
+"word": "sorry",
+"count": 15
+},
+{
+"word": "test",
+"count": 15
+},
+{
+"word": "turn",
+"count": 15
+},
+{
+"word": "under",
+"count": 15
+},
+{
+"word": "while",
+"count": 15
+},
+{
+"word": "whose",
+"count": 15
+},
+{
+"word": "arrive",
+"count": 14
+},
+{
+"word": "black",
+"count": 14
+},
+{
+"word": "cooking",
+"count": 14
+},
+{
+"word": "easy",
+"count": 14
+},
+{
+"word": "half",
+"count": 14
+},
+{
+"word": "ice",
+"count": 14
+},
+{
+"word": "knife",
+"count": 14
+},
+{
+"word": "park",
+"count": 14
+},
+{
+"word": "past",
+"count": 14
+},
+{
+"word": "pencil",
+"count": 14
+},
+{
+"word": "sitting",
+"count": 14
+},
+{
+"word": "speak",
+"count": 14
+},
+{
+"word": "three",
+"count": 14
+},
+{
+"word": "took",
+"count": 14
+},
+{
+"word": "wall",
+"count": 14
+},
+{
+"word": "basket",
+"count": 13
+},
+{
+"word": "belong",
+"count": 13
+},
+{
+"word": "busy",
+"count": 13
+},
+{
+"word": "chocolate",
+"count": 13
+},
+{
+"word": "counter",
+"count": 13
+},
+{
+"word": "cups",
+"count": 13
+},
+{
+"word": "dentist",
+"count": 13
+},
+{
+"word": "feel",
+"count": 13
+},
+{
+"word": "first",
+"count": 13
+},
+{
+"word": "green",
+"count": 13
+},
+{
+"word": "grey",
+"count": 13
+},
+{
+"word": "handbag",
+"count": 13
+},
+{
+"word": "invited",
+"count": 13
+},
+{
+"word": "japanese",
+"count": 13
+},
+{
+"word": "job",
+"count": 13
+},
+{
+"word": "kitchen",
+"count": 13
+},
+{
+"word": "minute",
+"count": 13
+},
+{
+"word": "more",
+"count": 13
+},
+{
+"word": "name",
+"count": 13
+},
+{
+"word": "none",
+"count": 13
+},
+{
+"word": "nurse",
+"count": 13
+},
+{
+"word": "often",
+"count": 13
+},
+{
+"word": "ran",
+"count": 13
+},
+{
+"word": "ray",
+"count": 13
+},
+{
+"word": "repair",
+"count": 13
+},
+{
+"word": "sit",
+"count": 13
+},
+{
+"word": "someone",
+"count": 13
+},
+{
+"word": "standing",
+"count": 13
+},
+{
+"word": "student",
+"count": 13
+},
+{
+"word": "upstairs",
+"count": 13
+},
+{
+"word": "vase",
+"count": 13
+},
+{
+"word": "beef",
+"count": 12
+},
+{
+"word": "beer",
+"count": 12
+},
+{
+"word": "bridge",
+"count": 12
+},
+{
+"word": "brown",
+"count": 12
+},
+{
+"word": "case",
+"count": 12
+},
+{
+"word": "cheese",
+"count": 12
+},
+{
+"word": "chinese",
+"count": 12
+},
+{
+"word": "country",
+"count": 12
+},
+{
+"word": "desk",
+"count": 12
+},
+{
+"word": "dishes",
+"count": 12
+},
+{
+"word": "drink",
+"count": 12
+},
+{
+"word": "drive",
+"count": 12
+},
+{
+"word": "dust",
+"count": 12
+},
+{
+"word": "eight",
+"count": 12
+},
+{
+"word": "either",
+"count": 12
+},
+{
+"word": "interesting",
+"count": 12
+},
+{
+"word": "italian",
+"count": 12
+},
+{
+"word": "little",
+"count": 12
+},
+{
+"word": "minutes",
+"count": 12
+},
+{
+"word": "monday",
+"count": 12
+},
+{
+"word": "opened",
+"count": 12
+},
+{
+"word": "party",
+"count": 12
+},
+{
+"word": "pay",
+"count": 12
+},
+{
+"word": "sat",
+"count": 12
+},
+{
+"word": "seven",
+"count": 12
+},
+{
+"word": "speaking",
+"count": 12
+},
+{
+"word": "tee",
+"count": 12
+},
+{
+"word": "ten",
+"count": 12
+},
+{
+"word": "tin",
+"count": 12
+},
+{
+"word": "twenty",
+"count": 12
+},
+{
+"word": "wait",
+"count": 12
+},
+{
+"word": "watch",
+"count": 12
+},
+{
+"word": "win",
+"count": 12
+},
+{
+"word": "yourself",
+"count": 12
+},
+{
+"word": "american",
+"count": 11
+},
+{
+"word": "amy",
+"count": 11
+},
+{
+"word": "best",
+"count": 11
+},
+{
+"word": "biscuits",
+"count": 11
+},
+{
+"word": "call",
+"count": 11
+},
+{
+"word": "customs",
+"count": 11
+},
+{
+"word": "danish",
+"count": 11
+},
+{
+"word": "daughter",
+"count": 11
+},
+{
+"word": "enjoy",
+"count": 11
+},
+{
+"word": "fee",
+"count": 11
+},
+{
+"word": "fifty",
+"count": 11
+},
+{
+"word": "finished",
+"count": 11
+},
+{
+"word": "found",
+"count": 11
+},
+{
+"word": "headache",
+"count": 11
+},
+{
+"word": "hear",
+"count": 11
+},
+{
+"word": "himself",
+"count": 11
+},
+{
+"word": "hours",
+"count": 11
+},
+{
+"word": "lot",
+"count": 11
+},
+{
+"word": "many",
+"count": 11
+},
+{
+"word": "meat",
+"count": 11
+},
+{
+"word": "newspaper",
+"count": 11
+},
+{
+"word": "officer",
+"count": 11
+},
+{
+"word": "ones",
+"count": 11
+},
+{
+"word": "only",
+"count": 11
+},
+{
+"word": "people",
+"count": 11
+},
+{
+"word": "photograph",
+"count": 11
+},
+{
+"word": "potatoes",
+"count": 11
+},
+{
+"word": "sales",
+"count": 11
+},
+{
+"word": "ship",
+"count": 11
+},
+{
+"word": "street",
+"count": 11
+},
+{
+"word": "suit",
+"count": 11
+},
+{
+"word": "sun",
+"count": 11
+},
+{
+"word": "thirsty",
+"count": 11
+},
+{
+"word": "tree",
+"count": 11
+},
+{
+"word": "village",
+"count": 11
+},
+{
+"word": "warm",
+"count": 11
+},
+{
+"word": "wednesday",
+"count": 11
+},
+{
+"word": "whom",
+"count": 11
+},
+{
+"word": "ask",
+"count": 10
+},
+{
+"word": "back",
+"count": 10
+},
+{
+"word": "baker",
+"count": 10
+},
+{
+"word": "breakfast",
+"count": 10
+},
+{
+"word": "cat",
+"count": 10
+},
+{
+"word": "caught",
+"count": 10
+},
+{
+"word": "climate",
+"count": 10
+},
+{
+"word": "cream",
+"count": 10
+},
+{
+"word": "dressing",
+"count": 10
+},
+{
+"word": "excuse",
+"count": 10
+},
+{
+"word": "four",
+"count": 10
+},
+{
+"word": "hay",
+"count": 10
+},
+{
+"word": "hot",
+"count": 10
+},
+{
+"word": "hurt",
+"count": 10
+},
+{
+"word": "lamb",
+"count": 10
+},
+{
+"word": "looking",
+"count": 10
+},
+{
+"word": "meal",
+"count": 10
+},
+{
+"word": "men",
+"count": 10
+},
+{
+"word": "might",
+"count": 10
+},
+{
+"word": "model",
+"count": 10
+},
+{
+"word": "mum",
+"count": 10
+},
+{
+"word": "nine",
+"count": 10
+},
+{
+"word": "paper",
+"count": 10
+},
+{
+"word": "pens",
+"count": 10
+},
+{
+"word": "play",
+"count": 10
+},
+{
+"word": "quickly",
+"count": 10
+},
+{
+"word": "refrigerator",
+"count": 10
+},
+{
+"word": "return",
+"count": 10
+},
+{
+"word": "sister",
+"count": 10
+},
+{
+"word": "size",
+"count": 10
+},
+{
+"word": "tall",
+"count": 10
+},
+{
+"word": "thanks",
+"count": 10
+},
+{
+"word": "try",
+"count": 10
+},
+{
+"word": "tuesday",
+"count": 10
+},
+{
+"word": "wash",
+"count": 10
+},
+{
+"word": "won",
+"count": 10
+},
+{
+"word": "working",
+"count": 10
+},
+{
+"word": "young",
+"count": 10
+},
+{
+"word": "yours",
+"count": 10
+},
+{
+"word": "along",
+"count": 9
+},
+{
+"word": "asked",
+"count": 9
+},
+{
+"word": "bad",
+"count": 9
+},
+{
+"word": "bar",
+"count": 9
+},
+{
+"word": "bath",
+"count": 9
+},
+{
+"word": "bee",
+"count": 9
+},
+{
+"word": "bottles",
+"count": 9
+},
+{
+"word": "catch",
+"count": 9
+},
+{
+"word": "course",
+"count": 9
+},
+{
+"word": "dirty",
+"count": 9
+},
+{
+"word": "eggs",
+"count": 9
+},
+{
+"word": "engineer",
+"count": 9
+},
+{
+"word": "enough",
+"count": 9
+},
+{
+"word": "flying",
+"count": 9
+},
+{
+"word": "full",
+"count": 9
+},
+{
+"word": "gat",
+"count": 9
+},
+{
+"word": "girl",
+"count": 9
+},
+{
+"word": "girls",
+"count": 9
+},
+{
+"word": "grandmother",
+"count": 9
+},
+{
+"word": "having",
+"count": 9
+},
+{
+"word": "hello",
+"count": 9
+},
+{
+"word": "keyboard",
+"count": 9
+},
+{
+"word": "lost",
+"count": 9
+},
+{
+"word": "making",
+"count": 9
+},
+{
+"word": "most",
+"count": 9
+},
+{
+"word": "myself",
+"count": 9
+},
+{
+"word": "note",
+"count": 9
+},
+{
+"word": "orange",
+"count": 9
+},
+{
+"word": "pleasant",
+"count": 9
+},
+{
+"word": "pound",
+"count": 9
+},
+{
+"word": "radio",
+"count": 9
+},
+{
+"word": "rat",
+"count": 9
+},
+{
+"word": "retire",
+"count": 9
+},
+{
+"word": "running",
+"count": 9
+},
+{
+"word": "sometimes",
+"count": 9
+},
+{
+"word": "spring",
+"count": 9
+},
+{
+"word": "station",
+"count": 9
+},
+{
+"word": "sunday",
+"count": 9
+},
+{
+"word": "sweep",
+"count": 9
+},
+{
+"word": "swim",
+"count": 9
+},
+{
+"word": "telephoned",
+"count": 9
+},
+{
+"word": "tickets",
+"count": 9
+},
+{
+"word": "tie",
+"count": 9
+},
+{
+"word": "tonight",
+"count": 9
+},
+{
+"word": "travel",
+"count": 9
+},
+{
+"word": "trip",
+"count": 9
+},
+{
+"word": "wood",
+"count": 9
+},
+{
+"word": "years",
+"count": 9
+},
+{
+"word": "ache",
+"count": 8
+},
+{
+"word": "ane",
+"count": 8
+},
+{
+"word": "bananas",
+"count": 8
+},
+{
+"word": "between",
+"count": 8
+},
+{
+"word": "blunt",
+"count": 8
+},
+{
+"word": "butter",
+"count": 8
+},
+{
+"word": "cheap",
+"count": 8
+},
+{
+"word": "chicken",
+"count": 8
+},
+{
+"word": "conductor",
+"count": 8
+},
+{
+"word": "conversation",
+"count": 8
+},
+{
+"word": "cooker",
+"count": 8
+},
+{
+"word": "cut",
+"count": 8
+},
+{
+"word": "done",
+"count": 8
+},
+{
+"word": "earache",
+"count": 8
+},
+{
+"word": "eating",
+"count": 8
+},
+{
+"word": "fine",
+"count": 8
+},
+{
+"word": "finish",
+"count": 8
+},
+{
+"word": "fly",
+"count": 8
+},
+{
+"word": "forty",
+"count": 8
+},
+{
+"word": "friday",
+"count": 8
+},
+{
+"word": "greengrocer",
+"count": 8
+},
+{
+"word": "grocer",
+"count": 8
+},
+{
+"word": "help",
+"count": 8
+},
+{
+"word": "herself",
+"count": 8
+},
+{
+"word": "housewife",
+"count": 8
+},
+{
+"word": "jam",
+"count": 8
+},
+{
+"word": "key",
+"count": 8
+},
+{
+"word": "letters",
+"count": 8
+},
+{
+"word": "living",
+"count": 8
+},
+{
+"word": "lucky",
+"count": 8
+},
+{
+"word": "magazine",
+"count": 8
+},
+{
+"word": "magazines",
+"count": 8
+},
+{
+"word": "medicine",
+"count": 8
+},
+{
+"word": "nationality",
+"count": 8
+},
+{
+"word": "problem",
+"count": 8
+},
+{
+"word": "race",
+"count": 8
+},
+{
+"word": "rain",
+"count": 8
+},
+{
+"word": "regularly",
+"count": 8
+},
+{
+"word": "reps",
+"count": 8
+},
+{
+"word": "seen",
+"count": 8
+},
+{
+"word": "set",
+"count": 8
+},
+{
+"word": "seventy",
+"count": 8
+},
+{
+"word": "shave",
+"count": 8
+},
+{
+"word": "still",
+"count": 8
+},
+{
+"word": "sweet",
+"count": 8
+},
+{
+"word": "thieves",
+"count": 8
+},
+{
+"word": "toothache",
+"count": 8
+},
+{
+"word": "vegetables",
+"count": 8
+},
+{
+"word": "walk",
+"count": 8
+},
+{
+"word": "wear",
+"count": 8
+},
+{
+"word": "wee",
+"count": 8
+},
+{
+"word": "weeks",
+"count": 8
+},
+{
+"word": "area",
+"count": 7
+},
+{
+"word": "awful",
+"count": 7
+},
+{
+"word": "beautiful",
+"count": 7
+},
+{
+"word": "biscuit",
+"count": 7
+},
+{
+"word": "certainly",
+"count": 7
+},
+{
+"word": "church",
+"count": 7
+},
+{
+"word": "cinema",
+"count": 7
+},
+{
+"word": "customer",
+"count": 7
+},
+{
+"word": "decide",
+"count": 7
+},
+{
+"word": "each",
+"count": 7
+},
+{
+"word": "envelopes",
+"count": 7
+},
+{
+"word": "everything",
+"count": 7
+},
+{
+"word": "fay",
+"count": 7
+},
+{
+"word": "fie",
+"count": 7
+},
+{
+"word": "find",
+"count": 7
+},
+{
+"word": "friends",
+"count": 7
+},
+{
+"word": "hairdresser",
+"count": 7
+},
+{
+"word": "heard",
+"count": 7
+},
+{
+"word": "heavy",
+"count": 7
+},
+{
+"word": "hostess",
+"count": 7
+},
+{
+"word": "july",
+"count": 7
+},
+{
+"word": "lam",
+"count": 7
+},
+{
+"word": "lazy",
+"count": 7
+},
+{
+"word": "least",
+"count": 7
+},
+{
+"word": "light",
+"count": 7
+},
+{
+"word": "live",
+"count": 7
+},
+{
+"word": "manager",
+"count": 7
+},
+{
+"word": "mink",
+"count": 7
+},
+{
+"word": "move",
+"count": 7
+},
+{
+"word": "newspapers",
+"count": 7
+},
+{
+"word": "nothing",
+"count": 7
+},
+{
+"word": "oranges",
+"count": 7
+},
+{
+"word": "ourselves",
+"count": 7
+},
+{
+"word": "passport",
+"count": 7
+},
+{
+"word": "person",
+"count": 7
+},
+{
+"word": "phone",
+"count": 7
+},
+{
+"word": "pink",
+"count": 7
+},
+{
+"word": "ready",
+"count": 7
+},
+{
+"word": "remember",
+"count": 7
+},
+{
+"word": "sell",
+"count": 7
+},
+{
+"word": "sharp",
+"count": 7
+},
+{
+"word": "sharpen",
+"count": 7
+},
+{
+"word": "sleeping",
+"count": 7
+},
+{
+"word": "slowly",
+"count": 7
+},
+{
+"word": "sold",
+"count": 7
+},
+{
+"word": "something",
+"count": 7
+},
+{
+"word": "soon",
+"count": 7
+},
+{
+"word": "spoon",
+"count": 7
+},
+{
+"word": "steak",
+"count": 7
+},
+{
+"word": "suitcase",
+"count": 7
+},
+{
+"word": "taxi",
+"count": 7
+},
+{
+"word": "thin",
+"count": 7
+},
+{
+"word": "tobacco",
+"count": 7
+},
+{
+"word": "town",
+"count": 7
+},
+{
+"word": "truth",
+"count": 7
+},
+{
+"word": "turned",
+"count": 7
+},
+{
+"word": "weekend",
+"count": 7
+},
+{
+"word": "wet",
+"count": 7
+},
+{
+"word": "woods",
+"count": 7
+},
+{
+"word": "youth",
+"count": 7
+},
+{
+"word": "aired",
+"count": 6
+},
+{
+"word": "ale",
+"count": 6
+},
+{
+"word": "anywhere",
+"count": 6
+},
+{
+"word": "apple",
+"count": 6
+},
+{
+"word": "april",
+"count": 6
+},
+{
+"word": "aspirin",
+"count": 6
+},
+{
+"word": "august",
+"count": 6
+},
+{
+"word": "beans",
+"count": 6
+},
+{
+"word": "bet",
+"count": 6
+},
+{
+"word": "both",
+"count": 6
+},
+{
+"word": "bra",
+"count": 6
+},
+{
+"word": "break",
+"count": 6
+},
+{
+"word": "building",
+"count": 6
+},
+{
+"word": "came",
+"count": 6
+},
+{
+"word": "careful",
+"count": 6
+},
+{
+"word": "chair",
+"count": 6
+},
+{
+"word": "compare",
+"count": 6
+},
+{
+"word": "cook",
+"count": 6
+},
+{
+"word": "downstairs",
+"count": 6
+},
+{
+"word": "drinking",
+"count": 6
+},
+{
+"word": "drop",
+"count": 6
+},
+{
+"word": "drove",
+"count": 6
+},
+{
+"word": "during",
+"count": 6
+},
+{
+"word": "eighty",
+"count": 6
+},
+{
+"word": "eleven",
+"count": 6
+},
+{
+"word": "fashion",
+"count": 6
+},
+{
+"word": "feels",
+"count": 6
+},
+{
+"word": "finland",
+"count": 6
+},
+{
+"word": "fork",
+"count": 6
+},
+{
+"word": "future",
+"count": 6
+},
+{
+"word": "housework",
+"count": 6
+},
+{
+"word": "hurry",
+"count": 6
+},
+{
+"word": "india",
+"count": 6
+},
+{
+"word": "june",
+"count": 6
+},
+{
+"word": "keep",
+"count": 6
+},
+{
+"word": "knock",
+"count": 6
+},
+{
+"word": "later",
+"count": 6
+},
+{
+"word": "litter",
+"count": 6
+},
+{
+"word": "looked",
+"count": 6
+},
+{
+"word": "lovely",
+"count": 6
+},
+{
+"word": "low",
+"count": 6
+},
+{
+"word": "march",
+"count": 6
+},
+{
+"word": "mechanic",
+"count": 6
+},
+{
+"word": "milkman",
+"count": 6
+},
+{
+"word": "moment",
+"count": 6
+},
+{
+"word": "never",
+"count": 6
+},
+{
+"word": "nineteen",
+"count": 6
+},
+{
+"word": "noise",
+"count": 6
+},
+{
+"word": "november",
+"count": 6
+},
+{
+"word": "pardon",
+"count": 6
+},
+{
+"word": "pea",
+"count": 6
+},
+{
+"word": "piece",
+"count": 6
+},
+{
+"word": "policewoman",
+"count": 6
+},
+{
+"word": "putting",
+"count": 6
+},
+{
+"word": "quarter",
+"count": 6
+},
+{
+"word": "recognize",
+"count": 6
+},
+{
+"word": "reporter",
+"count": 6
+},
+{
+"word": "restaurant",
+"count": 6
+},
+{
+"word": "saturday",
+"count": 6
+},
+{
+"word": "september",
+"count": 6
+},
+{
+"word": "sid",
+"count": 6
+},
+{
+"word": "sign",
+"count": 6
+},
+{
+"word": "smiled",
+"count": 6
+},
+{
+"word": "soap",
+"count": 6
+},
+{
+"word": "spend",
+"count": 6
+},
+{
+"word": "spoke",
+"count": 6
+},
+{
+"word": "stomach",
+"count": 6
+},
+{
+"word": "summer",
+"count": 6
+},
+{
+"word": "swept",
+"count": 6
+},
+{
+"word": "tam",
+"count": 6
+},
+{
+"word": "tap",
+"count": 6
+},
+{
+"word": "tar",
+"count": 6
+},
+{
+"word": "thousand",
+"count": 6
+},
+{
+"word": "thursday",
+"count": 6
+},
+{
+"word": "ties",
+"count": 6
+},
+{
+"word": "uncomfortable",
+"count": 6
+},
+{
+"word": "wearing",
+"count": 6
+},
+{
+"word": "weather",
+"count": 6
+},
+{
+"word": "wine",
+"count": 6
+},
+{
+"word": "women",
+"count": 6
+},
+{
+"word": "actress",
+"count": 5
+},
+{
+"word": "advice",
+"count": 5
+},
+{
+"word": "age",
+"count": 5
+},
+{
+"word": "answered",
+"count": 5
+},
+{
+"word": "arm",
+"count": 5
+},
+{
+"word": "australian",
+"count": 5
+},
+{
+"word": "awe",
+"count": 5
+},
+{
+"word": "bay",
+"count": 5
+},
+{
+"word": "because",
+"count": 5
+},
+{
+"word": "beside",
+"count": 5
+},
+{
+"word": "blackboard",
+"count": 5
+},
+{
+"word": "brother",
+"count": 5
+},
+{
+"word": "cigarette",
+"count": 5
+},
+{
+"word": "city",
+"count": 5
+},
+{
+"word": "climbing",
+"count": 5
+},
+{
+"word": "coming",
+"count": 5
+},
+{
+"word": "correct",
+"count": 5
+},
+{
+"word": "cost",
+"count": 5
+},
+{
+"word": "creams",
+"count": 5
+},
+{
+"word": "crowd",
+"count": 5
+},
+{
+"word": "december",
+"count": 5
+},
+{
+"word": "describe",
+"count": 5
+},
+{
+"word": "dining",
+"count": 5
+},
+{
+"word": "drank",
+"count": 5
+},
+{
+"word": "dream",
+"count": 5
+},
+{
+"word": "dusted",
+"count": 5
+},
+{
+"word": "else",
+"count": 5
+},
+{
+"word": "end",
+"count": 5
+},
+{
+"word": "enjoying",
+"count": 5
+},
+{
+"word": "erk",
+"count": 5
+},
+{
+"word": "exercise",
+"count": 5
+},
+{
+"word": "family",
+"count": 5
+},
+{
+"word": "february",
+"count": 5
+},
+{
+"word": "flowers",
+"count": 5
+},
+{
+"word": "flu",
+"count": 5
+},
+{
+"word": "football",
+"count": 5
+},
+{
+"word": "friend",
+"count": 5
+},
+{
+"word": "grass",
+"count": 5
+},
+{
+"word": "hammer",
+"count": 5
+},
+{
+"word": "hers",
+"count": 5
+},
+{
+"word": "hope",
+"count": 5
+},
+{
+"word": "hostel",
+"count": 5
+},
+{
+"word": "intelligent",
+"count": 5
+},
+{
+"word": "its",
+"count": 5
+},
+{
+"word": "jobs",
+"count": 5
+},
+{
+"word": "jumping",
+"count": 5
+},
+{
+"word": "kettle",
+"count": 5
+},
+{
+"word": "likes",
+"count": 5
+},
+{
+"word": "list",
+"count": 5
+},
+{
+"word": "married",
+"count": 5
+},
+{
+"word": "middle",
+"count": 5
+},
+{
+"word": "mince",
+"count": 5
+},
+{
+"word": "mistakes",
+"count": 5
+},
+{
+"word": "names",
+"count": 5
+},
+{
+"word": "needs",
+"count": 5
+},
+{
+"word": "neither",
+"count": 5
+},
+{
+"word": "noon",
+"count": 5
+},
+{
+"word": "north",
+"count": 5
+},
+{
+"word": "number",
+"count": 5
+},
+{
+"word": "once",
+"count": 5
+},
+{
+"word": "operator",
+"count": 5
+},
+{
+"word": "other",
+"count": 5
+},
+{
+"word": "pair",
+"count": 5
+},
+{
+"word": "passenger",
+"count": 5
+},
+{
+"word": "passports",
+"count": 5
+},
+{
+"word": "peach",
+"count": 5
+},
+{
+"word": "peas",
+"count": 5
+},
+{
+"word": "phrase",
+"count": 5
+},
+{
+"word": "picture",
+"count": 5
+},
+{
+"word": "plate",
+"count": 5
+},
+{
+"word": "policemen",
+"count": 5
+},
+{
+"word": "poor",
+"count": 5
+},
+{
+"word": "porter",
+"count": 5
+},
+{
+"word": "pounds",
+"count": 5
+},
+{
+"word": "rains",
+"count": 5
+},
+{
+"word": "roast",
+"count": 5
+},
+{
+"word": "rubbish",
+"count": 5
+},
+{
+"word": "run",
+"count": 5
+},
+{
+"word": "russian",
+"count": 5
+},
+{
+"word": "same",
+"count": 5
+},
+{
+"word": "sen",
+"count": 5
+},
+{
+"word": "send",
+"count": 5
+},
+{
+"word": "sensational",
+"count": 5
+},
+{
+"word": "shopping",
+"count": 5
+},
+{
+"word": "skirt",
+"count": 5
+},
+{
+"word": "smart",
+"count": 5
+},
+{
+"word": "son",
+"count": 5
+},
+{
+"word": "stand",
+"count": 5
+},
+{
+"word": "stop",
+"count": 5
+},
+{
+"word": "sue",
+"count": 5
+},
+{
+"word": "sugar",
+"count": 5
+},
+{
+"word": "swimming",
+"count": 5
+},
+{
+"word": "talk",
+"count": 5
+},
+{
+"word": "terrible",
+"count": 5
+},
+{
+"word": "through",
+"count": 5
+},
+{
+"word": "tomatoes",
+"count": 5
+},
+{
+"word": "tome",
+"count": 5
+},
+{
+"word": "typing",
+"count": 5
+},
+{
+"word": "walking",
+"count": 5
+},
+{
+"word": "washing",
+"count": 5
+},
+{
+"word": "whisky",
+"count": 5
+},
+{
+"word": "winter",
+"count": 5
+},
+{
+"word": "woo",
+"count": 5
+},
+{
+"word": "worked",
+"count": 5
+},
+{
+"word": "world",
+"count": 5
+},
+{
+"word": "writing",
+"count": 5
+},
+{
+"word": "yellow",
+"count": 5
+},
+{
+"word": "abroad",
+"count": 4
+},
+{
+"word": "adjective",
+"count": 4
+},
+{
+"word": "afford",
+"count": 4
+},
+{
+"word": "ant",
+"count": 4
+},
+{
+"word": "anybody",
+"count": 4
+},
+{
+"word": "appointment",
+"count": 4
+},
+{
+"word": "aspirins",
+"count": 4
+},
+{
+"word": "association",
+"count": 4
+},
+{
+"word": "bat",
+"count": 4
+},
+{
+"word": "beat",
+"count": 4
+},
+{
+"word": "believe",
+"count": 4
+},
+{
+"word": "belongs",
+"count": 4
+},
+{
+"word": "bis",
+"count": 4
+},
+{
+"word": "blouse",
+"count": 4
+},
+{
+"word": "boil",
+"count": 4
+},
+{
+"word": "bye",
+"count": 4
+},
+{
+"word": "cabbage",
+"count": 4
+},
+{
+"word": "cakes",
+"count": 4
+},
+{
+"word": "called",
+"count": 4
+},
+{
+"word": "card",
+"count": 4
+},
+{
+"word": "cases",
+"count": 4
+},
+{
+"word": "cigarettes",
+"count": 4
+},
+{
+"word": "cleaned",
+"count": 4
+},
+{
+"word": "climb",
+"count": 4
+},
+{
+"word": "clothes",
+"count": 4
+},
+{
+"word": "coins",
+"count": 4
+},
+{
+"word": "corrected",
+"count": 4
+},
+{
+"word": "crash",
+"count": 4
+},
+{
+"word": "dogs",
+"count": 4
+},
+{
+"word": "driving",
+"count": 4
+},
+{
+"word": "eats",
+"count": 4
+},
+{
+"word": "emptied",
+"count": 4
+},
+{
+"word": "enjoyed",
+"count": 4
+},
+{
+"word": "eve",
+"count": 4
+},
+{
+"word": "everywhere",
+"count": 4
+},
+{
+"word": "fall",
+"count": 4
+},
+{
+"word": "famous",
+"count": 4
+},
+{
+"word": "feat",
+"count": 4
+},
+{
+"word": "fell",
+"count": 4
+},
+{
+"word": "few",
+"count": 4
+},
+{
+"word": "fewer",
+"count": 4
+},
+{
+"word": "flew",
+"count": 4
+},
+{
+"word": "foot",
+"count": 4
+},
+{
+"word": "fresh",
+"count": 4
+},
+{
+"word": "fruit",
+"count": 4
+},
+{
+"word": "goodbye",
+"count": 4
+},
+{
+"word": "haircut",
+"count": 4
+},
+{
+"word": "hammers",
+"count": 4
+},
+{
+"word": "hid",
+"count": 4
+},
+{
+"word": "hotels",
+"count": 4
+},
+{
+"word": "housewives",
+"count": 4
+},
+{
+"word": "immediately",
+"count": 4
+},
+{
+"word": "ing",
+"count": 4
+},
+{
+"word": "instalments",
+"count": 4
+},
+{
+"word": "instead",
+"count": 4
+},
+{
+"word": "january",
+"count": 4
+},
+{
+"word": "jump",
+"count": 4
+},
+{
+"word": "larger",
+"count": 4
+},
+{
+"word": "latest",
+"count": 4
+},
+{
+"word": "lean",
+"count": 4
+},
+{
+"word": "lemonade",
+"count": 4
+},
+{
+"word": "lettuce",
+"count": 4
+},
+{
+"word": "library",
+"count": 4
+},
+{
+"word": "licence",
+"count": 4
+},
+{
+"word": "listening",
+"count": 4
+},
+{
+"word": "loaf",
+"count": 4
+},
+{
+"word": "madam",
+"count": 4
+},
+{
+"word": "mam",
+"count": 4
+},
+{
+"word": "mechanics",
+"count": 4
+},
+{
+"word": "mess",
+"count": 4
+},
+{
+"word": "miles",
+"count": 4
+},
+{
+"word": "modal",
+"count": 4
+},
+{
+"word": "months",
+"count": 4
+},
+{
+"word": "mouth",
+"count": 4
+},
+{
+"word": "nearly",
+"count": 4
+},
+{
+"word": "newsagent",
+"count": 4
+},
+{
+"word": "october",
+"count": 4
+},
+{
+"word": "operators",
+"count": 4
+},
+{
+"word": "painted",
+"count": 4
+},
+{
+"word": "pass",
+"count": 4
+},
+{
+"word": "peaches",
+"count": 4
+},
+{
+"word": "pear",
+"count": 4
+},
+{
+"word": "phrasebook",
+"count": 4
+},
+{
+"word": "pie",
+"count": 4
+},
+{
+"word": "platform",
+"count": 4
+},
+{
+"word": "policewomen",
+"count": 4
+},
+{
+"word": "pools",
+"count": 4
+},
+{
+"word": "possessive",
+"count": 4
+},
+{
+"word": "real",
+"count": 4
+},
+{
+"word": "rep",
+"count": 4
+},
+{
+"word": "repaired",
+"count": 4
+},
+{
+"word": "ria",
+"count": 4
+},
+{
+"word": "rich",
+"count": 4
+},
+{
+"word": "road",
+"count": 4
+},
+{
+"word": "sea",
+"count": 4
+},
+{
+"word": "self",
+"count": 4
+},
+{
+"word": "shaving",
+"count": 4
+},
+{
+"word": "show",
+"count": 4
+},
+{
+"word": "slip",
+"count": 4
+},
+{
+"word": "smaller",
+"count": 4
+},
+{
+"word": "snow",
+"count": 4
+},
+{
+"word": "spelt",
+"count": 4
+},
+{
+"word": "spoons",
+"count": 4
+},
+{
+"word": "stationer",
+"count": 4
+},
+{
+"word": "stationery",
+"count": 4
+},
+{
+"word": "story",
+"count": 4
+},
+{
+"word": "suddenly",
+"count": 4
+},
+{
+"word": "tai",
+"count": 4
+},
+{
+"word": "taking",
+"count": 4
+},
+{
+"word": "talking",
+"count": 4
+},
+{
+"word": "taps",
+"count": 4
+},
+{
+"word": "teeth",
+"count": 4
+},
+{
+"word": "temperature",
+"count": 4
+},
+{
+"word": "things",
+"count": 4
+},
+{
+"word": "thirstily",
+"count": 4
+},
+{
+"word": "thirty",
+"count": 4
+},
+{
+"word": "times",
+"count": 4
+},
+{
+"word": "travelled",
+"count": 4
+},
+{
+"word": "typed",
+"count": 4
+},
+{
+"word": "umbrellas",
+"count": 4
+},
+{
+"word": "understand",
+"count": 4
+},
+{
+"word": "untidy",
+"count": 4
+},
+{
+"word": "verb",
+"count": 4
+},
+{
+"word": "wanted",
+"count": 4
+},
+{
+"word": "wardrobe",
+"count": 4
+},
+{
+"word": "watching",
+"count": 4
+},
+{
+"word": "windows",
+"count": 4
+},
+{
+"word": "word",
+"count": 4
+},
+{
+"word": "worth",
+"count": 4
+},
+{
+"word": "wrote",
+"count": 4
+},
+{
+"word": "zip",
+"count": 4
+},
+{
+"word": "absent",
+"count": 3
+},
+{
+"word": "address",
+"count": 3
+},
+{
+"word": "among",
+"count": 3
+},
+{
+"word": "apples",
+"count": 3
+},
+{
+"word": "armchair",
+"count": 3
+},
+{
+"word": "armchairs",
+"count": 3
+},
+{
+"word": "asleep",
+"count": 3
+},
+{
+"word": "ats",
+"count": 3
+},
+{
+"word": "autumn",
+"count": 3
+},
+{
+"word": "away",
+"count": 3
+},
+{
+"word": "baby",
+"count": 3
+},
+{
+"word": "bag",
+"count": 3
+},
+{
+"word": "baskets",
+"count": 3
+},
+{
+"word": "beard",
+"count": 3
+},
+{
+"word": "bedroom",
+"count": 3
+},
+{
+"word": "bit",
+"count": 3
+},
+{
+"word": "boat",
+"count": 3
+},
+{
+"word": "boiled",
+"count": 3
+},
+{
+"word": "bone",
+"count": 3
+},
+{
+"word": "boxes",
+"count": 3
+},
+{
+"word": "branch",
+"count": 3
+},
+{
+"word": "brazilian",
+"count": 3
+},
+{
+"word": "brought",
+"count": 3
+},
+{
+"word": "butchers",
+"count": 3
+},
+{
+"word": "cake",
+"count": 3
+},
+{
+"word": "cant",
+"count": 3
+},
+{
+"word": "carpet",
+"count": 3
+},
+{
+"word": "carry",
+"count": 3
+},
+{
+"word": "cats",
+"count": 3
+},
+{
+"word": "chalk",
+"count": 3
+},
+{
+"word": "cheaper",
+"count": 3
+},
+{
+"word": "cheer",
+"count": 3
+},
+{
+"word": "chemist",
+"count": 3
+},
+{
+"word": "class",
+"count": 3
+},
+{
+"word": "cleaning",
+"count": 3
+},
+{
+"word": "clouds",
+"count": 3
+},
+{
+"word": "compact",
+"count": 3
+},
+{
+"word": "dark",
+"count": 3
+},
+{
+"word": "depend",
+"count": 3
+},
+{
+"word": "dish",
+"count": 3
+},
+{
+"word": "dresses",
+"count": 3
+},
+{
+"word": "drinks",
+"count": 3
+},
+{
+"word": "driver",
+"count": 3
+},
+{
+"word": "dropped",
+"count": 3
+},
+{
+"word": "dry",
+"count": 3
+},
+{
+"word": "egg",
+"count": 3
+},
+{
+"word": "electric",
+"count": 3
+},
+{
+"word": "embarrassed",
+"count": 3
+},
+{
+"word": "emptying",
+"count": 3
+},
+{
+"word": "engineers",
+"count": 3
+},
+{
+"word": "exam",
+"count": 3
+},
+{
+"word": "face",
+"count": 3
+},
+{
+"word": "fifteen",
+"count": 3
+},
+{
+"word": "fifth",
+"count": 3
+},
+{
+"word": "fill",
+"count": 3
+},
+{
+"word": "fir",
+"count": 3
+},
+{
+"word": "fit",
+"count": 3
+},
+{
+"word": "food",
+"count": 3
+},
+{
+"word": "forgot",
+"count": 3
+},
+{
+"word": "fourteen",
+"count": 3
+},
+{
+"word": "fourth",
+"count": 3
+},
+{
+"word": "funny",
+"count": 3
+},
+{
+"word": "gel",
+"count": 3
+},
+{
+"word": "glue",
+"count": 3
+},
+{
+"word": "goes",
+"count": 3
+},
+{
+"word": "gone",
+"count": 3
+},
+{
+"word": "grandfather",
+"count": 3
+},
+{
+"word": "grapes",
+"count": 3
+},
+{
+"word": "greeted",
+"count": 3
+},
+{
+"word": "hairdressers",
+"count": 3
+},
+{
+"word": "hand",
+"count": 3
+},
+{
+"word": "hands",
+"count": 3
+},
+{
+"word": "happened",
+"count": 3
+},
+{
+"word": "hats",
+"count": 3
+},
+{
+"word": "heb",
+"count": 3
+},
+{
+"word": "hem",
+"count": 3
+},
+{
+"word": "hit",
+"count": 3
+},
+{
+"word": "honey",
+"count": 3
+},
+{
+"word": "hundreds",
+"count": 3
+},
+{
+"word": "hungry",
+"count": 3
+},
+{
+"word": "hurriedly",
+"count": 3
+},
+{
+"word": "idea",
+"count": 3
+},
+{
+"word": "indian",
+"count": 3
+},
+{
+"word": "ink",
+"count": 3
+},
+{
+"word": "introduce",
+"count": 3
+},
+{
+"word": "jan",
+"count": 3
+},
+{
+"word": "knives",
+"count": 3
+},
+{
+"word": "label",
+"count": 3
+},
+{
+"word": "lamp",
+"count": 3
+},
+{
+"word": "largest",
+"count": 3
+},
+{
+"word": "limit",
+"count": 3
+},
+{
+"word": "lon",
+"count": 3
+},
+{
+"word": "lose",
+"count": 3
+},
+{
+"word": "loud",
+"count": 3
+},
+{
+"word": "male",
+"count": 3
+},
+{
+"word": "mar",
+"count": 3
+},
+{
+"word": "matches",
+"count": 3
+},
+{
+"word": "mathematics",
+"count": 3
+},
+{
+"word": "mean",
+"count": 3
+},
+{
+"word": "measles",
+"count": 3
+},
+{
+"word": "mes",
+"count": 3
+},
+{
+"word": "milkmen",
+"count": 3
+},
+{
+"word": "mind",
+"count": 3
+},
+{
+"word": "mine",
+"count": 3
+},
+{
+"word": "mini",
+"count": 3
+},
+{
+"word": "mire",
+"count": 3
+},
+{
+"word": "mumps",
+"count": 3
+},
+{
+"word": "neat",
+"count": 3
+},
+{
+"word": "nuisance",
+"count": 3
+},
+{
+"word": "offer",
+"count": 3
+},
+{
+"word": "overtook",
+"count": 3
+},
+{
+"word": "pad",
+"count": 3
+},
+{
+"word": "parrot",
+"count": 3
+},
+{
+"word": "passengers",
+"count": 3
+},
+{
+"word": "peat",
+"count": 3
+},
+{
+"word": "perhaps",
+"count": 3
+},
+{
+"word": "pes",
+"count": 3
+},
+{
+"word": "pictures",
+"count": 3
+},
+{
+"word": "pit",
+"count": 3
+},
+{
+"word": "pity",
+"count": 3
+},
+{
+"word": "plates",
+"count": 3
+},
+{
+"word": "pleasantly",
+"count": 3
+},
+{
+"word": "post",
+"count": 3
+},
+{
+"word": "postman",
+"count": 3
+},
+{
+"word": "postmen",
+"count": 3
+},
+{
+"word": "pot",
+"count": 3
+},
+{
+"word": "present",
+"count": 3
+},
+{
+"word": "pretty",
+"count": 3
+},
+{
+"word": "price",
+"count": 3
+},
+{
+"word": "probably",
+"count": 3
+},
+{
+"word": "rained",
+"count": 3
+},
+{
+"word": "rang",
+"count": 3
+},
+{
+"word": "reads",
+"count": 3
+},
+{
+"word": "really",
+"count": 3
+},
+{
+"word": "reel",
+"count": 3
+},
+{
+"word": "rein",
+"count": 3
+},
+{
+"word": "remain",
+"count": 3
+},
+{
+"word": "repairing",
+"count": 3
+},
+{
+"word": "reporters",
+"count": 3
+},
+{
+"word": "rest",
+"count": 3
+},
+{
+"word": "retiring",
+"count": 3
+},
+{
+"word": "rises",
+"count": 3
+},
+{
+"word": "roe",
+"count": 3
+},
+{
+"word": "rooms",
+"count": 3
+},
+{
+"word": "sale",
+"count": 3
+},
+{
+"word": "san",
+"count": 3
+},
+{
+"word": "sentence",
+"count": 3
+},
+{
+"word": "sept",
+"count": 3
+},
+{
+"word": "sets",
+"count": 3
+},
+{
+"word": "seventeen",
+"count": 3
+},
+{
+"word": "shaved",
+"count": 3
+},
+{
+"word": "shaves",
+"count": 3
+},
+{
+"word": "shine",
+"count": 3
+},
+{
+"word": "shutting",
+"count": 3
+},
+{
+"word": "sig",
+"count": 3
+},
+{
+"word": "silting",
+"count": 3
+},
+{
+"word": "sixteen",
+"count": 3
+},
+{
+"word": "sky",
+"count": 3
+},
+{
+"word": "sleep",
+"count": 3
+},
+{
+"word": "soft",
+"count": 3
+},
+{
+"word": "sour",
+"count": 3
+},
+{
+"word": "spell",
+"count": 3
+},
+{
+"word": "spot",
+"count": 3
+},
+{
+"word": "stale",
+"count": 3
+},
+{
+"word": "staying",
+"count": 3
+},
+{
+"word": "stays",
+"count": 3
+},
+{
+"word": "subject",
+"count": 3
+},
+{
+"word": "suits",
+"count": 3
+},
+{
+"word": "swam",
+"count": 3
+},
+{
+"word": "sweeping",
+"count": 3
+},
+{
+"word": "taken",
+"count": 3
+},
+{
+"word": "tan",
+"count": 3
+},
+{
+"word": "teapot",
+"count": 3
+},
+{
+"word": "teaspoonfuls",
+"count": 3
+},
+{
+"word": "tet",
+"count": 3
+},
+{
+"word": "themselves",
+"count": 3
+},
+{
+"word": "thing",
+"count": 3
+},
+{
+"word": "third",
+"count": 3
+},
+{
+"word": "ticket",
+"count": 3
+},
+{
+"word": "tins",
+"count": 3
+},
+{
+"word": "tit",
+"count": 3
+},
+{
+"word": "together",
+"count": 3
+},
+{
+"word": "top",
+"count": 3
+},
+{
+"word": "torch",
+"count": 3
+},
+{
+"word": "tourist",
+"count": 3
+},
+{
+"word": "tourists",
+"count": 3
+},
+{
+"word": "tramp",
+"count": 3
+},
+{
+"word": "trousers",
+"count": 3
+},
+{
+"word": "turning",
+"count": 3
+},
+{
+"word": "urgent",
+"count": 3
+},
+{
+"word": "visitors",
+"count": 3
+},
+{
+"word": "waiting",
+"count": 3
+},
+{
+"word": "washed",
+"count": 3
+},
+{
+"word": "wat",
+"count": 3
+},
+{
+"word": "wen",
+"count": 3
+},
+{
+"word": "west",
+"count": 3
+},
+{
+"word": "windy",
+"count": 3
+},
+{
+"word": "winner",
+"count": 3
+},
+{
+"word": "wrong",
+"count": 3
+},
+{
+"word": "abet",
+"count": 2
+},
+{
+"word": "actor",
+"count": 2
+},
+{
+"word": "aft",
+"count": 2
+},
+{
+"word": "aged",
+"count": 2
+},
+{
+"word": "amp",
+"count": 2
+},
+{
+"word": "amused",
+"count": 2
+},
+{
+"word": "ares",
+"count": 2
+},
+{
+"word": "aria",
+"count": 2
+},
+{
+"word": "aug",
+"count": 2
+},
+{
+"word": "ave",
+"count": 2
+},
+{
+"word": "badly",
+"count": 2
+},
+{
+"word": "bakers",
+"count": 2
+},
+{
+"word": "banana",
+"count": 2
+},
+{
+"word": "bean",
+"count": 2
+},
+{
+"word": "beauty",
+"count": 2
+},
+{
+"word": "beg",
+"count": 2
+},
+{
+"word": "believes",
+"count": 2
+},
+{
+"word": "birthday",
+"count": 2
+},
+{
+"word": "boats",
+"count": 2
+},
+{
+"word": "boiling",
+"count": 2
+},
+{
+"word": "bring",
+"count": 2
+},
+{
+"word": "cabbages",
+"count": 2
+},
+{
+"word": "charge",
+"count": 2
+},
+{
+"word": "choice",
+"count": 2
+},
+{
+"word": "clever",
+"count": 2
+},
+{
+"word": "climbed",
+"count": 2
+},
+{
+"word": "coats",
+"count": 2
+},
+{
+"word": "company",
+"count": 2
+},
+{
+"word": "covered",
+"count": 2
+},
+{
+"word": "curiously",
+"count": 2
+},
+{
+"word": "darling",
+"count": 2
+},
+{
+"word": "deposit",
+"count": 2
+},
+{
+"word": "dictionary",
+"count": 2
+},
+{
+"word": "dot",
+"count": 2
+},
+{
+"word": "down",
+"count": 2
+},
+{
+"word": "dreaming",
+"count": 2
+},
+{
+"word": "dressed",
+"count": 2
+},
+{
+"word": "dusting",
+"count": 2
+},
+{
+"word": "east",
+"count": 2
+},
+{
+"word": "eighteen",
+"count": 2
+},
+{
+"word": "employees",
+"count": 2
+},
+{
+"word": "engineering",
+"count": 2
+},
+{
+"word": "envelope",
+"count": 2
+},
+{
+"word": "eon",
+"count": 2
+},
+{
+"word": "eva",
+"count": 2
+},
+{
+"word": "exact",
+"count": 2
+},
+{
+"word": "examination",
+"count": 2
+},
+{
+"word": "except",
+"count": 2
+},
+{
+"word": "excited",
+"count": 2
+},
+{
+"word": "exciting",
+"count": 2
+},
+{
+"word": "extra",
+"count": 2
+},
+{
+"word": "fail",
+"count": 2
+},
+{
+"word": "failed",
+"count": 2
+},
+{
+"word": "fain",
+"count": 2
+},
+{
+"word": "fake",
+"count": 2
+},
+{
+"word": "fare",
+"count": 2
+},
+{
+"word": "fewest",
+"count": 2
+},
+{
+"word": "fri",
+"count": 2
+},
+{
+"word": "garage",
+"count": 2
+},
+{
+"word": "gave",
+"count": 2
+},
+{
+"word": "gen",
+"count": 2
+},
+{
+"word": "given",
+"count": 2
+},
+{
+"word": "grape",
+"count": 2
+},
+{
+"word": "greet",
+"count": 2
+},
+{
+"word": "grew",
+"count": 2
+},
+{
+"word": "groceries",
+"count": 2
+},
+{
+"word": "grocers",
+"count": 2
+},
+{
+"word": "guess",
+"count": 2
+},
+{
+"word": "guy",
+"count": 2
+},
+{
+"word": "hal",
+"count": 2
+},
+{
+"word": "handbags",
+"count": 2
+},
+{
+"word": "handle",
+"count": 2
+},
+{
+"word": "handwriting",
+"count": 2
+},
+{
+"word": "hate",
+"count": 2
+},
+{
+"word": "heavier",
+"count": 2
+},
+{
+"word": "high",
+"count": 2
+},
+{
+"word": "hoo",
+"count": 2
+},
+{
+"word": "hopes",
+"count": 2
+},
+{
+"word": "hotel",
+"count": 2
+},
+{
+"word": "hotter",
+"count": 2
+},
+{
+"word": "impossible",
+"count": 2
+},
+{
+"word": "ina",
+"count": 2
+},
+{
+"word": "joking",
+"count": 2
+},
+{
+"word": "kat",
+"count": 2
+},
+{
+"word": "keen",
+"count": 2
+},
+{
+"word": "keeping",
+"count": 2
+},
+{
+"word": "kindly",
+"count": 2
+},
+{
+"word": "kitten",
+"count": 2
+},
+{
+"word": "knocked",
+"count": 2
+},
+{
+"word": "knows",
+"count": 2
+},
+{
+"word": "leaving",
+"count": 2
+},
+{
+"word": "les",
+"count": 2
+},
+{
+"word": "ley",
+"count": 2
+},
+{
+"word": "lift",
+"count": 2
+},
+{
+"word": "lights",
+"count": 2
+},
+{
+"word": "lin",
+"count": 2
+},
+{
+"word": "line",
+"count": 2
+},
+{
+"word": "lived",
+"count": 2
+},
+{
+"word": "mark",
+"count": 2
+},
+{
+"word": "mast",
+"count": 2
+},
+{
+"word": "means",
+"count": 2
+},
+{
+"word": "meant",
+"count": 2
+},
+{
+"word": "member",
+"count": 2
+},
+{
+"word": "mild",
+"count": 2
+},
+{
+"word": "mile",
+"count": 2
+},
+{
+"word": "millionaire",
+"count": 2
+},
+{
+"word": "millionaires",
+"count": 2
+},
+{
+"word": "minds",
+"count": 2
+},
+{
+"word": "moved",
+"count": 2
+},
+{
+"word": "nat",
+"count": 2
+},
+{
+"word": "necessary",
+"count": 2
+},
+{
+"word": "nights",
+"count": 2
+},
+{
+"word": "nobody",
+"count": 2
+},
+{
+"word": "nurses",
+"count": 2
+},
+{
+"word": "obi",
+"count": 2
+},
+{
+"word": "officers",
+"count": 2
+},
+{
+"word": "oldest",
+"count": 2
+},
+{
+"word": "opening",
+"count": 2
+},
+{
+"word": "opens",
+"count": 2
+},
+{
+"word": "opposite",
+"count": 2
+},
+{
+"word": "overseas",
+"count": 2
+},
+{
+"word": "pads",
+"count": 2
+},
+{
+"word": "painting",
+"count": 2
+},
+{
+"word": "papers",
+"count": 2
+},
+{
+"word": "par",
+"count": 2
+},
+{
+"word": "passed",
+"count": 2
+},
+{
+"word": "pears",
+"count": 2
+},
+{
+"word": "pence",
+"count": 2
+},
+{
+"word": "pencils",
+"count": 2
+},
+{
+"word": "pilot",
+"count": 2
+},
+{
+"word": "placed",
+"count": 2
+},
+{
+"word": "playing",
+"count": 2
+},
+{
+"word": "plenty",
+"count": 2
+},
+{
+"word": "pocket",
+"count": 2
+},
+{
+"word": "poe",
+"count": 2
+},
+{
+"word": "potato",
+"count": 2
+},
+{
+"word": "powder",
+"count": 2
+},
+{
+"word": "prettier",
+"count": 2
+},
+{
+"word": "pure",
+"count": 2
+},
+{
+"word": "quick",
+"count": 2
+},
+{
+"word": "quiet",
+"count": 2
+},
+{
+"word": "rage",
+"count": 2
+},
+{
+"word": "raining",
+"count": 2
+},
+{
+"word": "rakes",
+"count": 2
+},
+{
+"word": "regards",
+"count": 2
+},
+{
+"word": "report",
+"count": 2
+},
+{
+"word": "ride",
+"count": 2
+},
+{
+"word": "rise",
+"count": 2
+},
+{
+"word": "rite",
+"count": 2
+},
+{
+"word": "rom",
+"count": 2
+},
+{
+"word": "rose",
+"count": 2
+},
+{
+"word": "round",
+"count": 2
+},
+{
+"word": "rusty",
+"count": 2
+},
+{
+"word": "sad",
+"count": 2
+},
+{
+"word": "sees",
+"count": 2
+},
+{
+"word": "sent",
+"count": 2
+},
+{
+"word": "serve",
+"count": 2
+},
+{
+"word": "sharpened",
+"count": 2
+},
+{
+"word": "shirts",
+"count": 2
+},
+{
+"word": "shops",
+"count": 2
+},
+{
+"word": "since",
+"count": 2
+},
+{
+"word": "sixty",
+"count": 2
+},
+{
+"word": "ska",
+"count": 2
+},
+{
+"word": "slipped",
+"count": 2
+},
+{
+"word": "slow",
+"count": 2
+},
+{
+"word": "smile",
+"count": 2
+},
+{
+"word": "somebody",
+"count": 2
+},
+{
+"word": "somewhere",
+"count": 2
+},
+{
+"word": "south",
+"count": 2
+},
+{
+"word": "spanish",
+"count": 2
+},
+{
+"word": "speed",
+"count": 2
+},
+{
+"word": "spoken",
+"count": 2
+},
+{
+"word": "stayed",
+"count": 2
+},
+{
+"word": "stupid",
+"count": 2
+},
+{
+"word": "surprise",
+"count": 2
+},
+{
+"word": "swallowed",
+"count": 2
+},
+{
+"word": "symbols",
+"count": 2
+},
+{
+"word": "tad",
+"count": 2
+},
+{
+"word": "takes",
+"count": 2
+},
+{
+"word": "tallest",
+"count": 2
+},
+{
+"word": "teapots",
+"count": 2
+},
+{
+"word": "telling",
+"count": 2
+},
+{
+"word": "terribly",
+"count": 2
+},
+{
+"word": "thinks",
+"count": 2
+},
+{
+"word": "thirteen",
+"count": 2
+},
+{
+"word": "thought",
+"count": 2
+},
+{
+"word": "throw",
+"count": 2
+},
+{
+"word": "thu",
+"count": 2
+},
+{
+"word": "tidy",
+"count": 2
+},
+{
+"word": "till",
+"count": 2
+},
+{
+"word": "toilet",
+"count": 2
+},
+{
+"word": "tomato",
+"count": 2
+},
+{
+"word": "tongue",
+"count": 2
+},
+{
+"word": "tor",
+"count": 2
+},
+{
+"word": "track",
+"count": 2
+},
+{
+"word": "tried",
+"count": 2
+},
+{
+"word": "true",
+"count": 2
+},
+{
+"word": "trying",
+"count": 2
+},
+{
+"word": "twa",
+"count": 2
+},
+{
+"word": "twelve",
+"count": 2
+},
+{
+"word": "ugly",
+"count": 2
+},
+{
+"word": "unusual",
+"count": 2
+},
+{
+"word": "use",
+"count": 2
+},
+{
+"word": "valley",
+"count": 2
+},
+{
+"word": "verbs",
+"count": 2
+},
+{
+"word": "voice",
+"count": 2
+},
+{
+"word": "wad",
+"count": 2
+},
+{
+"word": "walked",
+"count": 2
+},
+{
+"word": "wan",
+"count": 2
+},
+{
+"word": "wank",
+"count": 2
+},
+{
+"word": "warmly",
+"count": 2
+},
+{
+"word": "washes",
+"count": 2
+},
+{
+"word": "watched",
+"count": 2
+},
+{
+"word": "wave",
+"count": 2
+},
+{
+"word": "welt",
+"count": 2
+},
+{
+"word": "wise",
+"count": 2
+},
+{
+"word": "wit",
+"count": 2
+},
+{
+"word": "wonder",
+"count": 2
+},
+{
+"word": "wont",
+"count": 2
+},
+{
+"word": "worse",
+"count": 2
+},
+{
+"word": "worst",
+"count": 2
+},
+{
+"word": "writer",
+"count": 2
+},
+{
+"word": "yer",
+"count": 2
+},
+{
+"word": "youngest",
+"count": 2
+},
+{
+"word": "yourselves",
+"count": 2
+},
+{
+"word": "aah",
+"count": 1
+},
+{
+"word": "actuality",
+"count": 1
+},
+{
+"word": "advise",
+"count": 1
+},
+{
+"word": "agate",
+"count": 1
+},
+{
+"word": "airing",
+"count": 1
+},
+{
+"word": "airs",
+"count": 1
+},
+{
+"word": "ais",
+"count": 1
+},
+{
+"word": "aldo",
+"count": 1
+},
+{
+"word": "anew",
+"count": 1
+},
+{
+"word": "apiece",
+"count": 1
+},
+{
+"word": "arrives",
+"count": 1
+},
+{
+"word": "asking",
+"count": 1
+},
+{
+"word": "asks",
+"count": 1
+},
+{
+"word": "avery",
+"count": 1
+},
+{
+"word": "bah",
+"count": 1
+},
+{
+"word": "bank",
+"count": 1
+},
+{
+"word": "banks",
+"count": 1
+},
+{
+"word": "battle",
+"count": 1
+},
+{
+"word": "bax",
+"count": 1
+},
+{
+"word": "beets",
+"count": 1
+},
+{
+"word": "began",
+"count": 1
+},
+{
+"word": "beginning",
+"count": 1
+},
+{
+"word": "bes",
+"count": 1
+},
+{
+"word": "beta",
+"count": 1
+},
+{
+"word": "birds",
+"count": 1
+},
+{
+"word": "bitten",
+"count": 1
+},
+{
+"word": "blouses",
+"count": 1
+},
+{
+"word": "blu",
+"count": 1
+},
+{
+"word": "bod",
+"count": 1
+},
+{
+"word": "bones",
+"count": 1
+},
+{
+"word": "boo",
+"count": 1
+},
+{
+"word": "born",
+"count": 1
+},
+{
+"word": "braun",
+"count": 1
+},
+{
+"word": "bred",
+"count": 1
+},
+{
+"word": "brow",
+"count": 1
+},
+{
+"word": "bul",
+"count": 1
+},
+{
+"word": "buys",
+"count": 1
+},
+{
+"word": "cam",
+"count": 1
+},
+{
+"word": "carefully",
+"count": 1
+},
+{
+"word": "carly",
+"count": 1
+},
+{
+"word": "carrying",
+"count": 1
+},
+{
+"word": "chairs",
+"count": 1
+},
+{
+"word": "changes",
+"count": 1
+},
+{
+"word": "check",
+"count": 1
+},
+{
+"word": "child",
+"count": 1
+},
+{
+"word": "clack",
+"count": 1
+},
+{
+"word": "classroom",
+"count": 1
+},
+{
+"word": "cleans",
+"count": 1
+},
+{
+"word": "cloakroom",
+"count": 1
+},
+{
+"word": "cloud",
+"count": 1
+},
+{
+"word": "coin",
+"count": 1
+},
+{
+"word": "colder",
+"count": 1
+},
+{
+"word": "cool",
+"count": 1
+},
+{
+"word": "corrects",
+"count": 1
+},
+{
+"word": "costs",
+"count": 1
+},
+{
+"word": "count",
+"count": 1
+},
+{
+"word": "counted",
+"count": 1
+},
+{
+"word": "cover",
+"count": 1
+},
+{
+"word": "crying",
+"count": 1
+},
+{
+"word": "cums",
+"count": 1
+},
+{
+"word": "cupboards",
+"count": 1
+},
+{
+"word": "dairy",
+"count": 1
+},
+{
+"word": "dean",
+"count": 1
+},
+{
+"word": "dear",
+"count": 1
+},
+{
+"word": "decided",
+"count": 1
+},
+{
+"word": "deciding",
+"count": 1
+},
+{
+"word": "dee",
+"count": 1
+},
+{
+"word": "del",
+"count": 1
+},
+{
+"word": "dent",
+"count": 1
+},
+{
+"word": "depends",
+"count": 1
+},
+{
+"word": "desks",
+"count": 1
+},
+{
+"word": "dictionaries",
+"count": 1
+},
+{
+"word": "dina",
+"count": 1
+},
+{
+"word": "disappointed",
+"count": 1
+},
+{
+"word": "doctors",
+"count": 1
+},
+{
+"word": "dosh",
+"count": 1
+},
+{
+"word": "drivers",
+"count": 1
+},
+{
+"word": "dunking",
+"count": 1
+},
+{
+"word": "eaten",
+"count": 1
+},
+{
+"word": "ebay",
+"count": 1
+},
+{
+"word": "eighth",
+"count": 1
+},
+{
+"word": "eke",
+"count": 1
+},
+{
+"word": "eleventh",
+"count": 1
+},
+{
+"word": "ely",
+"count": 1
+},
+{
+"word": "employee",
+"count": 1
+},
+{
+"word": "empties",
+"count": 1
+},
+{
+"word": "ends",
+"count": 1
+},
+{
+"word": "enter",
+"count": 1
+},
+{
+"word": "entered",
+"count": 1
+},
+{
+"word": "etch",
+"count": 1
+},
+{
+"word": "eth",
+"count": 1
+},
+{
+"word": "even",
+"count": 1
+},
+{
+"word": "fable",
+"count": 1
+},
+{
+"word": "fallen",
+"count": 1
+},
+{
+"word": "falls",
+"count": 1
+},
+{
+"word": "famed",
+"count": 1
+},
+{
+"word": "fashionable",
+"count": 1
+},
+{
+"word": "faun",
+"count": 1
+},
+{
+"word": "faye",
+"count": 1
+},
+{
+"word": "felt",
+"count": 1
+},
+{
+"word": "fib",
+"count": 1
+},
+{
+"word": "fid",
+"count": 1
+},
+{
+"word": "fish",
+"count": 1
+},
+{
+"word": "fits",
+"count": 1
+},
+{
+"word": "fla",
+"count": 1
+},
+{
+"word": "flail",
+"count": 1
+},
+{
+"word": "flat",
+"count": 1
+},
+{
+"word": "flo",
+"count": 1
+},
+{
+"word": "flower",
+"count": 1
+},
+{
+"word": "flown",
+"count": 1
+},
+{
+"word": "following",
+"count": 1
+},
+{
+"word": "fop",
+"count": 1
+},
+{
+"word": "foreign",
+"count": 1
+},
+{
+"word": "forget",
+"count": 1
+},
+{
+"word": "forgotten",
+"count": 1
+},
+{
+"word": "forks",
+"count": 1
+},
+{
+"word": "fourteenth",
+"count": 1
+},
+{
+"word": "gal",
+"count": 1
+},
+{
+"word": "game",
+"count": 1
+},
+{
+"word": "gao",
+"count": 1
+},
+{
+"word": "gentleman",
+"count": 1
+},
+{
+"word": "getting",
+"count": 1
+},
+{
+"word": "getup",
+"count": 1
+},
+{
+"word": "giving",
+"count": 1
+},
+{
+"word": "grist",
+"count": 1
+},
+{
+"word": "ground",
+"count": 1
+},
+{
+"word": "grow",
+"count": 1
+},
+{
+"word": "grown",
+"count": 1
+},
+{
+"word": "gut",
+"count": 1
+},
+{
+"word": "happen",
+"count": 1
+},
+{
+"word": "happy",
+"count": 1
+},
+{
+"word": "heaviest",
+"count": 1
+},
+{
+"word": "heavily",
+"count": 1
+},
+{
+"word": "hill",
+"count": 1
+},
+{
+"word": "hills",
+"count": 1
+},
+{
+"word": "hip",
+"count": 1
+},
+{
+"word": "holidays",
+"count": 1
+},
+{
+"word": "hook",
+"count": 1
+},
+{
+"word": "hostesses",
+"count": 1
+},
+{
+"word": "hottest",
+"count": 1
+},
+{
+"word": "hurrying",
+"count": 1
+},
+{
+"word": "ilk",
+"count": 1
+},
+{
+"word": "inn",
+"count": 1
+},
+{
+"word": "instalment",
+"count": 1
+},
+{
+"word": "introduced",
+"count": 1
+},
+{
+"word": "invite",
+"count": 1
+},
+{
+"word": "ion",
+"count": 1
+},
+{
+"word": "itself",
+"count": 1
+},
+{
+"word": "jet",
+"count": 1
+},
+{
+"word": "jocks",
+"count": 1
+},
+{
+"word": "joke",
+"count": 1
+},
+{
+"word": "jumped",
+"count": 1
+},
+{
+"word": "kan",
+"count": 1
+},
+{
+"word": "keys",
+"count": 1
+},
+{
+"word": "kind",
+"count": 1
+},
+{
+"word": "lain",
+"count": 1
+},
+{
+"word": "language",
+"count": 1
+},
+{
+"word": "lar",
+"count": 1
+},
+{
+"word": "laud",
+"count": 1
+},
+{
+"word": "leaves",
+"count": 1
+},
+{
+"word": "lefty",
+"count": 1
+},
+{
+"word": "listened",
+"count": 1
+},
+{
+"word": "listens",
+"count": 1
+},
+{
+"word": "lives",
+"count": 1
+},
+{
+"word": "looks",
+"count": 1
+},
+{
+"word": "loses",
+"count": 1
+},
+{
+"word": "lust",
+"count": 1
+},
+{
+"word": "lute",
+"count": 1
+},
+{
+"word": "malta",
+"count": 1
+},
+{
+"word": "mani",
+"count": 1
+},
+{
+"word": "match",
+"count": 1
+},
+{
+"word": "measure",
+"count": 1
+},
+{
+"word": "meets",
+"count": 1
+},
+{
+"word": "mega",
+"count": 1
+},
+{
+"word": "midday",
+"count": 1
+},
+{
+"word": "million",
+"count": 1
+},
+{
+"word": "missed",
+"count": 1
+},
+{
+"word": "misses",
+"count": 1
+},
+{
+"word": "mistake",
+"count": 1
+},
+{
+"word": "mitt",
+"count": 1
+},
+{
+"word": "models",
+"count": 1
+},
+{
+"word": "mon",
+"count": 1
+},
+{
+"word": "monet",
+"count": 1
+},
+{
+"word": "moon",
+"count": 1
+},
+{
+"word": "mow",
+"count": 1
+},
+{
+"word": "nan",
+"count": 1
+},
+{
+"word": "neva",
+"count": 1
+},
+{
+"word": "nicer",
+"count": 1
+},
+{
+"word": "ninety",
+"count": 1
+},
+{
+"word": "odes",
+"count": 1
+},
+{
+"word": "offered",
+"count": 1
+},
+{
+"word": "oneself",
+"count": 1
+},
+{
+"word": "orb",
+"count": 1
+},
+{
+"word": "ores",
+"count": 1
+},
+{
+"word": "otto",
+"count": 1
+},
+{
+"word": "ours",
+"count": 1
+},
+{
+"word": "overtake",
+"count": 1
+},
+{
+"word": "overtaken",
+"count": 1
+},
+{
+"word": "owe",
+"count": 1
+},
+{
+"word": "pack",
+"count": 1
+},
+{
+"word": "packing",
+"count": 1
+},
+{
+"word": "pars",
+"count": 1
+},
+{
+"word": "pattern",
+"count": 1
+},
+{
+"word": "peculiar",
+"count": 1
+},
+{
+"word": "phoned",
+"count": 1
+},
+{
+"word": "pieces",
+"count": 1
+},
+{
+"word": "pis",
+"count": 1
+},
+{
+"word": "place",
+"count": 1
+},
+{
+"word": "pleased",
+"count": 1
+},
+{
+"word": "ploy",
+"count": 1
+},
+{
+"word": "police",
+"count": 1
+},
+{
+"word": "pool",
+"count": 1
+},
+{
+"word": "presents",
+"count": 1
+},
+{
+"word": "prom",
+"count": 1
+},
+{
+"word": "prosecute",
+"count": 1
+},
+{
+"word": "prosecuted",
+"count": 1
+},
+{
+"word": "puma",
+"count": 1
+},
+{
+"word": "pus",
+"count": 1
+},
+{
+"word": "reasons",
+"count": 1
+},
+{
+"word": "refrigerators",
+"count": 1
+},
+{
+"word": "reis",
+"count": 1
+},
+{
+"word": "remembered",
+"count": 1
+},
+{
+"word": "remembers",
+"count": 1
+},
+{
+"word": "renee",
+"count": 1
+},
+{
+"word": "repairs",
+"count": 1
+},
+{
+"word": "representatives",
+"count": 1
+},
+{
+"word": "responses",
+"count": 1
+},
+{
+"word": "retired",
+"count": 1
+},
+{
+"word": "returned",
+"count": 1
+},
+{
+"word": "ring",
+"count": 1
+},
+{
+"word": "ripe",
+"count": 1
+},
+{
+"word": "risen",
+"count": 1
+},
+{
+"word": "rising",
+"count": 1
+},
+{
+"word": "rita",
+"count": 1
+},
+{
+"word": "riven",
+"count": 1
+},
+{
+"word": "rung",
+"count": 1
+},
+{
+"word": "salesman",
+"count": 1
+},
+{
+"word": "samoa",
+"count": 1
+},
+{
+"word": "sans",
+"count": 1
+},
+{
+"word": "sava",
+"count": 1
+},
+{
+"word": "scold",
+"count": 1
+},
+{
+"word": "seaside",
+"count": 1
+},
+{
+"word": "season",
+"count": 1
+},
+{
+"word": "seasons",
+"count": 1
+},
+{
+"word": "second",
+"count": 1
+},
+{
+"word": "seem",
+"count": 1
+},
+{
+"word": "sells",
+"count": 1
+},
+{
+"word": "seventh",
+"count": 1
+},
+{
+"word": "sewed",
+"count": 1
+},
+{
+"word": "sharpening",
+"count": 1
+},
+{
+"word": "shia",
+"count": 1
+},
+{
+"word": "shied",
+"count": 1
+},
+{
+"word": "shin",
+"count": 1
+},
+{
+"word": "shines",
+"count": 1
+},
+{
+"word": "shining",
+"count": 1
+},
+{
+"word": "shirk",
+"count": 1
+},
+{
+"word": "shoe",
+"count": 1
+},
+{
+"word": "should",
+"count": 1
+},
+{
+"word": "sixth",
+"count": 1
+},
+{
+"word": "skirts",
+"count": 1
+},
+{
+"word": "slay",
+"count": 1
+},
+{
+"word": "smoke",
+"count": 1
+},
+{
+"word": "snowed",
+"count": 1
+},
+{
+"word": "snowing",
+"count": 1
+},
+{
+"word": "snows",
+"count": 1
+},
+{
+"word": "sou",
+"count": 1
+},
+{
+"word": "soup",
+"count": 1
+},
+{
+"word": "spends",
+"count": 1
+},
+{
+"word": "spin",
+"count": 1
+},
+{
+"word": "statements",
+"count": 1
+},
+{
+"word": "stopped",
+"count": 1
+},
+{
+"word": "stories",
+"count": 1
+},
+{
+"word": "straight",
+"count": 1
+},
+{
+"word": "stud",
+"count": 1
+},
+{
+"word": "sudden",
+"count": 1
+},
+{
+"word": "sung",
+"count": 1
+},
+{
+"word": "sup",
+"count": 1
+},
+{
+"word": "surround",
+"count": 1
+},
+{
+"word": "surrounded",
+"count": 1
+},
+{
+"word": "swallow",
+"count": 1
+},
+{
+"word": "swerve",
+"count": 1
+},
+{
+"word": "swims",
+"count": 1
+},
+{
+"word": "swum",
+"count": 1
+},
+{
+"word": "talked",
+"count": 1
+},
+{
+"word": "taller",
+"count": 1
+},
+{
+"word": "tara",
+"count": 1
+},
+{
+"word": "tasked",
+"count": 1
+},
+{
+"word": "teachers",
+"count": 1
+},
+{
+"word": "ted",
+"count": 1
+},
+{
+"word": "tenth",
+"count": 1
+},
+{
+"word": "tests",
+"count": 1
+},
+{
+"word": "thanked",
+"count": 1
+},
+{
+"word": "theirs",
+"count": 1
+},
+{
+"word": "thief",
+"count": 1
+},
+{
+"word": "thirteenth",
+"count": 1
+},
+{
+"word": "threw",
+"count": 1
+},
+{
+"word": "thrown",
+"count": 1
+},
+{
+"word": "tics",
+"count": 1
+},
+{
+"word": "tied",
+"count": 1
+},
+{
+"word": "tint",
+"count": 1
+},
+{
+"word": "toe",
+"count": 1
+},
+{
+"word": "toot",
+"count": 1
+},
+{
+"word": "tooth",
+"count": 1
+},
+{
+"word": "tot",
+"count": 1
+},
+{
+"word": "trees",
+"count": 1
+},
+{
+"word": "twelfth",
+"count": 1
+},
+{
+"word": "twentieth",
+"count": 1
+},
+{
+"word": "twi",
+"count": 1
+},
+{
+"word": "tyre",
+"count": 1
+},
+{
+"word": "unclear",
+"count": 1
+},
+{
+"word": "understands",
+"count": 1
+},
+{
+"word": "understood",
+"count": 1
+},
+{
+"word": "van",
+"count": 1
+},
+{
+"word": "vegetable",
+"count": 1
+},
+{
+"word": "vet",
+"count": 1
+},
+{
+"word": "view",
+"count": 1
+},
+{
+"word": "visit",
+"count": 1
+},
+{
+"word": "visitor",
+"count": 1
+},
+{
+"word": "wain",
+"count": 1
+},
+{
+"word": "waited",
+"count": 1
+},
+{
+"word": "wanting",
+"count": 1
+},
+{
+"word": "watered",
+"count": 1
+},
+{
+"word": "waving",
+"count": 1
+},
+{
+"word": "wins",
+"count": 1
+},
+{
+"word": "wore",
+"count": 1
+},
+{
+"word": "worried",
+"count": 1
+},
+{
+"word": "worries",
+"count": 1
+},
+{
+"word": "worry",
+"count": 1
+},
+{
+"word": "wot",
+"count": 1
+},
+{
+"word": "wry",
+"count": 1
+},
+{
+"word": "yates",
+"count": 1
+},
+{
+"word": "yaw",
+"count": 1
+},
+{
+"word": "younger",
+"count": 1
+}
+]

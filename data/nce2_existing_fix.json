@@ -1,0 +1,32 @@
+[
+  {
+    "word": "export",
+    "phonetic": "/ɪkˈspɔːrt/",
+    "definition": "出口；输出",
+    "definition_en": "to send goods or services to another country for sale",
+    "segments": [
+      { "text": "ex", "type": "prefix", "phon": "ɪkˈs", "meaning": "向外；出" },
+      { "text": "port", "type": "root", "phon": "pɔːrt", "meaning": "搬运；运送（拉丁 portare）" }
+    ]
+  },
+  {
+    "word": "telephone",
+    "phonetic": "/ˈtelɪfoʊn/",
+    "definition": "电话；打电话",
+    "definition_en": "a device for speaking to someone over a distance; to call by phone",
+    "segments": [
+      { "text": "tele", "type": "root", "phon": "ˈtelɪ", "meaning": "远的" },
+      { "text": "phone", "type": "root", "phon": "foʊn", "meaning": "声音；电话" }
+    ]
+  },
+  {
+    "word": "transport",
+    "phonetic": "/trænsˈpɔːrt/",
+    "definition": "运输；运送",
+    "definition_en": "to carry people or goods from one place to another",
+    "segments": [
+      { "text": "trans", "type": "prefix", "phon": "træns", "meaning": "横过；转移" },
+      { "text": "port", "type": "root", "phon": "pɔːrt", "meaning": "搬运；运送（拉丁 portare）" }
+    ]
+  }
+]

@@ -1,0 +1,298 @@
+[
+  {
+    "word": "funny",
+    "valid": true,
+    "phonetic": "/ˈfʌni/",
+    "definition": "有趣的；好笑的",
+    "definition_en": "causing laughter or amusement",
+    "segments": [
+      { "text": "funn", "type": "root", "phon": "fʌn", "meaning": "乐趣（fun）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀，充满……的" }
+    ]
+  },
+  {
+    "word": "future",
+    "valid": true,
+    "phonetic": "/ˈfjuːtʃə/",
+    "definition": "未来；将来",
+    "definition_en": "the time that is to come",
+    "segments": [
+      { "text": "future", "type": "root", "phon": "ˈfjuːtʃə", "meaning": "未来" }
+    ]
+  },
+  {
+    "word": "gal",
+    "valid": true,
+    "phonetic": "/ɡæl/",
+    "definition": "女孩；姑娘（口语）",
+    "definition_en": "a girl or young woman (informal)",
+    "segments": [
+      { "text": "gal", "type": "root", "phon": "ɡæl", "meaning": "女孩" }
+    ]
+  },
+  {
+    "word": "game",
+    "valid": true,
+    "phonetic": "/ɡeɪm/",
+    "definition": "游戏；比赛",
+    "definition_en": "an activity or sport with rules played for fun or competition",
+    "segments": [
+      { "text": "game", "type": "root", "phon": "ɡeɪm", "meaning": "游戏；比赛" }
+    ]
+  },
+  {
+    "word": "gao",
+    "valid": false,
+    "reason": "OCR noise / non-English token (likely a name or pinyin)"
+  },
+  {
+    "word": "garage",
+    "valid": true,
+    "phonetic": "/ˈɡærɑːʒ/",
+    "definition": "车库；汽车修理厂",
+    "definition_en": "a building for keeping or repairing cars",
+    "segments": [
+      { "text": "garage", "type": "root", "phon": "ˈɡærɑːʒ", "meaning": "车库" }
+    ]
+  },
+  {
+    "word": "garden",
+    "valid": true,
+    "phonetic": "/ˈɡɑːdn/",
+    "definition": "花园；菜园",
+    "definition_en": "a piece of ground for growing flowers or vegetables",
+    "segments": [
+      { "text": "garden", "type": "root", "phon": "ˈɡɑːdn", "meaning": "花园" }
+    ]
+  },
+  {
+    "word": "gat",
+    "valid": false,
+    "reason": "OCR noise / not a standard English word"
+  },
+  {
+    "word": "gave",
+    "valid": true,
+    "phonetic": "/ɡeɪv/",
+    "definition": "给（give 的过去式）",
+    "definition_en": "past tense of give",
+    "segments": [
+      { "text": "gave", "type": "root", "phon": "ɡeɪv", "meaning": "给（give的过去式）" }
+    ]
+  },
+  {
+    "word": "gel",
+    "valid": true,
+    "phonetic": "/dʒel/",
+    "definition": "凝胶；发胶",
+    "definition_en": "a thick, jelly-like substance",
+    "segments": [
+      { "text": "gel", "type": "root", "phon": "dʒel", "meaning": "凝胶" }
+    ]
+  },
+  {
+    "word": "gen",
+    "valid": false,
+    "reason": "bare affix/root fragment, not a standalone word"
+  },
+  {
+    "word": "gentleman",
+    "valid": true,
+    "phonetic": "/ˈdʒentlmən/",
+    "definition": "绅士；先生",
+    "definition_en": "a polite or well-mannered man",
+    "segments": [
+      { "text": "gentle", "type": "root", "phon": "ˈdʒentl", "meaning": "温和的；有教养的" },
+      { "text": "man", "type": "root", "phon": "mən", "meaning": "人；男人" }
+    ]
+  },
+  {
+    "word": "german",
+    "valid": true,
+    "phonetic": "/ˈdʒɜːmən/",
+    "definition": "德国的；德语；德国人",
+    "definition_en": "relating to Germany; the German language or people",
+    "segments": [
+      { "text": "german", "type": "root", "phon": "ˈdʒɜːmən", "meaning": "德国的；德语" }
+    ]
+  },
+  {
+    "word": "get",
+    "valid": true,
+    "phonetic": "/ɡet/",
+    "definition": "得到；获得",
+    "definition_en": "to obtain or receive something",
+    "segments": [
+      { "text": "get", "type": "root", "phon": "ɡet", "meaning": "得到" }
+    ]
+  },
+  {
+    "word": "getting",
+    "valid": true,
+    "phonetic": "/ˈɡetɪŋ/",
+    "definition": "得到（get 的现在分词）",
+    "definition_en": "present participle of get",
+    "segments": [
+      { "text": "gett", "type": "root", "phon": "ɡet", "meaning": "得到（get）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "getup",
+    "valid": true,
+    "phonetic": "/ˈɡetʌp/",
+    "definition": "（奇特的）装束；打扮",
+    "definition_en": "an outfit or style of dress, especially an unusual one",
+    "segments": [
+      { "text": "get", "type": "root", "phon": "ɡet", "meaning": "得到；穿上" },
+      { "text": "up", "type": "root", "phon": "ʌp", "meaning": "向上；起" }
+    ]
+  },
+  {
+    "word": "girl",
+    "valid": true,
+    "phonetic": "/ɡɜːl/",
+    "definition": "女孩",
+    "definition_en": "a female child or young woman",
+    "segments": [
+      { "text": "girl", "type": "root", "phon": "ɡɜːl", "meaning": "女孩" }
+    ]
+  },
+  {
+    "word": "girls",
+    "valid": true,
+    "phonetic": "/ɡɜːlz/",
+    "definition": "女孩（复数）",
+    "definition_en": "plural of girl",
+    "segments": [
+      { "text": "girl", "type": "root", "phon": "ɡɜːl", "meaning": "女孩" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "give",
+    "valid": true,
+    "phonetic": "/ɡɪv/",
+    "definition": "给；赠送",
+    "definition_en": "to hand over or provide something to someone",
+    "segments": [
+      { "text": "give", "type": "root", "phon": "ɡɪv", "meaning": "给" }
+    ]
+  },
+  {
+    "word": "given",
+    "valid": true,
+    "phonetic": "/ˈɡɪvn/",
+    "definition": "给（give 的过去分词）",
+    "definition_en": "past participle of give",
+    "segments": [
+      { "text": "giv", "type": "root", "phon": "ɡɪv", "meaning": "给（give）" },
+      { "text": "en", "type": "suffix", "phon": "n", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "giving",
+    "valid": true,
+    "phonetic": "/ˈɡɪvɪŋ/",
+    "definition": "给（give 的现在分词）",
+    "definition_en": "present participle of give",
+    "segments": [
+      { "text": "giv", "type": "root", "phon": "ɡɪv", "meaning": "给（give）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "glass",
+    "valid": true,
+    "phonetic": "/ɡlɑːs/",
+    "definition": "玻璃；玻璃杯",
+    "definition_en": "a hard transparent material; a drinking container",
+    "segments": [
+      { "text": "glass", "type": "root", "phon": "ɡlɑːs", "meaning": "玻璃；玻璃杯" }
+    ]
+  },
+  {
+    "word": "glasses",
+    "valid": true,
+    "phonetic": "/ˈɡlɑːsɪz/",
+    "definition": "眼镜；玻璃杯（复数）",
+    "definition_en": "spectacles; plural of glass",
+    "segments": [
+      { "text": "glass", "type": "root", "phon": "ɡlɑːs", "meaning": "玻璃；玻璃杯" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "glue",
+    "valid": true,
+    "phonetic": "/ɡluː/",
+    "definition": "胶水",
+    "definition_en": "a sticky substance used for joining things",
+    "segments": [
+      { "text": "glue", "type": "root", "phon": "ɡluː", "meaning": "胶水" }
+    ]
+  },
+  {
+    "word": "go",
+    "valid": true,
+    "phonetic": "/ɡəʊ/",
+    "definition": "去；走",
+    "definition_en": "to move or travel to a place",
+    "segments": [
+      { "text": "go", "type": "root", "phon": "ɡəʊ", "meaning": "去" }
+    ]
+  },
+  {
+    "word": "goes",
+    "valid": true,
+    "phonetic": "/ɡəʊz/",
+    "definition": "去（go 的第三人称单数）",
+    "definition_en": "third person singular of go",
+    "segments": [
+      { "text": "go", "type": "root", "phon": "ɡəʊ", "meaning": "去" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "going",
+    "valid": true,
+    "phonetic": "/ˈɡəʊɪŋ/",
+    "definition": "去（go 的现在分词）",
+    "definition_en": "present participle of go",
+    "segments": [
+      { "text": "go", "type": "root", "phon": "ɡəʊ", "meaning": "去" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "gone",
+    "valid": true,
+    "phonetic": "/ɡɒn/",
+    "definition": "去（go 的过去分词）",
+    "definition_en": "past participle of go",
+    "segments": [
+      { "text": "gone", "type": "root", "phon": "ɡɒn", "meaning": "去（go的过去分词）" }
+    ]
+  },
+  {
+    "word": "good",
+    "valid": true,
+    "phonetic": "/ɡʊd/",
+    "definition": "好的",
+    "definition_en": "of high quality; satisfactory",
+    "segments": [
+      { "text": "good", "type": "root", "phon": "ɡʊd", "meaning": "好的" }
+    ]
+  },
+  {
+    "word": "goodbye",
+    "valid": true,
+    "phonetic": "/ˌɡʊdˈbaɪ/",
+    "definition": "再见",
+    "definition_en": "a word said when leaving someone",
+    "segments": [
+      { "text": "good", "type": "root", "phon": "ɡʊd", "meaning": "好" },
+      { "text": "bye", "type": "root", "phon": "baɪ", "meaning": "再见（源自 God be with you）" }
+    ]
+  }
+]

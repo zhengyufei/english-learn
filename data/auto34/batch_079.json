@@ -1,0 +1,379 @@
+[
+  {
+    "word": "ports",
+    "valid": true,
+    "phonetic": "/pɔːts/",
+    "definition": "港口；端口（复数）",
+    "definition_en": "harbors; ports (plural)",
+    "segments": [
+      { "text": "port", "type": "root", "phon": "pɔːt", "meaning": "港口；携带" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pose",
+    "valid": true,
+    "phonetic": "/pəʊz/",
+    "definition": "摆姿势；造成",
+    "definition_en": "to position or pose; to present",
+    "segments": [
+      { "text": "pose", "type": "root", "phon": "pəʊz", "meaning": "放置；姿势" }
+    ]
+  },
+  {
+    "word": "positions",
+    "valid": true,
+    "phonetic": "/pəˈzɪʃənz/",
+    "definition": "位置；职位（复数）",
+    "definition_en": "places or positions (plural)",
+    "segments": [
+      { "text": "posit", "type": "root", "phon": "pɒzɪt", "meaning": "放置" },
+      { "text": "ion", "type": "suffix", "phon": "ən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "positive",
+    "valid": true,
+    "phonetic": "/ˈpɒzətɪv/",
+    "definition": "积极的；肯定的",
+    "definition_en": "favorable or certain",
+    "segments": [
+      { "text": "posit", "type": "root", "phon": "pɒzɪt", "meaning": "放置；确定" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "positively",
+    "valid": true,
+    "phonetic": "/ˈpɒzətɪvli/",
+    "definition": "积极地；肯定地",
+    "definition_en": "in a positive manner",
+    "segments": [
+      { "text": "posit", "type": "root", "phon": "pɒzɪt", "meaning": "放置；确定" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "possessed",
+    "valid": true,
+    "phonetic": "/pəˈzest/",
+    "definition": "拥有；着了魔的",
+    "definition_en": "owned; controlled as if by a spirit",
+    "segments": [
+      { "text": "possess", "type": "root", "phon": "pəˈzes", "meaning": "拥有" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式／过去分词" }
+    ]
+  },
+  {
+    "word": "possibilities",
+    "valid": true,
+    "phonetic": "/ˌpɒsəˈbɪlətiz/",
+    "definition": "可能性（复数）",
+    "definition_en": "things that may happen (plural)",
+    "segments": [
+      { "text": "poss", "type": "root", "phon": "pɒs", "meaning": "能够" },
+      { "text": "ibil", "type": "suffix", "phon": "ɪbɪl", "meaning": "能够……的" },
+      { "text": "iti", "type": "suffix", "phon": "ɪti", "meaning": "性质（名词后缀）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "possibility",
+    "valid": true,
+    "phonetic": "/ˌpɒsəˈbɪləti/",
+    "definition": "可能性",
+    "definition_en": "the state of being possible",
+    "segments": [
+      { "text": "poss", "type": "root", "phon": "pɒs", "meaning": "能够" },
+      { "text": "ibil", "type": "suffix", "phon": "ɪbɪl", "meaning": "能够……的" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "性质（名词后缀）" }
+    ]
+  },
+  {
+    "word": "possibly",
+    "valid": true,
+    "phonetic": "/ˈpɒsəbli/",
+    "definition": "可能地；也许",
+    "definition_en": "perhaps; conceivably",
+    "segments": [
+      { "text": "poss", "type": "root", "phon": "pɒs", "meaning": "能够" },
+      { "text": "ibl", "type": "suffix", "phon": "əb", "meaning": "能够……的" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "postscript",
+    "valid": true,
+    "phonetic": "/ˈpəʊstskrɪpt/",
+    "definition": "附言；后记",
+    "definition_en": "a note added after the main text",
+    "segments": [
+      { "text": "post", "type": "prefix", "phon": "pəʊst", "meaning": "之后" },
+      { "text": "script", "type": "root", "phon": "skrɪpt", "meaning": "写" }
+    ]
+  },
+  {
+    "word": "potency",
+    "valid": true,
+    "phonetic": "/ˈpəʊtənsi/",
+    "definition": "效力；威力",
+    "definition_en": "power or strength",
+    "segments": [
+      { "text": "pot", "type": "root", "phon": "pəʊt", "meaning": "能力；力量" },
+      { "text": "ency", "type": "suffix", "phon": "ənsi", "meaning": "性质（名词后缀）" }
+    ]
+  },
+  {
+    "word": "potential",
+    "valid": true,
+    "phonetic": "/pəˈtenʃl/",
+    "definition": "潜在的；潜力",
+    "definition_en": "possible but not yet realized",
+    "segments": [
+      { "text": "potent", "type": "root", "phon": "pəʊtənt", "meaning": "有力的" },
+      { "text": "ial", "type": "suffix", "phon": "ʃl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "pots",
+    "valid": true,
+    "phonetic": "/pɒts/",
+    "definition": "锅；罐（复数）",
+    "definition_en": "containers or pots (plural)",
+    "segments": [
+      { "text": "pot", "type": "root", "phon": "pɒt", "meaning": "锅；罐" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pounce",
+    "valid": true,
+    "phonetic": "/paʊns/",
+    "definition": "猛扑；突袭",
+    "definition_en": "to spring or swoop suddenly",
+    "segments": [
+      { "text": "pounce", "type": "root", "phon": "paʊns", "meaning": "猛扑" }
+    ]
+  },
+  {
+    "word": "pounced",
+    "valid": true,
+    "phonetic": "/paʊnst/",
+    "definition": "猛扑（过去式）",
+    "definition_en": "sprang suddenly (past tense)",
+    "segments": [
+      { "text": "pounc", "type": "root", "phon": "paʊns", "meaning": "猛扑" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "pouncing",
+    "valid": true,
+    "phonetic": "/ˈpaʊnsɪŋ/",
+    "definition": "猛扑（现在分词）",
+    "definition_en": "springing suddenly (present participle)",
+    "segments": [
+      { "text": "pounc", "type": "root", "phon": "paʊns", "meaning": "猛扑" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "poured",
+    "valid": true,
+    "phonetic": "/pɔːd/",
+    "definition": "倾倒（过去式）",
+    "definition_en": "flowed or made flow (past tense)",
+    "segments": [
+      { "text": "pour", "type": "root", "phon": "pɔː", "meaning": "倾倒" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "powers",
+    "valid": true,
+    "phonetic": "/ˈpaʊəz/",
+    "definition": "力量；权力（复数）",
+    "definition_en": "strengths or authorities (plural)",
+    "segments": [
+      { "text": "power", "type": "root", "phon": "paʊə", "meaning": "力量；权力" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "practical",
+    "valid": true,
+    "phonetic": "/ˈpræktɪkl/",
+    "definition": "实际的；实用的",
+    "definition_en": "concerned with actual use",
+    "segments": [
+      { "text": "practic", "type": "root", "phon": "præktɪk", "meaning": "实践" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "practised",
+    "valid": true,
+    "phonetic": "/ˈpræktɪst/",
+    "definition": "练习；实行（过去式）",
+    "definition_en": "performed repeatedly (past tense)",
+    "segments": [
+      { "text": "practis", "type": "root", "phon": "præktɪs", "meaning": "练习；实行" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "praise",
+    "valid": true,
+    "phonetic": "/preɪz/",
+    "definition": "赞扬；表扬",
+    "definition_en": "to express approval",
+    "segments": [
+      { "text": "praise", "type": "root", "phon": "preɪz", "meaning": "赞扬" }
+    ]
+  },
+  {
+    "word": "praised",
+    "valid": true,
+    "phonetic": "/preɪzd/",
+    "definition": "赞扬（过去式）",
+    "definition_en": "expressed approval (past tense)",
+    "segments": [
+      { "text": "prais", "type": "root", "phon": "preɪz", "meaning": "赞扬" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "pram",
+    "valid": true,
+    "phonetic": "/præm/",
+    "definition": "婴儿车",
+    "definition_en": "a baby carriage",
+    "segments": [
+      { "text": "pram", "type": "root", "phon": "præm", "meaning": "婴儿车" }
+    ]
+  },
+  {
+    "word": "praying",
+    "valid": true,
+    "phonetic": "/ˈpreɪɪŋ/",
+    "definition": "祈祷（现在分词）",
+    "definition_en": "praying (present participle)",
+    "segments": [
+      { "text": "pray", "type": "root", "phon": "preɪ", "meaning": "祈祷" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "preachers",
+    "valid": true,
+    "phonetic": "/ˈpriːtʃəz/",
+    "definition": "传教士；布道者（复数）",
+    "definition_en": "those who preach (plural)",
+    "segments": [
+      { "text": "preach", "type": "root", "phon": "priːtʃ", "meaning": "布道；宣讲" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "precariously",
+    "valid": true,
+    "phonetic": "/prɪˈkeəriəsli/",
+    "definition": "不稳定地；危险地",
+    "definition_en": "in an unstable or risky way",
+    "segments": [
+      { "text": "precari", "type": "root", "phon": "prɪkeəri", "meaning": "不稳定的；依赖恳求的" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "precise",
+    "valid": true,
+    "phonetic": "/prɪˈsaɪs/",
+    "definition": "精确的；确切的",
+    "definition_en": "exact and accurate",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前；预先" },
+      { "text": "cise", "type": "root", "phon": "saɪs", "meaning": "切（cis=切）" }
+    ]
+  },
+  {
+    "word": "precisely",
+    "valid": true,
+    "phonetic": "/prɪˈsaɪsli/",
+    "definition": "精确地；恰好",
+    "definition_en": "exactly; accurately",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前；预先" },
+      { "text": "cise", "type": "root", "phon": "saɪs", "meaning": "切（cis=切）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "predecessor",
+    "valid": true,
+    "phonetic": "/ˈpriːdɪsesə/",
+    "definition": "前任；前辈",
+    "definition_en": "one who held a position before another",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "priː", "meaning": "在前" },
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下；离开" },
+      { "text": "cess", "type": "root", "phon": "ses", "meaning": "走（ced/cess=走）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "predecessors",
+    "valid": true,
+    "phonetic": "/ˈpriːdɪsesəz/",
+    "definition": "前任；前辈（复数）",
+    "definition_en": "predecessors (plural)",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "priː", "meaning": "在前" },
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下；离开" },
+      { "text": "cess", "type": "root", "phon": "ses", "meaning": "走（ced/cess=走）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "predicting",
+    "valid": true,
+    "phonetic": "/prɪˈdɪktɪŋ/",
+    "definition": "预测（现在分词）",
+    "definition_en": "forecasting (present participle)",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先" },
+      { "text": "dict", "type": "root", "phon": "dɪkt", "meaning": "说（dict=说）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "prediction",
+    "valid": true,
+    "phonetic": "/prɪˈdɪkʃn/",
+    "definition": "预测；预言",
+    "definition_en": "a forecast of what will happen",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先" },
+      { "text": "dict", "type": "root", "phon": "dɪk", "meaning": "说（dict=说）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "predictions",
+    "valid": true,
+    "phonetic": "/prɪˈdɪkʃnz/",
+    "definition": "预测；预言（复数）",
+    "definition_en": "forecasts (plural)",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "预先" },
+      { "text": "dict", "type": "root", "phon": "dɪk", "meaning": "说（dict=说）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

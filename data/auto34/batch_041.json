@@ -1,0 +1,365 @@
+[
+  {
+    "word": "fearing",
+    "valid": true,
+    "phonetic": "/ˈfɪərɪŋ/",
+    "definition": "害怕（现在分词）",
+    "definition_en": "being afraid of",
+    "segments": [
+      { "text": "fear", "type": "root", "phon": "fɪə", "meaning": "害怕" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "fearlessly",
+    "valid": true,
+    "phonetic": "/ˈfɪələsli/",
+    "definition": "无畏地",
+    "definition_en": "without fear; bravely",
+    "segments": [
+      { "text": "fear", "type": "root", "phon": "fɪə", "meaning": "害怕" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "无……的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "features",
+    "valid": true,
+    "phonetic": "/ˈfiːtʃəz/",
+    "definition": "特征；特色（复数）",
+    "definition_en": "characteristics; traits",
+    "segments": [
+      { "text": "feature", "type": "root", "phon": "ˈfiːtʃə", "meaning": "特征" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "feed",
+    "valid": true,
+    "phonetic": "/fiːd/",
+    "definition": "喂养",
+    "definition_en": "to give food to",
+    "segments": [
+      { "text": "feed", "type": "root", "phon": "fiːd", "meaning": "喂养" }
+    ]
+  },
+  {
+    "word": "feeding",
+    "valid": true,
+    "phonetic": "/ˈfiːdɪŋ/",
+    "definition": "喂养（现在分词）",
+    "definition_en": "giving food to",
+    "segments": [
+      { "text": "feed", "type": "root", "phon": "fiːd", "meaning": "喂养" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "feelings",
+    "valid": true,
+    "phonetic": "/ˈfiːlɪŋz/",
+    "definition": "感觉；情感（复数）",
+    "definition_en": "emotions; sensations",
+    "segments": [
+      { "text": "feel", "type": "root", "phon": "fiːl", "meaning": "感觉" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fees",
+    "valid": true,
+    "phonetic": "/fiːz/",
+    "definition": "费用（复数）",
+    "definition_en": "charges; payments",
+    "segments": [
+      { "text": "fee", "type": "root", "phon": "fiː", "meaning": "费用" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "feline",
+    "valid": true,
+    "phonetic": "/ˈfiːlaɪn/",
+    "definition": "猫科的；像猫的",
+    "definition_en": "of or like a cat",
+    "segments": [
+      { "text": "fel", "type": "root", "phon": "fiː", "meaning": "猫" },
+      { "text": "ine", "type": "suffix", "phon": "laɪn", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "fences",
+    "valid": true,
+    "phonetic": "/ˈfensɪz/",
+    "definition": "栅栏；篱笆（复数）",
+    "definition_en": "barriers; enclosures",
+    "segments": [
+      { "text": "fence", "type": "root", "phon": "fens", "meaning": "栅栏" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fend",
+    "valid": true,
+    "phonetic": "/fend/",
+    "definition": "抵挡；供养",
+    "definition_en": "to defend or provide for",
+    "segments": [
+      { "text": "fend", "type": "root", "phon": "fend", "meaning": "抵挡" }
+    ]
+  },
+  {
+    "word": "fending",
+    "valid": true,
+    "phonetic": "/ˈfendɪŋ/",
+    "definition": "抵挡（现在分词）",
+    "definition_en": "defending or providing for",
+    "segments": [
+      { "text": "fend", "type": "root", "phon": "fend", "meaning": "抵挡" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "ferment",
+    "valid": true,
+    "phonetic": "/fəˈment/",
+    "definition": "发酵",
+    "definition_en": "to undergo fermentation",
+    "segments": [
+      { "text": "ferment", "type": "root", "phon": "fəˈment", "meaning": "发酵" }
+    ]
+  },
+  {
+    "word": "ferried",
+    "valid": true,
+    "phonetic": "/ˈferid/",
+    "definition": "渡运（过去式）",
+    "definition_en": "transported by ferry",
+    "segments": [
+      { "text": "ferri", "type": "root", "phon": "ˈferi", "meaning": "渡运" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "ferry",
+    "valid": true,
+    "phonetic": "/ˈferi/",
+    "definition": "渡船；渡运",
+    "definition_en": "a boat that carries people across water",
+    "segments": [
+      { "text": "ferry", "type": "root", "phon": "ˈferi", "meaning": "渡船" }
+    ]
+  },
+  {
+    "word": "ferrying",
+    "valid": true,
+    "phonetic": "/ˈferiɪŋ/",
+    "definition": "渡运（现在分词）",
+    "definition_en": "transporting by ferry",
+    "segments": [
+      { "text": "ferry", "type": "root", "phon": "ˈferi", "meaning": "渡运" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "fertilizer",
+    "valid": true,
+    "phonetic": "/ˈfɜːtɪlaɪzə/",
+    "definition": "肥料",
+    "definition_en": "a substance added to soil to make plants grow",
+    "segments": [
+      { "text": "fertil", "type": "root", "phon": "ˈfɜːtɪl", "meaning": "肥沃" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "使……（动词后缀）" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "……物（施事/工具）" }
+    ]
+  },
+  {
+    "word": "fertilizers",
+    "valid": true,
+    "phonetic": "/ˈfɜːtɪlaɪzəz/",
+    "definition": "肥料（复数）",
+    "definition_en": "substances added to soil to make plants grow",
+    "segments": [
+      { "text": "fertil", "type": "root", "phon": "ˈfɜːtɪl", "meaning": "肥沃" },
+      { "text": "ize", "type": "suffix", "phon": "aɪz", "meaning": "使……（动词后缀）" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "……物（施事/工具）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fervently",
+    "valid": true,
+    "phonetic": "/ˈfɜːvəntli/",
+    "definition": "热切地；热情地",
+    "definition_en": "with intense feeling; passionately",
+    "segments": [
+      { "text": "ferv", "type": "root", "phon": "fɜːv", "meaning": "炽热" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "……的（形容词后缀）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "fest",
+    "valid": true,
+    "phonetic": "/fest/",
+    "definition": "节；庆典（活动）",
+    "definition_en": "a festival or gathering",
+    "segments": [
+      { "text": "fest", "type": "root", "phon": "fest", "meaning": "节庆" }
+    ]
+  },
+  {
+    "word": "festivals",
+    "valid": true,
+    "phonetic": "/ˈfestɪvlz/",
+    "definition": "节日；庆典（复数）",
+    "definition_en": "organized celebrations",
+    "segments": [
+      { "text": "festiv", "type": "root", "phon": "ˈfestɪv", "meaning": "节庆" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "festivities",
+    "valid": true,
+    "phonetic": "/feˈstɪvətiz/",
+    "definition": "庆祝活动（复数）",
+    "definition_en": "celebrations; merrymaking",
+    "segments": [
+      { "text": "festiv", "type": "root", "phon": "feˈstɪv", "meaning": "节庆" },
+      { "text": "it", "type": "suffix", "phon": "ət", "meaning": "名词后缀" },
+      { "text": "ies", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fiat",
+    "valid": true,
+    "phonetic": "/ˈfiːæt/",
+    "definition": "法令；命令",
+    "definition_en": "an official order or decree",
+    "segments": [
+      { "text": "fiat", "type": "root", "phon": "ˈfiːæt", "meaning": "法令" }
+    ]
+  },
+  {
+    "word": "fickleness",
+    "valid": true,
+    "phonetic": "/ˈfɪklnəs/",
+    "definition": "善变；反复无常",
+    "definition_en": "the quality of being changeable",
+    "segments": [
+      { "text": "fickle", "type": "root", "phon": "ˈfɪkl", "meaning": "善变的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀（性质）" }
+    ]
+  },
+  {
+    "word": "fiction",
+    "valid": true,
+    "phonetic": "/ˈfɪkʃn/",
+    "definition": "小说；虚构",
+    "definition_en": "literature describing imaginary events",
+    "segments": [
+      { "text": "fict", "type": "root", "phon": "fɪk", "meaning": "制造/虚构（fingere）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "fierce",
+    "valid": true,
+    "phonetic": "/fɪəs/",
+    "definition": "凶猛的；激烈的",
+    "definition_en": "violent or aggressive",
+    "segments": [
+      { "text": "fierce", "type": "root", "phon": "fɪəs", "meaning": "凶猛的" }
+    ]
+  },
+  {
+    "word": "fiercely",
+    "valid": true,
+    "phonetic": "/ˈfɪəsli/",
+    "definition": "凶猛地；激烈地",
+    "definition_en": "in a violent or intense way",
+    "segments": [
+      { "text": "fierce", "type": "root", "phon": "fɪəs", "meaning": "凶猛的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "fife",
+    "valid": true,
+    "phonetic": "/faɪf/",
+    "definition": "横笛；军笛",
+    "definition_en": "a small high-pitched flute",
+    "segments": [
+      { "text": "fife", "type": "root", "phon": "faɪf", "meaning": "横笛" }
+    ]
+  },
+  {
+    "word": "fifties",
+    "valid": true,
+    "phonetic": "/ˈfɪftiz/",
+    "definition": "五十多（年代/岁数，复数）",
+    "definition_en": "the numbers or years from 50 to 59",
+    "segments": [
+      { "text": "fift", "type": "root", "phon": "fɪft", "meaning": "五十" },
+      { "text": "ies", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fighters",
+    "valid": true,
+    "phonetic": "/ˈfaɪtəz/",
+    "definition": "战士；战斗机（复数）",
+    "definition_en": "people who fight; combat aircraft",
+    "segments": [
+      { "text": "fight", "type": "root", "phon": "faɪt", "meaning": "战斗" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "……者/……物" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "fights",
+    "valid": true,
+    "phonetic": "/faɪts/",
+    "definition": "战斗；打架（第三人称/复数）",
+    "definition_en": "battles; struggles",
+    "segments": [
+      { "text": "fight", "type": "root", "phon": "faɪt", "meaning": "战斗" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "file",
+    "valid": true,
+    "phonetic": "/faɪl/",
+    "definition": "文件；档案",
+    "definition_en": "a collection of documents or data",
+    "segments": [
+      { "text": "file", "type": "root", "phon": "faɪl", "meaning": "文件" }
+    ]
+  },
+  {
+    "word": "files",
+    "valid": true,
+    "phonetic": "/faɪlz/",
+    "definition": "文件（复数）",
+    "definition_en": "collections of documents or data",
+    "segments": [
+      { "text": "file", "type": "root", "phon": "faɪl", "meaning": "文件" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "filling",
+    "valid": true,
+    "phonetic": "/ˈfɪlɪŋ/",
+    "definition": "填充物；填充（现在分词）",
+    "definition_en": "material used to fill something",
+    "segments": [
+      { "text": "fill", "type": "root", "phon": "fɪl", "meaning": "填充" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/名词后缀" }
+    ]
+  }
+]

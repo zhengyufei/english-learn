@@ -1,0 +1,45 @@
+[
+  {
+    "word": "yourself",
+    "valid": true,
+    "phonetic": "/jɔːˈself/",
+    "definition": "你自己",
+    "definition_en": "the reflexive form of 'you' (singular)",
+    "segments": [
+      { "text": "your", "type": "root", "phon": "jɔː", "meaning": "你的" },
+      { "text": "self", "type": "root", "phon": "self", "meaning": "自身；自己" }
+    ]
+  },
+  {
+    "word": "yourselves",
+    "valid": true,
+    "phonetic": "/jɔːˈselvz/",
+    "definition": "你们自己",
+    "definition_en": "the reflexive form of 'you' (plural)",
+    "segments": [
+      { "text": "your", "type": "root", "phon": "jɔː", "meaning": "你的" },
+      { "text": "selv", "type": "root", "phon": "selv", "meaning": "自身；自己" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "youth",
+    "valid": true,
+    "phonetic": "/juːθ/",
+    "definition": "青年；青春",
+    "definition_en": "the period of being young; a young person",
+    "segments": [
+      { "text": "youth", "type": "root", "phon": "juːθ", "meaning": "青年；青春" }
+    ]
+  },
+  {
+    "word": "zip",
+    "valid": true,
+    "phonetic": "/zɪp/",
+    "definition": "拉链；拉上拉链",
+    "definition_en": "a fastener with two rows of teeth; to fasten with a zip",
+    "segments": [
+      { "text": "zip", "type": "root", "phon": "zɪp", "meaning": "拉链" }
+    ]
+  }
+]

@@ -1,0 +1,381 @@
+[
+  {
+    "word": "affair",
+    "valid": true,
+    "phonetic": "/əˈfeə/",
+    "definition": "事务；事件；私情",
+    "definition_en": "a matter or event; a love relationship",
+    "segments": [
+      { "text": "af", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的变体）" },
+      { "text": "fair", "type": "root", "phon": "feə", "meaning": "做（源自法语faire）" }
+    ]
+  },
+  {
+    "word": "affection",
+    "valid": true,
+    "phonetic": "/əˈfekʃən/",
+    "definition": "喜爱；感情",
+    "definition_en": "a feeling of fondness or love",
+    "segments": [
+      { "text": "af", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的变体）" },
+      { "text": "fect", "type": "root", "phon": "fek", "meaning": "做、影响（fac/fect=做）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "affectionate",
+    "valid": true,
+    "phonetic": "/əˈfekʃənət/",
+    "definition": "充满深情的；亲切的",
+    "definition_en": "showing fondness or love",
+    "segments": [
+      { "text": "af", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的变体）" },
+      { "text": "fect", "type": "root", "phon": "fek", "meaning": "做、影响（fac/fect=做）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃə", "meaning": "名词后缀，表状态" },
+      { "text": "ate", "type": "suffix", "phon": "nət", "meaning": "形容词后缀，具有…的" }
+    ]
+  },
+  {
+    "word": "affects",
+    "valid": true,
+    "phonetic": "/əˈfekts/",
+    "definition": "影响；感动（第三人称单数）",
+    "definition_en": "has an effect on (third person singular)",
+    "segments": [
+      { "text": "af", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的变体）" },
+      { "text": "fect", "type": "root", "phon": "fek", "meaning": "做、影响（fac/fect=做）" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "afflict",
+    "valid": true,
+    "phonetic": "/əˈflɪkt/",
+    "definition": "使痛苦；折磨",
+    "definition_en": "to cause pain or suffering to",
+    "segments": [
+      { "text": "af", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的变体）" },
+      { "text": "flict", "type": "root", "phon": "flɪkt", "meaning": "打击（flig/flict=打）" }
+    ]
+  },
+  {
+    "word": "afield",
+    "valid": true,
+    "phonetic": "/əˈfiːld/",
+    "definition": "在远处；离开家乡",
+    "definition_en": "away from home; far off",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "处于…状态（on的弱化）" },
+      { "text": "field", "type": "root", "phon": "fiːld", "meaning": "田野" }
+    ]
+  },
+  {
+    "word": "aflame",
+    "valid": true,
+    "phonetic": "/əˈfleɪm/",
+    "definition": "燃烧着的；通红的",
+    "definition_en": "in flames; glowing",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "处于…状态（on的弱化）" },
+      { "text": "flame", "type": "root", "phon": "fleɪm", "meaning": "火焰" }
+    ]
+  },
+  {
+    "word": "afresh",
+    "valid": true,
+    "phonetic": "/əˈfreʃ/",
+    "definition": "重新；再度",
+    "definition_en": "anew; once more",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "处于…状态（on的弱化）" },
+      { "text": "fresh", "type": "root", "phon": "freʃ", "meaning": "新鲜的、重新的" }
+    ]
+  },
+  {
+    "word": "ageing",
+    "valid": true,
+    "phonetic": "/ˈeɪdʒɪŋ/",
+    "definition": "变老；老化",
+    "definition_en": "growing old; the process of getting older",
+    "segments": [
+      { "text": "age", "type": "root", "phon": "eɪdʒ", "meaning": "年龄、变老" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/进行后缀" }
+    ]
+  },
+  {
+    "word": "agents",
+    "valid": true,
+    "phonetic": "/ˈeɪdʒənts/",
+    "definition": "代理人；特工（复数）",
+    "definition_en": "people who act on behalf of others (plural)",
+    "segments": [
+      { "text": "ag", "type": "root", "phon": "eɪdʒ", "meaning": "做、行动（ag=做）" },
+      { "text": "ent", "type": "suffix", "phon": "ən", "meaning": "表示人的后缀" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "aggravates",
+    "valid": true,
+    "phonetic": "/ˈæɡrəveɪts/",
+    "definition": "加重；使恶化（第三人称单数）",
+    "definition_en": "makes worse (third person singular)",
+    "segments": [
+      { "text": "ag", "type": "prefix", "phon": "æ", "meaning": "朝向（ad-的变体）" },
+      { "text": "grav", "type": "root", "phon": "ɡrə", "meaning": "重（grav=重）" },
+      { "text": "ate", "type": "suffix", "phon": "veɪt", "meaning": "动词后缀，使…" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "aggression",
+    "valid": true,
+    "phonetic": "/əˈɡreʃən/",
+    "definition": "侵略；攻击性",
+    "definition_en": "hostile or violent behaviour",
+    "segments": [
+      { "text": "ag", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的变体）" },
+      { "text": "gress", "type": "root", "phon": "ɡre", "meaning": "走、步（grad/gress=走）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "aggressive",
+    "valid": true,
+    "phonetic": "/əˈɡresɪv/",
+    "definition": "好斗的；侵略性的",
+    "definition_en": "ready to attack or confront",
+    "segments": [
+      { "text": "ag", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的变体）" },
+      { "text": "gress", "type": "root", "phon": "ɡres", "meaning": "走、步（grad/gress=走）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，具有…性的" }
+    ]
+  },
+  {
+    "word": "agitated",
+    "valid": true,
+    "phonetic": "/ˈædʒɪteɪtɪd/",
+    "definition": "焦虑不安的；激动的",
+    "definition_en": "feeling troubled or nervous",
+    "segments": [
+      { "text": "ag", "type": "root", "phon": "æ", "meaning": "做、推动（ag=驱动）" },
+      { "text": "it", "type": "root", "phon": "dʒɪ", "meaning": "去（it=走）" },
+      { "text": "ate", "type": "suffix", "phon": "teɪt", "meaning": "动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去/形容词后缀" }
+    ]
+  },
+  {
+    "word": "agonizing",
+    "valid": true,
+    "phonetic": "/ˈæɡənaɪzɪŋ/",
+    "definition": "极度痛苦的；折磨人的",
+    "definition_en": "causing great pain or anguish",
+    "segments": [
+      { "text": "agon", "type": "root", "phon": "æɡə", "meaning": "竞争、挣扎（希腊agon）" },
+      { "text": "ize", "type": "suffix", "phon": "naɪz", "meaning": "动词后缀，使…" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/形容词后缀" }
+    ]
+  },
+  {
+    "word": "agreeable",
+    "valid": true,
+    "phonetic": "/əˈɡriːəbl/",
+    "definition": "令人愉快的；同意的",
+    "definition_en": "pleasant; willing to agree",
+    "segments": [
+      { "text": "agree", "type": "root", "phon": "əˈɡriː", "meaning": "同意" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的、宜…的" }
+    ]
+  },
+  {
+    "word": "agreeably",
+    "valid": true,
+    "phonetic": "/əˈɡriːəbli/",
+    "definition": "愉快地；欣然地",
+    "definition_en": "in a pleasant manner",
+    "segments": [
+      { "text": "agree", "type": "root", "phon": "əˈɡriː", "meaning": "同意" },
+      { "text": "abl", "type": "suffix", "phon": "əb", "meaning": "可…的、宜…的" },
+      { "text": "y", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "agreements",
+    "valid": true,
+    "phonetic": "/əˈɡriːmənts/",
+    "definition": "协议；一致（复数）",
+    "definition_en": "arrangements or accords (plural)",
+    "segments": [
+      { "text": "agree", "type": "root", "phon": "əˈɡriː", "meaning": "同意" },
+      { "text": "ment", "type": "suffix", "phon": "mən", "meaning": "名词后缀，表行为/结果" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "agrees",
+    "valid": true,
+    "phonetic": "/əˈɡriːz/",
+    "definition": "同意（第三人称单数）",
+    "definition_en": "consents (third person singular)",
+    "segments": [
+      { "text": "agree", "type": "root", "phon": "əˈɡriː", "meaning": "同意" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "agriculture",
+    "valid": true,
+    "phonetic": "/ˈæɡrɪkʌltʃə/",
+    "definition": "农业",
+    "definition_en": "the practice of farming",
+    "segments": [
+      { "text": "agri", "type": "root", "phon": "æɡrɪ", "meaning": "田地（agr=田）" },
+      { "text": "cult", "type": "root", "phon": "kʌl", "meaning": "耕作、培育（cult=耕）" },
+      { "text": "ure", "type": "suffix", "phon": "tʃə", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "aim",
+    "valid": true,
+    "phonetic": "/eɪm/",
+    "definition": "目标；瞄准",
+    "definition_en": "a goal; to point or direct",
+    "segments": [
+      { "text": "aim", "type": "root", "phon": "eɪm", "meaning": "目标、瞄准" }
+    ]
+  },
+  {
+    "word": "aims",
+    "valid": true,
+    "phonetic": "/eɪmz/",
+    "definition": "目标（复数）；瞄准（第三人称单数）",
+    "definition_en": "goals (plural); aims (third person singular)",
+    "segments": [
+      { "text": "aim", "type": "root", "phon": "eɪm", "meaning": "目标、瞄准" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "alarming",
+    "valid": true,
+    "phonetic": "/əˈlɑːmɪŋ/",
+    "definition": "令人惊恐的；引起警觉的",
+    "definition_en": "worrying or frightening",
+    "segments": [
+      { "text": "alarm", "type": "root", "phon": "əˈlɑːm", "meaning": "警报、惊恐" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词/进行后缀" }
+    ]
+  },
+  {
+    "word": "alarms",
+    "valid": true,
+    "phonetic": "/əˈlɑːmz/",
+    "definition": "警报（复数）；使惊恐（第三人称单数）",
+    "definition_en": "warnings (plural); alarms (third person singular)",
+    "segments": [
+      { "text": "alarm", "type": "root", "phon": "əˈlɑːm", "meaning": "警报、惊恐" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "albatross",
+    "valid": true,
+    "phonetic": "/ˈælbətrɒs/",
+    "definition": "信天翁",
+    "definition_en": "a large seabird",
+    "segments": [
+      { "text": "albatross", "type": "root", "phon": "ˈælbətrɒs", "meaning": "信天翁" }
+    ]
+  },
+  {
+    "word": "alcohol",
+    "valid": true,
+    "phonetic": "/ˈælkəhɒl/",
+    "definition": "酒精；酒",
+    "definition_en": "a colourless intoxicating liquid",
+    "segments": [
+      { "text": "alcohol", "type": "root", "phon": "ˈælkəhɒl", "meaning": "酒精（源自阿拉伯语al-kuḥl）" }
+    ]
+  },
+  {
+    "word": "alien",
+    "valid": true,
+    "phonetic": "/ˈeɪliən/",
+    "definition": "外国的；外星人；陌生的",
+    "definition_en": "foreign; a being from elsewhere",
+    "segments": [
+      { "text": "ali", "type": "root", "phon": "eɪli", "meaning": "其他、别的（ali=其他）" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "形容词/名词后缀" }
+    ]
+  },
+  {
+    "word": "alienate",
+    "valid": true,
+    "phonetic": "/ˈeɪliəneɪt/",
+    "definition": "使疏远；离间",
+    "definition_en": "to make someone feel isolated or estranged",
+    "segments": [
+      { "text": "ali", "type": "root", "phon": "eɪli", "meaning": "其他、别的（ali=其他）" },
+      { "text": "en", "type": "suffix", "phon": "ə", "meaning": "形容词词缀" },
+      { "text": "ate", "type": "suffix", "phon": "neɪt", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "alighted",
+    "valid": true,
+    "phonetic": "/əˈlaɪtɪd/",
+    "definition": "下车；降落（过去式）",
+    "definition_en": "got down or landed (past tense)",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "下、离（古英语强化前缀）" },
+      { "text": "light", "type": "root", "phon": "laɪt", "meaning": "落下、轻（light=轻）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "allegation",
+    "valid": true,
+    "phonetic": "/ˌæləˈɡeɪʃən/",
+    "definition": "指控；断言",
+    "definition_en": "an unproven claim or accusation",
+    "segments": [
+      { "text": "al", "type": "prefix", "phon": "æ", "meaning": "朝向（ad-的变体）" },
+      { "text": "leg", "type": "root", "phon": "lə", "meaning": "派遣、声称（leg=派/说）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈɡeɪʃən", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "alleged",
+    "valid": true,
+    "phonetic": "/əˈledʒd/",
+    "definition": "被指称的；声称的",
+    "definition_en": "claimed but not proven",
+    "segments": [
+      { "text": "al", "type": "prefix", "phon": "ə", "meaning": "朝向（ad-的变体）" },
+      { "text": "leg", "type": "root", "phon": "ledʒ", "meaning": "派遣、声称（leg=派/说）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去/形容词后缀" }
+    ]
+  },
+  {
+    "word": "allowance",
+    "valid": true,
+    "phonetic": "/əˈlaʊəns/",
+    "definition": "津贴；限额；容许",
+    "definition_en": "a permitted amount or payment",
+    "segments": [
+      { "text": "allow", "type": "root", "phon": "əˈlaʊ", "meaning": "允许" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "allowing",
+    "valid": true,
+    "phonetic": "/əˈlaʊɪŋ/",
+    "definition": "允许（现在分词）",
+    "definition_en": "permitting (present participle)",
+    "segments": [
+      { "text": "allow", "type": "root", "phon": "əˈlaʊ", "meaning": "允许" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/动名词后缀" }
+    ]
+  }
+]

@@ -1,0 +1,309 @@
+[
+  { "word": "sou", "valid": false, "reason": "OCR fragment / not a standard English word" },
+  {
+    "word": "soup",
+    "valid": true,
+    "phonetic": "/suːp/",
+    "definition": "汤",
+    "definition_en": "a liquid food made by boiling ingredients",
+    "segments": [
+      { "text": "soup", "type": "root", "phon": "suːp", "meaning": "汤" }
+    ]
+  },
+  {
+    "word": "sour",
+    "valid": true,
+    "phonetic": "/ˈsaʊə/",
+    "definition": "酸的",
+    "definition_en": "having a sharp acidic taste",
+    "segments": [
+      { "text": "sour", "type": "root", "phon": "ˈsaʊə", "meaning": "酸的" }
+    ]
+  },
+  {
+    "word": "south",
+    "valid": true,
+    "phonetic": "/saʊθ/",
+    "definition": "南方",
+    "definition_en": "the direction to the right of someone facing east",
+    "segments": [
+      { "text": "south", "type": "root", "phon": "saʊθ", "meaning": "南方" }
+    ]
+  },
+  {
+    "word": "spanish",
+    "valid": true,
+    "phonetic": "/ˈspænɪʃ/",
+    "definition": "西班牙的；西班牙语",
+    "definition_en": "relating to Spain; the Spanish language",
+    "segments": [
+      { "text": "span", "type": "root", "phon": "ˈspæn", "meaning": "西班牙（Spain）" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "……的（表语言/民族）" }
+    ]
+  },
+  {
+    "word": "speak",
+    "valid": true,
+    "phonetic": "/spiːk/",
+    "definition": "说话；讲",
+    "definition_en": "to say words; to talk",
+    "segments": [
+      { "text": "speak", "type": "root", "phon": "spiːk", "meaning": "说话" }
+    ]
+  },
+  {
+    "word": "speaking",
+    "valid": true,
+    "phonetic": "/ˈspiːkɪŋ/",
+    "definition": "说话（现在分词）",
+    "definition_en": "the act of talking; present participle of speak",
+    "segments": [
+      { "text": "speak", "type": "root", "phon": "ˈspiːk", "meaning": "说话" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "spectator",
+    "valid": true,
+    "phonetic": "/spekˈteɪtə/",
+    "definition": "观众；旁观者",
+    "definition_en": "a person who watches an event",
+    "segments": [
+      { "text": "spect", "type": "root", "phon": "spek", "meaning": "看（拉丁词根 spectare）" },
+      { "text": "at", "type": "connector", "phon": "ˈteɪt", "meaning": "动词连接成分" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "……的人（施事者后缀）" }
+    ]
+  },
+  {
+    "word": "speed",
+    "valid": true,
+    "phonetic": "/spiːd/",
+    "definition": "速度",
+    "definition_en": "the rate at which something moves",
+    "segments": [
+      { "text": "speed", "type": "root", "phon": "spiːd", "meaning": "速度" }
+    ]
+  },
+  {
+    "word": "spell",
+    "valid": true,
+    "phonetic": "/spel/",
+    "definition": "拼写",
+    "definition_en": "to name or write the letters of a word",
+    "segments": [
+      { "text": "spell", "type": "root", "phon": "spel", "meaning": "拼写" }
+    ]
+  },
+  {
+    "word": "spelt",
+    "valid": true,
+    "phonetic": "/spelt/",
+    "definition": "拼写（spell 的过去式）",
+    "definition_en": "past tense of spell",
+    "segments": [
+      { "text": "spel", "type": "root", "phon": "spel", "meaning": "拼写" },
+      { "text": "t", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "spend",
+    "valid": true,
+    "phonetic": "/spend/",
+    "definition": "花费",
+    "definition_en": "to pay out money or use time",
+    "segments": [
+      { "text": "spend", "type": "root", "phon": "spend", "meaning": "花费" }
+    ]
+  },
+  {
+    "word": "spends",
+    "valid": true,
+    "phonetic": "/spendz/",
+    "definition": "花费（第三人称单数）",
+    "definition_en": "third person singular of spend",
+    "segments": [
+      { "text": "spend", "type": "root", "phon": "spend", "meaning": "花费" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "spin",
+    "valid": true,
+    "phonetic": "/spɪn/",
+    "definition": "旋转；纺",
+    "definition_en": "to turn round quickly",
+    "segments": [
+      { "text": "spin", "type": "root", "phon": "spɪn", "meaning": "旋转" }
+    ]
+  },
+  {
+    "word": "spoke",
+    "valid": true,
+    "phonetic": "/spəʊk/",
+    "definition": "说话（speak 的过去式）",
+    "definition_en": "past tense of speak",
+    "segments": [
+      { "text": "spoke", "type": "root", "phon": "spəʊk", "meaning": "说（speak 的过去式）" }
+    ]
+  },
+  {
+    "word": "spoken",
+    "valid": true,
+    "phonetic": "/ˈspəʊkən/",
+    "definition": "说话（speak 的过去分词）",
+    "definition_en": "past participle of speak",
+    "segments": [
+      { "text": "spok", "type": "root", "phon": "ˈspəʊk", "meaning": "说（speak）" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "spoon",
+    "valid": true,
+    "phonetic": "/spuːn/",
+    "definition": "勺子",
+    "definition_en": "a utensil for eating or stirring",
+    "segments": [
+      { "text": "spoon", "type": "root", "phon": "spuːn", "meaning": "勺子" }
+    ]
+  },
+  {
+    "word": "spoons",
+    "valid": true,
+    "phonetic": "/spuːnz/",
+    "definition": "勺子（复数）",
+    "definition_en": "plural of spoon",
+    "segments": [
+      { "text": "spoon", "type": "root", "phon": "spuːn", "meaning": "勺子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "spot",
+    "valid": true,
+    "phonetic": "/spɒt/",
+    "definition": "斑点；地点",
+    "definition_en": "a small mark or a particular place",
+    "segments": [
+      { "text": "spot", "type": "root", "phon": "spɒt", "meaning": "斑点；地点" }
+    ]
+  },
+  {
+    "word": "spring",
+    "valid": true,
+    "phonetic": "/sprɪŋ/",
+    "definition": "春天；弹簧",
+    "definition_en": "the season after winter; a coiled metal device",
+    "segments": [
+      { "text": "spring", "type": "root", "phon": "sprɪŋ", "meaning": "春天；弹簧" }
+    ]
+  },
+  {
+    "word": "stale",
+    "valid": true,
+    "phonetic": "/steɪl/",
+    "definition": "不新鲜的；陈旧的",
+    "definition_en": "no longer fresh",
+    "segments": [
+      { "text": "stale", "type": "root", "phon": "steɪl", "meaning": "不新鲜的" }
+    ]
+  },
+  {
+    "word": "stand",
+    "valid": true,
+    "phonetic": "/stænd/",
+    "definition": "站立",
+    "definition_en": "to be in an upright position on the feet",
+    "segments": [
+      { "text": "stand", "type": "root", "phon": "stænd", "meaning": "站立" }
+    ]
+  },
+  {
+    "word": "standing",
+    "valid": true,
+    "phonetic": "/ˈstændɪŋ/",
+    "definition": "站立（现在分词）",
+    "definition_en": "present participle of stand",
+    "segments": [
+      { "text": "stand", "type": "root", "phon": "ˈstænd", "meaning": "站立" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "statements",
+    "valid": true,
+    "phonetic": "/ˈsteɪtmənts/",
+    "definition": "陈述；声明（复数）",
+    "definition_en": "plural of statement; declarations",
+    "segments": [
+      { "text": "state", "type": "root", "phon": "ˈsteɪt", "meaning": "陈述；说明" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（表行为/结果）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "station",
+    "valid": true,
+    "phonetic": "/ˈsteɪʃən/",
+    "definition": "车站",
+    "definition_en": "a place where trains or buses stop",
+    "segments": [
+      { "text": "stat", "type": "root", "phon": "ˈsteɪ", "meaning": "站立（拉丁词根 stare）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀（表处所/动作）" }
+    ]
+  },
+  {
+    "word": "stationer",
+    "valid": true,
+    "phonetic": "/ˈsteɪʃənə/",
+    "definition": "文具商",
+    "definition_en": "a person who sells stationery",
+    "segments": [
+      { "text": "station", "type": "root", "phon": "ˈsteɪʃən", "meaning": "店铺；固定摊位" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "……的人（施事者后缀）" }
+    ]
+  },
+  {
+    "word": "stationery",
+    "valid": true,
+    "phonetic": "/ˈsteɪʃənəri/",
+    "definition": "文具",
+    "definition_en": "writing materials such as paper and pens",
+    "segments": [
+      { "text": "stationer", "type": "root", "phon": "ˈsteɪʃənə", "meaning": "文具商" },
+      { "text": "y", "type": "suffix", "phon": "ri", "meaning": "名词后缀（表物品/集合）" }
+    ]
+  },
+  {
+    "word": "stay",
+    "valid": true,
+    "phonetic": "/steɪ/",
+    "definition": "停留；逗留",
+    "definition_en": "to remain in a place",
+    "segments": [
+      { "text": "stay", "type": "root", "phon": "steɪ", "meaning": "停留" }
+    ]
+  },
+  {
+    "word": "stayed",
+    "valid": true,
+    "phonetic": "/steɪd/",
+    "definition": "停留（过去式）",
+    "definition_en": "past tense of stay",
+    "segments": [
+      { "text": "stay", "type": "root", "phon": "steɪ", "meaning": "停留" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "staying",
+    "valid": true,
+    "phonetic": "/ˈsteɪɪŋ/",
+    "definition": "停留（现在分词）",
+    "definition_en": "present participle of stay",
+    "segments": [
+      { "text": "stay", "type": "root", "phon": "ˈsteɪ", "meaning": "停留" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  }
+]

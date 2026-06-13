@@ -1,0 +1,362 @@
+[
+  {
+    "word": "messenger",
+    "valid": true,
+    "phonetic": "/ˈmesɪndʒə/",
+    "definition": "信使，送信人",
+    "definition_en": "a person who carries a message",
+    "segments": [
+      { "text": "message", "type": "root", "phon": "ˈmesɪdʒ", "meaning": "消息" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "做…的人（含插入n的变体）" }
+    ]
+  },
+  {
+    "word": "mete",
+    "valid": true,
+    "phonetic": "/miːt/",
+    "definition": "分配，给予（惩罚等）",
+    "definition_en": "to dispense or allot (justice, punishment)",
+    "segments": [
+      { "text": "mete", "type": "root", "phon": "miːt", "meaning": "分配" }
+    ]
+  },
+  {
+    "word": "meted",
+    "valid": true,
+    "phonetic": "/ˈmiːtɪd/",
+    "definition": "分配（过去式）",
+    "definition_en": "dispensed or allotted (past tense)",
+    "segments": [
+      { "text": "mete", "type": "root", "phon": "miːt", "meaning": "分配" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "meteorologist",
+    "valid": true,
+    "phonetic": "/ˌmiːtiəˈrɒlədʒɪst/",
+    "definition": "气象学家",
+    "definition_en": "an expert in meteorology",
+    "segments": [
+      { "text": "meteoro", "type": "root", "phon": "ˌmiːtiərə", "meaning": "大气现象，气象" },
+      { "text": "log", "type": "root", "phon": "lɒdʒ", "meaning": "学问，研究" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "…家，从事…的人" }
+    ]
+  },
+  {
+    "word": "method",
+    "valid": true,
+    "phonetic": "/ˈmeθəd/",
+    "definition": "方法",
+    "definition_en": "a way of doing something",
+    "segments": [
+      { "text": "meth", "type": "prefix", "phon": "meθ", "meaning": "随，沿（meta-）" },
+      { "text": "od", "type": "root", "phon": "əd", "meaning": "道路，途径（hodos）" }
+    ]
+  },
+  {
+    "word": "methylated",
+    "valid": true,
+    "phonetic": "/ˈmeθɪleɪtɪd/",
+    "definition": "甲基化的，加了甲醇的",
+    "definition_en": "having been mixed with methanol/methyl",
+    "segments": [
+      { "text": "methyl", "type": "root", "phon": "ˈmeθɪl", "meaning": "甲基" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "使…化（动词后缀）" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "mice",
+    "valid": true,
+    "phonetic": "/maɪs/",
+    "definition": "老鼠（mouse的复数）",
+    "definition_en": "plural of mouse",
+    "segments": [
+      { "text": "mice", "type": "root", "phon": "maɪs", "meaning": "老鼠（复数）" }
+    ]
+  },
+  {
+    "word": "microscopic",
+    "valid": true,
+    "phonetic": "/ˌmaɪkrəˈskɒpɪk/",
+    "definition": "微小的，显微镜下才可见的",
+    "definition_en": "so small as to be visible only under a microscope",
+    "segments": [
+      { "text": "micro", "type": "prefix", "phon": "ˌmaɪkrə", "meaning": "微小" },
+      { "text": "scop", "type": "root", "phon": "ˈskɒp", "meaning": "看，观察" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "microwave",
+    "valid": true,
+    "phonetic": "/ˈmaɪkrəweɪv/",
+    "definition": "微波；微波炉",
+    "definition_en": "an electromagnetic wave of short wavelength; a microwave oven",
+    "segments": [
+      { "text": "micro", "type": "prefix", "phon": "ˈmaɪkrə", "meaning": "微小" },
+      { "text": "wave", "type": "root", "phon": "weɪv", "meaning": "波" }
+    ]
+  },
+  {
+    "word": "mid",
+    "valid": true,
+    "phonetic": "/mɪd/",
+    "definition": "中间的",
+    "definition_en": "in the middle of",
+    "segments": [
+      { "text": "mid", "type": "root", "phon": "mɪd", "meaning": "中间" }
+    ]
+  },
+  {
+    "word": "midst",
+    "valid": true,
+    "phonetic": "/mɪdst/",
+    "definition": "中间，当中",
+    "definition_en": "the middle part or position",
+    "segments": [
+      { "text": "midst", "type": "root", "phon": "mɪdst", "meaning": "中间" }
+    ]
+  },
+  {
+    "word": "midway",
+    "valid": true,
+    "phonetic": "/ˌmɪdˈweɪ/",
+    "definition": "中途，半路",
+    "definition_en": "in or toward the middle of a journey or distance",
+    "segments": [
+      { "text": "mid", "type": "prefix", "phon": "mɪd", "meaning": "中间" },
+      { "text": "way", "type": "root", "phon": "weɪ", "meaning": "路，途" }
+    ]
+  },
+  {
+    "word": "mighty",
+    "valid": true,
+    "phonetic": "/ˈmaɪti/",
+    "definition": "强大的，有力的",
+    "definition_en": "very powerful or strong",
+    "segments": [
+      { "text": "might", "type": "root", "phon": "maɪt", "meaning": "力量" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "充满…的（形容词）" }
+    ]
+  },
+  {
+    "word": "migrations",
+    "valid": true,
+    "phonetic": "/maɪˈɡreɪʃənz/",
+    "definition": "迁徙，迁移（复数）",
+    "definition_en": "movements from one place to another (plural)",
+    "segments": [
+      { "text": "migr", "type": "root", "phon": "maɪɡr", "meaning": "迁移" },
+      { "text": "ation", "type": "suffix", "phon": "eɪʃən", "meaning": "…的行为或状态" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "mildly",
+    "valid": true,
+    "phonetic": "/ˈmaɪldli/",
+    "definition": "温和地，轻微地",
+    "definition_en": "in a gentle or slight manner",
+    "segments": [
+      { "text": "mild", "type": "root", "phon": "maɪld", "meaning": "温和的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "…地（副词）" }
+    ]
+  },
+  {
+    "word": "milestone",
+    "valid": true,
+    "phonetic": "/ˈmaɪlstəʊn/",
+    "definition": "里程碑",
+    "definition_en": "a significant stage or event; a marker stone showing distance",
+    "segments": [
+      { "text": "mile", "type": "root", "phon": "maɪl", "meaning": "英里" },
+      { "text": "stone", "type": "root", "phon": "stəʊn", "meaning": "石头" }
+    ]
+  },
+  {
+    "word": "military",
+    "valid": true,
+    "phonetic": "/ˈmɪlətri/",
+    "definition": "军事的，军队的",
+    "definition_en": "relating to soldiers or armed forces",
+    "segments": [
+      { "text": "milit", "type": "root", "phon": "ˈmɪlɪt", "meaning": "士兵，军事" },
+      { "text": "ary", "type": "suffix", "phon": "tri", "meaning": "…的（形容词）" }
+    ]
+  },
+  {
+    "word": "milking",
+    "valid": true,
+    "phonetic": "/ˈmɪlkɪŋ/",
+    "definition": "挤奶（动名词/现在分词）",
+    "definition_en": "the act of drawing milk from an animal",
+    "segments": [
+      { "text": "milk", "type": "root", "phon": "mɪlk", "meaning": "奶" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "mill",
+    "valid": true,
+    "phonetic": "/mɪl/",
+    "definition": "磨坊，工厂",
+    "definition_en": "a building with machinery for grinding grain or manufacturing",
+    "segments": [
+      { "text": "mill", "type": "root", "phon": "mɪl", "meaning": "磨坊" }
+    ]
+  },
+  {
+    "word": "milometer",
+    "valid": true,
+    "phonetic": "/maɪˈlɒmɪtə/",
+    "definition": "里程表",
+    "definition_en": "an instrument that records the miles travelled",
+    "segments": [
+      { "text": "mil", "type": "root", "phon": "maɪl", "meaning": "英里" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "meter", "type": "root", "phon": "mɪtə", "meaning": "计量器" }
+    ]
+  },
+  {
+    "word": "mimic",
+    "valid": true,
+    "phonetic": "/ˈmɪmɪk/",
+    "definition": "模仿，模仿者",
+    "definition_en": "to imitate someone; a person who imitates",
+    "segments": [
+      { "text": "mimic", "type": "root", "phon": "ˈmɪmɪk", "meaning": "模仿" }
+    ]
+  },
+  {
+    "word": "mineral",
+    "valid": true,
+    "phonetic": "/ˈmɪnərəl/",
+    "definition": "矿物，矿物质",
+    "definition_en": "a naturally occurring inorganic substance",
+    "segments": [
+      { "text": "miner", "type": "root", "phon": "ˈmɪnər", "meaning": "矿（开采）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "…的；…物（名词）" }
+    ]
+  },
+  {
+    "word": "miniature",
+    "valid": true,
+    "phonetic": "/ˈmɪnətʃə/",
+    "definition": "微型的，小型的；微型画",
+    "definition_en": "a very small representation; very small in scale",
+    "segments": [
+      { "text": "mini", "type": "root", "phon": "ˈmɪnə", "meaning": "小，微" },
+      { "text": "ature", "type": "suffix", "phon": "tʃə", "meaning": "…物，…状态" }
+    ]
+  },
+  {
+    "word": "minimum",
+    "valid": true,
+    "phonetic": "/ˈmɪnɪməm/",
+    "definition": "最小值，最低限度",
+    "definition_en": "the least possible amount or degree",
+    "segments": [
+      { "text": "minim", "type": "root", "phon": "ˈmɪnɪm", "meaning": "最小" },
+      { "text": "um", "type": "suffix", "phon": "əm", "meaning": "（拉丁名词后缀）" }
+    ]
+  },
+  {
+    "word": "mining",
+    "valid": true,
+    "phonetic": "/ˈmaɪnɪŋ/",
+    "definition": "采矿（业）",
+    "definition_en": "the process of extracting minerals from the earth",
+    "segments": [
+      { "text": "mine", "type": "root", "phon": "maɪn", "meaning": "矿；开采" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "ministry",
+    "valid": true,
+    "phonetic": "/ˈmɪnɪstri/",
+    "definition": "（政府的）部；牧师职务",
+    "definition_en": "a government department; the work of clergy",
+    "segments": [
+      { "text": "minist", "type": "root", "phon": "ˈmɪnɪst", "meaning": "服务，部长（minister）" },
+      { "text": "ry", "type": "suffix", "phon": "ri", "meaning": "…职务，…部门" }
+    ]
+  },
+  {
+    "word": "minor",
+    "valid": true,
+    "phonetic": "/ˈmaɪnə/",
+    "definition": "较小的，次要的；未成年人",
+    "definition_en": "lesser in importance or size; a person under legal age",
+    "segments": [
+      { "text": "minor", "type": "root", "phon": "ˈmaɪnə", "meaning": "较小的" }
+    ]
+  },
+  {
+    "word": "minstrel",
+    "valid": true,
+    "phonetic": "/ˈmɪnstrəl/",
+    "definition": "（中世纪的）吟游诗人，乐师",
+    "definition_en": "a medieval singer or musician",
+    "segments": [
+      { "text": "minstrel", "type": "root", "phon": "ˈmɪnstrəl", "meaning": "吟游诗人" }
+    ]
+  },
+  {
+    "word": "minstrels",
+    "valid": true,
+    "phonetic": "/ˈmɪnstrəlz/",
+    "definition": "吟游诗人（复数）",
+    "definition_en": "medieval singers or musicians (plural)",
+    "segments": [
+      { "text": "minstrel", "type": "root", "phon": "ˈmɪnstrəl", "meaning": "吟游诗人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "miracle",
+    "valid": true,
+    "phonetic": "/ˈmɪrəkl/",
+    "definition": "奇迹",
+    "definition_en": "a remarkable and welcome event seen as supernatural",
+    "segments": [
+      { "text": "mir", "type": "root", "phon": "ˈmɪr", "meaning": "惊奇，惊叹" },
+      { "text": "acle", "type": "suffix", "phon": "əkl", "meaning": "…物（名词后缀）" }
+    ]
+  },
+  {
+    "word": "miraculous",
+    "valid": true,
+    "phonetic": "/mɪˈrækjələs/",
+    "definition": "奇迹般的，不可思议的",
+    "definition_en": "having the character of a miracle; amazing",
+    "segments": [
+      { "text": "mir", "type": "root", "phon": "mɪ", "meaning": "惊奇，惊叹" },
+      { "text": "acul", "type": "root", "phon": "ˈrækjəl", "meaning": "奇迹（miracul-）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "充满…的（形容词）" }
+    ]
+  },
+  {
+    "word": "mirrors",
+    "valid": true,
+    "phonetic": "/ˈmɪrəz/",
+    "definition": "镜子（复数）；映照",
+    "definition_en": "reflective glass surfaces (plural); reflects",
+    "segments": [
+      { "text": "mirror", "type": "root", "phon": "ˈmɪrə", "meaning": "镜子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "mirth",
+    "valid": true,
+    "phonetic": "/mɜːθ/",
+    "definition": "欢笑，欢乐",
+    "definition_en": "amusement, especially as expressed in laughter",
+    "segments": [
+      { "text": "mirth", "type": "root", "phon": "mɜːθ", "meaning": "欢乐" }
+    ]
+  }
+]

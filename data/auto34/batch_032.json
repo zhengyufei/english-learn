@@ -1,0 +1,365 @@
+[
+  {
+    "word": "distressing",
+    "valid": true,
+    "phonetic": "/dɪˈstresɪŋ/",
+    "definition": "令人苦恼的",
+    "definition_en": "causing anxiety or sorrow",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开；加强" },
+      { "text": "tress", "type": "root", "phon": "stres", "meaning": "拉紧（压力）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "distribute",
+    "valid": true,
+    "phonetic": "/dɪˈstrɪbjuːt/",
+    "definition": "分发；分配",
+    "definition_en": "to give out or hand out to recipients",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开" },
+      { "text": "tribute", "type": "root", "phon": "ˈstrɪbjuːt", "meaning": "分配（给予）" }
+    ]
+  },
+  {
+    "word": "distribution",
+    "valid": true,
+    "phonetic": "/ˌdɪstrɪˈbjuːʃn/",
+    "definition": "分配；分布",
+    "definition_en": "the act of distributing or spreading out",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "ˌdɪ", "meaning": "分开" },
+      { "text": "tribut", "type": "root", "phon": "strɪˈbjuː", "meaning": "分配（给予）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "disturbance",
+    "valid": true,
+    "phonetic": "/dɪˈstɜːbəns/",
+    "definition": "扰乱；骚动",
+    "definition_en": "the interruption of a settled or peaceful condition",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "加强（彻底）" },
+      { "text": "turb", "type": "root", "phon": "ˈstɜːb", "meaning": "搅动" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "disunited",
+    "valid": true,
+    "phonetic": "/ˌdɪsjuˈnaɪtɪd/",
+    "definition": "分裂的；不团结的",
+    "definition_en": "no longer joined together or in agreement",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定；分开" },
+      { "text": "unit", "type": "root", "phon": "ˈjuːnaɪt", "meaning": "联合" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "disused",
+    "valid": true,
+    "phonetic": "/dɪsˈjuːzd/",
+    "definition": "废弃的；不再使用的",
+    "definition_en": "no longer used or in use",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定" },
+      { "text": "us", "type": "root", "phon": "ˈjuːz", "meaning": "使用" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "dive",
+    "valid": true,
+    "phonetic": "/daɪv/",
+    "definition": "跳水；潜水",
+    "definition_en": "to plunge head first into water",
+    "segments": [
+      { "text": "dive", "type": "root", "phon": "daɪv", "meaning": "跳水；潜水" }
+    ]
+  },
+  {
+    "word": "diverse",
+    "valid": true,
+    "phonetic": "/daɪˈvɜːs/",
+    "definition": "多种多样的",
+    "definition_en": "showing a great deal of variety",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "daɪ", "meaning": "分开（dis-变体）" },
+      { "text": "verse", "type": "root", "phon": "ˈvɜːs", "meaning": "转（vert）" }
+    ]
+  },
+  {
+    "word": "diversion",
+    "valid": true,
+    "phonetic": "/daɪˈvɜːʃn/",
+    "definition": "转移；消遣；改道",
+    "definition_en": "an act of turning aside; a distraction",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "daɪ", "meaning": "分开（dis-变体）" },
+      { "text": "vers", "type": "root", "phon": "ˈvɜː", "meaning": "转（vert）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "diversions",
+    "valid": true,
+    "phonetic": "/daɪˈvɜːʃnz/",
+    "definition": "转移；消遣（复数）",
+    "definition_en": "acts of turning aside; distractions (plural)",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "daɪ", "meaning": "分开（dis-变体）" },
+      { "text": "vers", "type": "root", "phon": "ˈvɜː", "meaning": "转（vert）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "divide",
+    "valid": true,
+    "phonetic": "/dɪˈvaɪd/",
+    "definition": "分开；划分",
+    "definition_en": "to separate into parts",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "dɪ", "meaning": "分开（dis-变体）" },
+      { "text": "vide", "type": "root", "phon": "ˈvaɪd", "meaning": "分（separate）" }
+    ]
+  },
+  {
+    "word": "divided",
+    "valid": true,
+    "phonetic": "/dɪˈvaɪdɪd/",
+    "definition": "分开的；分裂的",
+    "definition_en": "separated into parts",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "dɪ", "meaning": "分开（dis-变体）" },
+      { "text": "vid", "type": "root", "phon": "ˈvaɪd", "meaning": "分（separate）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/分词后缀" }
+    ]
+  },
+  {
+    "word": "dividends",
+    "valid": true,
+    "phonetic": "/ˈdɪvɪdendz/",
+    "definition": "股息；红利（复数）",
+    "definition_en": "sums paid to shareholders out of profits (plural)",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "ˈdɪ", "meaning": "分开（dis-变体）" },
+      { "text": "vid", "type": "root", "phon": "vɪ", "meaning": "分（separate）" },
+      { "text": "end", "type": "suffix", "phon": "dend", "meaning": "（应被）……者（拉丁动名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "dividing",
+    "valid": true,
+    "phonetic": "/dɪˈvaɪdɪŋ/",
+    "definition": "划分；分开（进行式）",
+    "definition_en": "separating into parts",
+    "segments": [
+      { "text": "di", "type": "prefix", "phon": "dɪ", "meaning": "分开（dis-变体）" },
+      { "text": "vid", "type": "root", "phon": "ˈvaɪd", "meaning": "分（separate）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "documents",
+    "valid": true,
+    "phonetic": "/ˈdɒkjumənts/",
+    "definition": "文件；文档（复数）",
+    "definition_en": "written or printed records (plural)",
+    "segments": [
+      { "text": "docu", "type": "root", "phon": "ˈdɒkju", "meaning": "教导（doc=教）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（手段/结果）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "dome",
+    "valid": true,
+    "phonetic": "/dəʊm/",
+    "definition": "圆顶；穹顶",
+    "definition_en": "a rounded vault forming a roof",
+    "segments": [
+      { "text": "dome", "type": "root", "phon": "dəʊm", "meaning": "圆顶" }
+    ]
+  },
+  {
+    "word": "domestic",
+    "valid": true,
+    "phonetic": "/dəˈmestɪk/",
+    "definition": "家庭的；国内的",
+    "definition_en": "relating to the home or one's own country",
+    "segments": [
+      { "text": "domest", "type": "root", "phon": "dəˈmes", "meaning": "家（domus=房屋）" },
+      { "text": "ic", "type": "suffix", "phon": "tɪk", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "domesticated",
+    "valid": true,
+    "phonetic": "/dəˈmestɪkeɪtɪd/",
+    "definition": "驯养的；家养的",
+    "definition_en": "tamed and kept by humans",
+    "segments": [
+      { "text": "domest", "type": "root", "phon": "dəˈmes", "meaning": "家（domus=房屋）" },
+      { "text": "ic", "type": "suffix", "phon": "tɪ", "meaning": "形容词后缀" },
+      { "text": "at", "type": "suffix", "phon": "keɪ", "meaning": "使……动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "tɪd", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "dominated",
+    "valid": true,
+    "phonetic": "/ˈdɒmɪneɪtɪd/",
+    "definition": "支配；统治（过去式）",
+    "definition_en": "had control or power over",
+    "segments": [
+      { "text": "domin", "type": "root", "phon": "ˈdɒmɪ", "meaning": "主人（dominus=主）" },
+      { "text": "at", "type": "suffix", "phon": "neɪ", "meaning": "动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "tɪd", "meaning": "过去式/分词后缀" }
+    ]
+  },
+  {
+    "word": "donkey",
+    "valid": true,
+    "phonetic": "/ˈdɒŋki/",
+    "definition": "驴",
+    "definition_en": "a domesticated hoofed mammal of the horse family",
+    "segments": [
+      { "text": "donkey", "type": "root", "phon": "ˈdɒŋki", "meaning": "驴" }
+    ]
+  },
+  {
+    "word": "donkeys",
+    "valid": true,
+    "phonetic": "/ˈdɒŋkiz/",
+    "definition": "驴（复数）",
+    "definition_en": "donkeys (plural)",
+    "segments": [
+      { "text": "donkey", "type": "root", "phon": "ˈdɒŋki", "meaning": "驴" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "doorman",
+    "valid": true,
+    "phonetic": "/ˈdɔːmæn/",
+    "definition": "门卫；看门人",
+    "definition_en": "a person on duty at the door of a building",
+    "segments": [
+      { "text": "door", "type": "root", "phon": "ˈdɔː", "meaning": "门" },
+      { "text": "man", "type": "root", "phon": "mæn", "meaning": "人；男人" }
+    ]
+  },
+  {
+    "word": "doorstep",
+    "valid": true,
+    "phonetic": "/ˈdɔːstep/",
+    "definition": "门阶；门口",
+    "definition_en": "a step in front of a door",
+    "segments": [
+      { "text": "door", "type": "root", "phon": "ˈdɔː", "meaning": "门" },
+      { "text": "step", "type": "root", "phon": "step", "meaning": "台阶" }
+    ]
+  },
+  {
+    "word": "doorways",
+    "valid": true,
+    "phonetic": "/ˈdɔːweɪz/",
+    "definition": "门口；门道（复数）",
+    "definition_en": "entrances through doors (plural)",
+    "segments": [
+      { "text": "door", "type": "root", "phon": "ˈdɔː", "meaning": "门" },
+      { "text": "way", "type": "root", "phon": "weɪ", "meaning": "通道；路" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "dos",
+    "valid": false,
+    "reason": "OCR noise / not a standard dictionary word"
+  },
+  {
+    "word": "dots",
+    "valid": true,
+    "phonetic": "/dɒts/",
+    "definition": "点；圆点（复数）",
+    "definition_en": "small round marks (plural)",
+    "segments": [
+      { "text": "dot", "type": "root", "phon": "dɒt", "meaning": "点" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "dou",
+    "valid": false,
+    "reason": "OCR noise / not a real word"
+  },
+  {
+    "word": "doubling",
+    "valid": true,
+    "phonetic": "/ˈdʌblɪŋ/",
+    "definition": "加倍（进行式）",
+    "definition_en": "making twice as much or as many",
+    "segments": [
+      { "text": "doubl", "type": "root", "phon": "ˈdʌbl", "meaning": "双；加倍" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "doubts",
+    "valid": true,
+    "phonetic": "/daʊts/",
+    "definition": "怀疑；疑问（复数）",
+    "definition_en": "feelings of uncertainty (plural)",
+    "segments": [
+      { "text": "doubt", "type": "root", "phon": "daʊt", "meaning": "怀疑" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "downfall",
+    "valid": true,
+    "phonetic": "/ˈdaʊnfɔːl/",
+    "definition": "垮台；衰败",
+    "definition_en": "a loss of power, prosperity, or status",
+    "segments": [
+      { "text": "down", "type": "root", "phon": "ˈdaʊn", "meaning": "向下" },
+      { "text": "fall", "type": "root", "phon": "fɔːl", "meaning": "落下" }
+    ]
+  },
+  {
+    "word": "doze",
+    "valid": true,
+    "phonetic": "/dəʊz/",
+    "definition": "打盹；瞌睡",
+    "definition_en": "to sleep lightly for a short time",
+    "segments": [
+      { "text": "doze", "type": "root", "phon": "dəʊz", "meaning": "打盹" }
+    ]
+  },
+  {
+    "word": "dozen",
+    "valid": true,
+    "phonetic": "/ˈdʌzn/",
+    "definition": "一打；十二个",
+    "definition_en": "a group of twelve",
+    "segments": [
+      { "text": "dozen", "type": "root", "phon": "ˈdʌzn", "meaning": "一打（十二）" }
+    ]
+  },
+  {
+    "word": "dozing",
+    "valid": true,
+    "phonetic": "/ˈdəʊzɪŋ/",
+    "definition": "打盹（进行式）",
+    "definition_en": "sleeping lightly",
+    "segments": [
+      { "text": "doz", "type": "root", "phon": "ˈdəʊz", "meaning": "打盹" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  }
+]

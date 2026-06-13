@@ -1,0 +1,314 @@
+[
+  {
+    "word": "now",
+    "valid": true,
+    "phonetic": "/naʊ/",
+    "definition": "现在；目前",
+    "definition_en": "at the present time",
+    "segments": [
+      { "text": "now", "type": "root", "phon": "naʊ", "meaning": "现在" }
+    ]
+  },
+  {
+    "word": "nuisance",
+    "valid": true,
+    "phonetic": "/ˈnjuːsns/",
+    "definition": "讨厌的人或事物；麻烦",
+    "definition_en": "a person or thing causing annoyance",
+    "segments": [
+      { "text": "nuisance", "type": "root", "phon": "ˈnjuːsns", "meaning": "讨厌之物；麻烦" }
+    ]
+  },
+  {
+    "word": "number",
+    "valid": true,
+    "phonetic": "/ˈnʌmbə/",
+    "definition": "数字；号码",
+    "definition_en": "a count or numeral",
+    "segments": [
+      { "text": "number", "type": "root", "phon": "ˈnʌmbə", "meaning": "数字；号码" }
+    ]
+  },
+  {
+    "word": "nurse",
+    "valid": true,
+    "phonetic": "/nɜːs/",
+    "definition": "护士；护理",
+    "definition_en": "a person who cares for the sick",
+    "segments": [
+      { "text": "nurse", "type": "root", "phon": "nɜːs", "meaning": "护士" }
+    ]
+  },
+  {
+    "word": "nurses",
+    "valid": true,
+    "phonetic": "/ˈnɜːsɪz/",
+    "definition": "护士（复数）",
+    "definition_en": "nurses (plural)",
+    "segments": [
+      { "text": "nurse", "type": "root", "phon": "nɜːs", "meaning": "护士" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "obi",
+    "valid": false,
+    "reason": "OCR noise / not standard English vocabulary"
+  },
+  {
+    "word": "october",
+    "valid": true,
+    "phonetic": "/ɒkˈtəʊbə/",
+    "definition": "十月",
+    "definition_en": "the tenth month of the year",
+    "segments": [
+      { "text": "october", "type": "root", "phon": "ɒkˈtəʊbə", "meaning": "十月" }
+    ]
+  },
+  {
+    "word": "odes",
+    "valid": true,
+    "phonetic": "/əʊdz/",
+    "definition": "颂歌（复数）",
+    "definition_en": "odes (plural lyric poems)",
+    "segments": [
+      { "text": "ode", "type": "root", "phon": "əʊd", "meaning": "颂歌" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "off",
+    "valid": true,
+    "phonetic": "/ɒf/",
+    "definition": "离开；关闭；脱离",
+    "definition_en": "away from; not on",
+    "segments": [
+      { "text": "off", "type": "root", "phon": "ɒf", "meaning": "离开；关闭" }
+    ]
+  },
+  {
+    "word": "offer",
+    "valid": true,
+    "phonetic": "/ˈɒfə/",
+    "definition": "提供；提议",
+    "definition_en": "to present or propose something",
+    "segments": [
+      { "text": "offer", "type": "root", "phon": "ˈɒfə", "meaning": "提供" }
+    ]
+  },
+  {
+    "word": "offered",
+    "valid": true,
+    "phonetic": "/ˈɒfəd/",
+    "definition": "提供（过去式）",
+    "definition_en": "offered (past tense)",
+    "segments": [
+      { "text": "offer", "type": "root", "phon": "ˈɒfə", "meaning": "提供" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "office",
+    "valid": true,
+    "phonetic": "/ˈɒfɪs/",
+    "definition": "办公室",
+    "definition_en": "a room or place for work",
+    "segments": [
+      { "text": "office", "type": "root", "phon": "ˈɒfɪs", "meaning": "办公室" }
+    ]
+  },
+  {
+    "word": "officer",
+    "valid": true,
+    "phonetic": "/ˈɒfɪsə/",
+    "definition": "官员；军官；警官",
+    "definition_en": "a person holding a position of authority",
+    "segments": [
+      { "text": "office", "type": "root", "phon": "ˈɒfɪs", "meaning": "职位；办公" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "执行者后缀（人）" }
+    ]
+  },
+  {
+    "word": "officers",
+    "valid": true,
+    "phonetic": "/ˈɒfɪsəz/",
+    "definition": "官员（复数）",
+    "definition_en": "officers (plural)",
+    "segments": [
+      { "text": "office", "type": "root", "phon": "ˈɒfɪs", "meaning": "职位；办公" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "执行者后缀（人）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "often",
+    "valid": true,
+    "phonetic": "/ˈɒfn/",
+    "definition": "经常；常常",
+    "definition_en": "frequently; many times",
+    "segments": [
+      { "text": "often", "type": "root", "phon": "ˈɒfn", "meaning": "经常" }
+    ]
+  },
+  {
+    "word": "old",
+    "valid": true,
+    "phonetic": "/əʊld/",
+    "definition": "老的；旧的",
+    "definition_en": "having lived for a long time; not new",
+    "segments": [
+      { "text": "old", "type": "root", "phon": "əʊld", "meaning": "老的；旧的" }
+    ]
+  },
+  {
+    "word": "oldest",
+    "valid": true,
+    "phonetic": "/ˈəʊldɪst/",
+    "definition": "最老的；最旧的",
+    "definition_en": "oldest (superlative)",
+    "segments": [
+      { "text": "old", "type": "root", "phon": "əʊld", "meaning": "老的；旧的" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级后缀" }
+    ]
+  },
+  {
+    "word": "once",
+    "valid": true,
+    "phonetic": "/wʌns/",
+    "definition": "一次；曾经",
+    "definition_en": "one time; formerly",
+    "segments": [
+      { "text": "once", "type": "root", "phon": "wʌns", "meaning": "一次；曾经" }
+    ]
+  },
+  {
+    "word": "one",
+    "valid": true,
+    "phonetic": "/wʌn/",
+    "definition": "一；一个",
+    "definition_en": "the number 1",
+    "segments": [
+      { "text": "one", "type": "root", "phon": "wʌn", "meaning": "一" }
+    ]
+  },
+  {
+    "word": "ones",
+    "valid": true,
+    "phonetic": "/wʌnz/",
+    "definition": "一些（代词复数）",
+    "definition_en": "ones (plural pronoun)",
+    "segments": [
+      { "text": "one", "type": "root", "phon": "wʌn", "meaning": "一" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "oneself",
+    "valid": true,
+    "phonetic": "/wʌnˈself/",
+    "definition": "（自己）本身；亲自",
+    "definition_en": "one's own self",
+    "segments": [
+      { "text": "one", "type": "root", "phon": "wʌn", "meaning": "一；某人" },
+      { "text": "self", "type": "root", "phon": "self", "meaning": "自身" }
+    ]
+  },
+  {
+    "word": "only",
+    "valid": true,
+    "phonetic": "/ˈəʊnli/",
+    "definition": "仅仅；只有",
+    "definition_en": "and no one or nothing more",
+    "segments": [
+      { "text": "one", "type": "root", "phon": "əʊn", "meaning": "一；单独" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "open",
+    "valid": true,
+    "phonetic": "/ˈəʊpən/",
+    "definition": "打开；开着的",
+    "definition_en": "not closed; to make accessible",
+    "segments": [
+      { "text": "open", "type": "root", "phon": "ˈəʊpən", "meaning": "打开" }
+    ]
+  },
+  {
+    "word": "opened",
+    "valid": true,
+    "phonetic": "/ˈəʊpənd/",
+    "definition": "打开（过去式）",
+    "definition_en": "opened (past tense)",
+    "segments": [
+      { "text": "open", "type": "root", "phon": "ˈəʊpən", "meaning": "打开" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "opening",
+    "valid": true,
+    "phonetic": "/ˈəʊpənɪŋ/",
+    "definition": "开口；开放；开幕",
+    "definition_en": "an open space; the act of opening",
+    "segments": [
+      { "text": "open", "type": "root", "phon": "ˈəʊpən", "meaning": "打开" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "opens",
+    "valid": true,
+    "phonetic": "/ˈəʊpənz/",
+    "definition": "打开（第三人称单数）",
+    "definition_en": "opens (third person singular)",
+    "segments": [
+      { "text": "open", "type": "root", "phon": "ˈəʊpən", "meaning": "打开" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "operator",
+    "valid": true,
+    "phonetic": "/ˈɒpəreɪtə/",
+    "definition": "操作员；接线员",
+    "definition_en": "a person who operates equipment",
+    "segments": [
+      { "text": "operat", "type": "root", "phon": "ˈɒpəreɪt", "meaning": "操作；运转" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "执行者后缀（人）" }
+    ]
+  },
+  {
+    "word": "operators",
+    "valid": true,
+    "phonetic": "/ˈɒpəreɪtəz/",
+    "definition": "操作员（复数）",
+    "definition_en": "operators (plural)",
+    "segments": [
+      { "text": "operat", "type": "root", "phon": "ˈɒpəreɪt", "meaning": "操作；运转" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "执行者后缀（人）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "opposite",
+    "valid": true,
+    "phonetic": "/ˈɒpəzɪt/",
+    "definition": "相反的；对面的",
+    "definition_en": "facing or contrary to",
+    "segments": [
+      { "text": "op", "type": "prefix", "phon": "ɒ", "meaning": "向；对（ob- 的变体）" },
+      { "text": "posite", "type": "root", "phon": "pəzɪt", "meaning": "放置（源自 ponere）" }
+    ]
+  },
+  {
+    "word": "or",
+    "valid": true,
+    "phonetic": "/ɔː/",
+    "definition": "或者；否则",
+    "definition_en": "used to link alternatives",
+    "segments": [
+      { "text": "or", "type": "root", "phon": "ɔː", "meaning": "或者" }
+    ]
+  }
+]

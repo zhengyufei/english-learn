@@ -1,0 +1,359 @@
+[
+  {
+    "word": "limited",
+    "valid": true,
+    "phonetic": "/ˈlɪmɪtɪd/",
+    "definition": "有限的；受限制的",
+    "definition_en": "restricted in size, amount, or extent",
+    "segments": [
+      { "text": "limit", "type": "root", "phon": "ˈlɪmɪt", "meaning": "限制" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词/过去式后缀" }
+    ]
+  },
+  {
+    "word": "limits",
+    "valid": true,
+    "phonetic": "/ˈlɪmɪts/",
+    "definition": "限制；界限（复数）",
+    "definition_en": "boundaries or restrictions",
+    "segments": [
+      { "text": "limit", "type": "root", "phon": "ˈlɪmɪt", "meaning": "限制" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "liners",
+    "valid": true,
+    "phonetic": "/ˈlaɪnəz/",
+    "definition": "班轮；衬里物（复数）",
+    "definition_en": "large ships or things used as linings",
+    "segments": [
+      { "text": "line", "type": "root", "phon": "laɪn", "meaning": "线；航线" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表人或物的名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "lining",
+    "valid": true,
+    "phonetic": "/ˈlaɪnɪŋ/",
+    "definition": "衬里；内衬",
+    "definition_en": "a layer of material covering the inside surface",
+    "segments": [
+      { "text": "lin", "type": "root", "phon": "laɪn", "meaning": "线；衬" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "link",
+    "valid": true,
+    "phonetic": "/lɪŋk/",
+    "definition": "连接；环节；链接",
+    "definition_en": "a connection between things",
+    "segments": [
+      { "text": "link", "type": "root", "phon": "lɪŋk", "meaning": "连接" }
+    ]
+  },
+  {
+    "word": "linked",
+    "valid": true,
+    "phonetic": "/lɪŋkt/",
+    "definition": "连接的；相关联的",
+    "definition_en": "joined or connected",
+    "segments": [
+      { "text": "link", "type": "root", "phon": "lɪŋk", "meaning": "连接" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "links",
+    "valid": true,
+    "phonetic": "/lɪŋks/",
+    "definition": "连接；链接（复数）",
+    "definition_en": "connections between things",
+    "segments": [
+      { "text": "link", "type": "root", "phon": "lɪŋk", "meaning": "连接" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "listener",
+    "valid": true,
+    "phonetic": "/ˈlɪsənə/",
+    "definition": "听者；倾听者",
+    "definition_en": "a person who listens",
+    "segments": [
+      { "text": "listen", "type": "root", "phon": "ˈlɪsən", "meaning": "听" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表人的名词后缀" }
+    ]
+  },
+  {
+    "word": "listeners",
+    "valid": true,
+    "phonetic": "/ˈlɪsənəz/",
+    "definition": "听众；倾听者（复数）",
+    "definition_en": "people who listen",
+    "segments": [
+      { "text": "listen", "type": "root", "phon": "ˈlɪsən", "meaning": "听" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表人的名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "listeria",
+    "valid": true,
+    "phonetic": "/lɪˈstɪəriə/",
+    "definition": "李斯特菌",
+    "definition_en": "a type of bacteria that can cause food poisoning",
+    "segments": [
+      { "text": "listeria", "type": "root", "phon": "lɪˈstɪəriə", "meaning": "李斯特菌" }
+    ]
+  },
+  {
+    "word": "listing",
+    "valid": true,
+    "phonetic": "/ˈlɪstɪŋ/",
+    "definition": "列表；清单条目",
+    "definition_en": "an item or set of items in a list",
+    "segments": [
+      { "text": "list", "type": "root", "phon": "lɪst", "meaning": "列表；列出" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词后缀" }
+    ]
+  },
+  {
+    "word": "literally",
+    "valid": true,
+    "phonetic": "/ˈlɪtərəli/",
+    "definition": "字面上地；确实地",
+    "definition_en": "in a literal manner; exactly",
+    "segments": [
+      { "text": "liter", "type": "root", "phon": "ˈlɪtə", "meaning": "字母；文字" },
+      { "text": "al", "type": "suffix", "phon": "ər", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "əli", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "literary",
+    "valid": true,
+    "phonetic": "/ˈlɪtərəri/",
+    "definition": "文学的",
+    "definition_en": "relating to literature or writing",
+    "segments": [
+      { "text": "liter", "type": "root", "phon": "ˈlɪtə", "meaning": "字母；文字" },
+      { "text": "ary", "type": "suffix", "phon": "əri", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "littered",
+    "valid": true,
+    "phonetic": "/ˈlɪtəd/",
+    "definition": "乱丢杂物的；散落的",
+    "definition_en": "made untidy with scattered rubbish",
+    "segments": [
+      { "text": "litter", "type": "root", "phon": "ˈlɪtə", "meaning": "乱扔的垃圾；杂物" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "litters",
+    "valid": true,
+    "phonetic": "/ˈlɪtəz/",
+    "definition": "垃圾；一窝幼崽（复数）",
+    "definition_en": "rubbish; groups of newborn animals",
+    "segments": [
+      { "text": "litter", "type": "root", "phon": "ˈlɪtə", "meaning": "垃圾；一窝幼崽" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "livelihood",
+    "valid": true,
+    "phonetic": "/ˈlaɪvlihʊd/",
+    "definition": "生计；谋生手段",
+    "definition_en": "a means of securing the necessities of life",
+    "segments": [
+      { "text": "live", "type": "root", "phon": "laɪv", "meaning": "生活" },
+      { "text": "li", "type": "connector", "phon": "li", "meaning": "连接成分" },
+      { "text": "hood", "type": "suffix", "phon": "hʊd", "meaning": "表状态/身份的名词后缀" }
+    ]
+  },
+  {
+    "word": "lizard",
+    "valid": true,
+    "phonetic": "/ˈlɪzəd/",
+    "definition": "蜥蜴",
+    "definition_en": "a reptile with a long body and tail",
+    "segments": [
+      { "text": "lizard", "type": "root", "phon": "ˈlɪzəd", "meaning": "蜥蜴" }
+    ]
+  },
+  {
+    "word": "load",
+    "valid": true,
+    "phonetic": "/ləʊd/",
+    "definition": "负载；装载",
+    "definition_en": "a quantity carried; to put a load on",
+    "segments": [
+      { "text": "load", "type": "root", "phon": "ləʊd", "meaning": "负载；装载" }
+    ]
+  },
+  {
+    "word": "loaded",
+    "valid": true,
+    "phonetic": "/ˈləʊdɪd/",
+    "definition": "装载的；满载的",
+    "definition_en": "carrying or filled with a load",
+    "segments": [
+      { "text": "load", "type": "root", "phon": "ləʊd", "meaning": "负载；装载" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "loading",
+    "valid": true,
+    "phonetic": "/ˈləʊdɪŋ/",
+    "definition": "装载；加载",
+    "definition_en": "the act of putting a load on or in",
+    "segments": [
+      { "text": "load", "type": "root", "phon": "ləʊd", "meaning": "负载；装载" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词后缀" }
+    ]
+  },
+  {
+    "word": "loads",
+    "valid": true,
+    "phonetic": "/ləʊdz/",
+    "definition": "负载（复数）；大量",
+    "definition_en": "quantities carried; a lot",
+    "segments": [
+      { "text": "load", "type": "root", "phon": "ləʊd", "meaning": "负载；装载" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "loan",
+    "valid": true,
+    "phonetic": "/ləʊn/",
+    "definition": "贷款；借出",
+    "definition_en": "money lent that is expected to be paid back",
+    "segments": [
+      { "text": "loan", "type": "root", "phon": "ləʊn", "meaning": "贷款；借" }
+    ]
+  },
+  {
+    "word": "lobster",
+    "valid": true,
+    "phonetic": "/ˈlɒbstə/",
+    "definition": "龙虾",
+    "definition_en": "a large edible marine crustacean",
+    "segments": [
+      { "text": "lobster", "type": "root", "phon": "ˈlɒbstə", "meaning": "龙虾" }
+    ]
+  },
+  {
+    "word": "locally",
+    "valid": true,
+    "phonetic": "/ˈləʊkəli/",
+    "definition": "本地地；在当地",
+    "definition_en": "in a particular area or neighbourhood",
+    "segments": [
+      { "text": "loc", "type": "root", "phon": "ləʊk", "meaning": "地方" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "locating",
+    "valid": true,
+    "phonetic": "/ləʊˈkeɪtɪŋ/",
+    "definition": "定位；找出位置",
+    "definition_en": "finding the position of something",
+    "segments": [
+      { "text": "loc", "type": "root", "phon": "ləʊ", "meaning": "地方" },
+      { "text": "at", "type": "suffix", "phon": "keɪt", "meaning": "动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词后缀" }
+    ]
+  },
+  {
+    "word": "location",
+    "valid": true,
+    "phonetic": "/ləʊˈkeɪʃən/",
+    "definition": "位置；地点",
+    "definition_en": "a particular place or position",
+    "segments": [
+      { "text": "loc", "type": "root", "phon": "ləʊ", "meaning": "地方" },
+      { "text": "at", "type": "suffix", "phon": "keɪ", "meaning": "动词词干成分" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "lock",
+    "valid": true,
+    "phonetic": "/lɒk/",
+    "definition": "锁；锁上",
+    "definition_en": "a device for keeping something shut",
+    "segments": [
+      { "text": "lock", "type": "root", "phon": "lɒk", "meaning": "锁" }
+    ]
+  },
+  {
+    "word": "locks",
+    "valid": true,
+    "phonetic": "/lɒks/",
+    "definition": "锁（复数）；锁上",
+    "definition_en": "fastening devices; secures with a lock",
+    "segments": [
+      { "text": "lock", "type": "root", "phon": "lɒk", "meaning": "锁" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "lodge",
+    "valid": true,
+    "phonetic": "/lɒdʒ/",
+    "definition": "小屋；门房；投宿",
+    "definition_en": "a small house; to stay temporarily",
+    "segments": [
+      { "text": "lodge", "type": "root", "phon": "lɒdʒ", "meaning": "小屋；投宿" }
+    ]
+  },
+  {
+    "word": "lodged",
+    "valid": true,
+    "phonetic": "/lɒdʒd/",
+    "definition": "卡住的；投宿的；提交的",
+    "definition_en": "fixed firmly; stayed; formally submitted",
+    "segments": [
+      { "text": "lodge", "type": "root", "phon": "lɒdʒ", "meaning": "小屋；投宿；卡住" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "log",
+    "valid": true,
+    "phonetic": "/lɒg/",
+    "definition": "原木；日志；记录",
+    "definition_en": "a piece of tree trunk; a record of events",
+    "segments": [
+      { "text": "log", "type": "root", "phon": "lɒg", "meaning": "原木；日志" }
+    ]
+  },
+  {
+    "word": "logically",
+    "valid": true,
+    "phonetic": "/ˈlɒdʒɪkli/",
+    "definition": "合乎逻辑地",
+    "definition_en": "in a way that follows reason",
+    "segments": [
+      { "text": "log", "type": "root", "phon": "lɒdʒ", "meaning": "言说；理（逻辑）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "lon",
+    "valid": false,
+    "reason": "OCR fragment / not a standalone English word"
+  }
+]

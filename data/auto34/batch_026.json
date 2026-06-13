@@ -1,0 +1,365 @@
+[
+  {
+    "word": "dangers",
+    "valid": true,
+    "phonetic": "/ˈdeɪndʒəz/",
+    "definition": "危险（复数）",
+    "definition_en": "risks of harm (plural)",
+    "segments": [
+      { "text": "danger", "type": "root", "phon": "ˈdeɪndʒə", "meaning": "危险" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "dangle",
+    "valid": true,
+    "phonetic": "/ˈdæŋɡl/",
+    "definition": "悬荡；摇晃地垂着",
+    "definition_en": "to hang loosely and swing",
+    "segments": [
+      { "text": "dangle", "type": "root", "phon": "ˈdæŋɡl", "meaning": "悬荡" }
+    ]
+  },
+  {
+    "word": "dangling",
+    "valid": true,
+    "phonetic": "/ˈdæŋɡlɪŋ/",
+    "definition": "悬荡的；垂吊着",
+    "definition_en": "hanging loosely",
+    "segments": [
+      { "text": "dangl", "type": "root", "phon": "ˈdæŋɡl", "meaning": "悬荡" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "dare",
+    "valid": true,
+    "phonetic": "/deə/",
+    "definition": "敢；胆敢",
+    "definition_en": "to have the courage to do something",
+    "segments": [
+      { "text": "dare", "type": "root", "phon": "deə", "meaning": "敢" }
+    ]
+  },
+  {
+    "word": "dared",
+    "valid": true,
+    "phonetic": "/deəd/",
+    "definition": "敢（过去式）",
+    "definition_en": "had the courage to (past tense)",
+    "segments": [
+      { "text": "dare", "type": "root", "phon": "deə", "meaning": "敢" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "darken",
+    "valid": true,
+    "phonetic": "/ˈdɑːkən/",
+    "definition": "使变暗；变黑",
+    "definition_en": "to make or become dark",
+    "segments": [
+      { "text": "dark", "type": "root", "phon": "dɑːk", "meaning": "黑暗的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "使成为…（动词后缀）" }
+    ]
+  },
+  {
+    "word": "dash",
+    "valid": true,
+    "phonetic": "/dæʃ/",
+    "definition": "猛冲；急奔",
+    "definition_en": "to run quickly",
+    "segments": [
+      { "text": "dash", "type": "root", "phon": "dæʃ", "meaning": "猛冲" }
+    ]
+  },
+  {
+    "word": "dashboard",
+    "valid": true,
+    "phonetic": "/ˈdæʃbɔːd/",
+    "definition": "仪表板",
+    "definition_en": "instrument panel of a vehicle",
+    "segments": [
+      { "text": "dash", "type": "root", "phon": "dæʃ", "meaning": "猛冲（原指挡泥）" },
+      { "text": "board", "type": "root", "phon": "bɔːd", "meaning": "板" }
+    ]
+  },
+  {
+    "word": "data",
+    "valid": true,
+    "phonetic": "/ˈdeɪtə/",
+    "definition": "数据；资料",
+    "definition_en": "facts and information",
+    "segments": [
+      { "text": "data", "type": "root", "phon": "ˈdeɪtə", "meaning": "数据" }
+    ]
+  },
+  {
+    "word": "dated",
+    "valid": true,
+    "phonetic": "/ˈdeɪtɪd/",
+    "definition": "过时的；标有日期的",
+    "definition_en": "out of date; marked with a date",
+    "segments": [
+      { "text": "date", "type": "root", "phon": "deɪt", "meaning": "日期" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/形容词" }
+    ]
+  },
+  {
+    "word": "dating",
+    "valid": true,
+    "phonetic": "/ˈdeɪtɪŋ/",
+    "definition": "约会；测定年代",
+    "definition_en": "going on dates; determining the age of",
+    "segments": [
+      { "text": "dat", "type": "root", "phon": "deɪt", "meaning": "日期" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "dawn",
+    "valid": true,
+    "phonetic": "/dɔːn/",
+    "definition": "黎明；破晓",
+    "definition_en": "the first light of day",
+    "segments": [
+      { "text": "dawn", "type": "root", "phon": "dɔːn", "meaning": "黎明" }
+    ]
+  },
+  {
+    "word": "dawned",
+    "valid": true,
+    "phonetic": "/dɔːnd/",
+    "definition": "破晓；开始明白（过去式）",
+    "definition_en": "began to grow light; became clear (past tense)",
+    "segments": [
+      { "text": "dawn", "type": "root", "phon": "dɔːn", "meaning": "黎明" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "daylight",
+    "valid": true,
+    "phonetic": "/ˈdeɪlaɪt/",
+    "definition": "日光；白昼",
+    "definition_en": "the natural light of day",
+    "segments": [
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "白天" },
+      { "text": "light", "type": "root", "phon": "laɪt", "meaning": "光" }
+    ]
+  },
+  {
+    "word": "dazzle",
+    "valid": true,
+    "phonetic": "/ˈdæzl/",
+    "definition": "使目眩；使惊叹",
+    "definition_en": "to blind temporarily with bright light; to amaze",
+    "segments": [
+      { "text": "dazzle", "type": "root", "phon": "ˈdæzl", "meaning": "使目眩" }
+    ]
+  },
+  {
+    "word": "dealer",
+    "valid": true,
+    "phonetic": "/ˈdiːlə/",
+    "definition": "商人；经销商",
+    "definition_en": "a person who buys and sells goods",
+    "segments": [
+      { "text": "deal", "type": "root", "phon": "diːl", "meaning": "交易" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "…的人" }
+    ]
+  },
+  {
+    "word": "dealing",
+    "valid": true,
+    "phonetic": "/ˈdiːlɪŋ/",
+    "definition": "交易；处理",
+    "definition_en": "the act of doing business or handling",
+    "segments": [
+      { "text": "deal", "type": "root", "phon": "diːl", "meaning": "交易" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "deals",
+    "valid": true,
+    "phonetic": "/diːlz/",
+    "definition": "交易；处理（第三人称/复数）",
+    "definition_en": "transactions; handles (3rd person/plural)",
+    "segments": [
+      { "text": "deal", "type": "root", "phon": "diːl", "meaning": "交易" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "debit",
+    "valid": true,
+    "phonetic": "/ˈdebɪt/",
+    "definition": "借方；记入借方",
+    "definition_en": "a sum charged from an account",
+    "segments": [
+      { "text": "debit", "type": "root", "phon": "ˈdebɪt", "meaning": "借方/欠款" }
+    ]
+  },
+  {
+    "word": "debtor",
+    "valid": true,
+    "phonetic": "/ˈdetə/",
+    "definition": "债务人；欠债者",
+    "definition_en": "a person who owes money",
+    "segments": [
+      { "text": "debt", "type": "root", "phon": "det", "meaning": "债务" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "…的人" }
+    ]
+  },
+  {
+    "word": "debts",
+    "valid": true,
+    "phonetic": "/dets/",
+    "definition": "债务（复数）",
+    "definition_en": "sums of money owed (plural)",
+    "segments": [
+      { "text": "debt", "type": "root", "phon": "det", "meaning": "债务" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "decade",
+    "valid": true,
+    "phonetic": "/ˈdekeɪd/",
+    "definition": "十年",
+    "definition_en": "a period of ten years",
+    "segments": [
+      { "text": "dec", "type": "root", "phon": "dek", "meaning": "十" },
+      { "text": "ade", "type": "suffix", "phon": "eɪd", "meaning": "构成名词（一组/一段）" }
+    ]
+  },
+  {
+    "word": "decay",
+    "valid": true,
+    "phonetic": "/dɪˈkeɪ/",
+    "definition": "腐烂；衰败",
+    "definition_en": "to rot or decline",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下/脱离" },
+      { "text": "cay", "type": "root", "phon": "ˈkeɪ", "meaning": "落下（来自cad=落）" }
+    ]
+  },
+  {
+    "word": "deceiving",
+    "valid": true,
+    "phonetic": "/dɪˈsiːvɪŋ/",
+    "definition": "欺骗（进行式）",
+    "definition_en": "deluding or misleading",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "脱离/远离" },
+      { "text": "ceiv", "type": "root", "phon": "ˈsiːv", "meaning": "取/抓（来自cap=拿）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "deception",
+    "valid": true,
+    "phonetic": "/dɪˈsepʃn/",
+    "definition": "欺骗；骗局",
+    "definition_en": "the act of deceiving",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "脱离/远离" },
+      { "text": "cept", "type": "root", "phon": "ˈsep", "meaning": "取/抓（来自cap=拿）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "构成名词" }
+    ]
+  },
+  {
+    "word": "decides",
+    "valid": true,
+    "phonetic": "/dɪˈsaɪdz/",
+    "definition": "决定（第三人称单数）",
+    "definition_en": "makes a decision (3rd person singular)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "彻底/离开" },
+      { "text": "cid", "type": "root", "phon": "ˈsaɪd", "meaning": "切/砍（来自cid=切）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "decisions",
+    "valid": true,
+    "phonetic": "/dɪˈsɪʒnz/",
+    "definition": "决定；决心（复数）",
+    "definition_en": "choices or conclusions (plural)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "彻底/离开" },
+      { "text": "cis", "type": "root", "phon": "ˈsɪ", "meaning": "切/砍（来自cid=切）" },
+      { "text": "ion", "type": "suffix", "phon": "ʒn", "meaning": "构成名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "decisively",
+    "valid": true,
+    "phonetic": "/dɪˈsaɪsɪvli/",
+    "definition": "果断地；决定性地",
+    "definition_en": "in a decisive manner",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "彻底/离开" },
+      { "text": "cis", "type": "root", "phon": "ˈsaɪs", "meaning": "切/砍（来自cid=切）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "构成形容词（有…性质的）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "构成副词" }
+    ]
+  },
+  {
+    "word": "deck",
+    "valid": true,
+    "phonetic": "/dek/",
+    "definition": "甲板",
+    "definition_en": "the floor of a ship",
+    "segments": [
+      { "text": "deck", "type": "root", "phon": "dek", "meaning": "甲板" }
+    ]
+  },
+  {
+    "word": "decks",
+    "valid": true,
+    "phonetic": "/deks/",
+    "definition": "甲板（复数）",
+    "definition_en": "floors of a ship (plural)",
+    "segments": [
+      { "text": "deck", "type": "root", "phon": "dek", "meaning": "甲板" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "declare",
+    "valid": true,
+    "phonetic": "/dɪˈkleə/",
+    "definition": "宣布；声明",
+    "definition_en": "to announce officially",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "彻底/加强" },
+      { "text": "clare", "type": "root", "phon": "ˈkleə", "meaning": "使清楚（来自clar=清楚）" }
+    ]
+  },
+  {
+    "word": "decline",
+    "valid": true,
+    "phonetic": "/dɪˈklaɪn/",
+    "definition": "下降；衰退；婉拒",
+    "definition_en": "to decrease or refuse politely",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下/离开" },
+      { "text": "cline", "type": "root", "phon": "ˈklaɪn", "meaning": "倾斜（来自clin=倾）" }
+    ]
+  },
+  {
+    "word": "decompose",
+    "valid": true,
+    "phonetic": "/ˌdiːkəmˈpəʊz/",
+    "definition": "分解；腐烂",
+    "definition_en": "to break down or rot",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "ˌdiː", "meaning": "去除/反向" },
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "共同/一起" },
+      { "text": "pose", "type": "root", "phon": "ˈpəʊz", "meaning": "放置（来自pon/pos=放）" }
+    ]
+  }
+]

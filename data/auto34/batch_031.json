@@ -1,0 +1,395 @@
+[
+  {
+    "word": "disinherited",
+    "valid": true,
+    "phonetic": "/ˌdɪsɪnˈherɪtɪd/",
+    "definition": "剥夺了继承权的",
+    "definition_en": "deprived of an inheritance",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、剥夺" },
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入、使" },
+      { "text": "herit", "type": "root", "phon": "herɪt", "meaning": "继承" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词、形容词" }
+    ]
+  },
+  {
+    "word": "disliked",
+    "valid": true,
+    "phonetic": "/dɪsˈlaɪkt/",
+    "definition": "不喜欢（过去式）",
+    "definition_en": "did not like",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、不" },
+      { "text": "lik", "type": "root", "phon": "laɪk", "meaning": "喜欢" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "dislikes",
+    "valid": true,
+    "phonetic": "/dɪsˈlaɪks/",
+    "definition": "厌恶；不喜欢（第三人称单数/复数）",
+    "definition_en": "feelings of aversion; does not like",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、不" },
+      { "text": "like", "type": "root", "phon": "laɪk", "meaning": "喜欢" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "dislocate",
+    "valid": true,
+    "phonetic": "/ˈdɪsləkeɪt/",
+    "definition": "使脱臼；使错位",
+    "definition_en": "to put out of place; to disrupt",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "分离、离开" },
+      { "text": "loc", "type": "root", "phon": "ləʊ", "meaning": "位置、地方" },
+      { "text": "ate", "type": "suffix", "phon": "keɪt", "meaning": "动词后缀" }
+    ]
+  },
+  {
+    "word": "dislocated",
+    "valid": true,
+    "phonetic": "/ˈdɪsləkeɪtɪd/",
+    "definition": "脱臼的；错位的",
+    "definition_en": "put out of place",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "分离、离开" },
+      { "text": "loc", "type": "root", "phon": "ləʊ", "meaning": "位置、地方" },
+      { "text": "at", "type": "suffix", "phon": "keɪt", "meaning": "动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词、形容词" }
+    ]
+  },
+  {
+    "word": "disloyalty",
+    "valid": true,
+    "phonetic": "/dɪsˈlɔɪəlti/",
+    "definition": "不忠；背叛",
+    "definition_en": "lack of loyalty",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、不" },
+      { "text": "loyal", "type": "root", "phon": "lɔɪəl", "meaning": "忠诚的" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "名词后缀（性质）" }
+    ]
+  },
+  {
+    "word": "dismantle",
+    "valid": true,
+    "phonetic": "/dɪsˈmæntl/",
+    "definition": "拆除；拆卸",
+    "definition_en": "to take apart",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "去除、相反" },
+      { "text": "mantle", "type": "root", "phon": "mæntl", "meaning": "覆盖、外衣" }
+    ]
+  },
+  {
+    "word": "dismantling",
+    "valid": true,
+    "phonetic": "/dɪsˈmæntlɪŋ/",
+    "definition": "拆除；拆卸（进行时）",
+    "definition_en": "taking apart",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "去除、相反" },
+      { "text": "mantl", "type": "root", "phon": "mæntl", "meaning": "覆盖、外衣" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词、动名词" }
+    ]
+  },
+  {
+    "word": "dismissal",
+    "valid": true,
+    "phonetic": "/dɪsˈmɪsl/",
+    "definition": "解雇；驳回",
+    "definition_en": "the act of dismissing",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "离开、分开" },
+      { "text": "miss", "type": "root", "phon": "mɪs", "meaning": "送、放" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "名词后缀（动作）" }
+    ]
+  },
+  {
+    "word": "disobeyed",
+    "valid": true,
+    "phonetic": "/ˌdɪsəˈbeɪd/",
+    "definition": "违抗；不服从（过去式）",
+    "definition_en": "did not obey",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、不" },
+      { "text": "obey", "type": "root", "phon": "əˈbeɪ", "meaning": "服从" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "disordered",
+    "valid": true,
+    "phonetic": "/dɪsˈɔːdəd/",
+    "definition": "混乱的；杂乱的",
+    "definition_en": "in a state of disorder",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、相反" },
+      { "text": "order", "type": "root", "phon": "ɔːdə", "meaning": "秩序" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词、形容词" }
+    ]
+  },
+  {
+    "word": "disorders",
+    "valid": true,
+    "phonetic": "/dɪsˈɔːdəz/",
+    "definition": "失调；混乱；疾病（复数）",
+    "definition_en": "states of confusion; ailments",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、相反" },
+      { "text": "order", "type": "root", "phon": "ɔːdə", "meaning": "秩序" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "dispatched",
+    "valid": true,
+    "phonetic": "/dɪsˈpætʃt/",
+    "definition": "派遣；发送（过去式）",
+    "definition_en": "sent off",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "分开、离开" },
+      { "text": "patch", "type": "root", "phon": "pætʃ", "meaning": "脚、步（引申为送出）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "dispel",
+    "valid": true,
+    "phonetic": "/dɪˈspel/",
+    "definition": "驱散；消除",
+    "definition_en": "to drive away",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开、散开" },
+      { "text": "pel", "type": "root", "phon": "spel", "meaning": "推、驱" }
+    ]
+  },
+  {
+    "word": "dispelling",
+    "valid": true,
+    "phonetic": "/dɪˈspelɪŋ/",
+    "definition": "驱散；消除（进行时）",
+    "definition_en": "driving away",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开、散开" },
+      { "text": "pell", "type": "root", "phon": "spel", "meaning": "推、驱" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "displaces",
+    "valid": true,
+    "phonetic": "/dɪsˈpleɪsɪz/",
+    "definition": "取代；使移位（第三人称单数）",
+    "definition_en": "takes the place of; moves out of position",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "离开、移开" },
+      { "text": "place", "type": "root", "phon": "pleɪs", "meaning": "位置、地方" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "displayed",
+    "valid": true,
+    "phonetic": "/dɪsˈpleɪd/",
+    "definition": "展示；显示（过去式）",
+    "definition_en": "showed; exhibited",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "展开、分开" },
+      { "text": "play", "type": "root", "phon": " spleɪ", "meaning": "折叠（引申为展开）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "disposal",
+    "valid": true,
+    "phonetic": "/dɪˈspəʊzl/",
+    "definition": "处理；处置",
+    "definition_en": "the act of getting rid of something",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开、离开" },
+      { "text": "pos", "type": "root", "phon": "spəʊz", "meaning": "放置" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "名词后缀（动作）" }
+    ]
+  },
+  {
+    "word": "disposing",
+    "valid": true,
+    "phonetic": "/dɪˈspəʊzɪŋ/",
+    "definition": "处理；处置（进行时）",
+    "definition_en": "getting rid of",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开、离开" },
+      { "text": "pos", "type": "root", "phon": "spəʊz", "meaning": "放置" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "disputing",
+    "valid": true,
+    "phonetic": "/dɪˈspjuːtɪŋ/",
+    "definition": "争论；争辩（进行时）",
+    "definition_en": "arguing about",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开、相反" },
+      { "text": "put", "type": "root", "phon": "spjuːt", "meaning": "思考、计算" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "disregard",
+    "valid": true,
+    "phonetic": "/ˌdɪsrɪˈɡɑːd/",
+    "definition": "忽视；不顾",
+    "definition_en": "to pay no attention to",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、不" },
+      { "text": "regard", "type": "root", "phon": "rɪˈɡɑːd", "meaning": "注意、关注" }
+    ]
+  },
+  {
+    "word": "disregarding",
+    "valid": true,
+    "phonetic": "/ˌdɪsrɪˈɡɑːdɪŋ/",
+    "definition": "忽视；不顾（进行时）",
+    "definition_en": "paying no attention to",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、不" },
+      { "text": "regard", "type": "root", "phon": "rɪˈɡɑːd", "meaning": "注意、关注" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "disrepair",
+    "valid": true,
+    "phonetic": "/ˌdɪsrɪˈpeə/",
+    "definition": "失修；破败",
+    "definition_en": "a state of bad condition from neglect",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、相反" },
+      { "text": "repair", "type": "root", "phon": "rɪˈpeə", "meaning": "修理" }
+    ]
+  },
+  {
+    "word": "distasteful",
+    "valid": true,
+    "phonetic": "/dɪsˈteɪstfl/",
+    "definition": "令人厌恶的；讨厌的",
+    "definition_en": "unpleasant; offensive",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪs", "meaning": "否定、相反" },
+      { "text": "taste", "type": "root", "phon": "teɪst", "meaning": "品味、味道" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "充满……的" }
+    ]
+  },
+  {
+    "word": "distinction",
+    "valid": true,
+    "phonetic": "/dɪˈstɪŋkʃn/",
+    "definition": "区别；卓越",
+    "definition_en": "a difference; excellence",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开" },
+      { "text": "tinct", "type": "root", "phon": "stɪŋkt", "meaning": "刺、区分" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "distinctions",
+    "valid": true,
+    "phonetic": "/dɪˈstɪŋkʃnz/",
+    "definition": "区别；差异（复数）",
+    "definition_en": "differences",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开" },
+      { "text": "tinct", "type": "root", "phon": "stɪŋkt", "meaning": "刺、区分" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "distinguish",
+    "valid": true,
+    "phonetic": "/dɪˈstɪŋɡwɪʃ/",
+    "definition": "区分；辨别",
+    "definition_en": "to tell apart",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开" },
+      { "text": "tinguish", "type": "root", "phon": "stɪŋɡwɪʃ", "meaning": "刺、区分" }
+    ]
+  },
+  {
+    "word": "distinguished",
+    "valid": true,
+    "phonetic": "/dɪˈstɪŋɡwɪʃt/",
+    "definition": "杰出的；著名的",
+    "definition_en": "eminent; notable",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开" },
+      { "text": "tinguish", "type": "root", "phon": "stɪŋɡwɪʃ", "meaning": "刺、区分" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去分词、形容词" }
+    ]
+  },
+  {
+    "word": "distinguishes",
+    "valid": true,
+    "phonetic": "/dɪˈstɪŋɡwɪʃɪz/",
+    "definition": "区分；辨别（第三人称单数）",
+    "definition_en": "tells apart",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开" },
+      { "text": "tinguish", "type": "root", "phon": "stɪŋɡwɪʃ", "meaning": "刺、区分" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "distort",
+    "valid": true,
+    "phonetic": "/dɪˈstɔːt/",
+    "definition": "扭曲；歪曲",
+    "definition_en": "to twist out of shape",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开、相反" },
+      { "text": "tort", "type": "root", "phon": "stɔːt", "meaning": "扭、转" }
+    ]
+  },
+  {
+    "word": "distractions",
+    "valid": true,
+    "phonetic": "/dɪˈstrækʃnz/",
+    "definition": "分心的事物；娱乐（复数）",
+    "definition_en": "things that divert attention",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开、离开" },
+      { "text": "tract", "type": "root", "phon": "strækt", "meaning": "拉、拽" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "distress",
+    "valid": true,
+    "phonetic": "/dɪˈstres/",
+    "definition": "痛苦；忧虑；危难",
+    "definition_en": "great suffering or anxiety",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开、加强" },
+      { "text": "stress", "type": "root", "phon": "stres", "meaning": "拉紧、压力" }
+    ]
+  },
+  {
+    "word": "distressed",
+    "valid": true,
+    "phonetic": "/dɪˈstrest/",
+    "definition": "痛苦的；忧虑的",
+    "definition_en": "suffering anxiety or pain",
+    "segments": [
+      { "text": "dis", "type": "prefix", "phon": "dɪ", "meaning": "分开、加强" },
+      { "text": "stress", "type": "root", "phon": "stres", "meaning": "拉紧、压力" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去分词、形容词" }
+    ]
+  }
+]

@@ -1,0 +1,393 @@
+[
+  {
+    "word": "illustrates",
+    "valid": true,
+    "phonetic": "/ˈɪləstreɪts/",
+    "definition": "说明；阐明（第三人称单数）",
+    "definition_en": "explains or makes clear (third person singular)",
+    "segments": [
+      { "text": "il", "type": "prefix", "phon": "ɪ", "meaning": "在…之上（in-的变体）" },
+      { "text": "lustr", "type": "root", "phon": "ləstr", "meaning": "照亮、光" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "使…动词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "illustrating",
+    "valid": true,
+    "phonetic": "/ˈɪləstreɪtɪŋ/",
+    "definition": "说明；阐明（现在分词）",
+    "definition_en": "explaining or making clear (present participle)",
+    "segments": [
+      { "text": "il", "type": "prefix", "phon": "ɪ", "meaning": "在…之上（in-的变体）" },
+      { "text": "lustr", "type": "root", "phon": "ləstr", "meaning": "照亮、光" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "使…动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "illustration",
+    "valid": true,
+    "phonetic": "/ˌɪləˈstreɪʃn/",
+    "definition": "插图；说明；例证",
+    "definition_en": "a picture or example that explains something",
+    "segments": [
+      { "text": "il", "type": "prefix", "phon": "ɪ", "meaning": "在…之上（in-的变体）" },
+      { "text": "lustr", "type": "root", "phon": "lə", "meaning": "照亮、光" },
+      { "text": "ation", "type": "suffix", "phon": "ˈstreɪʃn", "meaning": "名词后缀（行为、结果）" }
+    ]
+  },
+  {
+    "word": "image",
+    "valid": true,
+    "phonetic": "/ˈɪmɪdʒ/",
+    "definition": "形象；图像；影像",
+    "definition_en": "a picture or representation",
+    "segments": [
+      { "text": "image", "type": "root", "phon": "ˈɪmɪdʒ", "meaning": "形象、图像" }
+    ]
+  },
+  {
+    "word": "images",
+    "valid": true,
+    "phonetic": "/ˈɪmɪdʒɪz/",
+    "definition": "形象；图像（复数）",
+    "definition_en": "pictures or representations (plural)",
+    "segments": [
+      { "text": "image", "type": "root", "phon": "ˈɪmɪdʒ", "meaning": "形象、图像" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "imaginable",
+    "valid": true,
+    "phonetic": "/ɪˈmædʒɪnəbl/",
+    "definition": "可想象的；想得到的",
+    "definition_en": "able to be imagined",
+    "segments": [
+      { "text": "imagin", "type": "root", "phon": "ɪˈmædʒɪn", "meaning": "想象" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "imaginations",
+    "valid": true,
+    "phonetic": "/ɪˌmædʒɪˈneɪʃnz/",
+    "definition": "想象力；想象（复数）",
+    "definition_en": "the abilities to form mental images (plural)",
+    "segments": [
+      { "text": "imagin", "type": "root", "phon": "ɪˌmædʒɪ", "meaning": "想象" },
+      { "text": "ation", "type": "suffix", "phon": "ˈneɪʃn", "meaning": "名词后缀（行为、能力）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "imaginative",
+    "valid": true,
+    "phonetic": "/ɪˈmædʒɪnətɪv/",
+    "definition": "富有想象力的；有创意的",
+    "definition_en": "having or showing creativity and imagination",
+    "segments": [
+      { "text": "imagin", "type": "root", "phon": "ɪˈmædʒɪn", "meaning": "想象" },
+      { "text": "ative", "type": "suffix", "phon": "ətɪv", "meaning": "具有…性质的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "imagined",
+    "valid": true,
+    "phonetic": "/ɪˈmædʒɪnd/",
+    "definition": "想象；设想（过去式/过去分词）",
+    "definition_en": "formed a mental image of (past tense)",
+    "segments": [
+      { "text": "imagin", "type": "root", "phon": "ɪˈmædʒɪn", "meaning": "想象" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "immaculate",
+    "valid": true,
+    "phonetic": "/ɪˈmækjələt/",
+    "definition": "洁净的；无瑕疵的",
+    "definition_en": "perfectly clean or free from flaws",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪ", "meaning": "无、非（否定）" },
+      { "text": "macul", "type": "root", "phon": "ˈmækjə", "meaning": "斑点、污点" },
+      { "text": "ate", "type": "suffix", "phon": "lət", "meaning": "具有…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "immediate",
+    "valid": true,
+    "phonetic": "/ɪˈmiːdiət/",
+    "definition": "立即的；直接的",
+    "definition_en": "happening at once; direct",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪ", "meaning": "不、无（否定）" },
+      { "text": "medi", "type": "root", "phon": "ˈmiːdi", "meaning": "中间" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "immensity",
+    "valid": true,
+    "phonetic": "/ɪˈmensəti/",
+    "definition": "广大；巨大；无限",
+    "definition_en": "great size or extent",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪ", "meaning": "不、无（否定）" },
+      { "text": "mens", "type": "root", "phon": "ˈmens", "meaning": "测量" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀（性质、状态）" }
+    ]
+  },
+  {
+    "word": "immolation",
+    "valid": true,
+    "phonetic": "/ˌɪməˈleɪʃn/",
+    "definition": "（作为祭品的）焚烧、献祭",
+    "definition_en": "the act of killing or offering as a sacrifice",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪ", "meaning": "在…之上（in-的变体）" },
+      { "text": "mol", "type": "root", "phon": "mə", "meaning": "祭祀用的谷粉、献祭" },
+      { "text": "ation", "type": "suffix", "phon": "ˈleɪʃn", "meaning": "名词后缀（行为、结果）" }
+    ]
+  },
+  {
+    "word": "immortal",
+    "valid": true,
+    "phonetic": "/ɪˈmɔːtl/",
+    "definition": "不朽的；不死的",
+    "definition_en": "living forever; never dying",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪ", "meaning": "不、非（否定）" },
+      { "text": "mort", "type": "root", "phon": "ˈmɔːt", "meaning": "死亡" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "impact",
+    "valid": true,
+    "phonetic": "/ˈɪmpækt/",
+    "definition": "影响；冲击；撞击",
+    "definition_en": "a strong effect or collision",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内（in-的变体）" },
+      { "text": "pact", "type": "root", "phon": "pækt", "meaning": "压紧、固定" }
+    ]
+  },
+  {
+    "word": "impartial",
+    "valid": true,
+    "phonetic": "/ɪmˈpɑːʃl/",
+    "definition": "公正的；不偏不倚的",
+    "definition_en": "fair and not favoring one side",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "不、非（否定）" },
+      { "text": "parti", "type": "root", "phon": "ˈpɑːʃ", "meaning": "部分、偏袒" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "impending",
+    "valid": true,
+    "phonetic": "/ɪmˈpendɪŋ/",
+    "definition": "即将发生的；逼近的",
+    "definition_en": "about to happen; imminent",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "在…之上（in-的变体）" },
+      { "text": "pend", "type": "root", "phon": "ˈpend", "meaning": "悬挂、垂悬" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "imperceptible",
+    "valid": true,
+    "phonetic": "/ˌɪmpəˈseptəbl/",
+    "definition": "感觉不到的；细微的",
+    "definition_en": "too small or slight to be perceived",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ˌɪm", "meaning": "不、非（否定）" },
+      { "text": "per", "type": "prefix", "phon": "pə", "meaning": "彻底、贯穿" },
+      { "text": "cept", "type": "root", "phon": "ˈsept", "meaning": "抓取、接受" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "可…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "imperial",
+    "valid": true,
+    "phonetic": "/ɪmˈpɪəriəl/",
+    "definition": "帝国的；皇帝的",
+    "definition_en": "relating to an empire or emperor",
+    "segments": [
+      { "text": "imperi", "type": "root", "phon": "ɪmˈpɪəri", "meaning": "帝国、命令" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "impersonal",
+    "valid": true,
+    "phonetic": "/ɪmˈpɜːsənl/",
+    "definition": "非个人的；冷淡的",
+    "definition_en": "not personal; lacking warmth",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "不、非（否定）" },
+      { "text": "person", "type": "root", "phon": "ˈpɜːsən", "meaning": "人、个人" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "implications",
+    "valid": true,
+    "phonetic": "/ˌɪmplɪˈkeɪʃnz/",
+    "definition": "含意；暗示；牵连（复数）",
+    "definition_en": "things suggested or involved (plural)",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ˌɪm", "meaning": "向内（in-的变体）" },
+      { "text": "plic", "type": "root", "phon": "plɪ", "meaning": "折叠、缠绕" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃn", "meaning": "名词后缀（行为、结果）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "implies",
+    "valid": true,
+    "phonetic": "/ɪmˈplaɪz/",
+    "definition": "暗示；意味着（第三人称单数）",
+    "definition_en": "suggests or means (third person singular)",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内（in-的变体）" },
+      { "text": "pli", "type": "root", "phon": "ˈplaɪ", "meaning": "折叠、缠绕" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "impolite",
+    "valid": true,
+    "phonetic": "/ˌɪmpəˈlaɪt/",
+    "definition": "不礼貌的；粗鲁的",
+    "definition_en": "not polite; rude",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ˌɪm", "meaning": "不、非（否定）" },
+      { "text": "polite", "type": "root", "phon": "pəˈlaɪt", "meaning": "有礼貌的、文雅的" }
+    ]
+  },
+  {
+    "word": "imposing",
+    "valid": true,
+    "phonetic": "/ɪmˈpəʊzɪŋ/",
+    "definition": "壮观的；令人印象深刻的",
+    "definition_en": "grand and impressive",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "在…之上（in-的变体）" },
+      { "text": "pos", "type": "root", "phon": "ˈpəʊz", "meaning": "放置" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "imposition",
+    "valid": true,
+    "phonetic": "/ˌɪmpəˈzɪʃn/",
+    "definition": "强加；征收；麻烦",
+    "definition_en": "the act of forcing something on someone",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ˌɪm", "meaning": "在…之上（in-的变体）" },
+      { "text": "pos", "type": "root", "phon": "pə", "meaning": "放置" },
+      { "text": "ition", "type": "suffix", "phon": "ˈzɪʃn", "meaning": "名词后缀（行为、结果）" }
+    ]
+  },
+  {
+    "word": "impossibilities",
+    "valid": true,
+    "phonetic": "/ɪmˌpɒsəˈbɪlətiz/",
+    "definition": "不可能的事（复数）",
+    "definition_en": "things that cannot happen (plural)",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "不、非（否定）" },
+      { "text": "poss", "type": "root", "phon": "ˌpɒs", "meaning": "能够" },
+      { "text": "ibil", "type": "suffix", "phon": "əˈbɪl", "meaning": "可…性（形容词后缀变体）" },
+      { "text": "ity", "type": "suffix", "phon": "ət", "meaning": "名词后缀（性质、状态）" },
+      { "text": "es", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "impoverished",
+    "valid": true,
+    "phonetic": "/ɪmˈpɒvərɪʃt/",
+    "definition": "贫困的；枯竭的",
+    "definition_en": "made very poor or depleted",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "使…（向内、使成为）" },
+      { "text": "pover", "type": "root", "phon": "ˈpɒvə", "meaning": "贫穷" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "使…动词后缀" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "impress",
+    "valid": true,
+    "phonetic": "/ɪmˈpres/",
+    "definition": "给…留下深刻印象；压印",
+    "definition_en": "to make a strong effect on someone",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内、在…之上（in-的变体）" },
+      { "text": "press", "type": "root", "phon": "ˈpres", "meaning": "压、按" }
+    ]
+  },
+  {
+    "word": "impressed",
+    "valid": true,
+    "phonetic": "/ɪmˈprest/",
+    "definition": "留下深刻印象（过去式/过去分词）",
+    "definition_en": "made a strong impression on (past tense)",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内、在…之上（in-的变体）" },
+      { "text": "press", "type": "root", "phon": "ˈpres", "meaning": "压、按" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "impressive",
+    "valid": true,
+    "phonetic": "/ɪmˈpresɪv/",
+    "definition": "令人印象深刻的；感人的",
+    "definition_en": "making a strong positive impression",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内、在…之上（in-的变体）" },
+      { "text": "press", "type": "root", "phon": "ˈpres", "meaning": "压、按" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "具有…性质的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "imprint",
+    "valid": true,
+    "phonetic": "/ɪmˈprɪnt/",
+    "definition": "压印；留下痕迹；铭刻",
+    "definition_en": "to press or stamp a mark onto something",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内、在…之上（in-的变体）" },
+      { "text": "print", "type": "root", "phon": "ˈprɪnt", "meaning": "印、印刷" }
+    ]
+  },
+  {
+    "word": "imprison",
+    "valid": true,
+    "phonetic": "/ɪmˈprɪzn/",
+    "definition": "监禁；关押",
+    "definition_en": "to put or keep in prison",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "进入、使处于（in-的变体）" },
+      { "text": "prison", "type": "root", "phon": "ˈprɪzn", "meaning": "监狱" }
+    ]
+  },
+  {
+    "word": "imprisoned",
+    "valid": true,
+    "phonetic": "/ɪmˈprɪznd/",
+    "definition": "监禁；关押（过去式/过去分词）",
+    "definition_en": "put or kept in prison (past tense)",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "进入、使处于（in-的变体）" },
+      { "text": "prison", "type": "root", "phon": "ˈprɪzn", "meaning": "监狱" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

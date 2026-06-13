@@ -1,0 +1,402 @@
+[
+  {
+    "word": "consulted",
+    "valid": true,
+    "phonetic": "/kənˈsʌltɪd/",
+    "definition": "咨询；商议（过去式）",
+    "definition_en": "sought advice or information from",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "sult", "type": "root", "phon": "sʌlt", "meaning": "商议；考虑" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "consulting",
+    "valid": true,
+    "phonetic": "/kənˈsʌltɪŋ/",
+    "definition": "咨询的；顾问的",
+    "definition_en": "providing professional advice",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "sult", "type": "root", "phon": "sʌlt", "meaning": "商议；考虑" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词；动名词" }
+    ]
+  },
+  {
+    "word": "consumer",
+    "valid": true,
+    "phonetic": "/kənˈsjuːmə/",
+    "definition": "消费者",
+    "definition_en": "a person who buys goods or services",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "完全地；彻底" },
+      { "text": "sum", "type": "root", "phon": "sjuːm", "meaning": "取用；消耗" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" }
+    ]
+  },
+  {
+    "word": "consumers",
+    "valid": true,
+    "phonetic": "/kənˈsjuːməz/",
+    "definition": "消费者（复数）",
+    "definition_en": "people who buy goods or services",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "完全地；彻底" },
+      { "text": "sum", "type": "root", "phon": "sjuːm", "meaning": "取用；消耗" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "consuming",
+    "valid": true,
+    "phonetic": "/kənˈsjuːmɪŋ/",
+    "definition": "消耗的；强烈的",
+    "definition_en": "using up; engrossing",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "完全地；彻底" },
+      { "text": "sum", "type": "root", "phon": "sjuːm", "meaning": "取用；消耗" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词；动名词" }
+    ]
+  },
+  {
+    "word": "contact",
+    "valid": true,
+    "phonetic": "/ˈkɒntækt/",
+    "definition": "接触；联系",
+    "definition_en": "the state of touching or communicating",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "tact", "type": "root", "phon": "tækt", "meaning": "触碰" }
+    ]
+  },
+  {
+    "word": "container",
+    "valid": true,
+    "phonetic": "/kənˈteɪnə/",
+    "definition": "容器；集装箱",
+    "definition_en": "an object for holding things",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tain", "type": "root", "phon": "teɪn", "meaning": "持有；保持" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的物/人" }
+    ]
+  },
+  {
+    "word": "containment",
+    "valid": true,
+    "phonetic": "/kənˈteɪnmənt/",
+    "definition": "遏制；控制",
+    "definition_en": "the action of keeping something under control",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tain", "type": "root", "phon": "teɪn", "meaning": "持有；保持" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀（行为/状态）" }
+    ]
+  },
+  {
+    "word": "contaminate",
+    "valid": true,
+    "phonetic": "/kənˈtæmɪneɪt/",
+    "definition": "污染；弄脏",
+    "definition_en": "to make impure by contact",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tamin", "type": "root", "phon": "tæmɪn", "meaning": "接触；污染" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀（使……）" }
+    ]
+  },
+  {
+    "word": "contamination",
+    "valid": true,
+    "phonetic": "/kənˌtæmɪˈneɪʃən/",
+    "definition": "污染",
+    "definition_en": "the state of being made impure",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tamin", "type": "root", "phon": "tæmɪ", "meaning": "接触；污染" },
+      { "text": "ation", "type": "suffix", "phon": "ˈneɪʃən", "meaning": "名词后缀（行为/状态）" }
+    ]
+  },
+  {
+    "word": "contemporaries",
+    "valid": true,
+    "phonetic": "/kənˈtempərəriz/",
+    "definition": "同代人；同时期的人",
+    "definition_en": "people living at the same time",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tempor", "type": "root", "phon": "tempər", "meaning": "时间；时期" },
+      { "text": "ar", "type": "suffix", "phon": "ər", "meaning": "形容词/名词后缀" },
+      { "text": "ies", "type": "suffix", "phon": "iz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "contemporary",
+    "valid": true,
+    "phonetic": "/kənˈtempərəri/",
+    "definition": "当代的；同时期的",
+    "definition_en": "belonging to the present time",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tempor", "type": "root", "phon": "tempər", "meaning": "时间；时期" },
+      { "text": "ary", "type": "suffix", "phon": "əri", "meaning": "形容词后缀（与……有关的）" }
+    ]
+  },
+  {
+    "word": "contempt",
+    "valid": true,
+    "phonetic": "/kənˈtempt/",
+    "definition": "轻蔑；蔑视",
+    "definition_en": "the feeling that someone is worthless",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "完全地；彻底" },
+      { "text": "tempt", "type": "root", "phon": "tempt", "meaning": "轻视；蔑视" }
+    ]
+  },
+  {
+    "word": "contented",
+    "valid": true,
+    "phonetic": "/kənˈtentɪd/",
+    "definition": "满足的；满意的",
+    "definition_en": "happy and satisfied",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "完全地；彻底" },
+      { "text": "tent", "type": "root", "phon": "tent", "meaning": "持有；保持" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词后缀（……的）" }
+    ]
+  },
+  {
+    "word": "contention",
+    "valid": true,
+    "phonetic": "/kənˈtenʃən/",
+    "definition": "争论；论点",
+    "definition_en": "an assertion or point of dispute",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tent", "type": "root", "phon": "ten", "meaning": "伸张；努力" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀（行为/状态）" }
+    ]
+  },
+  {
+    "word": "contests",
+    "valid": true,
+    "phonetic": "/ˈkɒntests/",
+    "definition": "比赛；竞争",
+    "definition_en": "competitions for a prize",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "test", "type": "root", "phon": "test", "meaning": "见证；作证" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "continental",
+    "valid": true,
+    "phonetic": "/ˌkɒntɪˈnentəl/",
+    "definition": "大陆的；欧洲大陆的",
+    "definition_en": "relating to a continent",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "tin", "type": "root", "phon": "tɪ", "meaning": "持有；连续" },
+      { "text": "ent", "type": "suffix", "phon": "nen", "meaning": "名词/形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "təl", "meaning": "形容词后缀（……的）" }
+    ]
+  },
+  {
+    "word": "continents",
+    "valid": true,
+    "phonetic": "/ˈkɒntɪnənts/",
+    "definition": "大陆；洲（复数）",
+    "definition_en": "large continuous land masses",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "tin", "type": "root", "phon": "tɪ", "meaning": "持有；连续" },
+      { "text": "ent", "type": "suffix", "phon": "nən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "continual",
+    "valid": true,
+    "phonetic": "/kənˈtɪnjuəl/",
+    "definition": "不断的；频繁的",
+    "definition_en": "happening repeatedly",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tinu", "type": "root", "phon": "tɪnju", "meaning": "持有；连续" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀（……的）" }
+    ]
+  },
+  {
+    "word": "continuation",
+    "valid": true,
+    "phonetic": "/kənˌtɪnjuˈeɪʃən/",
+    "definition": "继续；延续",
+    "definition_en": "the act of continuing",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tinu", "type": "root", "phon": "tɪnju", "meaning": "持有；连续" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀（行为/状态）" }
+    ]
+  },
+  {
+    "word": "continues",
+    "valid": true,
+    "phonetic": "/kənˈtɪnjuːz/",
+    "definition": "继续；持续",
+    "definition_en": "keeps on happening",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tinu", "type": "root", "phon": "tɪnjuː", "meaning": "持有；连续" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "continuous",
+    "valid": true,
+    "phonetic": "/kənˈtɪnjuəs/",
+    "definition": "连续的；不间断的",
+    "definition_en": "without interruption",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "tinu", "type": "root", "phon": "tɪnju", "meaning": "持有；连续" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀（充满……的）" }
+    ]
+  },
+  {
+    "word": "contribution",
+    "valid": true,
+    "phonetic": "/ˌkɒntrɪˈbjuːʃən/",
+    "definition": "贡献；捐助",
+    "definition_en": "something given to help",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "trib", "type": "root", "phon": "trɪ", "meaning": "给予；分配" },
+      { "text": "ution", "type": "suffix", "phon": "ˈbjuːʃən", "meaning": "名词后缀（行为/状态）" }
+    ]
+  },
+  {
+    "word": "controversial",
+    "valid": true,
+    "phonetic": "/ˌkɒntrəˈvɜːʃəl/",
+    "definition": "有争议的",
+    "definition_en": "causing disagreement",
+    "segments": [
+      { "text": "contro", "type": "prefix", "phon": "kɒntrə", "meaning": "相对；逆向" },
+      { "text": "vers", "type": "root", "phon": "vɜː", "meaning": "转向" },
+      { "text": "ial", "type": "suffix", "phon": "ʃəl", "meaning": "形容词后缀（……的）" }
+    ]
+  },
+  {
+    "word": "controversy",
+    "valid": true,
+    "phonetic": "/ˈkɒntrəvɜːsi/",
+    "definition": "争议；论战",
+    "definition_en": "public disagreement",
+    "segments": [
+      { "text": "contro", "type": "prefix", "phon": "kɒntrə", "meaning": "相对；逆向" },
+      { "text": "vers", "type": "root", "phon": "vɜːs", "meaning": "转向" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀（状态）" }
+    ]
+  },
+  {
+    "word": "convenience",
+    "valid": true,
+    "phonetic": "/kənˈviːniəns/",
+    "definition": "方便；便利",
+    "definition_en": "the quality of being useful and easy",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "veni", "type": "root", "phon": "viːni", "meaning": "来；到" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀（状态/性质）" }
+    ]
+  },
+  {
+    "word": "convention",
+    "valid": true,
+    "phonetic": "/kənˈvenʃən/",
+    "definition": "惯例；大会；公约",
+    "definition_en": "a custom or formal assembly",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "vent", "type": "root", "phon": "ven", "meaning": "来；到" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀（行为/状态）" }
+    ]
+  },
+  {
+    "word": "conventions",
+    "valid": true,
+    "phonetic": "/kənˈvenʃənz/",
+    "definition": "惯例；大会（复数）",
+    "definition_en": "customs or formal assemblies",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "vent", "type": "root", "phon": "ven", "meaning": "来；到" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀（行为/状态）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "conversations",
+    "valid": true,
+    "phonetic": "/ˌkɒnvəˈseɪʃənz/",
+    "definition": "对话；交谈（复数）",
+    "definition_en": "informal talks between people",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "共同；一起" },
+      { "text": "vers", "type": "root", "phon": "və", "meaning": "转向" },
+      { "text": "ation", "type": "suffix", "phon": "ˈseɪʃən", "meaning": "名词后缀（行为/状态）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "conversion",
+    "valid": true,
+    "phonetic": "/kənˈvɜːʃən/",
+    "definition": "转换；改变",
+    "definition_en": "the act of changing from one form to another",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "vers", "type": "root", "phon": "vɜː", "meaning": "转向" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀（行为/状态）" }
+    ]
+  },
+  {
+    "word": "convertibles",
+    "valid": true,
+    "phonetic": "/kənˈvɜːtəbəlz/",
+    "definition": "敞篷车（复数）",
+    "definition_en": "cars with folding roofs",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "vert", "type": "root", "phon": "vɜːt", "meaning": "转向" },
+      { "text": "ible", "type": "suffix", "phon": "əbəl", "meaning": "形容词后缀（可……的）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "convey",
+    "valid": true,
+    "phonetic": "/kənˈveɪ/",
+    "definition": "传达；运送",
+    "definition_en": "to communicate or transport",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "vey", "type": "root", "phon": "veɪ", "meaning": "道路；运送" }
+    ]
+  },
+  {
+    "word": "conveyed",
+    "valid": true,
+    "phonetic": "/kənˈveɪd/",
+    "definition": "传达；运送（过去式）",
+    "definition_en": "communicated or transported",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "共同；一起" },
+      { "text": "vey", "type": "root", "phon": "veɪ", "meaning": "道路；运送" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

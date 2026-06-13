@@ -1,0 +1,308 @@
+[
+  {
+    "word": "washed",
+    "valid": true,
+    "phonetic": "/wɒʃt/",
+    "definition": "洗（wash 的过去式/过去分词）",
+    "definition_en": "past tense of wash",
+    "segments": [
+      { "text": "wash", "type": "root", "phon": "wɒʃ", "meaning": "洗" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "washes",
+    "valid": true,
+    "phonetic": "/ˈwɒʃɪz/",
+    "definition": "洗（wash 的第三人称单数）",
+    "definition_en": "third person singular of wash",
+    "segments": [
+      { "text": "wash", "type": "root", "phon": "wɒʃ", "meaning": "洗" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数/复数后缀" }
+    ]
+  },
+  {
+    "word": "washing",
+    "valid": true,
+    "phonetic": "/ˈwɒʃɪŋ/",
+    "definition": "洗；洗涤（wash 的现在分词）",
+    "definition_en": "present participle of wash; laundry",
+    "segments": [
+      { "text": "wash", "type": "root", "phon": "wɒʃ", "meaning": "洗" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "wat",
+    "valid": false,
+    "reason": "OCR noise / not a standard English word"
+  },
+  {
+    "word": "watch",
+    "valid": true,
+    "phonetic": "/wɒtʃ/",
+    "definition": "观看；手表",
+    "definition_en": "to look at; a wristwatch",
+    "segments": [
+      { "text": "watch", "type": "root", "phon": "wɒtʃ", "meaning": "观看；手表" }
+    ]
+  },
+  {
+    "word": "watched",
+    "valid": true,
+    "phonetic": "/wɒtʃt/",
+    "definition": "观看（watch 的过去式/过去分词）",
+    "definition_en": "past tense of watch",
+    "segments": [
+      { "text": "watch", "type": "root", "phon": "wɒtʃ", "meaning": "观看" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "watching",
+    "valid": true,
+    "phonetic": "/ˈwɒtʃɪŋ/",
+    "definition": "观看（watch 的现在分词）",
+    "definition_en": "present participle of watch",
+    "segments": [
+      { "text": "watch", "type": "root", "phon": "wɒtʃ", "meaning": "观看" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "water",
+    "valid": true,
+    "phonetic": "/ˈwɔːtə/",
+    "definition": "水",
+    "definition_en": "water",
+    "segments": [
+      { "text": "water", "type": "root", "phon": "ˈwɔːtə", "meaning": "水" }
+    ]
+  },
+  {
+    "word": "watered",
+    "valid": true,
+    "phonetic": "/ˈwɔːtəd/",
+    "definition": "浇水（water 的过去式/过去分词）",
+    "definition_en": "past tense of water",
+    "segments": [
+      { "text": "water", "type": "root", "phon": "ˈwɔːtə", "meaning": "水；浇水" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "wave",
+    "valid": true,
+    "phonetic": "/weɪv/",
+    "definition": "波浪；挥手",
+    "definition_en": "a wave; to wave",
+    "segments": [
+      { "text": "wave", "type": "root", "phon": "weɪv", "meaning": "波浪；挥手" }
+    ]
+  },
+  {
+    "word": "waving",
+    "valid": true,
+    "phonetic": "/ˈweɪvɪŋ/",
+    "definition": "挥手（wave 的现在分词）",
+    "definition_en": "present participle of wave",
+    "segments": [
+      { "text": "wav", "type": "root", "phon": "weɪv", "meaning": "挥手；波浪" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "way",
+    "valid": true,
+    "phonetic": "/weɪ/",
+    "definition": "道路；方式",
+    "definition_en": "a way; a method",
+    "segments": [
+      { "text": "way", "type": "root", "phon": "weɪ", "meaning": "道路；方式" }
+    ]
+  },
+  {
+    "word": "wear",
+    "valid": true,
+    "phonetic": "/weə/",
+    "definition": "穿；戴",
+    "definition_en": "to wear",
+    "segments": [
+      { "text": "wear", "type": "root", "phon": "weə", "meaning": "穿；戴" }
+    ]
+  },
+  {
+    "word": "wearing",
+    "valid": true,
+    "phonetic": "/ˈweərɪŋ/",
+    "definition": "穿；戴（wear 的现在分词）",
+    "definition_en": "present participle of wear",
+    "segments": [
+      { "text": "wear", "type": "root", "phon": "weə", "meaning": "穿；戴" },
+      { "text": "ing", "type": "suffix", "phon": "rɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "weather",
+    "valid": true,
+    "phonetic": "/ˈweðə/",
+    "definition": "天气",
+    "definition_en": "weather",
+    "segments": [
+      { "text": "weather", "type": "root", "phon": "ˈweðə", "meaning": "天气" }
+    ]
+  },
+  {
+    "word": "wednesday",
+    "valid": true,
+    "phonetic": "/ˈwenzdeɪ/",
+    "definition": "星期三",
+    "definition_en": "Wednesday",
+    "segments": [
+      { "text": "wednes", "type": "root", "phon": "ˈwenz", "meaning": "源自 Woden（奥丁神）" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "日；天" }
+    ]
+  },
+  {
+    "word": "wee",
+    "valid": true,
+    "phonetic": "/wiː/",
+    "definition": "很小的；微小的",
+    "definition_en": "very small; tiny",
+    "segments": [
+      { "text": "wee", "type": "root", "phon": "wiː", "meaning": "很小的" }
+    ]
+  },
+  {
+    "word": "week",
+    "valid": true,
+    "phonetic": "/wiːk/",
+    "definition": "星期；周",
+    "definition_en": "a week",
+    "segments": [
+      { "text": "week", "type": "root", "phon": "wiːk", "meaning": "星期；周" }
+    ]
+  },
+  {
+    "word": "weekend",
+    "valid": true,
+    "phonetic": "/ˌwiːkˈend/",
+    "definition": "周末",
+    "definition_en": "weekend",
+    "segments": [
+      { "text": "week", "type": "root", "phon": "wiːk", "meaning": "星期；周" },
+      { "text": "end", "type": "root", "phon": "end", "meaning": "末端；结尾" }
+    ]
+  },
+  {
+    "word": "weeks",
+    "valid": true,
+    "phonetic": "/wiːks/",
+    "definition": "星期（week 的复数）",
+    "definition_en": "plural of week",
+    "segments": [
+      { "text": "week", "type": "root", "phon": "wiːk", "meaning": "星期；周" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "well",
+    "valid": true,
+    "phonetic": "/wel/",
+    "definition": "好地；井",
+    "definition_en": "well; good",
+    "segments": [
+      { "text": "well", "type": "root", "phon": "wel", "meaning": "好地；井" }
+    ]
+  },
+  {
+    "word": "welt",
+    "valid": true,
+    "phonetic": "/welt/",
+    "definition": "（皮肤上的）鞭痕；隆起",
+    "definition_en": "a welt; a raised mark on skin",
+    "segments": [
+      { "text": "welt", "type": "root", "phon": "welt", "meaning": "鞭痕；隆起" }
+    ]
+  },
+  {
+    "word": "wen",
+    "valid": true,
+    "phonetic": "/wen/",
+    "definition": "皮脂囊肿；粉瘤",
+    "definition_en": "a sebaceous cyst",
+    "segments": [
+      { "text": "wen", "type": "root", "phon": "wen", "meaning": "皮脂囊肿" }
+    ]
+  },
+  {
+    "word": "went",
+    "valid": true,
+    "phonetic": "/went/",
+    "definition": "去（go 的过去式）",
+    "definition_en": "past tense of go",
+    "segments": [
+      { "text": "went", "type": "root", "phon": "went", "meaning": "去（go 的过去式）" }
+    ]
+  },
+  {
+    "word": "were",
+    "valid": true,
+    "phonetic": "/wɜː/",
+    "definition": "是（are 的过去式）",
+    "definition_en": "past tense of are",
+    "segments": [
+      { "text": "were", "type": "root", "phon": "wɜː", "meaning": "是（are 的过去式）" }
+    ]
+  },
+  {
+    "word": "west",
+    "valid": true,
+    "phonetic": "/west/",
+    "definition": "西；西方",
+    "definition_en": "the west",
+    "segments": [
+      { "text": "west", "type": "root", "phon": "west", "meaning": "西；西方" }
+    ]
+  },
+  {
+    "word": "wet",
+    "valid": true,
+    "phonetic": "/wet/",
+    "definition": "湿的",
+    "definition_en": "wet",
+    "segments": [
+      { "text": "wet", "type": "root", "phon": "wet", "meaning": "湿的" }
+    ]
+  },
+  {
+    "word": "when",
+    "valid": true,
+    "phonetic": "/wen/",
+    "definition": "什么时候；当……时",
+    "definition_en": "when",
+    "segments": [
+      { "text": "when", "type": "root", "phon": "wen", "meaning": "什么时候；当……时" }
+    ]
+  },
+  {
+    "word": "where",
+    "valid": true,
+    "phonetic": "/weə/",
+    "definition": "在哪里",
+    "definition_en": "where",
+    "segments": [
+      { "text": "where", "type": "root", "phon": "weə", "meaning": "在哪里" }
+    ]
+  },
+  {
+    "word": "which",
+    "valid": true,
+    "phonetic": "/wɪtʃ/",
+    "definition": "哪一个；which",
+    "definition_en": "which",
+    "segments": [
+      { "text": "which", "type": "root", "phon": "wɪtʃ", "meaning": "哪一个" }
+    ]
+  }
+]

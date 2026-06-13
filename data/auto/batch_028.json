@@ -1,0 +1,311 @@
+[
+  {
+    "word": "men",
+    "valid": true,
+    "phonetic": "/men/",
+    "definition": "男人（man的复数）",
+    "definition_en": "plural of man",
+    "segments": [
+      { "text": "men", "type": "root", "phon": "men", "meaning": "男人（复数）" }
+    ]
+  },
+  {
+    "word": "mes",
+    "valid": false,
+    "reason": "OCR noise / not a standalone English word"
+  },
+  {
+    "word": "mess",
+    "valid": true,
+    "phonetic": "/mes/",
+    "definition": "混乱，脏乱",
+    "definition_en": "a state of disorder or dirtiness",
+    "segments": [
+      { "text": "mess", "type": "root", "phon": "mes", "meaning": "混乱，脏乱" }
+    ]
+  },
+  {
+    "word": "met",
+    "valid": true,
+    "phonetic": "/met/",
+    "definition": "遇见（meet的过去式）",
+    "definition_en": "past tense of meet",
+    "segments": [
+      { "text": "met", "type": "root", "phon": "met", "meaning": "遇见（过去式）" }
+    ]
+  },
+  {
+    "word": "midday",
+    "valid": true,
+    "phonetic": "/ˌmɪdˈdeɪ/",
+    "definition": "正午，中午",
+    "definition_en": "the middle of the day; noon",
+    "segments": [
+      { "text": "mid", "type": "root", "phon": "mɪd", "meaning": "中间的" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "天，白昼" }
+    ]
+  },
+  {
+    "word": "middle",
+    "valid": true,
+    "phonetic": "/ˈmɪdl/",
+    "definition": "中间，中部",
+    "definition_en": "the central point or part",
+    "segments": [
+      { "text": "middle", "type": "root", "phon": "ˈmɪdl", "meaning": "中间" }
+    ]
+  },
+  {
+    "word": "might",
+    "valid": true,
+    "phonetic": "/maɪt/",
+    "definition": "可能；力量",
+    "definition_en": "may possibly; strength",
+    "segments": [
+      { "text": "might", "type": "root", "phon": "maɪt", "meaning": "可能；力量" }
+    ]
+  },
+  {
+    "word": "mild",
+    "valid": true,
+    "phonetic": "/maɪld/",
+    "definition": "温和的，轻微的",
+    "definition_en": "gentle; not severe",
+    "segments": [
+      { "text": "mild", "type": "root", "phon": "maɪld", "meaning": "温和的" }
+    ]
+  },
+  {
+    "word": "mile",
+    "valid": true,
+    "phonetic": "/maɪl/",
+    "definition": "英里",
+    "definition_en": "a unit of distance",
+    "segments": [
+      { "text": "mile", "type": "root", "phon": "maɪl", "meaning": "英里" }
+    ]
+  },
+  {
+    "word": "miles",
+    "valid": true,
+    "phonetic": "/maɪlz/",
+    "definition": "英里（复数）",
+    "definition_en": "plural of mile",
+    "segments": [
+      { "text": "mile", "type": "root", "phon": "maɪl", "meaning": "英里" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "milk",
+    "valid": true,
+    "phonetic": "/mɪlk/",
+    "definition": "牛奶",
+    "definition_en": "milk",
+    "segments": [
+      { "text": "milk", "type": "root", "phon": "mɪlk", "meaning": "牛奶" }
+    ]
+  },
+  {
+    "word": "milkman",
+    "valid": true,
+    "phonetic": "/ˈmɪlkmæn/",
+    "definition": "送奶工",
+    "definition_en": "a person who delivers milk",
+    "segments": [
+      { "text": "milk", "type": "root", "phon": "mɪlk", "meaning": "牛奶" },
+      { "text": "man", "type": "root", "phon": "mæn", "meaning": "男人" }
+    ]
+  },
+  {
+    "word": "milkmen",
+    "valid": true,
+    "phonetic": "/ˈmɪlkmen/",
+    "definition": "送奶工（复数）",
+    "definition_en": "plural of milkman",
+    "segments": [
+      { "text": "milk", "type": "root", "phon": "mɪlk", "meaning": "牛奶" },
+      { "text": "men", "type": "root", "phon": "men", "meaning": "男人（复数）" }
+    ]
+  },
+  {
+    "word": "million",
+    "valid": true,
+    "phonetic": "/ˈmɪljən/",
+    "definition": "百万",
+    "definition_en": "one thousand thousand",
+    "segments": [
+      { "text": "million", "type": "root", "phon": "ˈmɪljən", "meaning": "百万" }
+    ]
+  },
+  {
+    "word": "millionaire",
+    "valid": true,
+    "phonetic": "/ˌmɪljəˈneə/",
+    "definition": "百万富翁",
+    "definition_en": "a person who has a million or more in money",
+    "segments": [
+      { "text": "million", "type": "root", "phon": "ˈmɪljən", "meaning": "百万" },
+      { "text": "aire", "type": "suffix", "phon": "eə", "meaning": "表示人的后缀" }
+    ]
+  },
+  {
+    "word": "millionaires",
+    "valid": true,
+    "phonetic": "/ˌmɪljəˈneəz/",
+    "definition": "百万富翁（复数）",
+    "definition_en": "plural of millionaire",
+    "segments": [
+      { "text": "million", "type": "root", "phon": "ˈmɪljən", "meaning": "百万" },
+      { "text": "aire", "type": "suffix", "phon": "eə", "meaning": "表示人的后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "mince",
+    "valid": true,
+    "phonetic": "/mɪns/",
+    "definition": "绞碎（肉）",
+    "definition_en": "to chop into small pieces",
+    "segments": [
+      { "text": "mince", "type": "root", "phon": "mɪns", "meaning": "绞碎" }
+    ]
+  },
+  {
+    "word": "mind",
+    "valid": true,
+    "phonetic": "/maɪnd/",
+    "definition": "头脑，介意",
+    "definition_en": "the mind; to object",
+    "segments": [
+      { "text": "mind", "type": "root", "phon": "maɪnd", "meaning": "头脑，介意" }
+    ]
+  },
+  {
+    "word": "minds",
+    "valid": true,
+    "phonetic": "/maɪndz/",
+    "definition": "头脑（复数）",
+    "definition_en": "plural of mind",
+    "segments": [
+      { "text": "mind", "type": "root", "phon": "maɪnd", "meaning": "头脑" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "mine",
+    "valid": true,
+    "phonetic": "/maɪn/",
+    "definition": "我的；矿",
+    "definition_en": "belonging to me; a mine",
+    "segments": [
+      { "text": "mine", "type": "root", "phon": "maɪn", "meaning": "我的；矿" }
+    ]
+  },
+  {
+    "word": "mini",
+    "valid": true,
+    "phonetic": "/ˈmɪni/",
+    "definition": "小型的，迷你的",
+    "definition_en": "very small; miniature",
+    "segments": [
+      { "text": "mini", "type": "root", "phon": "ˈmɪni", "meaning": "小型的" }
+    ]
+  },
+  {
+    "word": "mink",
+    "valid": true,
+    "phonetic": "/mɪŋk/",
+    "definition": "貂；貂皮",
+    "definition_en": "a small animal valued for its fur",
+    "segments": [
+      { "text": "mink", "type": "root", "phon": "mɪŋk", "meaning": "貂" }
+    ]
+  },
+  {
+    "word": "minute",
+    "valid": true,
+    "phonetic": "/ˈmɪnɪt/",
+    "definition": "分钟",
+    "definition_en": "a unit of time, sixty seconds",
+    "segments": [
+      { "text": "minute", "type": "root", "phon": "ˈmɪnɪt", "meaning": "分钟" }
+    ]
+  },
+  {
+    "word": "minutes",
+    "valid": true,
+    "phonetic": "/ˈmɪnɪts/",
+    "definition": "分钟（复数）",
+    "definition_en": "plural of minute",
+    "segments": [
+      { "text": "minute", "type": "root", "phon": "ˈmɪnɪt", "meaning": "分钟" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "mire",
+    "valid": true,
+    "phonetic": "/ˈmaɪə/",
+    "definition": "泥潭，泥沼",
+    "definition_en": "a stretch of swampy ground",
+    "segments": [
+      { "text": "mire", "type": "root", "phon": "ˈmaɪə", "meaning": "泥潭" }
+    ]
+  },
+  {
+    "word": "miss",
+    "valid": true,
+    "phonetic": "/mɪs/",
+    "definition": "错过，想念；小姐",
+    "definition_en": "to fail to hit or catch; Miss",
+    "segments": [
+      { "text": "miss", "type": "root", "phon": "mɪs", "meaning": "错过，想念" }
+    ]
+  },
+  {
+    "word": "missed",
+    "valid": true,
+    "phonetic": "/mɪst/",
+    "definition": "错过（过去式）",
+    "definition_en": "past tense of miss",
+    "segments": [
+      { "text": "miss", "type": "root", "phon": "mɪs", "meaning": "错过，想念" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "misses",
+    "valid": true,
+    "phonetic": "/ˈmɪsɪz/",
+    "definition": "错过（第三人称单数）",
+    "definition_en": "third person singular of miss",
+    "segments": [
+      { "text": "miss", "type": "root", "phon": "mɪs", "meaning": "错过，想念" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "mistake",
+    "valid": true,
+    "phonetic": "/mɪˈsteɪk/",
+    "definition": "错误",
+    "definition_en": "an error",
+    "segments": [
+      { "text": "mis", "type": "prefix", "phon": "mɪ", "meaning": "错误地" },
+      { "text": "take", "type": "root", "phon": "ˈsteɪk", "meaning": "拿，取" }
+    ]
+  },
+  {
+    "word": "mistakes",
+    "valid": true,
+    "phonetic": "/mɪˈsteɪks/",
+    "definition": "错误（复数）",
+    "definition_en": "plural of mistake",
+    "segments": [
+      { "text": "mis", "type": "prefix", "phon": "mɪ", "meaning": "错误地" },
+      { "text": "take", "type": "root", "phon": "ˈsteɪk", "meaning": "拿，取" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  }
+]

@@ -1,0 +1,366 @@
+[
+  {
+    "word": "reunite",
+    "valid": true,
+    "phonetic": "/ˌriːjuːˈnaɪt/",
+    "definition": "使重聚；使再结合",
+    "definition_en": "to bring together again",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "riː", "meaning": "再次；重新" },
+      { "text": "unite", "type": "root", "phon": "juːˈnaɪt", "meaning": "联合；结合" }
+    ]
+  },
+  {
+    "word": "reunited",
+    "valid": true,
+    "phonetic": "/ˌriːjuːˈnaɪtɪd/",
+    "definition": "已重聚的；重新团聚",
+    "definition_en": "brought together again",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "riː", "meaning": "再次；重新" },
+      { "text": "unit", "type": "root", "phon": "juːˈnaɪt", "meaning": "联合；结合" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "revealed",
+    "valid": true,
+    "phonetic": "/rɪˈviːld/",
+    "definition": "揭示；显露",
+    "definition_en": "made known; disclosed",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；反" },
+      { "text": "veal", "type": "root", "phon": "viːl", "meaning": "覆盖（veil）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "reversed",
+    "valid": true,
+    "phonetic": "/rɪˈvɜːst/",
+    "definition": "颠倒的；反向的",
+    "definition_en": "turned the other way; inverted",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；反" },
+      { "text": "vers", "type": "root", "phon": "vɜːs", "meaning": "转（vert=转）" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "reviews",
+    "valid": true,
+    "phonetic": "/rɪˈvjuːz/",
+    "definition": "评论；回顾；复习",
+    "definition_en": "evaluations or re-examinations",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "再次；重新" },
+      { "text": "view", "type": "root", "phon": "vjuː", "meaning": "看；观察" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "revolted",
+    "valid": true,
+    "phonetic": "/rɪˈvəʊltɪd/",
+    "definition": "反叛；使厌恶",
+    "definition_en": "rebelled; felt disgust",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；反" },
+      { "text": "volt", "type": "root", "phon": "vəʊlt", "meaning": "转（volv/volt=滚动、转）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "revolution",
+    "valid": true,
+    "phonetic": "/ˌrevəˈluːʃn/",
+    "definition": "革命；旋转",
+    "definition_en": "a complete change or rotation",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rev", "meaning": "回；反" },
+      { "text": "volut", "type": "root", "phon": "əˈluː", "meaning": "滚动；转（volv=转）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "revolutionary",
+    "valid": true,
+    "phonetic": "/ˌrevəˈluːʃənri/",
+    "definition": "革命的；革命者",
+    "definition_en": "relating to or causing revolution",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rev", "meaning": "回；反" },
+      { "text": "volution", "type": "root", "phon": "əˈluːʃən", "meaning": "旋转；革命（volv=转）" },
+      { "text": "ary", "type": "suffix", "phon": "ri", "meaning": "形容词/名词后缀" }
+    ]
+  },
+  {
+    "word": "revulsion",
+    "valid": true,
+    "phonetic": "/rɪˈvʌlʃn/",
+    "definition": "厌恶；反感",
+    "definition_en": "a strong feeling of disgust",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；反" },
+      { "text": "vuls", "type": "root", "phon": "vʌl", "meaning": "扯；拉（vell/vuls=拉扯）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "rewarded",
+    "valid": true,
+    "phonetic": "/rɪˈwɔːdɪd/",
+    "definition": "奖励；报偿",
+    "definition_en": "gave a reward to",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；反" },
+      { "text": "ward", "type": "root", "phon": "wɔːd", "meaning": "看守；留意" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rewards",
+    "valid": true,
+    "phonetic": "/rɪˈwɔːdz/",
+    "definition": "奖励；报酬",
+    "definition_en": "things given in return for service",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "rɪ", "meaning": "回；反" },
+      { "text": "ward", "type": "root", "phon": "wɔːd", "meaning": "看守；留意" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "rewrite",
+    "valid": true,
+    "phonetic": "/ˌriːˈraɪt/",
+    "definition": "重写；改写",
+    "definition_en": "to write again or differently",
+    "segments": [
+      { "text": "re", "type": "prefix", "phon": "riː", "meaning": "再次；重新" },
+      { "text": "write", "type": "root", "phon": "raɪt", "meaning": "写" }
+    ]
+  },
+  {
+    "word": "rhythm",
+    "valid": true,
+    "phonetic": "/ˈrɪðəm/",
+    "definition": "节奏；韵律",
+    "definition_en": "a regular repeated pattern of sound",
+    "segments": [
+      { "text": "rhythm", "type": "root", "phon": "ˈrɪðəm", "meaning": "节奏；韵律" }
+    ]
+  },
+  {
+    "word": "richly",
+    "valid": true,
+    "phonetic": "/ˈrɪtʃli/",
+    "definition": "丰富地；华丽地",
+    "definition_en": "in a rich or abundant way",
+    "segments": [
+      { "text": "rich", "type": "root", "phon": "rɪtʃ", "meaning": "富有；丰富" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "rickety",
+    "valid": true,
+    "phonetic": "/ˈrɪkɪti/",
+    "definition": "摇晃的；不稳固的",
+    "definition_en": "likely to collapse; shaky",
+    "segments": [
+      { "text": "rickety", "type": "root", "phon": "ˈrɪkɪti", "meaning": "摇晃的；不稳的" }
+    ]
+  },
+  {
+    "word": "riddle",
+    "valid": true,
+    "phonetic": "/ˈrɪdl/",
+    "definition": "谜语；难题",
+    "definition_en": "a puzzling question or mystery",
+    "segments": [
+      { "text": "riddle", "type": "root", "phon": "ˈrɪdl", "meaning": "谜语；难题" }
+    ]
+  },
+  {
+    "word": "rigged",
+    "valid": true,
+    "phonetic": "/rɪɡd/",
+    "definition": "装配的；被操纵的",
+    "definition_en": "fitted with rigging; manipulated dishonestly",
+    "segments": [
+      { "text": "rig", "type": "root", "phon": "rɪɡ", "meaning": "装配；操纵" },
+      { "text": "ged", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rightly",
+    "valid": true,
+    "phonetic": "/ˈraɪtli/",
+    "definition": "正确地；公正地",
+    "definition_en": "correctly; justly",
+    "segments": [
+      { "text": "right", "type": "root", "phon": "raɪt", "meaning": "正确；正当" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "rights",
+    "valid": true,
+    "phonetic": "/raɪts/",
+    "definition": "权利；权益",
+    "definition_en": "moral or legal entitlements",
+    "segments": [
+      { "text": "right", "type": "root", "phon": "raɪt", "meaning": "权利；正当" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "rigid",
+    "valid": true,
+    "phonetic": "/ˈrɪdʒɪd/",
+    "definition": "僵硬的；严格的",
+    "definition_en": "stiff; not able to bend",
+    "segments": [
+      { "text": "rigid", "type": "root", "phon": "ˈrɪdʒɪd", "meaning": "僵硬的；刻板的" }
+    ]
+  },
+  {
+    "word": "rim",
+    "valid": true,
+    "phonetic": "/rɪm/",
+    "definition": "边缘；轮辋",
+    "definition_en": "the outer edge of something circular",
+    "segments": [
+      { "text": "rim", "type": "root", "phon": "rɪm", "meaning": "边缘；轮辋" }
+    ]
+  },
+  {
+    "word": "rims",
+    "valid": true,
+    "phonetic": "/rɪmz/",
+    "definition": "边缘；轮辋（复数）",
+    "definition_en": "outer edges of circular objects",
+    "segments": [
+      { "text": "rim", "type": "root", "phon": "rɪm", "meaning": "边缘；轮辋" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "ringed",
+    "valid": true,
+    "phonetic": "/rɪŋd/",
+    "definition": "环绕的；有环的",
+    "definition_en": "surrounded by or marked with a ring",
+    "segments": [
+      { "text": "ring", "type": "root", "phon": "rɪŋ", "meaning": "环；圈" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rings",
+    "valid": true,
+    "phonetic": "/rɪŋz/",
+    "definition": "环；戒指；鸣响",
+    "definition_en": "circular bands; sounds of a bell",
+    "segments": [
+      { "text": "ring", "type": "root", "phon": "rɪŋ", "meaning": "环；圈；鸣响" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "riot",
+    "valid": true,
+    "phonetic": "/ˈraɪət/",
+    "definition": "暴乱；骚乱",
+    "definition_en": "a violent public disturbance",
+    "segments": [
+      { "text": "riot", "type": "root", "phon": "ˈraɪət", "meaning": "暴乱；骚乱" }
+    ]
+  },
+  {
+    "word": "rip",
+    "valid": true,
+    "phonetic": "/rɪp/",
+    "definition": "撕裂；扯破",
+    "definition_en": "to tear forcefully",
+    "segments": [
+      { "text": "rip", "type": "root", "phon": "rɪp", "meaning": "撕裂；扯破" }
+    ]
+  },
+  {
+    "word": "riverside",
+    "valid": true,
+    "phonetic": "/ˈrɪvəsaɪd/",
+    "definition": "河畔；河岸",
+    "definition_en": "the land along the side of a river",
+    "segments": [
+      { "text": "river", "type": "root", "phon": "ˈrɪvə", "meaning": "河流" },
+      { "text": "side", "type": "root", "phon": "saɪd", "meaning": "边；侧" }
+    ]
+  },
+  {
+    "word": "roam",
+    "valid": true,
+    "phonetic": "/rəʊm/",
+    "definition": "漫游；徘徊",
+    "definition_en": "to wander without a fixed destination",
+    "segments": [
+      { "text": "roam", "type": "root", "phon": "rəʊm", "meaning": "漫游；徘徊" }
+    ]
+  },
+  {
+    "word": "roaring",
+    "valid": true,
+    "phonetic": "/ˈrɔːrɪŋ/",
+    "definition": "咆哮的；轰鸣的",
+    "definition_en": "making a loud deep sound",
+    "segments": [
+      { "text": "roar", "type": "root", "phon": "rɔːr", "meaning": "咆哮；轰鸣" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "robust",
+    "valid": true,
+    "phonetic": "/rəʊˈbʌst/",
+    "definition": "强健的；坚固的",
+    "definition_en": "strong and healthy; sturdy",
+    "segments": [
+      { "text": "robust", "type": "root", "phon": "rəʊˈbʌst", "meaning": "强健的；坚固的" }
+    ]
+  },
+  {
+    "word": "rockets",
+    "valid": true,
+    "phonetic": "/ˈrɒkɪts/",
+    "definition": "火箭（复数）",
+    "definition_en": "projectiles propelled by exhaust gases",
+    "segments": [
+      { "text": "rocket", "type": "root", "phon": "ˈrɒkɪt", "meaning": "火箭" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "rocks",
+    "valid": true,
+    "phonetic": "/rɒks/",
+    "definition": "岩石；摇晃",
+    "definition_en": "stones; or to move back and forth",
+    "segments": [
+      { "text": "rock", "type": "root", "phon": "rɒk", "meaning": "岩石；摇晃" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "rods",
+    "valid": true,
+    "phonetic": "/rɒdz/",
+    "definition": "杆；棒（复数）",
+    "definition_en": "thin straight bars or sticks",
+    "segments": [
+      { "text": "rod", "type": "root", "phon": "rɒd", "meaning": "杆；棒" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  }
+]

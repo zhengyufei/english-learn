@@ -1,0 +1,387 @@
+[
+  {
+    "word": "production",
+    "valid": true,
+    "phonetic": "/prəˈdʌkʃən/",
+    "definition": "生产；产量；作品",
+    "definition_en": "the action of making or manufacturing goods",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "duct", "type": "root", "phon": "dʌkt", "meaning": "引导（duc=引导）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "professional",
+    "valid": true,
+    "phonetic": "/prəˈfeʃənl/",
+    "definition": "专业的；职业的",
+    "definition_en": "relating to or belonging to a profession",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前；公开" },
+      { "text": "fess", "type": "root", "phon": "feʃ", "meaning": "声明、宣称（fess=说）" },
+      { "text": "ion", "type": "suffix", "phon": "ə", "meaning": "名词后缀" },
+      { "text": "al", "type": "suffix", "phon": "nl", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "professor",
+    "valid": true,
+    "phonetic": "/prəˈfesə/",
+    "definition": "教授",
+    "definition_en": "a university teacher of the highest rank",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前；公开" },
+      { "text": "fess", "type": "root", "phon": "fes", "meaning": "声明、宣称（fess=说）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "表人后缀，……者" }
+    ]
+  },
+  {
+    "word": "profound",
+    "valid": true,
+    "phonetic": "/prəˈfaʊnd/",
+    "definition": "深刻的；深远的",
+    "definition_en": "very great or intense; deep",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前；深" },
+      { "text": "found", "type": "root", "phon": "faʊnd", "meaning": "底部、深处（fund=底）" }
+    ]
+  },
+  {
+    "word": "profoundly",
+    "valid": true,
+    "phonetic": "/prəˈfaʊndli/",
+    "definition": "深刻地；极度地",
+    "definition_en": "to a great or intense degree; deeply",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前；深" },
+      { "text": "found", "type": "root", "phon": "faʊnd", "meaning": "底部、深处（fund=底）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，……地" }
+    ]
+  },
+  {
+    "word": "projected",
+    "valid": true,
+    "phonetic": "/prəˈdʒektɪd/",
+    "definition": "投射的；预计的",
+    "definition_en": "estimated or forecast; thrown forward",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "ject", "type": "root", "phon": "dʒekt", "meaning": "投掷（ject=投）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "projects",
+    "valid": true,
+    "phonetic": "/ˈprɒdʒekts/",
+    "definition": "项目；工程（复数）",
+    "definition_en": "planned undertakings (plural)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prɒ", "meaning": "向前" },
+      { "text": "ject", "type": "root", "phon": "dʒekt", "meaning": "投掷（ject=投）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "prolonged",
+    "valid": true,
+    "phonetic": "/prəˈlɒŋd/",
+    "definition": "延长的；持久的",
+    "definition_en": "continuing for a long time; extended",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "long", "type": "root", "phon": "lɒŋ", "meaning": "长" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "promiscuous",
+    "valid": true,
+    "phonetic": "/prəˈmɪskjuəs/",
+    "definition": "杂乱的；滥交的",
+    "definition_en": "having many sexual relationships; indiscriminate",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前；彻底" },
+      { "text": "misc", "type": "root", "phon": "mɪsk", "meaning": "混合（misc=混）" },
+      { "text": "u", "type": "connector", "phon": "ju", "meaning": "连接元音" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "promising",
+    "valid": true,
+    "phonetic": "/ˈprɒmɪsɪŋ/",
+    "definition": "有前途的；有希望的",
+    "definition_en": "showing signs of future success",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prɒ", "meaning": "向前" },
+      { "text": "mis", "type": "root", "phon": "mɪs", "meaning": "送出、放出（mis=送）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "promontory",
+    "valid": true,
+    "phonetic": "/ˈprɒməntri/",
+    "definition": "海角；岬",
+    "definition_en": "a point of high land jutting out into the sea",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prɒ", "meaning": "向前" },
+      { "text": "mont", "type": "root", "phon": "mən", "meaning": "山（mont=山）" },
+      { "text": "ory", "type": "suffix", "phon": "tri", "meaning": "名词后缀，表场所/物" }
+    ]
+  },
+  {
+    "word": "promote",
+    "valid": true,
+    "phonetic": "/prəˈməʊt/",
+    "definition": "促进；提升；推广",
+    "definition_en": "to support or actively encourage; to advance",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "mote", "type": "root", "phon": "məʊt", "meaning": "移动、推动（mot=动）" }
+    ]
+  },
+  {
+    "word": "promotes",
+    "valid": true,
+    "phonetic": "/prəˈməʊts/",
+    "definition": "促进；提升（第三人称单数）",
+    "definition_en": "supports or advances (third person singular)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "mote", "type": "root", "phon": "məʊt", "meaning": "移动、推动（mot=动）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "prone",
+    "valid": true,
+    "phonetic": "/prəʊn/",
+    "definition": "倾向于；俯卧的",
+    "definition_en": "likely to do something; lying face down",
+    "segments": [
+      { "text": "prone", "type": "root", "phon": "prəʊn", "meaning": "倾向的；俯卧的" }
+    ]
+  },
+  {
+    "word": "proof",
+    "valid": true,
+    "phonetic": "/pruːf/",
+    "definition": "证据；证明",
+    "definition_en": "evidence establishing a fact",
+    "segments": [
+      { "text": "proof", "type": "root", "phon": "pruːf", "meaning": "证明、证据" }
+    ]
+  },
+  {
+    "word": "proper",
+    "valid": true,
+    "phonetic": "/ˈprɒpə/",
+    "definition": "适当的；正确的",
+    "definition_en": "truly what something is said or regarded to be; correct",
+    "segments": [
+      { "text": "proper", "type": "root", "phon": "ˈprɒpə", "meaning": "恰当的、固有的" }
+    ]
+  },
+  {
+    "word": "properties",
+    "valid": true,
+    "phonetic": "/ˈprɒpətiz/",
+    "definition": "财产；属性；房产（复数）",
+    "definition_en": "things owned; attributes (plural)",
+    "segments": [
+      { "text": "proper", "type": "root", "phon": "ˈprɒpə", "meaning": "固有的、自身的" },
+      { "text": "ti", "type": "suffix", "phon": "ti", "meaning": "名词后缀（-ty 变体）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "proportion",
+    "valid": true,
+    "phonetic": "/prəˈpɔːʃən/",
+    "definition": "比例；部分",
+    "definition_en": "a part or share in relation to a whole",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前；按照" },
+      { "text": "port", "type": "root", "phon": "pɔː", "meaning": "份额、部分（port=份）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "propose",
+    "valid": true,
+    "phonetic": "/prəˈpəʊz/",
+    "definition": "提议；求婚",
+    "definition_en": "to put forward a plan or suggestion",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前" },
+      { "text": "pose", "type": "root", "phon": "pəʊz", "meaning": "放置（pos=放）" }
+    ]
+  },
+  {
+    "word": "propositions",
+    "valid": true,
+    "phonetic": "/ˌprɒpəˈzɪʃənz/",
+    "definition": "主张；命题；提议（复数）",
+    "definition_en": "statements or assertions; proposals (plural)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prɒ", "meaning": "向前" },
+      { "text": "pos", "type": "root", "phon": "pə", "meaning": "放置（pos=放）" },
+      { "text": "ition", "type": "suffix", "phon": "ˈzɪʃən", "meaning": "名词后缀，表行为/状态" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "prose",
+    "valid": true,
+    "phonetic": "/prəʊz/",
+    "definition": "散文",
+    "definition_en": "written language in its ordinary form",
+    "segments": [
+      { "text": "prose", "type": "root", "phon": "prəʊz", "meaning": "散文" }
+    ]
+  },
+  {
+    "word": "prosperity",
+    "valid": true,
+    "phonetic": "/prɒˈsperəti/",
+    "definition": "繁荣；昌盛",
+    "definition_en": "the state of being prosperous; wealth",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prɒ", "meaning": "向前" },
+      { "text": "sper", "type": "root", "phon": "ˈsper", "meaning": "希望、兴旺（sper=希望）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀，表状态/性质" }
+    ]
+  },
+  {
+    "word": "prosperous",
+    "valid": true,
+    "phonetic": "/ˈprɒspərəs/",
+    "definition": "繁荣的；兴旺的",
+    "definition_en": "flourishing financially; successful",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "ˈprɒ", "meaning": "向前" },
+      { "text": "sper", "type": "root", "phon": "spər", "meaning": "希望、兴旺（sper=希望）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "protagonist",
+    "valid": true,
+    "phonetic": "/prəˈtæɡənɪst/",
+    "definition": "主角；主人公",
+    "definition_en": "the leading character in a story or drama",
+    "segments": [
+      { "text": "prot", "type": "prefix", "phon": "prə", "meaning": "第一、首要（prot=首）" },
+      { "text": "agon", "type": "root", "phon": "ˈtæɡən", "meaning": "竞争、斗争（agon=竞争）" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "表人后缀，……者" }
+    ]
+  },
+  {
+    "word": "protecting",
+    "valid": true,
+    "phonetic": "/prəˈtektɪŋ/",
+    "definition": "保护（现在分词）",
+    "definition_en": "keeping safe from harm (present participle)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "在前；防护" },
+      { "text": "tect", "type": "root", "phon": "tekt", "meaning": "覆盖、遮盖（teg/tect=盖）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "protection",
+    "valid": true,
+    "phonetic": "/prəˈtekʃən/",
+    "definition": "保护；防护",
+    "definition_en": "the action of protecting someone or something",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "在前；防护" },
+      { "text": "tect", "type": "root", "phon": "tek", "meaning": "覆盖、遮盖（teg/tect=盖）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "proverbs",
+    "valid": true,
+    "phonetic": "/ˈprɒvɜːbz/",
+    "definition": "谚语；格言（复数）",
+    "definition_en": "short well-known sayings (plural)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "ˈprɒ", "meaning": "向前；公开" },
+      { "text": "verb", "type": "root", "phon": "vɜːb", "meaning": "词、话（verb=言）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "proves",
+    "valid": true,
+    "phonetic": "/pruːvz/",
+    "definition": "证明（第三人称单数）",
+    "definition_en": "demonstrates the truth of (third person singular)",
+    "segments": [
+      { "text": "prove", "type": "root", "phon": "pruːv", "meaning": "证明" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "provident",
+    "valid": true,
+    "phonetic": "/ˈprɒvɪdənt/",
+    "definition": "有远见的；节俭的",
+    "definition_en": "making provision for the future; thrifty",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "ˈprɒ", "meaning": "向前；预先" },
+      { "text": "vid", "type": "root", "phon": "vɪd", "meaning": "看（vid=看）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "provides",
+    "valid": true,
+    "phonetic": "/prəˈvaɪdz/",
+    "definition": "提供（第三人称单数）",
+    "definition_en": "supplies or makes available (third person singular)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "prə", "meaning": "向前；预先" },
+      { "text": "vid", "type": "root", "phon": "vaɪd", "meaning": "看、供给（vid=看）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "provincial",
+    "valid": true,
+    "phonetic": "/prəˈvɪnʃl/",
+    "definition": "省的；地方的；狭隘的",
+    "definition_en": "relating to a province; narrow in outlook",
+    "segments": [
+      { "text": "provinc", "type": "root", "phon": "prəˈvɪn", "meaning": "省、行省（province=省）" },
+      { "text": "ial", "type": "suffix", "phon": "ʃl", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "provocation",
+    "valid": true,
+    "phonetic": "/ˌprɒvəˈkeɪʃən/",
+    "definition": "挑衅；激怒",
+    "definition_en": "action that provokes or stimulates",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "ˌprɒ", "meaning": "向前" },
+      { "text": "voc", "type": "root", "phon": "və", "meaning": "叫、喊（voc=声/叫）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃən", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "prudent",
+    "valid": true,
+    "phonetic": "/ˈpruːdənt/",
+    "definition": "谨慎的；审慎的",
+    "definition_en": "acting with care and thought for the future",
+    "segments": [
+      { "text": "prud", "type": "root", "phon": "pruːd", "meaning": "明智、谨慎（prud=智，源自provid）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀，……的" }
+    ]
+  }
+]

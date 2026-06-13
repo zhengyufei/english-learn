@@ -1,0 +1,307 @@
+[
+  {
+    "word": "flying",
+    "valid": true,
+    "phonetic": "/ˈflaɪɪŋ/",
+    "definition": "飞行；飞翔",
+    "definition_en": "moving through the air; the act of flight",
+    "segments": [
+      { "text": "fly", "type": "root", "phon": "flaɪ", "meaning": "飞" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "following",
+    "valid": true,
+    "phonetic": "/ˈfɒləʊɪŋ/",
+    "definition": "下面的；接下来的；跟随",
+    "definition_en": "next; coming after; the act of going after",
+    "segments": [
+      { "text": "follow", "type": "root", "phon": "ˈfɒləʊ", "meaning": "跟随" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "food",
+    "valid": true,
+    "phonetic": "/fuːd/",
+    "definition": "食物",
+    "definition_en": "things that people or animals eat",
+    "segments": [
+      { "text": "food", "type": "root", "phon": "fuːd", "meaning": "食物" }
+    ]
+  },
+  {
+    "word": "foot",
+    "valid": true,
+    "phonetic": "/fʊt/",
+    "definition": "脚",
+    "definition_en": "the lower end of the leg",
+    "segments": [
+      { "text": "foot", "type": "root", "phon": "fʊt", "meaning": "脚" }
+    ]
+  },
+  {
+    "word": "football",
+    "valid": true,
+    "phonetic": "/ˈfʊtbɔːl/",
+    "definition": "足球",
+    "definition_en": "a ball game played with the feet; soccer",
+    "segments": [
+      { "text": "foot", "type": "root", "phon": "fʊt", "meaning": "脚" },
+      { "text": "ball", "type": "root", "phon": "bɔːl", "meaning": "球" }
+    ]
+  },
+  {
+    "word": "fop",
+    "valid": true,
+    "phonetic": "/fɒp/",
+    "definition": "纨绔子弟；爱打扮的男子",
+    "definition_en": "a man overly concerned with his clothes and appearance",
+    "segments": [
+      { "text": "fop", "type": "root", "phon": "fɒp", "meaning": "纨绔子弟" }
+    ]
+  },
+  {
+    "word": "for",
+    "valid": true,
+    "phonetic": "/fɔː/",
+    "definition": "为了；给",
+    "definition_en": "intended to belong to or be used by",
+    "segments": [
+      { "text": "for", "type": "root", "phon": "fɔː", "meaning": "为了；给" }
+    ]
+  },
+  {
+    "word": "foreign",
+    "valid": true,
+    "phonetic": "/ˈfɒrən/",
+    "definition": "外国的",
+    "definition_en": "of or from another country",
+    "segments": [
+      { "text": "foreign", "type": "root", "phon": "ˈfɒrən", "meaning": "外国的" }
+    ]
+  },
+  {
+    "word": "forget",
+    "valid": true,
+    "phonetic": "/fəˈɡet/",
+    "definition": "忘记",
+    "definition_en": "to fail to remember",
+    "segments": [
+      { "text": "for", "type": "prefix", "phon": "fə", "meaning": "away，表示离开/失去" },
+      { "text": "get", "type": "root", "phon": "ɡet", "meaning": "得到（此处指掌握/记住）" }
+    ]
+  },
+  {
+    "word": "forgot",
+    "valid": true,
+    "phonetic": "/fəˈɡɒt/",
+    "definition": "忘记（forget的过去式）",
+    "definition_en": "past tense of forget",
+    "segments": [
+      { "text": "for", "type": "prefix", "phon": "fə", "meaning": "away，表示离开/失去" },
+      { "text": "got", "type": "root", "phon": "ɡɒt", "meaning": "get的过去式" }
+    ]
+  },
+  {
+    "word": "forgotten",
+    "valid": true,
+    "phonetic": "/fəˈɡɒtən/",
+    "definition": "忘记（forget的过去分词）",
+    "definition_en": "past participle of forget",
+    "segments": [
+      { "text": "for", "type": "prefix", "phon": "fə", "meaning": "away，表示离开/失去" },
+      { "text": "got", "type": "root", "phon": "ɡɒt", "meaning": "get的词干" },
+      { "text": "ten", "type": "suffix", "phon": "tən", "meaning": "过去分词后缀(-en)" }
+    ]
+  },
+  {
+    "word": "fork",
+    "valid": true,
+    "phonetic": "/fɔːk/",
+    "definition": "叉子",
+    "definition_en": "a tool with prongs used for eating",
+    "segments": [
+      { "text": "fork", "type": "root", "phon": "fɔːk", "meaning": "叉子" }
+    ]
+  },
+  {
+    "word": "forks",
+    "valid": true,
+    "phonetic": "/fɔːks/",
+    "definition": "叉子（复数）",
+    "definition_en": "plural of fork",
+    "segments": [
+      { "text": "fork", "type": "root", "phon": "fɔːk", "meaning": "叉子" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "forty",
+    "valid": true,
+    "phonetic": "/ˈfɔːti/",
+    "definition": "四十",
+    "definition_en": "the number 40",
+    "segments": [
+      { "text": "for", "type": "root", "phon": "fɔː", "meaning": "four（四）的变体" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "数字后缀（表十的倍数）" }
+    ]
+  },
+  {
+    "word": "found",
+    "valid": true,
+    "phonetic": "/faʊnd/",
+    "definition": "找到（find的过去式）",
+    "definition_en": "past tense of find",
+    "segments": [
+      { "text": "found", "type": "root", "phon": "faʊnd", "meaning": "find的过去式，找到" }
+    ]
+  },
+  {
+    "word": "four",
+    "valid": true,
+    "phonetic": "/fɔː/",
+    "definition": "四",
+    "definition_en": "the number 4",
+    "segments": [
+      { "text": "four", "type": "root", "phon": "fɔː", "meaning": "四" }
+    ]
+  },
+  {
+    "word": "fourteen",
+    "valid": true,
+    "phonetic": "/ˌfɔːˈtiːn/",
+    "definition": "十四",
+    "definition_en": "the number 14",
+    "segments": [
+      { "text": "four", "type": "root", "phon": "fɔː", "meaning": "四" },
+      { "text": "teen", "type": "suffix", "phon": "tiːn", "meaning": "构成13-19的后缀（加十）" }
+    ]
+  },
+  {
+    "word": "fourteenth",
+    "valid": true,
+    "phonetic": "/ˌfɔːˈtiːnθ/",
+    "definition": "第十四",
+    "definition_en": "14th",
+    "segments": [
+      { "text": "four", "type": "root", "phon": "fɔː", "meaning": "四" },
+      { "text": "teen", "type": "suffix", "phon": "tiːn", "meaning": "构成13-19的后缀（加十）" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "fourth",
+    "valid": true,
+    "phonetic": "/fɔːθ/",
+    "definition": "第四",
+    "definition_en": "4th",
+    "segments": [
+      { "text": "four", "type": "root", "phon": "fɔː", "meaning": "四" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "fra",
+    "valid": false,
+    "reason": "OCR碎片，非独立单词"
+  },
+  {
+    "word": "french",
+    "valid": true,
+    "phonetic": "/frentʃ/",
+    "definition": "法国的；法语",
+    "definition_en": "of France; the French language",
+    "segments": [
+      { "text": "french", "type": "root", "phon": "frentʃ", "meaning": "法国的；法语" }
+    ]
+  },
+  {
+    "word": "fresh",
+    "valid": true,
+    "phonetic": "/freʃ/",
+    "definition": "新鲜的",
+    "definition_en": "newly made or obtained; not stale",
+    "segments": [
+      { "text": "fresh", "type": "root", "phon": "freʃ", "meaning": "新鲜的" }
+    ]
+  },
+  {
+    "word": "fri",
+    "valid": false,
+    "reason": "OCR碎片/缩写，非独立单词"
+  },
+  {
+    "word": "friday",
+    "valid": true,
+    "phonetic": "/ˈfraɪdeɪ/",
+    "definition": "星期五",
+    "definition_en": "the day of the week before Saturday",
+    "segments": [
+      { "text": "fri", "type": "root", "phon": "fraɪ", "meaning": "源自女神Frigg" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "日；天" }
+    ]
+  },
+  {
+    "word": "friend",
+    "valid": true,
+    "phonetic": "/frend/",
+    "definition": "朋友",
+    "definition_en": "a person one knows and likes",
+    "segments": [
+      { "text": "friend", "type": "root", "phon": "frend", "meaning": "朋友" }
+    ]
+  },
+  {
+    "word": "friends",
+    "valid": true,
+    "phonetic": "/frendz/",
+    "definition": "朋友（复数）",
+    "definition_en": "plural of friend",
+    "segments": [
+      { "text": "friend", "type": "root", "phon": "frend", "meaning": "朋友" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "from",
+    "valid": true,
+    "phonetic": "/frɒm/",
+    "definition": "从；来自",
+    "definition_en": "indicating the starting point or origin",
+    "segments": [
+      { "text": "from", "type": "root", "phon": "frɒm", "meaning": "从；来自" }
+    ]
+  },
+  {
+    "word": "front",
+    "valid": true,
+    "phonetic": "/frʌnt/",
+    "definition": "前面；正面",
+    "definition_en": "the forward-facing part",
+    "segments": [
+      { "text": "front", "type": "root", "phon": "frʌnt", "meaning": "前面" }
+    ]
+  },
+  {
+    "word": "fruit",
+    "valid": true,
+    "phonetic": "/fruːt/",
+    "definition": "水果",
+    "definition_en": "the sweet edible product of a plant",
+    "segments": [
+      { "text": "fruit", "type": "root", "phon": "fruːt", "meaning": "水果" }
+    ]
+  },
+  {
+    "word": "full",
+    "valid": true,
+    "phonetic": "/fʊl/",
+    "definition": "满的",
+    "definition_en": "containing as much as possible",
+    "segments": [
+      { "text": "full", "type": "root", "phon": "fʊl", "meaning": "满的" }
+    ]
+  }
+]

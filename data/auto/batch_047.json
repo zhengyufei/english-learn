@@ -1,0 +1,313 @@
+[
+  {
+    "word": "thanked",
+    "valid": true,
+    "phonetic": "/θæŋkt/",
+    "definition": "感谢（thank的过去式）",
+    "definition_en": "past tense of thank",
+    "segments": [
+      { "text": "thank", "type": "root", "phon": "θæŋk", "meaning": "感谢" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "thanks",
+    "valid": true,
+    "phonetic": "/θæŋks/",
+    "definition": "谢谢；感谢",
+    "definition_en": "an expression of gratitude",
+    "segments": [
+      { "text": "thank", "type": "root", "phon": "θæŋk", "meaning": "感谢" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称后缀" }
+    ]
+  },
+  {
+    "word": "their",
+    "valid": true,
+    "phonetic": "/ðeə/",
+    "definition": "他们的",
+    "definition_en": "belonging to them",
+    "segments": [
+      { "text": "their", "type": "root", "phon": "ðeə", "meaning": "他们的" }
+    ]
+  },
+  {
+    "word": "theirs",
+    "valid": true,
+    "phonetic": "/ðeəz/",
+    "definition": "他们的（名词性物主代词）",
+    "definition_en": "that which belongs to them",
+    "segments": [
+      { "text": "their", "type": "root", "phon": "ðeə", "meaning": "他们的" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "物主代词后缀" }
+    ]
+  },
+  {
+    "word": "them",
+    "valid": true,
+    "phonetic": "/ðem/",
+    "definition": "他们（宾格）",
+    "definition_en": "the objective case of they",
+    "segments": [
+      { "text": "them", "type": "root", "phon": "ðem", "meaning": "他们（宾格）" }
+    ]
+  },
+  {
+    "word": "themselves",
+    "valid": true,
+    "phonetic": "/ðəmˈselvz/",
+    "definition": "他们自己",
+    "definition_en": "the reflexive form of them",
+    "segments": [
+      { "text": "them", "type": "root", "phon": "ðəm", "meaning": "他们" },
+      { "text": "selves", "type": "root", "phon": "selvz", "meaning": "自己（self的复数）" }
+    ]
+  },
+  {
+    "word": "thief",
+    "valid": true,
+    "phonetic": "/θiːf/",
+    "definition": "小偷；贼",
+    "definition_en": "a person who steals",
+    "segments": [
+      { "text": "thief", "type": "root", "phon": "θiːf", "meaning": "小偷" }
+    ]
+  },
+  {
+    "word": "thieves",
+    "valid": true,
+    "phonetic": "/θiːvz/",
+    "definition": "小偷（复数）",
+    "definition_en": "plural of thief",
+    "segments": [
+      { "text": "thiev", "type": "root", "phon": "θiːv", "meaning": "小偷" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "thin",
+    "valid": true,
+    "phonetic": "/θɪn/",
+    "definition": "薄的；瘦的",
+    "definition_en": "having little thickness; slim",
+    "segments": [
+      { "text": "thin", "type": "root", "phon": "θɪn", "meaning": "薄的；瘦的" }
+    ]
+  },
+  {
+    "word": "thing",
+    "valid": true,
+    "phonetic": "/θɪŋ/",
+    "definition": "东西；事物",
+    "definition_en": "an object or matter",
+    "segments": [
+      { "text": "thing", "type": "root", "phon": "θɪŋ", "meaning": "东西；事物" }
+    ]
+  },
+  {
+    "word": "things",
+    "valid": true,
+    "phonetic": "/θɪŋz/",
+    "definition": "东西（复数）",
+    "definition_en": "plural of thing",
+    "segments": [
+      { "text": "thing", "type": "root", "phon": "θɪŋ", "meaning": "东西；事物" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "think",
+    "valid": true,
+    "phonetic": "/θɪŋk/",
+    "definition": "想；认为",
+    "definition_en": "to use the mind to consider",
+    "segments": [
+      { "text": "think", "type": "root", "phon": "θɪŋk", "meaning": "想；认为" }
+    ]
+  },
+  {
+    "word": "thinks",
+    "valid": true,
+    "phonetic": "/θɪŋks/",
+    "definition": "想；认为（第三人称单数）",
+    "definition_en": "third person singular of think",
+    "segments": [
+      { "text": "think", "type": "root", "phon": "θɪŋk", "meaning": "想；认为" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "third",
+    "valid": true,
+    "phonetic": "/θɜːd/",
+    "definition": "第三",
+    "definition_en": "constituting number three in a sequence",
+    "segments": [
+      { "text": "third", "type": "root", "phon": "θɜːd", "meaning": "第三" }
+    ]
+  },
+  {
+    "word": "thirstily",
+    "valid": true,
+    "phonetic": "/ˈθɜːstɪli/",
+    "definition": "口渴地；渴望地",
+    "definition_en": "in a thirsty manner",
+    "segments": [
+      { "text": "thirst", "type": "root", "phon": "θɜːst", "meaning": "口渴" },
+      { "text": "i", "type": "suffix", "phon": "ɪ", "meaning": "形容词后缀（-y变体）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "thirsty",
+    "valid": true,
+    "phonetic": "/ˈθɜːsti/",
+    "definition": "口渴的",
+    "definition_en": "feeling a need to drink",
+    "segments": [
+      { "text": "thirst", "type": "root", "phon": "θɜːst", "meaning": "口渴" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "thirteen",
+    "valid": true,
+    "phonetic": "/ˌθɜːˈtiːn/",
+    "definition": "十三",
+    "definition_en": "the number 13",
+    "segments": [
+      { "text": "thir", "type": "root", "phon": "θɜː", "meaning": "三（three变体）" },
+      { "text": "teen", "type": "suffix", "phon": "tiːn", "meaning": "十几（加十）" }
+    ]
+  },
+  {
+    "word": "thirteenth",
+    "valid": true,
+    "phonetic": "/ˌθɜːˈtiːnθ/",
+    "definition": "第十三",
+    "definition_en": "13th in a sequence",
+    "segments": [
+      { "text": "thir", "type": "root", "phon": "θɜː", "meaning": "三（three变体）" },
+      { "text": "teen", "type": "root", "phon": "tiːn", "meaning": "十几（加十）" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "thirty",
+    "valid": true,
+    "phonetic": "/ˈθɜːti/",
+    "definition": "三十",
+    "definition_en": "the number 30",
+    "segments": [
+      { "text": "thir", "type": "root", "phon": "θɜː", "meaning": "三（three变体）" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "整十后缀" }
+    ]
+  },
+  {
+    "word": "those",
+    "valid": true,
+    "phonetic": "/ðəʊz/",
+    "definition": "那些",
+    "definition_en": "plural of that",
+    "segments": [
+      { "text": "those", "type": "root", "phon": "ðəʊz", "meaning": "那些" }
+    ]
+  },
+  {
+    "word": "thought",
+    "valid": true,
+    "phonetic": "/θɔːt/",
+    "definition": "想；认为（think的过去式）；想法",
+    "definition_en": "past tense of think; an idea",
+    "segments": [
+      { "text": "thought", "type": "root", "phon": "θɔːt", "meaning": "想法；思考" }
+    ]
+  },
+  {
+    "word": "thousand",
+    "valid": true,
+    "phonetic": "/ˈθaʊznd/",
+    "definition": "一千",
+    "definition_en": "the number 1000",
+    "segments": [
+      { "text": "thousand", "type": "root", "phon": "ˈθaʊznd", "meaning": "一千" }
+    ]
+  },
+  {
+    "word": "three",
+    "valid": true,
+    "phonetic": "/θriː/",
+    "definition": "三",
+    "definition_en": "the number 3",
+    "segments": [
+      { "text": "three", "type": "root", "phon": "θriː", "meaning": "三" }
+    ]
+  },
+  {
+    "word": "threw",
+    "valid": true,
+    "phonetic": "/θruː/",
+    "definition": "扔；投掷（throw的过去式）",
+    "definition_en": "past tense of throw",
+    "segments": [
+      { "text": "threw", "type": "root", "phon": "θruː", "meaning": "扔；投掷（throw过去式）" }
+    ]
+  },
+  {
+    "word": "through",
+    "valid": true,
+    "phonetic": "/θruː/",
+    "definition": "穿过；通过",
+    "definition_en": "moving from one side to the other",
+    "segments": [
+      { "text": "through", "type": "root", "phon": "θruː", "meaning": "穿过；通过" }
+    ]
+  },
+  {
+    "word": "throw",
+    "valid": true,
+    "phonetic": "/θrəʊ/",
+    "definition": "扔；投掷",
+    "definition_en": "to propel through the air",
+    "segments": [
+      { "text": "throw", "type": "root", "phon": "θrəʊ", "meaning": "扔；投掷" }
+    ]
+  },
+  {
+    "word": "thrown",
+    "valid": true,
+    "phonetic": "/θrəʊn/",
+    "definition": "扔；投掷（throw的过去分词）",
+    "definition_en": "past participle of throw",
+    "segments": [
+      { "text": "throw", "type": "root", "phon": "θrəʊ", "meaning": "扔；投掷" },
+      { "text": "n", "type": "suffix", "phon": "n", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "thu",
+    "valid": false,
+    "reason": "缩写片段（Thursday的缩写），非完整单词"
+  },
+  {
+    "word": "thursday",
+    "valid": true,
+    "phonetic": "/ˈθɜːzdeɪ/",
+    "definition": "星期四",
+    "definition_en": "the fourth day of the week",
+    "segments": [
+      { "text": "thurs", "type": "root", "phon": "θɜːz", "meaning": "雷神（Thor）" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "日；天" }
+    ]
+  },
+  {
+    "word": "ticket",
+    "valid": true,
+    "phonetic": "/ˈtɪkɪt/",
+    "definition": "票；入场券",
+    "definition_en": "a piece of paper giving admission",
+    "segments": [
+      { "text": "ticket", "type": "root", "phon": "ˈtɪkɪt", "meaning": "票" }
+    ]
+  }
+]

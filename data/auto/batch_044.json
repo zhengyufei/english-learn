@@ -1,0 +1,313 @@
+[
+  {
+    "word": "stays",
+    "valid": true,
+    "phonetic": "/steɪz/",
+    "definition": "停留；保持（第三人称单数）",
+    "definition_en": "remains in a place (3rd person singular)",
+    "segments": [
+      { "text": "stay", "type": "root", "phon": "steɪ", "meaning": "停留；保持" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "steak",
+    "valid": true,
+    "phonetic": "/steɪk/",
+    "definition": "牛排；肉排",
+    "definition_en": "a thick slice of meat",
+    "segments": [
+      { "text": "steak", "type": "root", "phon": "steɪk", "meaning": "牛排；肉排" }
+    ]
+  },
+  {
+    "word": "stereo",
+    "valid": true,
+    "phonetic": "/ˈsteriəʊ/",
+    "definition": "立体声；立体声音响",
+    "definition_en": "stereophonic sound system",
+    "segments": [
+      { "text": "stereo", "type": "root", "phon": "ˈsteriəʊ", "meaning": "立体声" }
+    ]
+  },
+  {
+    "word": "still",
+    "valid": true,
+    "phonetic": "/stɪl/",
+    "definition": "仍然；静止的",
+    "definition_en": "up to now; not moving",
+    "segments": [
+      { "text": "still", "type": "root", "phon": "stɪl", "meaning": "仍然；静止的" }
+    ]
+  },
+  {
+    "word": "stomach",
+    "valid": true,
+    "phonetic": "/ˈstʌmək/",
+    "definition": "胃；腹部",
+    "definition_en": "the organ in the body where food is digested",
+    "segments": [
+      { "text": "stomach", "type": "root", "phon": "ˈstʌmək", "meaning": "胃；腹部" }
+    ]
+  },
+  {
+    "word": "stop",
+    "valid": true,
+    "phonetic": "/stɒp/",
+    "definition": "停止；车站",
+    "definition_en": "to cease moving or acting",
+    "segments": [
+      { "text": "stop", "type": "root", "phon": "stɒp", "meaning": "停止" }
+    ]
+  },
+  {
+    "word": "stopped",
+    "valid": true,
+    "phonetic": "/stɒpt/",
+    "definition": "停止（过去式/过去分词）",
+    "definition_en": "ceased moving (past tense)",
+    "segments": [
+      { "text": "stop", "type": "root", "phon": "stɒp", "meaning": "停止" },
+      { "text": "ped", "type": "suffix", "phon": "t", "meaning": "过去式（双写辅音）" }
+    ]
+  },
+  {
+    "word": "stories",
+    "valid": true,
+    "phonetic": "/ˈstɔːriz/",
+    "definition": "故事（复数）",
+    "definition_en": "tales or accounts (plural)",
+    "segments": [
+      { "text": "stori", "type": "root", "phon": "ˈstɔːri", "meaning": "故事" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数（y变i加es）" }
+    ]
+  },
+  {
+    "word": "story",
+    "valid": true,
+    "phonetic": "/ˈstɔːri/",
+    "definition": "故事；情节",
+    "definition_en": "a tale or account of events",
+    "segments": [
+      { "text": "story", "type": "root", "phon": "ˈstɔːri", "meaning": "故事" }
+    ]
+  },
+  {
+    "word": "straight",
+    "valid": true,
+    "phonetic": "/streɪt/",
+    "definition": "直的；笔直地",
+    "definition_en": "without a bend or curve",
+    "segments": [
+      { "text": "straight", "type": "root", "phon": "streɪt", "meaning": "直的" }
+    ]
+  },
+  {
+    "word": "street",
+    "valid": true,
+    "phonetic": "/striːt/",
+    "definition": "街道；马路",
+    "definition_en": "a public road in a town",
+    "segments": [
+      { "text": "street", "type": "root", "phon": "striːt", "meaning": "街道" }
+    ]
+  },
+  {
+    "word": "stud",
+    "valid": true,
+    "phonetic": "/stʌd/",
+    "definition": "饰钉；种马",
+    "definition_en": "a small piece of metal stuck into a surface",
+    "segments": [
+      { "text": "stud", "type": "root", "phon": "stʌd", "meaning": "饰钉；种马" }
+    ]
+  },
+  {
+    "word": "student",
+    "valid": true,
+    "phonetic": "/ˈstjuːdnt/",
+    "definition": "学生",
+    "definition_en": "a person who studies at a school or college",
+    "segments": [
+      { "text": "stud", "type": "root", "phon": "stjuːd", "meaning": "学习" },
+      { "text": "ent", "type": "suffix", "phon": "nt", "meaning": "表人的名词后缀" }
+    ]
+  },
+  {
+    "word": "stupid",
+    "valid": true,
+    "phonetic": "/ˈstjuːpɪd/",
+    "definition": "愚蠢的；笨的",
+    "definition_en": "lacking intelligence; foolish",
+    "segments": [
+      { "text": "stupid", "type": "root", "phon": "ˈstjuːpɪd", "meaning": "愚蠢的" }
+    ]
+  },
+  {
+    "word": "subject",
+    "valid": true,
+    "phonetic": "/ˈsʌbdʒɪkt/",
+    "definition": "主题；科目；主语",
+    "definition_en": "a topic; a course of study",
+    "segments": [
+      { "text": "sub", "type": "prefix", "phon": "sʌb", "meaning": "在下；从属" },
+      { "text": "ject", "type": "root", "phon": "dʒɪkt", "meaning": "投；掷（拉丁词根）" }
+    ]
+  },
+  {
+    "word": "sudden",
+    "valid": true,
+    "phonetic": "/ˈsʌdn/",
+    "definition": "突然的；意外的",
+    "definition_en": "happening quickly and unexpectedly",
+    "segments": [
+      { "text": "sudden", "type": "root", "phon": "ˈsʌdn", "meaning": "突然的" }
+    ]
+  },
+  {
+    "word": "suddenly",
+    "valid": true,
+    "phonetic": "/ˈsʌdnli/",
+    "definition": "突然地；忽然",
+    "definition_en": "quickly and unexpectedly",
+    "segments": [
+      { "text": "sudden", "type": "root", "phon": "ˈsʌdn", "meaning": "突然的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "sue",
+    "valid": true,
+    "phonetic": "/suː/",
+    "definition": "控告；起诉",
+    "definition_en": "to take legal action against someone",
+    "segments": [
+      { "text": "sue", "type": "root", "phon": "suː", "meaning": "控告；起诉" }
+    ]
+  },
+  {
+    "word": "sugar",
+    "valid": true,
+    "phonetic": "/ˈʃʊɡə/",
+    "definition": "糖；食糖",
+    "definition_en": "a sweet substance used in food",
+    "segments": [
+      { "text": "sugar", "type": "root", "phon": "ˈʃʊɡə", "meaning": "糖" }
+    ]
+  },
+  {
+    "word": "suit",
+    "valid": true,
+    "phonetic": "/suːt/",
+    "definition": "套装；适合",
+    "definition_en": "a set of matching clothes; to be convenient",
+    "segments": [
+      { "text": "suit", "type": "root", "phon": "suːt", "meaning": "套装；适合" }
+    ]
+  },
+  {
+    "word": "suitcase",
+    "valid": true,
+    "phonetic": "/ˈsuːtkeɪs/",
+    "definition": "手提箱；行李箱",
+    "definition_en": "a case for carrying clothes when travelling",
+    "segments": [
+      { "text": "suit", "type": "root", "phon": "suːt", "meaning": "套装" },
+      { "text": "case", "type": "root", "phon": "keɪs", "meaning": "箱；盒" }
+    ]
+  },
+  {
+    "word": "suits",
+    "valid": true,
+    "phonetic": "/suːts/",
+    "definition": "套装（复数）；适合（第三人称单数）",
+    "definition_en": "sets of clothes (plural); suits (3rd person)",
+    "segments": [
+      { "text": "suit", "type": "root", "phon": "suːt", "meaning": "套装；适合" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数或第三人称单数" }
+    ]
+  },
+  {
+    "word": "summer",
+    "valid": true,
+    "phonetic": "/ˈsʌmə/",
+    "definition": "夏天；夏季",
+    "definition_en": "the warmest season of the year",
+    "segments": [
+      { "text": "summer", "type": "root", "phon": "ˈsʌmə", "meaning": "夏天" }
+    ]
+  },
+  {
+    "word": "sun",
+    "valid": true,
+    "phonetic": "/sʌn/",
+    "definition": "太阳；阳光",
+    "definition_en": "the star that gives light to the Earth",
+    "segments": [
+      { "text": "sun", "type": "root", "phon": "sʌn", "meaning": "太阳" }
+    ]
+  },
+  {
+    "word": "sunday",
+    "valid": true,
+    "phonetic": "/ˈsʌndeɪ/",
+    "definition": "星期日；周日",
+    "definition_en": "the day of the week after Saturday",
+    "segments": [
+      { "text": "sun", "type": "root", "phon": "ˈsʌn", "meaning": "太阳" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "日；天" }
+    ]
+  },
+  {
+    "word": "sung",
+    "valid": true,
+    "phonetic": "/sʌŋ/",
+    "definition": "唱（sing的过去分词）",
+    "definition_en": "past participle of sing",
+    "segments": [
+      { "text": "sung", "type": "root", "phon": "sʌŋ", "meaning": "唱（过去分词）" }
+    ]
+  },
+  {
+    "word": "sup",
+    "valid": true,
+    "phonetic": "/sʌp/",
+    "definition": "啜饮；小口喝",
+    "definition_en": "to drink in small mouthfuls",
+    "segments": [
+      { "text": "sup", "type": "root", "phon": "sʌp", "meaning": "啜饮" }
+    ]
+  },
+  {
+    "word": "sure",
+    "valid": true,
+    "phonetic": "/ʃʊə/",
+    "definition": "确信的；肯定的",
+    "definition_en": "certain; having no doubt",
+    "segments": [
+      { "text": "sure", "type": "root", "phon": "ʃʊə", "meaning": "确信的" }
+    ]
+  },
+  {
+    "word": "surprise",
+    "valid": true,
+    "phonetic": "/səˈpraɪz/",
+    "definition": "惊讶；使惊奇",
+    "definition_en": "an unexpected event; to astonish",
+    "segments": [
+      { "text": "sur", "type": "prefix", "phon": "sə", "meaning": "在上；超过" },
+      { "text": "prise", "type": "root", "phon": "ˈpraɪz", "meaning": "抓取（拉丁词根）" }
+    ]
+  },
+  {
+    "word": "surround",
+    "valid": true,
+    "phonetic": "/səˈraʊnd/",
+    "definition": "包围；环绕",
+    "definition_en": "to be all around something",
+    "segments": [
+      { "text": "sur", "type": "prefix", "phon": "sə", "meaning": "在上；周围" },
+      { "text": "round", "type": "root", "phon": "ˈraʊnd", "meaning": "环绕；圆的" }
+    ]
+  }
+]

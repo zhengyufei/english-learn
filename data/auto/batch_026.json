@@ -1,0 +1,308 @@
+[
+  {
+    "word": "little",
+    "valid": true,
+    "phonetic": "/ˈlɪtl/",
+    "definition": "小的；少的",
+    "definition_en": "small in size or amount",
+    "segments": [
+      { "text": "little", "type": "root", "phon": "ˈlɪtl", "meaning": "小的" }
+    ]
+  },
+  {
+    "word": "live",
+    "valid": true,
+    "phonetic": "/lɪv/",
+    "definition": "居住；生活",
+    "definition_en": "to be alive; to dwell",
+    "segments": [
+      { "text": "live", "type": "root", "phon": "lɪv", "meaning": "居住；生活" }
+    ]
+  },
+  {
+    "word": "lived",
+    "valid": true,
+    "phonetic": "/lɪvd/",
+    "definition": "居住（过去式）",
+    "definition_en": "lived (past tense of live)",
+    "segments": [
+      { "text": "liv", "type": "root", "phon": "lɪv", "meaning": "居住；生活" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "lives",
+    "valid": true,
+    "phonetic": "/lɪvz/",
+    "definition": "居住（第三人称单数）；生命（复数）",
+    "definition_en": "lives (third-person singular of live)",
+    "segments": [
+      { "text": "live", "type": "root", "phon": "lɪv", "meaning": "居住；生活" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数后缀" }
+    ]
+  },
+  {
+    "word": "living",
+    "valid": true,
+    "phonetic": "/ˈlɪvɪŋ/",
+    "definition": "活着的；生活",
+    "definition_en": "alive; the act of living",
+    "segments": [
+      { "text": "liv", "type": "root", "phon": "lɪv", "meaning": "居住；生活" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "loaf",
+    "valid": true,
+    "phonetic": "/ləʊf/",
+    "definition": "一条面包",
+    "definition_en": "a shaped mass of bread",
+    "segments": [
+      { "text": "loaf", "type": "root", "phon": "ləʊf", "meaning": "一条面包" }
+    ]
+  },
+  {
+    "word": "lon",
+    "valid": false,
+    "reason": "OCR 噪声/不是完整单词"
+  },
+  {
+    "word": "long",
+    "valid": true,
+    "phonetic": "/lɒŋ/",
+    "definition": "长的",
+    "definition_en": "of great length",
+    "segments": [
+      { "text": "long", "type": "root", "phon": "lɒŋ", "meaning": "长的" }
+    ]
+  },
+  {
+    "word": "look",
+    "valid": true,
+    "phonetic": "/lʊk/",
+    "definition": "看",
+    "definition_en": "to direct one's eyes",
+    "segments": [
+      { "text": "look", "type": "root", "phon": "lʊk", "meaning": "看" }
+    ]
+  },
+  {
+    "word": "looked",
+    "valid": true,
+    "phonetic": "/lʊkt/",
+    "definition": "看（过去式）",
+    "definition_en": "looked (past tense of look)",
+    "segments": [
+      { "text": "look", "type": "root", "phon": "lʊk", "meaning": "看" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "looking",
+    "valid": true,
+    "phonetic": "/ˈlʊkɪŋ/",
+    "definition": "看（现在分词）",
+    "definition_en": "looking (present participle of look)",
+    "segments": [
+      { "text": "look", "type": "root", "phon": "lʊk", "meaning": "看" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "looks",
+    "valid": true,
+    "phonetic": "/lʊks/",
+    "definition": "看（第三人称单数）",
+    "definition_en": "looks (third-person singular of look)",
+    "segments": [
+      { "text": "look", "type": "root", "phon": "lʊk", "meaning": "看" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "lose",
+    "valid": true,
+    "phonetic": "/luːz/",
+    "definition": "丢失；输",
+    "definition_en": "to fail to keep or win",
+    "segments": [
+      { "text": "lose", "type": "root", "phon": "luːz", "meaning": "丢失；输" }
+    ]
+  },
+  {
+    "word": "loses",
+    "valid": true,
+    "phonetic": "/ˈluːzɪz/",
+    "definition": "丢失（第三人称单数）",
+    "definition_en": "loses (third-person singular of lose)",
+    "segments": [
+      { "text": "lose", "type": "root", "phon": "luːz", "meaning": "丢失；输" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "lost",
+    "valid": true,
+    "phonetic": "/lɒst/",
+    "definition": "丢失的；迷路的",
+    "definition_en": "no longer possessed; unable to find the way",
+    "segments": [
+      { "text": "lost", "type": "root", "phon": "lɒst", "meaning": "丢失的；迷路的" }
+    ]
+  },
+  {
+    "word": "lot",
+    "valid": true,
+    "phonetic": "/lɒt/",
+    "definition": "许多；大量",
+    "definition_en": "a large amount or number",
+    "segments": [
+      { "text": "lot", "type": "root", "phon": "lɒt", "meaning": "许多；大量" }
+    ]
+  },
+  {
+    "word": "loud",
+    "valid": true,
+    "phonetic": "/laʊd/",
+    "definition": "大声的；响亮的",
+    "definition_en": "producing much noise",
+    "segments": [
+      { "text": "loud", "type": "root", "phon": "laʊd", "meaning": "大声的" }
+    ]
+  },
+  {
+    "word": "lovely",
+    "valid": true,
+    "phonetic": "/ˈlʌvli/",
+    "definition": "可爱的；美好的",
+    "definition_en": "beautiful or delightful",
+    "segments": [
+      { "text": "love", "type": "root", "phon": "lʌv", "meaning": "爱" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "low",
+    "valid": true,
+    "phonetic": "/ləʊ/",
+    "definition": "低的",
+    "definition_en": "not high",
+    "segments": [
+      { "text": "low", "type": "root", "phon": "ləʊ", "meaning": "低的" }
+    ]
+  },
+  {
+    "word": "lucky",
+    "valid": true,
+    "phonetic": "/ˈlʌki/",
+    "definition": "幸运的",
+    "definition_en": "having good luck",
+    "segments": [
+      { "text": "luck", "type": "root", "phon": "lʌk", "meaning": "运气" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "lunch",
+    "valid": true,
+    "phonetic": "/lʌntʃ/",
+    "definition": "午餐",
+    "definition_en": "a midday meal",
+    "segments": [
+      { "text": "lunch", "type": "root", "phon": "lʌntʃ", "meaning": "午餐" }
+    ]
+  },
+  {
+    "word": "lust",
+    "valid": true,
+    "phonetic": "/lʌst/",
+    "definition": "强烈欲望；色欲",
+    "definition_en": "strong desire",
+    "segments": [
+      { "text": "lust", "type": "root", "phon": "lʌst", "meaning": "强烈欲望" }
+    ]
+  },
+  {
+    "word": "lute",
+    "valid": true,
+    "phonetic": "/luːt/",
+    "definition": "鲁特琴",
+    "definition_en": "a stringed musical instrument",
+    "segments": [
+      { "text": "lute", "type": "root", "phon": "luːt", "meaning": "鲁特琴" }
+    ]
+  },
+  {
+    "word": "madam",
+    "valid": true,
+    "phonetic": "/ˈmædəm/",
+    "definition": "女士；夫人（尊称）",
+    "definition_en": "a polite form of address for a woman",
+    "segments": [
+      { "text": "madam", "type": "root", "phon": "ˈmædəm", "meaning": "女士；夫人" }
+    ]
+  },
+  {
+    "word": "made",
+    "valid": true,
+    "phonetic": "/meɪd/",
+    "definition": "制作（过去式）",
+    "definition_en": "made (past tense of make)",
+    "segments": [
+      { "text": "made", "type": "root", "phon": "meɪd", "meaning": "制作（过去式）" }
+    ]
+  },
+  {
+    "word": "magazine",
+    "valid": true,
+    "phonetic": "/ˌmæɡəˈziːn/",
+    "definition": "杂志",
+    "definition_en": "a periodical publication",
+    "segments": [
+      { "text": "magazine", "type": "root", "phon": "ˌmæɡəˈziːn", "meaning": "杂志" }
+    ]
+  },
+  {
+    "word": "magazines",
+    "valid": true,
+    "phonetic": "/ˌmæɡəˈziːnz/",
+    "definition": "杂志（复数）",
+    "definition_en": "magazines (plural of magazine)",
+    "segments": [
+      { "text": "magazine", "type": "root", "phon": "ˌmæɡəˈziːn", "meaning": "杂志" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "make",
+    "valid": true,
+    "phonetic": "/meɪk/",
+    "definition": "制作；做",
+    "definition_en": "to create or produce",
+    "segments": [
+      { "text": "make", "type": "root", "phon": "meɪk", "meaning": "制作；做" }
+    ]
+  },
+  {
+    "word": "making",
+    "valid": true,
+    "phonetic": "/ˈmeɪkɪŋ/",
+    "definition": "制作（现在分词）",
+    "definition_en": "making (present participle of make)",
+    "segments": [
+      { "text": "mak", "type": "root", "phon": "meɪk", "meaning": "制作；做" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "male",
+    "valid": true,
+    "phonetic": "/meɪl/",
+    "definition": "男性的；雄性的",
+    "definition_en": "of the sex that produces sperm",
+    "segments": [
+      { "text": "male", "type": "root", "phon": "meɪl", "meaning": "男性的；雄性的" }
+    ]
+  }
+]

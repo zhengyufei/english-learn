@@ -1,0 +1,389 @@
+[
+  {
+    "word": "ans",
+    "valid": false,
+    "reason": "OCR noise/abbreviation, not a standalone word"
+  },
+  {
+    "word": "anticipate",
+    "valid": true,
+    "phonetic": "/ænˈtɪsɪpeɪt/",
+    "definition": "预期；预料",
+    "definition_en": "to expect or predict something",
+    "segments": [
+      { "text": "anti", "type": "prefix", "phon": "ænti", "meaning": "前；先（此处为 ante- 变体，意为之前）" },
+      { "text": "cip", "type": "root", "phon": "sɪ", "meaning": "拿；取（cap/cip=取）" },
+      { "text": "ate", "type": "suffix", "phon": "peɪt", "meaning": "动词后缀，表使……" }
+    ]
+  },
+  {
+    "word": "anticipated",
+    "valid": true,
+    "phonetic": "/ænˈtɪsɪpeɪtɪd/",
+    "definition": "预期的；已预料的",
+    "definition_en": "expected or predicted in advance",
+    "segments": [
+      { "text": "anti", "type": "prefix", "phon": "ænti", "meaning": "前；先" },
+      { "text": "cip", "type": "root", "phon": "sɪ", "meaning": "拿；取" },
+      { "text": "ate", "type": "suffix", "phon": "peɪt", "meaning": "动词后缀" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "antique",
+    "valid": true,
+    "phonetic": "/ænˈtiːk/",
+    "definition": "古董；古老的",
+    "definition_en": "an old and often valuable object",
+    "segments": [
+      { "text": "anti", "type": "root", "phon": "ænˈt", "meaning": "古老；之前" },
+      { "text": "que", "type": "suffix", "phon": "iːk", "meaning": "形容词/名词后缀" }
+    ]
+  },
+  {
+    "word": "ants",
+    "valid": true,
+    "phonetic": "/ænts/",
+    "definition": "蚂蚁（复数）",
+    "definition_en": "small insects that live in colonies (plural)",
+    "segments": [
+      { "text": "ant", "type": "root", "phon": "ænt", "meaning": "蚂蚁" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "anxieties",
+    "valid": true,
+    "phonetic": "/æŋˈzaɪətiz/",
+    "definition": "焦虑；忧虑（复数）",
+    "definition_en": "feelings of worry or unease (plural)",
+    "segments": [
+      { "text": "anxi", "type": "root", "phon": "æŋˈzaɪ", "meaning": "焦虑；不安" },
+      { "text": "et", "type": "suffix", "phon": "ət", "meaning": "名词后缀（-ety 状态）" },
+      { "text": "ies", "type": "suffix", "phon": "iz", "meaning": "复数（-y→-ies）" }
+    ]
+  },
+  {
+    "word": "anxiety",
+    "valid": true,
+    "phonetic": "/æŋˈzaɪəti/",
+    "definition": "焦虑；忧虑",
+    "definition_en": "a feeling of worry or unease",
+    "segments": [
+      { "text": "anxi", "type": "root", "phon": "æŋˈzaɪ", "meaning": "焦虑；不安" },
+      { "text": "ety", "type": "suffix", "phon": "əti", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "apartment",
+    "valid": true,
+    "phonetic": "/əˈpɑːtmənt/",
+    "definition": "公寓",
+    "definition_en": "a set of rooms for living in",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "向；离（ad- 变体）" },
+      { "text": "part", "type": "root", "phon": "pɑːt", "meaning": "部分；分开" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "apartments",
+    "valid": true,
+    "phonetic": "/əˈpɑːtmənts/",
+    "definition": "公寓（复数）",
+    "definition_en": "sets of rooms for living in (plural)",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "向；离" },
+      { "text": "part", "type": "root", "phon": "pɑːt", "meaning": "部分；分开" },
+      { "text": "ment", "type": "suffix", "phon": "mən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "aphid",
+    "valid": true,
+    "phonetic": "/ˈeɪfɪd/",
+    "definition": "蚜虫",
+    "definition_en": "a small insect that feeds on plant sap",
+    "segments": [
+      { "text": "aphid", "type": "root", "phon": "ˈeɪfɪd", "meaning": "蚜虫" }
+    ]
+  },
+  {
+    "word": "aphids",
+    "valid": true,
+    "phonetic": "/ˈeɪfɪdz/",
+    "definition": "蚜虫（复数）",
+    "definition_en": "small insects that feed on plant sap (plural)",
+    "segments": [
+      { "text": "aphid", "type": "root", "phon": "ˈeɪfɪd", "meaning": "蚜虫" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "apologetic",
+    "valid": true,
+    "phonetic": "/əˌpɒləˈdʒetɪk/",
+    "definition": "道歉的；歉意的",
+    "definition_en": "showing or expressing regret",
+    "segments": [
+      { "text": "apo", "type": "prefix", "phon": "əˌpɒ", "meaning": "离开；远离" },
+      { "text": "log", "type": "root", "phon": "lə", "meaning": "说；话（logos=言）" },
+      { "text": "et", "type": "connector", "phon": "ˈdʒe", "meaning": "连接音" },
+      { "text": "ic", "type": "suffix", "phon": "tɪk", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "apologizing",
+    "valid": true,
+    "phonetic": "/əˈpɒlədʒaɪzɪŋ/",
+    "definition": "道歉（正在进行）",
+    "definition_en": "expressing regret for a fault (present participle)",
+    "segments": [
+      { "text": "apo", "type": "prefix", "phon": "əˈpɒ", "meaning": "离开；远离" },
+      { "text": "log", "type": "root", "phon": "lə", "meaning": "说；话" },
+      { "text": "iz", "type": "suffix", "phon": "dʒaɪz", "meaning": "动词后缀（-ize）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "apparatus",
+    "valid": true,
+    "phonetic": "/ˌæpəˈreɪtəs/",
+    "definition": "器械；设备",
+    "definition_en": "equipment for a particular purpose",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ˌæp", "meaning": "向；朝（ad- 变体）" },
+      { "text": "par", "type": "root", "phon": "əˈreɪ", "meaning": "准备（parare=准备）" },
+      { "text": "atus", "type": "suffix", "phon": "təs", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "apparent",
+    "valid": true,
+    "phonetic": "/əˈpærənt/",
+    "definition": "明显的；表面的",
+    "definition_en": "clearly visible or understood",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad- 变体）" },
+      { "text": "par", "type": "root", "phon": "ˈpær", "meaning": "出现；显现（parere=显现）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "appeals",
+    "valid": true,
+    "phonetic": "/əˈpiːlz/",
+    "definition": "呼吁；上诉（复数/三单）",
+    "definition_en": "requests or pleas; legal appeals (plural)",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad- 变体）" },
+      { "text": "peal", "type": "root", "phon": "ˈpiːl", "meaning": "驱动；呼吁（pellere=推动）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/三单" }
+    ]
+  },
+  {
+    "word": "applications",
+    "valid": true,
+    "phonetic": "/ˌæplɪˈkeɪʃənz/",
+    "definition": "申请；应用（复数）",
+    "definition_en": "formal requests or uses (plural)",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ˌæp", "meaning": "向；朝（ad- 变体）" },
+      { "text": "plic", "type": "root", "phon": "lɪ", "meaning": "折叠；附着（plicare=折叠）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃən", "meaning": "名词后缀，表动作/状态" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "applies",
+    "valid": true,
+    "phonetic": "/əˈplaɪz/",
+    "definition": "应用；适用（三单）",
+    "definition_en": "puts to use; is relevant (third person)",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad- 变体）" },
+      { "text": "pli", "type": "root", "phon": "ˈplaɪ", "meaning": "折叠；附着（plicare=折叠）" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "三单（-y→-ies）" }
+    ]
+  },
+  {
+    "word": "appointed",
+    "valid": true,
+    "phonetic": "/əˈpɔɪntɪd/",
+    "definition": "被任命的；约定的",
+    "definition_en": "assigned to a position; arranged",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad- 变体）" },
+      { "text": "point", "type": "root", "phon": "ˈpɔɪnt", "meaning": "点；指（punctum=点）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "appointments",
+    "valid": true,
+    "phonetic": "/əˈpɔɪntmənts/",
+    "definition": "约会；任命（复数）",
+    "definition_en": "arranged meetings; assignments (plural)",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad- 变体）" },
+      { "text": "point", "type": "root", "phon": "ˈpɔɪnt", "meaning": "点；指" },
+      { "text": "ment", "type": "suffix", "phon": "mən", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "ts", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "appoints",
+    "valid": true,
+    "phonetic": "/əˈpɔɪnts/",
+    "definition": "任命（三单）",
+    "definition_en": "assigns to a position (third person)",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad- 变体）" },
+      { "text": "point", "type": "root", "phon": "ˈpɔɪnt", "meaning": "点；指" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "三单" }
+    ]
+  },
+  {
+    "word": "appreciation",
+    "valid": true,
+    "phonetic": "/əˌpriːʃiˈeɪʃən/",
+    "definition": "欣赏；感激；增值",
+    "definition_en": "recognition of value; gratitude",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad- 变体）" },
+      { "text": "preci", "type": "root", "phon": "ˌpriːʃi", "meaning": "价值；价格（pretium=价值）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "approaches",
+    "valid": true,
+    "phonetic": "/əˈprəʊtʃɪz/",
+    "definition": "接近；方法（复数/三单）",
+    "definition_en": "ways of dealing; comes near (plural)",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad- 变体）" },
+      { "text": "proach", "type": "root", "phon": "ˈprəʊtʃ", "meaning": "接近（prope=接近）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数/三单" }
+    ]
+  },
+  {
+    "word": "approaching",
+    "valid": true,
+    "phonetic": "/əˈprəʊtʃɪŋ/",
+    "definition": "接近（正在进行）",
+    "definition_en": "coming near (present participle)",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad- 变体）" },
+      { "text": "proach", "type": "root", "phon": "ˈprəʊtʃ", "meaning": "接近" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "approximately",
+    "valid": true,
+    "phonetic": "/əˈprɒksɪmətli/",
+    "definition": "大约；近似地",
+    "definition_en": "roughly; nearly",
+    "segments": [
+      { "text": "ap", "type": "prefix", "phon": "ə", "meaning": "向；朝（ad- 变体）" },
+      { "text": "proxim", "type": "root", "phon": "ˈprɒksɪm", "meaning": "最近的（proximus=最近）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "arc",
+    "valid": true,
+    "phonetic": "/ɑːk/",
+    "definition": "弧；弧形",
+    "definition_en": "a curved line or shape",
+    "segments": [
+      { "text": "arc", "type": "root", "phon": "ɑːk", "meaning": "弧；弓形（arcus=弓）" }
+    ]
+  },
+  {
+    "word": "arcade",
+    "valid": true,
+    "phonetic": "/ɑːˈkeɪd/",
+    "definition": "拱廊；游戏厅",
+    "definition_en": "a covered passage with arches",
+    "segments": [
+      { "text": "arc", "type": "root", "phon": "ɑːˈk", "meaning": "弧；拱（arcus=弓）" },
+      { "text": "ade", "type": "suffix", "phon": "eɪd", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "archaeologist",
+    "valid": true,
+    "phonetic": "/ˌɑːkiˈɒlədʒɪst/",
+    "definition": "考古学家",
+    "definition_en": "a person who studies archaeology",
+    "segments": [
+      { "text": "archae", "type": "root", "phon": "ˌɑːki", "meaning": "古代；远古（archaios=古老）" },
+      { "text": "o", "type": "connector", "phon": "ˈɒ", "meaning": "连接元音" },
+      { "text": "log", "type": "root", "phon": "lə", "meaning": "学问；研究（logos=学）" },
+      { "text": "ist", "type": "suffix", "phon": "dʒɪst", "meaning": "表人后缀" }
+    ]
+  },
+  {
+    "word": "archaeologists",
+    "valid": true,
+    "phonetic": "/ˌɑːkiˈɒlədʒɪsts/",
+    "definition": "考古学家（复数）",
+    "definition_en": "people who study archaeology (plural)",
+    "segments": [
+      { "text": "archae", "type": "root", "phon": "ˌɑːki", "meaning": "古代；远古" },
+      { "text": "o", "type": "connector", "phon": "ˈɒ", "meaning": "连接元音" },
+      { "text": "log", "type": "root", "phon": "lə", "meaning": "学问；研究" },
+      { "text": "ist", "type": "suffix", "phon": "dʒɪst", "meaning": "表人后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "architectural",
+    "valid": true,
+    "phonetic": "/ˌɑːkɪˈtektʃərəl/",
+    "definition": "建筑的；建筑学的",
+    "definition_en": "relating to architecture",
+    "segments": [
+      { "text": "archi", "type": "prefix", "phon": "ˌɑːkɪ", "meaning": "主；首（archein=统领）" },
+      { "text": "tect", "type": "root", "phon": "ˈtektʃ", "meaning": "建造；木匠（tekton=工匠）" },
+      { "text": "ur", "type": "suffix", "phon": "ər", "meaning": "名词后缀（-ure）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "archway",
+    "valid": true,
+    "phonetic": "/ˈɑːtʃweɪ/",
+    "definition": "拱道；拱门",
+    "definition_en": "a passage or entrance under an arch",
+    "segments": [
+      { "text": "arch", "type": "root", "phon": "ˈɑːtʃ", "meaning": "拱；弧" },
+      { "text": "way", "type": "root", "phon": "weɪ", "meaning": "路；通道" }
+    ]
+  },
+  {
+    "word": "arduous",
+    "valid": true,
+    "phonetic": "/ˈɑːdjuəs/",
+    "definition": "艰巨的；费力的",
+    "definition_en": "requiring great effort; difficult",
+    "segments": [
+      { "text": "ardu", "type": "root", "phon": "ˈɑːdju", "meaning": "陡峭；艰难（arduus=陡峭）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "arena",
+    "valid": true,
+    "phonetic": "/əˈriːnə/",
+    "definition": "竞技场；舞台",
+    "definition_en": "a place for sports or performances",
+    "segments": [
+      { "text": "arena", "type": "root", "phon": "əˈriːnə", "meaning": "竞技场（arena=沙地）" }
+    ]
+  }
+]

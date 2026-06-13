@@ -1,0 +1,361 @@
+[
+  {
+    "word": "draft",
+    "valid": true,
+    "phonetic": "/drɑːft/",
+    "definition": "草稿；草案；汇票；征兵",
+    "definition_en": "a preliminary version of a piece of writing; conscription",
+    "segments": [
+      { "text": "draft", "type": "root", "phon": "drɑːft", "meaning": "草稿；草案" }
+    ]
+  },
+  {
+    "word": "drafts",
+    "valid": true,
+    "phonetic": "/drɑːfts/",
+    "definition": "草稿；草案（复数）",
+    "definition_en": "drafts; preliminary versions",
+    "segments": [
+      { "text": "draft", "type": "root", "phon": "drɑːft", "meaning": "草稿；草案" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "drain",
+    "valid": true,
+    "phonetic": "/dreɪn/",
+    "definition": "排水；耗尽；下水道",
+    "definition_en": "to draw off liquid; a channel for carrying off water",
+    "segments": [
+      { "text": "drain", "type": "root", "phon": "dreɪn", "meaning": "排水；下水道" }
+    ]
+  },
+  {
+    "word": "drainage",
+    "valid": true,
+    "phonetic": "/ˈdreɪnɪdʒ/",
+    "definition": "排水；排水系统",
+    "definition_en": "the action or system of draining away water",
+    "segments": [
+      { "text": "drain", "type": "root", "phon": "dreɪn", "meaning": "排水" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "动作或系统（名词后缀）" }
+    ]
+  },
+  {
+    "word": "dramatic",
+    "valid": true,
+    "phonetic": "/drəˈmætɪk/",
+    "definition": "戏剧性的；引人注目的",
+    "definition_en": "relating to drama; sudden and striking",
+    "segments": [
+      { "text": "dramat", "type": "root", "phon": "drəˈmæt", "meaning": "戏剧（drama）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "dramatically",
+    "valid": true,
+    "phonetic": "/drəˈmætɪkli/",
+    "definition": "戏剧性地；显著地",
+    "definition_en": "in a dramatic or striking way",
+    "segments": [
+      { "text": "dramat", "type": "root", "phon": "drəˈmæt", "meaning": "戏剧（drama）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词后缀）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "……的（形容词后缀）" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "drastically",
+    "valid": true,
+    "phonetic": "/ˈdræstɪkli/",
+    "definition": "彻底地；激烈地",
+    "definition_en": "in a severe and far-reaching way",
+    "segments": [
+      { "text": "drast", "type": "root", "phon": "dræst", "meaning": "激烈、剧烈（源自希腊语 dran 做、行动）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词后缀）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "……的（形容词后缀）" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "drawers",
+    "valid": true,
+    "phonetic": "/drɔːz/",
+    "definition": "抽屉（复数）",
+    "definition_en": "sliding storage compartments (plural)",
+    "segments": [
+      { "text": "draw", "type": "root", "phon": "drɔː", "meaning": "拉、拖" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "……的物或人（名词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "drawing",
+    "valid": true,
+    "phonetic": "/ˈdrɔːɪŋ/",
+    "definition": "绘画；图画",
+    "definition_en": "a picture made with pencil, pen, etc.",
+    "segments": [
+      { "text": "draw", "type": "root", "phon": "drɔː", "meaning": "画、拉" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词后缀" }
+    ]
+  },
+  {
+    "word": "dread",
+    "valid": true,
+    "phonetic": "/dred/",
+    "definition": "惧怕；恐惧",
+    "definition_en": "to anticipate with great fear",
+    "segments": [
+      { "text": "dread", "type": "root", "phon": "dred", "meaning": "惧怕" }
+    ]
+  },
+  {
+    "word": "dreaded",
+    "valid": true,
+    "phonetic": "/ˈdredɪd/",
+    "definition": "可怕的；惧怕（过去式）",
+    "definition_en": "regarded with great fear or apprehension",
+    "segments": [
+      { "text": "dread", "type": "root", "phon": "dred", "meaning": "惧怕" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "dreadful",
+    "valid": true,
+    "phonetic": "/ˈdredfʊl/",
+    "definition": "可怕的；糟透的",
+    "definition_en": "causing or involving great fear; very bad",
+    "segments": [
+      { "text": "dread", "type": "root", "phon": "dred", "meaning": "惧怕" },
+      { "text": "ful", "type": "suffix", "phon": "fʊl", "meaning": "充满……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "dreading",
+    "valid": true,
+    "phonetic": "/ˈdredɪŋ/",
+    "definition": "惧怕（现在分词）",
+    "definition_en": "anticipating with great fear (present participle)",
+    "segments": [
+      { "text": "dread", "type": "root", "phon": "dred", "meaning": "惧怕" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "dreary",
+    "valid": true,
+    "phonetic": "/ˈdrɪəri/",
+    "definition": "沉闷的；阴郁的",
+    "definition_en": "dull, bleak, and lifeless",
+    "segments": [
+      { "text": "drear", "type": "root", "phon": "drɪə", "meaning": "阴郁、凄凉（古英语 dreorig）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "dredging",
+    "valid": true,
+    "phonetic": "/ˈdredʒɪŋ/",
+    "definition": "疏浚；挖掘（河床等）",
+    "definition_en": "clearing the bed of a harbour or river by scooping out mud",
+    "segments": [
+      { "text": "dredg", "type": "root", "phon": "dredʒ", "meaning": "疏浚（dredge）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词后缀" }
+    ]
+  },
+  {
+    "word": "drip",
+    "valid": true,
+    "phonetic": "/drɪp/",
+    "definition": "滴下；水滴",
+    "definition_en": "to fall in small drops of liquid",
+    "segments": [
+      { "text": "drip", "type": "root", "phon": "drɪp", "meaning": "滴下" }
+    ]
+  },
+  {
+    "word": "dripped",
+    "valid": true,
+    "phonetic": "/drɪpt/",
+    "definition": "滴下（过去式）",
+    "definition_en": "fell in small drops (past tense)",
+    "segments": [
+      { "text": "drip", "type": "root", "phon": "drɪp", "meaning": "滴下" },
+      { "text": "ped", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "drops",
+    "valid": true,
+    "phonetic": "/drɒps/",
+    "definition": "水滴；落下（复数/第三人称）",
+    "definition_en": "small rounded masses of liquid; falls",
+    "segments": [
+      { "text": "drop", "type": "root", "phon": "drɒp", "meaning": "水滴；落下" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "droves",
+    "valid": true,
+    "phonetic": "/drəʊvz/",
+    "definition": "成群；大量（人群）",
+    "definition_en": "large numbers of people or animals moving together",
+    "segments": [
+      { "text": "drove", "type": "root", "phon": "drəʊv", "meaning": "畜群；一大群" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "drown",
+    "valid": true,
+    "phonetic": "/draʊn/",
+    "definition": "淹死；溺水",
+    "definition_en": "to die through submersion in liquid",
+    "segments": [
+      { "text": "drown", "type": "root", "phon": "draʊn", "meaning": "淹死、溺水" }
+    ]
+  },
+  {
+    "word": "drowned",
+    "valid": true,
+    "phonetic": "/draʊnd/",
+    "definition": "淹死（过去式）",
+    "definition_en": "died through submersion (past tense)",
+    "segments": [
+      { "text": "drown", "type": "root", "phon": "draʊn", "meaning": "淹死、溺水" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "drowning",
+    "valid": true,
+    "phonetic": "/ˈdraʊnɪŋ/",
+    "definition": "溺水（现在分词）",
+    "definition_en": "dying through submersion (present participle)",
+    "segments": [
+      { "text": "drown", "type": "root", "phon": "draʊn", "meaning": "淹死、溺水" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "drug",
+    "valid": true,
+    "phonetic": "/drʌɡ/",
+    "definition": "药物；毒品",
+    "definition_en": "a medicine or narcotic substance",
+    "segments": [
+      { "text": "drug", "type": "root", "phon": "drʌɡ", "meaning": "药物；毒品" }
+    ]
+  },
+  {
+    "word": "drum",
+    "valid": true,
+    "phonetic": "/drʌm/",
+    "definition": "鼓；圆桶",
+    "definition_en": "a percussion instrument; a cylindrical container",
+    "segments": [
+      { "text": "drum", "type": "root", "phon": "drʌm", "meaning": "鼓" }
+    ]
+  },
+  {
+    "word": "drums",
+    "valid": true,
+    "phonetic": "/drʌmz/",
+    "definition": "鼓（复数）",
+    "definition_en": "drums (plural)",
+    "segments": [
+      { "text": "drum", "type": "root", "phon": "drʌm", "meaning": "鼓" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "drying",
+    "valid": true,
+    "phonetic": "/ˈdraɪɪŋ/",
+    "definition": "弄干；干燥（现在分词）",
+    "definition_en": "making or becoming dry (present participle)",
+    "segments": [
+      { "text": "dry", "type": "root", "phon": "draɪ", "meaning": "干、弄干" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "dubious",
+    "valid": true,
+    "phonetic": "/ˈdjuːbiəs/",
+    "definition": "可疑的；半信半疑的",
+    "definition_en": "hesitating or doubting; not to be relied upon",
+    "segments": [
+      { "text": "dubi", "type": "root", "phon": "djuːbi", "meaning": "怀疑（拉丁语 dubium 疑问）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "duck",
+    "valid": true,
+    "phonetic": "/dʌk/",
+    "definition": "鸭子；低头躲避",
+    "definition_en": "a waterbird; to lower the head quickly",
+    "segments": [
+      { "text": "duck", "type": "root", "phon": "dʌk", "meaning": "鸭子" }
+    ]
+  },
+  {
+    "word": "dump",
+    "valid": true,
+    "phonetic": "/dʌmp/",
+    "definition": "倾倒；垃圾场",
+    "definition_en": "to deposit or dispose of carelessly; a rubbish heap",
+    "segments": [
+      { "text": "dump", "type": "root", "phon": "dʌmp", "meaning": "倾倒；垃圾场" }
+    ]
+  },
+  {
+    "word": "dumped",
+    "valid": true,
+    "phonetic": "/dʌmpt/",
+    "definition": "倾倒；抛弃（过去式）",
+    "definition_en": "deposited or disposed of carelessly (past tense)",
+    "segments": [
+      { "text": "dump", "type": "root", "phon": "dʌmp", "meaning": "倾倒" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "dunes",
+    "valid": true,
+    "phonetic": "/djuːnz/",
+    "definition": "沙丘（复数）",
+    "definition_en": "mounds of sand formed by the wind (plural)",
+    "segments": [
+      { "text": "dune", "type": "root", "phon": "djuːn", "meaning": "沙丘" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "durable",
+    "valid": true,
+    "phonetic": "/ˈdjʊərəbl/",
+    "definition": "耐用的；持久的",
+    "definition_en": "able to withstand wear and last a long time",
+    "segments": [
+      { "text": "dur", "type": "root", "phon": "djʊər", "meaning": "持续、坚硬（拉丁语 durare 持续）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "dustcart",
+    "valid": true,
+    "phonetic": "/ˈdʌstkɑːt/",
+    "definition": "垃圾车",
+    "definition_en": "a vehicle for collecting household refuse",
+    "segments": [
+      { "text": "dust", "type": "root", "phon": "dʌst", "meaning": "灰尘；垃圾" },
+      { "text": "cart", "type": "root", "phon": "kɑːt", "meaning": "车、运货车" }
+    ]
+  }
+]

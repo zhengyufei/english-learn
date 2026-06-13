@@ -1,0 +1,352 @@
+[
+  {
+    "word": "glued",
+    "valid": true,
+    "phonetic": "/ɡluːd/",
+    "definition": "粘住的；用胶水粘",
+    "definition_en": "stuck together with glue (past tense)",
+    "segments": [
+      { "text": "glu", "type": "root", "phon": "ɡluː", "meaning": "胶水；粘" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "goa",
+    "valid": false,
+    "reason": "proper noun (place name in India) / OCR fragment, not common vocabulary"
+  },
+  {
+    "word": "goal",
+    "valid": true,
+    "phonetic": "/ɡəʊl/",
+    "definition": "目标；球门；进球",
+    "definition_en": "an aim or desired result; the area/score in sports",
+    "segments": [
+      { "text": "goal", "type": "root", "phon": "ɡəʊl", "meaning": "目标；球门" }
+    ]
+  },
+  {
+    "word": "goat",
+    "valid": true,
+    "phonetic": "/ɡəʊt/",
+    "definition": "山羊",
+    "definition_en": "a hardy domesticated ruminant animal",
+    "segments": [
+      { "text": "goat", "type": "root", "phon": "ɡəʊt", "meaning": "山羊" }
+    ]
+  },
+  {
+    "word": "goddess",
+    "valid": true,
+    "phonetic": "/ˈɡɒdes/",
+    "definition": "女神",
+    "definition_en": "a female deity",
+    "segments": [
+      { "text": "god", "type": "root", "phon": "ɡɒd", "meaning": "神" },
+      { "text": "d", "type": "connector", "phon": "d", "meaning": "连接辅音" },
+      { "text": "ess", "type": "suffix", "phon": "es", "meaning": "表示女性的后缀" }
+    ]
+  },
+  {
+    "word": "gods",
+    "valid": true,
+    "phonetic": "/ɡɒdz/",
+    "definition": "神（复数）",
+    "definition_en": "deities (plural)",
+    "segments": [
+      { "text": "god", "type": "root", "phon": "ɡɒd", "meaning": "神" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "goodwill",
+    "valid": true,
+    "phonetic": "/ˌɡʊdˈwɪl/",
+    "definition": "善意；友好；商誉",
+    "definition_en": "friendly or helpful feelings; business reputation value",
+    "segments": [
+      { "text": "good", "type": "root", "phon": "ɡʊd", "meaning": "好的" },
+      { "text": "will", "type": "root", "phon": "wɪl", "meaning": "意愿" }
+    ]
+  },
+  {
+    "word": "gossip",
+    "valid": true,
+    "phonetic": "/ˈɡɒsɪp/",
+    "definition": "流言蜚语；闲谈",
+    "definition_en": "casual talk about other people's affairs",
+    "segments": [
+      { "text": "gossip", "type": "root", "phon": "ˈɡɒsɪp", "meaning": "闲话；流言" }
+    ]
+  },
+  {
+    "word": "grabbed",
+    "valid": true,
+    "phonetic": "/ɡræbd/",
+    "definition": "抓住（过去式）",
+    "definition_en": "seized suddenly (past tense)",
+    "segments": [
+      { "text": "grab", "type": "root", "phon": "ɡræb", "meaning": "抓住" },
+      { "text": "b", "type": "connector", "phon": "", "meaning": "重复辅音（拼写变化）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "grace",
+    "valid": true,
+    "phonetic": "/ɡreɪs/",
+    "definition": "优雅；恩典",
+    "definition_en": "elegance of movement; divine favor",
+    "segments": [
+      { "text": "grace", "type": "root", "phon": "ɡreɪs", "meaning": "优雅；恩典" }
+    ]
+  },
+  {
+    "word": "graced",
+    "valid": true,
+    "phonetic": "/ɡreɪst/",
+    "definition": "使增色；装点（过去式）",
+    "definition_en": "adorned or honored (past tense)",
+    "segments": [
+      { "text": "grac", "type": "root", "phon": "ɡreɪs", "meaning": "优雅；恩典" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "graceful",
+    "valid": true,
+    "phonetic": "/ˈɡreɪsfl/",
+    "definition": "优雅的；优美的",
+    "definition_en": "having elegance of movement or form",
+    "segments": [
+      { "text": "grace", "type": "root", "phon": "ɡreɪs", "meaning": "优雅" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "充满……的" }
+    ]
+  },
+  {
+    "word": "grad",
+    "valid": true,
+    "phonetic": "/ɡræd/",
+    "definition": "毕业生（口语）",
+    "definition_en": "a graduate (informal)",
+    "segments": [
+      { "text": "grad", "type": "root", "phon": "ɡræd", "meaning": "毕业生；步/级（grad=走/级）" }
+    ]
+  },
+  {
+    "word": "graduating",
+    "valid": true,
+    "phonetic": "/ˈɡrædʒueɪtɪŋ/",
+    "definition": "毕业（进行时）",
+    "definition_en": "completing a course of study (present participle)",
+    "segments": [
+      { "text": "grad", "type": "root", "phon": "ɡrædʒ", "meaning": "步/级；走（拉丁 gradus）" },
+      { "text": "u", "type": "connector", "phon": "u", "meaning": "连接元音" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "使动动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "grain",
+    "valid": true,
+    "phonetic": "/ɡreɪn/",
+    "definition": "谷物；颗粒",
+    "definition_en": "cereal crop seeds; a small hard particle",
+    "segments": [
+      { "text": "grain", "type": "root", "phon": "ɡreɪn", "meaning": "谷物；颗粒" }
+    ]
+  },
+  {
+    "word": "grammatical",
+    "valid": true,
+    "phonetic": "/ɡrəˈmætɪkl/",
+    "definition": "语法的；合乎语法的",
+    "definition_en": "relating to or conforming to grammar",
+    "segments": [
+      { "text": "grammat", "type": "root", "phon": "ɡrəˈmæt", "meaning": "语法（希腊 gramma=字母/文字）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "grand",
+    "valid": true,
+    "phonetic": "/ɡrænd/",
+    "definition": "宏伟的；盛大的",
+    "definition_en": "magnificent and imposing",
+    "segments": [
+      { "text": "grand", "type": "root", "phon": "ɡrænd", "meaning": "宏大的（拉丁 grandis）" }
+    ]
+  },
+  {
+    "word": "grant",
+    "valid": true,
+    "phonetic": "/ɡrɑːnt/",
+    "definition": "授予；拨款",
+    "definition_en": "to give or allow; a sum of money awarded",
+    "segments": [
+      { "text": "grant", "type": "root", "phon": "ɡrɑːnt", "meaning": "授予；准予" }
+    ]
+  },
+  {
+    "word": "granted",
+    "valid": true,
+    "phonetic": "/ˈɡrɑːntɪd/",
+    "definition": "授予（过去式）；诚然",
+    "definition_en": "given or allowed (past tense); admittedly",
+    "segments": [
+      { "text": "grant", "type": "root", "phon": "ɡrɑːnt", "meaning": "授予；准予" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "graphic",
+    "valid": true,
+    "phonetic": "/ˈɡræfɪk/",
+    "definition": "图形的；生动的",
+    "definition_en": "relating to visual images; vivid",
+    "segments": [
+      { "text": "graph", "type": "root", "phon": "ɡræf", "meaning": "写；画（希腊 graphein）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "grapple",
+    "valid": true,
+    "phonetic": "/ˈɡræpl/",
+    "definition": "扭打；努力应对",
+    "definition_en": "to grip and struggle; to try hard to deal with",
+    "segments": [
+      { "text": "grapple", "type": "root", "phon": "ˈɡræpl", "meaning": "扭打；抓牢" }
+    ]
+  },
+  {
+    "word": "grasp",
+    "valid": true,
+    "phonetic": "/ɡrɑːsp/",
+    "definition": "抓住；理解",
+    "definition_en": "to seize firmly; to comprehend",
+    "segments": [
+      { "text": "grasp", "type": "root", "phon": "ɡrɑːsp", "meaning": "抓住；领会" }
+    ]
+  },
+  {
+    "word": "grassy",
+    "valid": true,
+    "phonetic": "/ˈɡrɑːsi/",
+    "definition": "长满草的",
+    "definition_en": "covered with grass",
+    "segments": [
+      { "text": "grass", "type": "root", "phon": "ɡrɑːs", "meaning": "草" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "多……的（形容词）" }
+    ]
+  },
+  {
+    "word": "grave",
+    "valid": true,
+    "phonetic": "/ɡreɪv/",
+    "definition": "坟墓；严重的",
+    "definition_en": "a burial place; serious or solemn",
+    "segments": [
+      { "text": "grave", "type": "root", "phon": "ɡreɪv", "meaning": "坟墓；严重的" }
+    ]
+  },
+  {
+    "word": "gravitational",
+    "valid": true,
+    "phonetic": "/ˌɡrævɪˈteɪʃənl/",
+    "definition": "重力的；引力的",
+    "definition_en": "relating to gravity or gravitational force",
+    "segments": [
+      { "text": "gravit", "type": "root", "phon": "ˈɡrævɪt", "meaning": "重；引力（拉丁 gravis=重）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀（动作/状态）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "gravity",
+    "valid": true,
+    "phonetic": "/ˈɡrævəti/",
+    "definition": "重力；严重性",
+    "definition_en": "the force that attracts bodies; seriousness",
+    "segments": [
+      { "text": "grav", "type": "root", "phon": "ˈɡræv", "meaning": "重（拉丁 gravis）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "性质；状态（名词后缀）" }
+    ]
+  },
+  {
+    "word": "graze",
+    "valid": true,
+    "phonetic": "/ɡreɪz/",
+    "definition": "吃草；擦伤",
+    "definition_en": "to feed on grass; to scrape the skin",
+    "segments": [
+      { "text": "graze", "type": "root", "phon": "ɡreɪz", "meaning": "吃草；擦过" }
+    ]
+  },
+  {
+    "word": "grease",
+    "valid": true,
+    "phonetic": "/ɡriːs/",
+    "definition": "油脂；润滑油",
+    "definition_en": "thick oily substance; lubricant",
+    "segments": [
+      { "text": "grease", "type": "root", "phon": "ɡriːs", "meaning": "油脂" }
+    ]
+  },
+  {
+    "word": "greased",
+    "valid": true,
+    "phonetic": "/ɡriːst/",
+    "definition": "涂油脂的（过去式）",
+    "definition_en": "smeared or lubricated with grease (past tense)",
+    "segments": [
+      { "text": "greas", "type": "root", "phon": "ɡriːs", "meaning": "油脂" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "greyish",
+    "valid": true,
+    "phonetic": "/ˈɡreɪɪʃ/",
+    "definition": "略带灰色的",
+    "definition_en": "somewhat grey in color",
+    "segments": [
+      { "text": "grey", "type": "root", "phon": "ɡreɪ", "meaning": "灰色" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "略带……的；有点……的" }
+    ]
+  },
+  {
+    "word": "grid",
+    "valid": true,
+    "phonetic": "/ɡrɪd/",
+    "definition": "网格；电网",
+    "definition_en": "a network of lines; an electrical network",
+    "segments": [
+      { "text": "grid", "type": "root", "phon": "ɡrɪd", "meaning": "网格" }
+    ]
+  },
+  {
+    "word": "grievance",
+    "valid": true,
+    "phonetic": "/ˈɡriːvəns/",
+    "definition": "不满；委屈；冤情",
+    "definition_en": "a real or imagined cause for complaint",
+    "segments": [
+      { "text": "griev", "type": "root", "phon": "ˈɡriːv", "meaning": "使悲伤；委屈（拉丁 gravis=重）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "状态；性质（名词后缀）" }
+    ]
+  },
+  {
+    "word": "grievances",
+    "valid": true,
+    "phonetic": "/ˈɡriːvənsɪz/",
+    "definition": "不满；委屈（复数）",
+    "definition_en": "causes for complaint (plural)",
+    "segments": [
+      { "text": "griev", "type": "root", "phon": "ˈɡriːv", "meaning": "使悲伤；委屈" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "状态；性质（名词后缀）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  }
+]

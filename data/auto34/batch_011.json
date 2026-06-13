@@ -1,0 +1,355 @@
+[
+  {
+    "word": "blank",
+    "valid": true,
+    "phonetic": "/blæŋk/",
+    "definition": "空白的；空白处",
+    "definition_en": "without writing or marks; an empty space",
+    "segments": [
+      { "text": "blank", "type": "root", "phon": "blæŋk", "meaning": "空白的" }
+    ]
+  },
+  {
+    "word": "blanket",
+    "valid": true,
+    "phonetic": "/ˈblæŋkɪt/",
+    "definition": "毛毯；覆盖",
+    "definition_en": "a thick covering used on a bed; to cover",
+    "segments": [
+      { "text": "blanket", "type": "root", "phon": "ˈblæŋkɪt", "meaning": "毛毯" }
+    ]
+  },
+  {
+    "word": "blare",
+    "valid": true,
+    "phonetic": "/bleə/",
+    "definition": "发出刺耳声；嘟嘟响",
+    "definition_en": "to make a loud harsh sound",
+    "segments": [
+      { "text": "blare", "type": "root", "phon": "bleə", "meaning": "刺耳地响" }
+    ]
+  },
+  {
+    "word": "blaring",
+    "valid": true,
+    "phonetic": "/ˈbleərɪŋ/",
+    "definition": "发出刺耳声的",
+    "definition_en": "making a loud harsh sound",
+    "segments": [
+      { "text": "blar", "type": "root", "phon": "bleər", "meaning": "刺耳地响" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "blessed",
+    "valid": true,
+    "phonetic": "/ˈblesɪd/",
+    "definition": "神圣的；幸福的；被祝福的",
+    "definition_en": "holy; fortunate; given a blessing",
+    "segments": [
+      { "text": "bless", "type": "root", "phon": "bles", "meaning": "祝福" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "blindfold",
+    "valid": true,
+    "phonetic": "/ˈblaɪndfəʊld/",
+    "definition": "蒙眼布；蒙住眼睛",
+    "definition_en": "a cloth tied over the eyes; to cover the eyes",
+    "segments": [
+      { "text": "blind", "type": "root", "phon": "blaɪnd", "meaning": "盲的" },
+      { "text": "fold", "type": "root", "phon": "fəʊld", "meaning": "折叠/包裹" }
+    ]
+  },
+  {
+    "word": "blinking",
+    "valid": true,
+    "phonetic": "/ˈblɪŋkɪŋ/",
+    "definition": "眨眼的；闪烁的",
+    "definition_en": "opening and closing the eyes; flashing",
+    "segments": [
+      { "text": "blink", "type": "root", "phon": "blɪŋk", "meaning": "眨眼" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "blizzards",
+    "valid": true,
+    "phonetic": "/ˈblɪzədz/",
+    "definition": "暴风雪（复数）",
+    "definition_en": "severe snowstorms",
+    "segments": [
+      { "text": "blizzard", "type": "root", "phon": "ˈblɪzəd", "meaning": "暴风雪" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "blocks",
+    "valid": true,
+    "phonetic": "/blɒks/",
+    "definition": "块；街区；阻挡（复数/第三人称）",
+    "definition_en": "solid pieces; obstructs",
+    "segments": [
+      { "text": "block", "type": "root", "phon": "blɒk", "meaning": "块/阻挡" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "blot",
+    "valid": true,
+    "phonetic": "/blɒt/",
+    "definition": "墨渍；玷污；吸干",
+    "definition_en": "a stain of ink; to stain or dry up",
+    "segments": [
+      { "text": "blot", "type": "root", "phon": "blɒt", "meaning": "污渍" }
+    ]
+  },
+  {
+    "word": "blotting",
+    "valid": true,
+    "phonetic": "/ˈblɒtɪŋ/",
+    "definition": "吸墨的；吸干",
+    "definition_en": "soaking up ink or liquid",
+    "segments": [
+      { "text": "blot", "type": "root", "phon": "blɒt", "meaning": "污渍/吸干" },
+      { "text": "t", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "blowing",
+    "valid": true,
+    "phonetic": "/ˈbləʊɪŋ/",
+    "definition": "吹；刮（风）",
+    "definition_en": "moving air; (of wind) moving",
+    "segments": [
+      { "text": "blow", "type": "root", "phon": "bləʊ", "meaning": "吹" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "blurred",
+    "valid": true,
+    "phonetic": "/blɜːd/",
+    "definition": "模糊的；变模糊",
+    "definition_en": "not clear in shape; made unclear",
+    "segments": [
+      { "text": "blur", "type": "root", "phon": "blɜː", "meaning": "模糊" },
+      { "text": "r", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "boarded",
+    "valid": true,
+    "phonetic": "/ˈbɔːdɪd/",
+    "definition": "登上（车船）；用板封住",
+    "definition_en": "got on a vehicle; covered with boards",
+    "segments": [
+      { "text": "board", "type": "root", "phon": "bɔːd", "meaning": "板/登上" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "boarding",
+    "valid": true,
+    "phonetic": "/ˈbɔːdɪŋ/",
+    "definition": "登机/登船；寄宿",
+    "definition_en": "getting on a vehicle; lodging",
+    "segments": [
+      { "text": "board", "type": "root", "phon": "bɔːd", "meaning": "板/登上" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "boasted",
+    "valid": true,
+    "phonetic": "/ˈbəʊstɪd/",
+    "definition": "吹嘘；自夸",
+    "definition_en": "talked with too much pride",
+    "segments": [
+      { "text": "boast", "type": "root", "phon": "bəʊst", "meaning": "吹嘘" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "boasts",
+    "valid": true,
+    "phonetic": "/bəʊsts/",
+    "definition": "吹嘘；自豪地拥有",
+    "definition_en": "brags; possesses with pride",
+    "segments": [
+      { "text": "boast", "type": "root", "phon": "bəʊst", "meaning": "吹嘘" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "boathouse",
+    "valid": true,
+    "phonetic": "/ˈbəʊthaʊs/",
+    "definition": "船库；船屋",
+    "definition_en": "a building for storing boats",
+    "segments": [
+      { "text": "boat", "type": "root", "phon": "bəʊt", "meaning": "船" },
+      { "text": "house", "type": "root", "phon": "haʊs", "meaning": "房屋" }
+    ]
+  },
+  {
+    "word": "boatman",
+    "valid": true,
+    "phonetic": "/ˈbəʊtmən/",
+    "definition": "船夫",
+    "definition_en": "a man who works on a small boat",
+    "segments": [
+      { "text": "boat", "type": "root", "phon": "bəʊt", "meaning": "船" },
+      { "text": "man", "type": "root", "phon": "mən", "meaning": "人/男人" }
+    ]
+  },
+  {
+    "word": "bodies",
+    "valid": true,
+    "phonetic": "/ˈbɒdiz/",
+    "definition": "身体；尸体（复数）",
+    "definition_en": "physical structures of people or animals (plural)",
+    "segments": [
+      { "text": "bodi", "type": "root", "phon": "bɒdi", "meaning": "身体" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "bog",
+    "valid": true,
+    "phonetic": "/bɒg/",
+    "definition": "沼泽；泥潭",
+    "definition_en": "an area of soft wet ground",
+    "segments": [
+      { "text": "bog", "type": "root", "phon": "bɒg", "meaning": "沼泽" }
+    ]
+  },
+  {
+    "word": "bogged",
+    "valid": true,
+    "phonetic": "/bɒgd/",
+    "definition": "陷入泥潭；受阻",
+    "definition_en": "stuck or unable to make progress",
+    "segments": [
+      { "text": "bog", "type": "root", "phon": "bɒg", "meaning": "沼泽/陷入" },
+      { "text": "g", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "boldness",
+    "valid": true,
+    "phonetic": "/ˈbəʊldnəs/",
+    "definition": "大胆；勇敢",
+    "definition_en": "the quality of being brave or daring",
+    "segments": [
+      { "text": "bold", "type": "root", "phon": "bəʊld", "meaning": "大胆的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀，表性质" }
+    ]
+  },
+  {
+    "word": "bombed",
+    "valid": true,
+    "phonetic": "/bɒmd/",
+    "definition": "轰炸",
+    "definition_en": "attacked with bombs",
+    "segments": [
+      { "text": "bomb", "type": "root", "phon": "bɒm", "meaning": "炸弹/轰炸" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "bon",
+    "valid": false,
+    "reason": "非英语单词（法语片段，如 bon voyage）"
+  },
+  {
+    "word": "boom",
+    "valid": true,
+    "phonetic": "/buːm/",
+    "definition": "繁荣；隆隆声",
+    "definition_en": "a period of rapid growth; a deep loud sound",
+    "segments": [
+      { "text": "boom", "type": "root", "phon": "buːm", "meaning": "繁荣/隆隆声" }
+    ]
+  },
+  {
+    "word": "booming",
+    "valid": true,
+    "phonetic": "/ˈbuːmɪŋ/",
+    "definition": "兴旺的；隆隆作响的",
+    "definition_en": "growing fast; making a deep loud sound",
+    "segments": [
+      { "text": "boom", "type": "root", "phon": "buːm", "meaning": "繁荣/隆隆声" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "boost",
+    "valid": true,
+    "phonetic": "/buːst/",
+    "definition": "促进；推动；增加",
+    "definition_en": "to increase or improve; a push upward",
+    "segments": [
+      { "text": "boost", "type": "root", "phon": "buːst", "meaning": "推动/增加" }
+    ]
+  },
+  {
+    "word": "bored",
+    "valid": true,
+    "phonetic": "/bɔːd/",
+    "definition": "感到厌烦的",
+    "definition_en": "feeling tired and uninterested",
+    "segments": [
+      { "text": "bor", "type": "root", "phon": "bɔː", "meaning": "使厌烦" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "boredom",
+    "valid": true,
+    "phonetic": "/ˈbɔːdəm/",
+    "definition": "厌倦；无聊",
+    "definition_en": "the state of being bored",
+    "segments": [
+      { "text": "bore", "type": "root", "phon": "bɔː", "meaning": "使厌烦" },
+      { "text": "dom", "type": "suffix", "phon": "dəm", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "boring",
+    "valid": true,
+    "phonetic": "/ˈbɔːrɪŋ/",
+    "definition": "无聊的；令人厌倦的",
+    "definition_en": "dull and uninteresting",
+    "segments": [
+      { "text": "bor", "type": "root", "phon": "bɔːr", "meaning": "使厌烦" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词" }
+    ]
+  },
+  {
+    "word": "bothered",
+    "valid": true,
+    "phonetic": "/ˈbɒðəd/",
+    "definition": "烦扰；费心",
+    "definition_en": "troubled or made an effort",
+    "segments": [
+      { "text": "bother", "type": "root", "phon": "ˈbɒðə", "meaning": "烦扰" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "bottled",
+    "valid": true,
+    "phonetic": "/ˈbɒtld/",
+    "definition": "瓶装的；装瓶",
+    "definition_en": "put into bottles",
+    "segments": [
+      { "text": "bottle", "type": "root", "phon": "ˈbɒtl", "meaning": "瓶子" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

@@ -1,0 +1,367 @@
+[
+  {
+    "word": "convict",
+    "valid": true,
+    "phonetic": "/kənˈvɪkt/",
+    "definition": "定罪；判罪",
+    "definition_en": "to declare someone guilty of a crime",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "完全；加强" },
+      { "text": "vict", "type": "root", "phon": "vɪkt", "meaning": "征服；战胜" }
+    ]
+  },
+  {
+    "word": "convinced",
+    "valid": true,
+    "phonetic": "/kənˈvɪnst/",
+    "definition": "确信的；信服的",
+    "definition_en": "firmly believing something to be true",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "完全；加强" },
+      { "text": "vinc", "type": "root", "phon": "vɪn", "meaning": "征服；战胜" },
+      { "text": "ed", "type": "suffix", "phon": "st", "meaning": "过去分词；形容词" }
+    ]
+  },
+  {
+    "word": "cooled",
+    "valid": true,
+    "phonetic": "/kuːld/",
+    "definition": "冷却的；变凉了的",
+    "definition_en": "made or became less hot",
+    "segments": [
+      { "text": "cool", "type": "root", "phon": "kuːl", "meaning": "凉的；使变凉" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式；过去分词" }
+    ]
+  },
+  {
+    "word": "cooler",
+    "valid": true,
+    "phonetic": "/ˈkuːlə/",
+    "definition": "冷却器；更凉的",
+    "definition_en": "a device for cooling; more cool",
+    "segments": [
+      { "text": "cool", "type": "root", "phon": "kuːl", "meaning": "凉的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级；做……的物" }
+    ]
+  },
+  {
+    "word": "cooling",
+    "valid": true,
+    "phonetic": "/ˈkuːlɪŋ/",
+    "definition": "冷却；变凉",
+    "definition_en": "the process of becoming cool",
+    "segments": [
+      { "text": "cool", "type": "root", "phon": "kuːl", "meaning": "凉的；使变凉" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词；动名词" }
+    ]
+  },
+  {
+    "word": "coordinate",
+    "valid": true,
+    "phonetic": "/kəʊˈɔːdɪneɪt/",
+    "definition": "协调；坐标",
+    "definition_en": "to organize different elements to work together",
+    "segments": [
+      { "text": "co", "type": "prefix", "phon": "kəʊ", "meaning": "共同；一起" },
+      { "text": "ordin", "type": "root", "phon": "ˈɔːdɪn", "meaning": "次序；安排" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "使……；动词后缀" }
+    ]
+  },
+  {
+    "word": "coordinated",
+    "valid": true,
+    "phonetic": "/kəʊˈɔːdɪneɪtɪd/",
+    "definition": "协调的；配合好的",
+    "definition_en": "organized to work well together",
+    "segments": [
+      { "text": "co", "type": "prefix", "phon": "kəʊ", "meaning": "共同；一起" },
+      { "text": "ordin", "type": "root", "phon": "ˈɔːdɪn", "meaning": "次序；安排" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式；过去分词" }
+    ]
+  },
+  {
+    "word": "copenhagen",
+    "valid": false,
+    "reason": "proper noun (city name)"
+  },
+  {
+    "word": "copied",
+    "valid": true,
+    "phonetic": "/ˈkɒpid/",
+    "definition": "复制了的；抄写了的",
+    "definition_en": "reproduced or imitated",
+    "segments": [
+      { "text": "copi", "type": "root", "phon": "ˈkɒpi", "meaning": "复制；抄写" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式；过去分词" }
+    ]
+  },
+  {
+    "word": "copies",
+    "valid": true,
+    "phonetic": "/ˈkɒpiz/",
+    "definition": "副本；复制（第三人称单数）",
+    "definition_en": "reproductions; plural of copy",
+    "segments": [
+      { "text": "copi", "type": "root", "phon": "ˈkɒpi", "meaning": "复制；副本" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数；第三人称单数" }
+    ]
+  },
+  {
+    "word": "coral",
+    "valid": true,
+    "phonetic": "/ˈkɒrəl/",
+    "definition": "珊瑚",
+    "definition_en": "a hard substance formed by marine polyps",
+    "segments": [
+      { "text": "coral", "type": "root", "phon": "ˈkɒrəl", "meaning": "珊瑚" }
+    ]
+  },
+  {
+    "word": "corn",
+    "valid": true,
+    "phonetic": "/kɔːn/",
+    "definition": "玉米；谷物",
+    "definition_en": "a cereal plant or its grain",
+    "segments": [
+      { "text": "corn", "type": "root", "phon": "kɔːn", "meaning": "谷物；玉米" }
+    ]
+  },
+  {
+    "word": "cornered",
+    "valid": true,
+    "phonetic": "/ˈkɔːnəd/",
+    "definition": "被逼入绝境的；有角的",
+    "definition_en": "trapped in a position with no escape",
+    "segments": [
+      { "text": "corner", "type": "root", "phon": "ˈkɔːnə", "meaning": "角落；逼入角落" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式；过去分词" }
+    ]
+  },
+  {
+    "word": "corporation",
+    "valid": true,
+    "phonetic": "/ˌkɔːpəˈreɪʃən/",
+    "definition": "公司；法人团体",
+    "definition_en": "a large company or group of companies",
+    "segments": [
+      { "text": "corpor", "type": "root", "phon": "ˈkɔːpər", "meaning": "身体；团体" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀；行为结果" }
+    ]
+  },
+  {
+    "word": "correlate",
+    "valid": true,
+    "phonetic": "/ˈkɒrəleɪt/",
+    "definition": "使相互关联",
+    "definition_en": "to have a mutual relationship",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "kɒ", "meaning": "共同；一起" },
+      { "text": "relate", "type": "root", "phon": "rəleɪt", "meaning": "关联；联系" }
+    ]
+  },
+  {
+    "word": "correlated",
+    "valid": true,
+    "phonetic": "/ˈkɒrəleɪtɪd/",
+    "definition": "相关联的",
+    "definition_en": "having a mutual relationship",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "kɒ", "meaning": "共同；一起" },
+      { "text": "relate", "type": "root", "phon": "rəleɪt", "meaning": "关联；联系" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式；过去分词" }
+    ]
+  },
+  {
+    "word": "correlates",
+    "valid": true,
+    "phonetic": "/ˈkɒrəleɪts/",
+    "definition": "相关联（第三人称单数）；关联物",
+    "definition_en": "has a mutual relationship; related things",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "kɒ", "meaning": "共同；一起" },
+      { "text": "relate", "type": "root", "phon": "rəleɪt", "meaning": "关联；联系" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数；复数" }
+    ]
+  },
+  {
+    "word": "correlating",
+    "valid": true,
+    "phonetic": "/ˈkɒrəleɪtɪŋ/",
+    "definition": "使相关联（进行时）",
+    "definition_en": "establishing a mutual relationship",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "kɒ", "meaning": "共同；一起" },
+      { "text": "relat", "type": "root", "phon": "rəleɪt", "meaning": "关联；联系" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词；动名词" }
+    ]
+  },
+  {
+    "word": "corresponded",
+    "valid": true,
+    "phonetic": "/ˌkɒrɪˈspɒndɪd/",
+    "definition": "相符；通信（过去式）",
+    "definition_en": "matched or communicated by letter",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "ˌkɒrɪ", "meaning": "共同；一起" },
+      { "text": "respond", "type": "root", "phon": "ˈspɒnd", "meaning": "回应；答复" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式；过去分词" }
+    ]
+  },
+  {
+    "word": "correspondence",
+    "valid": true,
+    "phonetic": "/ˌkɒrɪˈspɒndəns/",
+    "definition": "通信；符合",
+    "definition_en": "communication by letters; agreement",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "ˌkɒrɪ", "meaning": "共同；一起" },
+      { "text": "respond", "type": "root", "phon": "ˈspɒnd", "meaning": "回应；答复" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀；状态" }
+    ]
+  },
+  {
+    "word": "correspondingly",
+    "valid": true,
+    "phonetic": "/ˌkɒrɪˈspɒndɪŋli/",
+    "definition": "相应地；相符地",
+    "definition_en": "in a way that matches or relates",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "ˌkɒrɪ", "meaning": "共同；一起" },
+      { "text": "respond", "type": "root", "phon": "ˈspɒnd", "meaning": "回应；答复" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词；形容词" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "corrupt",
+    "valid": true,
+    "phonetic": "/kəˈrʌpt/",
+    "definition": "腐败的；使腐败",
+    "definition_en": "dishonest; to make morally bad",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "kə", "meaning": "完全；加强" },
+      { "text": "rupt", "type": "root", "phon": "rʌpt", "meaning": "破裂；打破" }
+    ]
+  },
+  {
+    "word": "cosmetic",
+    "valid": true,
+    "phonetic": "/kɒzˈmetɪk/",
+    "definition": "化妆品；外表的",
+    "definition_en": "relating to beauty or appearance",
+    "segments": [
+      { "text": "cosmet", "type": "root", "phon": "kɒzˈmet", "meaning": "装饰；秩序" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀；……的" }
+    ]
+  },
+  {
+    "word": "cosmic",
+    "valid": true,
+    "phonetic": "/ˈkɒzmɪk/",
+    "definition": "宇宙的；浩瀚的",
+    "definition_en": "relating to the universe",
+    "segments": [
+      { "text": "cosm", "type": "root", "phon": "ˈkɒzm", "meaning": "宇宙；世界" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀；……的" }
+    ]
+  },
+  {
+    "word": "cosmopolitan",
+    "valid": true,
+    "phonetic": "/ˌkɒzməˈpɒlɪtən/",
+    "definition": "世界性的；见多识广的",
+    "definition_en": "familiar with many countries and cultures",
+    "segments": [
+      { "text": "cosmo", "type": "root", "phon": "ˌkɒzmə", "meaning": "宇宙；世界" },
+      { "text": "polit", "type": "root", "phon": "ˈpɒlɪt", "meaning": "城市；公民" },
+      { "text": "an", "type": "suffix", "phon": "ən", "meaning": "……的；属于……的" }
+    ]
+  },
+  {
+    "word": "cottages",
+    "valid": true,
+    "phonetic": "/ˈkɒtɪdʒɪz/",
+    "definition": "小屋；村舍（复数）",
+    "definition_en": "small houses, especially in the country",
+    "segments": [
+      { "text": "cottage", "type": "root", "phon": "ˈkɒtɪdʒ", "meaning": "村舍；小屋" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "counteract",
+    "valid": true,
+    "phonetic": "/ˌkaʊntərˈækt/",
+    "definition": "抵消；对抗",
+    "definition_en": "to act against and reduce an effect",
+    "segments": [
+      { "text": "counter", "type": "prefix", "phon": "ˌkaʊntər", "meaning": "反对；逆向" },
+      { "text": "act", "type": "root", "phon": "ˈækt", "meaning": "行动；做" }
+    ]
+  },
+  {
+    "word": "counting",
+    "valid": true,
+    "phonetic": "/ˈkaʊntɪŋ/",
+    "definition": "计数；数数",
+    "definition_en": "the act of finding the total number",
+    "segments": [
+      { "text": "count", "type": "root", "phon": "ˈkaʊnt", "meaning": "计数；数" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词；动名词" }
+    ]
+  },
+  {
+    "word": "countless",
+    "valid": true,
+    "phonetic": "/ˈkaʊntləs/",
+    "definition": "无数的；数不清的",
+    "definition_en": "too many to be counted",
+    "segments": [
+      { "text": "count", "type": "root", "phon": "ˈkaʊnt", "meaning": "计数；数" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "无……的；没有" }
+    ]
+  },
+  {
+    "word": "countrymen",
+    "valid": true,
+    "phonetic": "/ˈkʌntrimən/",
+    "definition": "同胞；同国人",
+    "definition_en": "people from one's own country",
+    "segments": [
+      { "text": "country", "type": "root", "phon": "ˈkʌntri", "meaning": "国家；乡村" },
+      { "text": "men", "type": "root", "phon": "mən", "meaning": "人（men，复数）" }
+    ]
+  },
+  {
+    "word": "county",
+    "valid": true,
+    "phonetic": "/ˈkaʊnti/",
+    "definition": "郡；县",
+    "definition_en": "an administrative division of a country",
+    "segments": [
+      { "text": "county", "type": "root", "phon": "ˈkaʊnti", "meaning": "郡；县" }
+    ]
+  },
+  {
+    "word": "courage",
+    "valid": true,
+    "phonetic": "/ˈkʌrɪdʒ/",
+    "definition": "勇气；胆量",
+    "definition_en": "the ability to face danger or pain",
+    "segments": [
+      { "text": "cour", "type": "root", "phon": "ˈkʌr", "meaning": "心；勇气" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "名词后缀；状态" }
+    ]
+  },
+  {
+    "word": "court",
+    "valid": true,
+    "phonetic": "/kɔːt/",
+    "definition": "法院；球场；宫廷",
+    "definition_en": "a place where legal cases are heard",
+    "segments": [
+      { "text": "court", "type": "root", "phon": "kɔːt", "meaning": "法院；庭院" }
+    ]
+  }
+]

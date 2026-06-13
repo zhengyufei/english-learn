@@ -1,0 +1,362 @@
+[
+  {
+    "word": "shell",
+    "valid": true,
+    "phonetic": "/ʃel/",
+    "definition": "壳；外壳；炮弹",
+    "definition_en": "the hard outer covering of something",
+    "segments": [
+      { "text": "shell", "type": "root", "phon": "ʃel", "meaning": "壳" }
+    ]
+  },
+  {
+    "word": "shelter",
+    "valid": true,
+    "phonetic": "/ˈʃeltə/",
+    "definition": "庇护所；遮蔽",
+    "definition_en": "a place giving protection from danger or weather",
+    "segments": [
+      { "text": "shelter", "type": "root", "phon": "ˈʃeltə", "meaning": "庇护所" }
+    ]
+  },
+  {
+    "word": "sheltered",
+    "valid": true,
+    "phonetic": "/ˈʃeltəd/",
+    "definition": "受庇护的；隐蔽的",
+    "definition_en": "protected from danger, weather, or hardship",
+    "segments": [
+      { "text": "shelter", "type": "root", "phon": "ˈʃeltə", "meaning": "庇护" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "形容词/过去式后缀" }
+    ]
+  },
+  {
+    "word": "shifting",
+    "valid": true,
+    "phonetic": "/ˈʃɪftɪŋ/",
+    "definition": "移动；变化的",
+    "definition_en": "moving or changing position",
+    "segments": [
+      { "text": "shift", "type": "root", "phon": "ʃɪft", "meaning": "移动；转变" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "shillings",
+    "valid": true,
+    "phonetic": "/ˈʃɪlɪŋz/",
+    "definition": "先令（旧英国货币单位）",
+    "definition_en": "former British coins worth one twentieth of a pound",
+    "segments": [
+      { "text": "shilling", "type": "root", "phon": "ˈʃɪlɪŋ", "meaning": "先令" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "shipbuilder",
+    "valid": true,
+    "phonetic": "/ˈʃɪpˌbɪldə/",
+    "definition": "造船者；造船厂",
+    "definition_en": "a person or company that builds ships",
+    "segments": [
+      { "text": "ship", "type": "root", "phon": "ʃɪp", "meaning": "船" },
+      { "text": "build", "type": "root", "phon": "bɪld", "meaning": "建造" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表人/行为者后缀" }
+    ]
+  },
+  {
+    "word": "shiver",
+    "valid": true,
+    "phonetic": "/ˈʃɪvə/",
+    "definition": "颤抖；发抖",
+    "definition_en": "to shake slightly from cold or fear",
+    "segments": [
+      { "text": "shiver", "type": "root", "phon": "ˈʃɪvə", "meaning": "颤抖" }
+    ]
+  },
+  {
+    "word": "shoal",
+    "valid": true,
+    "phonetic": "/ʃəʊl/",
+    "definition": "鱼群；浅滩",
+    "definition_en": "a large group of fish; a shallow area in water",
+    "segments": [
+      { "text": "shoal", "type": "root", "phon": "ʃəʊl", "meaning": "鱼群；浅滩" }
+    ]
+  },
+  {
+    "word": "shocks",
+    "valid": true,
+    "phonetic": "/ʃɒks/",
+    "definition": "震惊；冲击（复数）",
+    "definition_en": "sudden upsetting or surprising events; impacts",
+    "segments": [
+      { "text": "shock", "type": "root", "phon": "ʃɒk", "meaning": "震惊；冲击" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "shoelaces",
+    "valid": true,
+    "phonetic": "/ˈʃuːleɪsɪz/",
+    "definition": "鞋带（复数）",
+    "definition_en": "cords used for fastening shoes",
+    "segments": [
+      { "text": "shoe", "type": "root", "phon": "ʃuː", "meaning": "鞋" },
+      { "text": "lace", "type": "root", "phon": "leɪs", "meaning": "带；系带" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "shone",
+    "valid": true,
+    "phonetic": "/ʃɒn/",
+    "definition": "照耀（shine的过去式）",
+    "definition_en": "gave out or reflected light (past of shine)",
+    "segments": [
+      { "text": "shone", "type": "root", "phon": "ʃɒn", "meaning": "照耀（过去式）" }
+    ]
+  },
+  {
+    "word": "shortage",
+    "valid": true,
+    "phonetic": "/ˈʃɔːtɪdʒ/",
+    "definition": "短缺；不足",
+    "definition_en": "a lack or deficiency of something needed",
+    "segments": [
+      { "text": "short", "type": "root", "phon": "ʃɔːt", "meaning": "短；不足" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "表状态/集合名词后缀" }
+    ]
+  },
+  {
+    "word": "shoulders",
+    "valid": true,
+    "phonetic": "/ˈʃəʊldəz/",
+    "definition": "肩膀（复数）",
+    "definition_en": "the parts of the body where arms join the trunk",
+    "segments": [
+      { "text": "shoulder", "type": "root", "phon": "ˈʃəʊldə", "meaning": "肩膀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "shoving",
+    "valid": true,
+    "phonetic": "/ˈʃʌvɪŋ/",
+    "definition": "猛推；推搡",
+    "definition_en": "pushing roughly",
+    "segments": [
+      { "text": "shov", "type": "root", "phon": "ʃʌv", "meaning": "猛推" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "shower",
+    "valid": true,
+    "phonetic": "/ˈʃaʊə/",
+    "definition": "淋浴；阵雨",
+    "definition_en": "a brief fall of rain; a device for washing the body",
+    "segments": [
+      { "text": "shower", "type": "root", "phon": "ˈʃaʊə", "meaning": "淋浴；阵雨" }
+    ]
+  },
+  {
+    "word": "showing",
+    "valid": true,
+    "phonetic": "/ˈʃəʊɪŋ/",
+    "definition": "展示；放映",
+    "definition_en": "displaying or presenting something",
+    "segments": [
+      { "text": "show", "type": "root", "phon": "ʃəʊ", "meaning": "展示" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "shrewd",
+    "valid": true,
+    "phonetic": "/ʃruːd/",
+    "definition": "精明的；机敏的",
+    "definition_en": "having sharp judgement; clever",
+    "segments": [
+      { "text": "shrewd", "type": "root", "phon": "ʃruːd", "meaning": "精明的" }
+    ]
+  },
+  {
+    "word": "shudder",
+    "valid": true,
+    "phonetic": "/ˈʃʌdə/",
+    "definition": "战栗；发抖",
+    "definition_en": "to tremble convulsively from fear or cold",
+    "segments": [
+      { "text": "shudder", "type": "root", "phon": "ˈʃʌdə", "meaning": "战栗" }
+    ]
+  },
+  {
+    "word": "shuns",
+    "valid": true,
+    "phonetic": "/ʃʌnz/",
+    "definition": "回避；避开",
+    "definition_en": "persistently avoids or keeps away from",
+    "segments": [
+      { "text": "shun", "type": "root", "phon": "ʃʌn", "meaning": "回避" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "sicken",
+    "valid": true,
+    "phonetic": "/ˈsɪkən/",
+    "definition": "使厌恶；使生病",
+    "definition_en": "to make or become ill or disgusted",
+    "segments": [
+      { "text": "sick", "type": "root", "phon": "sɪk", "meaning": "生病的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "使动词化后缀" }
+    ]
+  },
+  {
+    "word": "sickness",
+    "valid": true,
+    "phonetic": "/ˈsɪknəs/",
+    "definition": "疾病；恶心",
+    "definition_en": "the state of being ill",
+    "segments": [
+      { "text": "sick", "type": "root", "phon": "sɪk", "meaning": "生病的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "表状态名词后缀" }
+    ]
+  },
+  {
+    "word": "sides",
+    "valid": true,
+    "phonetic": "/saɪdz/",
+    "definition": "边；侧面（复数）",
+    "definition_en": "the surfaces or edges of something",
+    "segments": [
+      { "text": "side", "type": "root", "phon": "saɪd", "meaning": "边；侧" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "sideways",
+    "valid": true,
+    "phonetic": "/ˈsaɪdweɪz/",
+    "definition": "向一侧地；侧着",
+    "definition_en": "to or from one side",
+    "segments": [
+      { "text": "side", "type": "root", "phon": "saɪd", "meaning": "边；侧" },
+      { "text": "ways", "type": "suffix", "phon": "weɪz", "meaning": "表方向/方式后缀" }
+    ]
+  },
+  {
+    "word": "signed",
+    "valid": true,
+    "phonetic": "/saɪnd/",
+    "definition": "签名的；已签署",
+    "definition_en": "marked with a signature",
+    "segments": [
+      { "text": "sign", "type": "root", "phon": "saɪn", "meaning": "签名；标记" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/分词后缀" }
+    ]
+  },
+  {
+    "word": "significance",
+    "valid": true,
+    "phonetic": "/sɪɡˈnɪfɪkəns/",
+    "definition": "重要性；意义",
+    "definition_en": "the quality of being important or meaningful",
+    "segments": [
+      { "text": "sign", "type": "root", "phon": "saɪn", "meaning": "标记；符号" },
+      { "text": "ific", "type": "root", "phon": "ɪfɪk", "meaning": "做（fic=做）" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "表状态名词后缀" }
+    ]
+  },
+  {
+    "word": "significant",
+    "valid": true,
+    "phonetic": "/sɪɡˈnɪfɪkənt/",
+    "definition": "重要的；显著的",
+    "definition_en": "important or notable",
+    "segments": [
+      { "text": "sign", "type": "root", "phon": "saɪn", "meaning": "标记；符号" },
+      { "text": "ific", "type": "root", "phon": "ɪfɪk", "meaning": "做（fic=做）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "significantly",
+    "valid": true,
+    "phonetic": "/sɪɡˈnɪfɪkəntli/",
+    "definition": "显著地；意味深长地",
+    "definition_en": "in a way that is important or notable",
+    "segments": [
+      { "text": "sign", "type": "root", "phon": "saɪn", "meaning": "标记；符号" },
+      { "text": "ific", "type": "root", "phon": "ɪfɪk", "meaning": "做（fic=做）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "silks",
+    "valid": true,
+    "phonetic": "/sɪlks/",
+    "definition": "丝绸（复数）",
+    "definition_en": "fine smooth fabrics made from silk threads",
+    "segments": [
+      { "text": "silk", "type": "root", "phon": "sɪlk", "meaning": "丝绸" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "silt",
+    "valid": true,
+    "phonetic": "/sɪlt/",
+    "definition": "淤泥；泥沙",
+    "definition_en": "fine sand or mud carried by water",
+    "segments": [
+      { "text": "silt", "type": "root", "phon": "sɪlt", "meaning": "淤泥" }
+    ]
+  },
+  {
+    "word": "silverware",
+    "valid": true,
+    "phonetic": "/ˈsɪlvəweə/",
+    "definition": "银器；餐具",
+    "definition_en": "objects made of or coated with silver; cutlery",
+    "segments": [
+      { "text": "silver", "type": "root", "phon": "ˈsɪlvə", "meaning": "银" },
+      { "text": "ware", "type": "suffix", "phon": "weə", "meaning": "器具；制品" }
+    ]
+  },
+  {
+    "word": "simplest",
+    "valid": true,
+    "phonetic": "/ˈsɪmplɪst/",
+    "definition": "最简单的",
+    "definition_en": "easiest to understand or do (superlative of simple)",
+    "segments": [
+      { "text": "simpl", "type": "root", "phon": "sɪmpl", "meaning": "简单的" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级后缀" }
+    ]
+  },
+  {
+    "word": "sincerity",
+    "valid": true,
+    "phonetic": "/sɪnˈserəti/",
+    "definition": "真诚；诚意",
+    "definition_en": "the quality of being honest and genuine",
+    "segments": [
+      { "text": "sincer", "type": "root", "phon": "sɪnˈser", "meaning": "真诚的" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "表性质名词后缀" }
+    ]
+  },
+  {
+    "word": "singly",
+    "valid": true,
+    "phonetic": "/ˈsɪŋɡli/",
+    "definition": "单独地；逐个地",
+    "definition_en": "one at a time; separately",
+    "segments": [
+      { "text": "singl", "type": "root", "phon": "sɪŋɡl", "meaning": "单个的" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "副词后缀" }
+    ]
+  }
+]

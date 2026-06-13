@@ -1,0 +1,369 @@
+[
+  {
+    "word": "vernacular",
+    "valid": true,
+    "phonetic": "/vəˈnækjʊlə/",
+    "definition": "本地话；方言；白话",
+    "definition_en": "the language or dialect spoken by ordinary people in a region",
+    "segments": [
+      { "text": "vernacul", "type": "root", "phon": "vəˈnækjʊl", "meaning": "本地的、本土的（拉丁 vernaculus）" },
+      { "text": "ar", "type": "suffix", "phon": "ə", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "version",
+    "valid": true,
+    "phonetic": "/ˈvɜːʃn/",
+    "definition": "版本；说法",
+    "definition_en": "a particular form or variant of something",
+    "segments": [
+      { "text": "vers", "type": "root", "phon": "vɜːs", "meaning": "转、转向（拉丁 vertere）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，行为或结果" }
+    ]
+  },
+  {
+    "word": "vertebrates",
+    "valid": true,
+    "phonetic": "/ˈvɜːtɪbrəts/",
+    "definition": "脊椎动物（复数）",
+    "definition_en": "animals having a backbone or spinal column",
+    "segments": [
+      { "text": "vertebr", "type": "root", "phon": "ˈvɜːtɪbr", "meaning": "脊椎（拉丁 vertebra）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "名词后缀，具有……的" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "vertical",
+    "valid": true,
+    "phonetic": "/ˈvɜːtɪkl/",
+    "definition": "垂直的",
+    "definition_en": "at right angles to a horizontal plane; upright",
+    "segments": [
+      { "text": "vertic", "type": "root", "phon": "ˈvɜːtɪk", "meaning": "顶点、转折点（拉丁 vertex/vertere 转）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "vertically",
+    "valid": true,
+    "phonetic": "/ˈvɜːtɪkli/",
+    "definition": "垂直地",
+    "definition_en": "in a vertical direction",
+    "segments": [
+      { "text": "vertic", "type": "root", "phon": "ˈvɜːtɪk", "meaning": "顶点、转折点（拉丁 vertex/vertere 转）" },
+      { "text": "al", "type": "suffix", "phon": "k", "meaning": "形容词后缀，……的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，……地" }
+    ]
+  },
+  {
+    "word": "vessel",
+    "valid": true,
+    "phonetic": "/ˈvesl/",
+    "definition": "船；容器；血管",
+    "definition_en": "a ship or large boat; a container; a tube carrying fluid",
+    "segments": [
+      { "text": "vessel", "type": "root", "phon": "ˈvesl", "meaning": "容器、船（拉丁 vascellum 小器皿）" }
+    ]
+  },
+  {
+    "word": "vessels",
+    "valid": true,
+    "phonetic": "/ˈveslz/",
+    "definition": "船；容器；血管（复数）",
+    "definition_en": "ships, containers, or tubes carrying fluid",
+    "segments": [
+      { "text": "vessel", "type": "root", "phon": "ˈvesl", "meaning": "容器、船（拉丁 vascellum 小器皿）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "vicinity",
+    "valid": true,
+    "phonetic": "/vəˈsɪnəti/",
+    "definition": "附近；周边地区",
+    "definition_en": "the area near or surrounding a particular place",
+    "segments": [
+      { "text": "vicin", "type": "root", "phon": "vəˈsɪn", "meaning": "邻近的（拉丁 vicinus 邻居）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀，性质、状态" }
+    ]
+  },
+  {
+    "word": "vicious",
+    "valid": true,
+    "phonetic": "/ˈvɪʃəs/",
+    "definition": "凶残的；恶毒的",
+    "definition_en": "cruel, violent, or savage",
+    "segments": [
+      { "text": "vic", "type": "root", "phon": "vɪ", "meaning": "恶习、缺陷（拉丁 vitium）" },
+      { "text": "ious", "type": "suffix", "phon": "ʃəs", "meaning": "形容词后缀，充满……的" }
+    ]
+  },
+  {
+    "word": "victory",
+    "valid": true,
+    "phonetic": "/ˈvɪktəri/",
+    "definition": "胜利",
+    "definition_en": "an act of defeating an opponent in a contest or war",
+    "segments": [
+      { "text": "vict", "type": "root", "phon": "ˈvɪkt", "meaning": "征服、战胜（拉丁 vincere/victus）" },
+      { "text": "ory", "type": "suffix", "phon": "əri", "meaning": "名词后缀，状态、结果" }
+    ]
+  },
+  {
+    "word": "video",
+    "valid": true,
+    "phonetic": "/ˈvɪdiəʊ/",
+    "definition": "视频；录像",
+    "definition_en": "the recording or display of moving visual images",
+    "segments": [
+      { "text": "vid", "type": "root", "phon": "ˈvɪd", "meaning": "看（拉丁 videre 看）" },
+      { "text": "eo", "type": "suffix", "phon": "iəʊ", "meaning": "我看（拉丁第一人称），构成名词" }
+    ]
+  },
+  {
+    "word": "videos",
+    "valid": true,
+    "phonetic": "/ˈvɪdiəʊz/",
+    "definition": "视频；录像（复数）",
+    "definition_en": "recordings of moving visual images",
+    "segments": [
+      { "text": "vid", "type": "root", "phon": "ˈvɪd", "meaning": "看（拉丁 videre 看）" },
+      { "text": "eo", "type": "suffix", "phon": "iəʊ", "meaning": "构成名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "views",
+    "valid": true,
+    "phonetic": "/vjuːz/",
+    "definition": "看法；景色；观看（复数/第三人称）",
+    "definition_en": "opinions, scenes, or acts of looking",
+    "segments": [
+      { "text": "view", "type": "root", "phon": "vjuː", "meaning": "看、观点（拉丁 videre 看）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数或第三人称" }
+    ]
+  },
+  {
+    "word": "vigorous",
+    "valid": true,
+    "phonetic": "/ˈvɪɡərəs/",
+    "definition": "精力充沛的；强健的",
+    "definition_en": "strong, healthy, and full of energy",
+    "segments": [
+      { "text": "vigor", "type": "root", "phon": "ˈvɪɡər", "meaning": "活力、精力（拉丁 vigor）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀，充满……的" }
+    ]
+  },
+  {
+    "word": "violent",
+    "valid": true,
+    "phonetic": "/ˈvaɪələnt/",
+    "definition": "暴力的；猛烈的",
+    "definition_en": "using or involving physical force intended to hurt or damage",
+    "segments": [
+      { "text": "viol", "type": "root", "phon": "ˈvaɪəl", "meaning": "暴力、强力（拉丁 vis 力量/violare）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "violin",
+    "valid": true,
+    "phonetic": "/ˌvaɪəˈlɪn/",
+    "definition": "小提琴",
+    "definition_en": "a stringed musical instrument played with a bow",
+    "segments": [
+      { "text": "viol", "type": "root", "phon": "ˈvaɪəl", "meaning": "中提琴、维奥尔琴（意大利 viola）" },
+      { "text": "in", "type": "suffix", "phon": "ɪn", "meaning": "小型化指小后缀（意大利 -ino）" }
+    ]
+  },
+  {
+    "word": "violinist",
+    "valid": true,
+    "phonetic": "/ˌvaɪəˈlɪnɪst/",
+    "definition": "小提琴手",
+    "definition_en": "a person who plays the violin",
+    "segments": [
+      { "text": "viol", "type": "root", "phon": "ˈvaɪəl", "meaning": "中提琴、维奥尔琴（意大利 viola）" },
+      { "text": "in", "type": "suffix", "phon": "ˈlɪn", "meaning": "指小后缀，构成 violin" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "名词后缀，从事……的人" }
+    ]
+  },
+  {
+    "word": "virtual",
+    "valid": true,
+    "phonetic": "/ˈvɜːtʃuəl/",
+    "definition": "虚拟的；实际上的",
+    "definition_en": "existing in essence or effect though not in actual fact; simulated by computer",
+    "segments": [
+      { "text": "virtu", "type": "root", "phon": "ˈvɜːtʃu", "meaning": "效力、德性（拉丁 virtus）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "virtually",
+    "valid": true,
+    "phonetic": "/ˈvɜːtʃuəli/",
+    "definition": "几乎；实际上",
+    "definition_en": "nearly; almost entirely",
+    "segments": [
+      { "text": "virtu", "type": "root", "phon": "ˈvɜːtʃu", "meaning": "效力、德性（拉丁 virtus）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，……的" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀，……地" }
+    ]
+  },
+  {
+    "word": "virtues",
+    "valid": true,
+    "phonetic": "/ˈvɜːtʃuːz/",
+    "definition": "美德；优点（复数）",
+    "definition_en": "behaviour showing high moral standards; good qualities",
+    "segments": [
+      { "text": "virtu", "type": "root", "phon": "ˈvɜːtʃuː", "meaning": "德性、效力（拉丁 virtus）" },
+      { "text": "e", "type": "connector", "phon": "", "meaning": "构词收尾字母" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "virus",
+    "valid": true,
+    "phonetic": "/ˈvaɪrəs/",
+    "definition": "病毒",
+    "definition_en": "an infective agent that causes disease",
+    "segments": [
+      { "text": "virus", "type": "root", "phon": "ˈvaɪrəs", "meaning": "毒、毒液（拉丁 virus）" }
+    ]
+  },
+  {
+    "word": "visible",
+    "valid": true,
+    "phonetic": "/ˈvɪzəbl/",
+    "definition": "可见的",
+    "definition_en": "able to be seen",
+    "segments": [
+      { "text": "vis", "type": "root", "phon": "ˈvɪz", "meaning": "看（拉丁 videre/visus 看）" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "形容词后缀，能……的" }
+    ]
+  },
+  {
+    "word": "vital",
+    "valid": true,
+    "phonetic": "/ˈvaɪtl/",
+    "definition": "至关重要的；生命的",
+    "definition_en": "absolutely necessary; essential to life",
+    "segments": [
+      { "text": "vit", "type": "root", "phon": "ˈvaɪt", "meaning": "生命（拉丁 vita 生命）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "vitality",
+    "valid": true,
+    "phonetic": "/vaɪˈtæləti/",
+    "definition": "活力；生命力",
+    "definition_en": "the state of being strong and active; energy",
+    "segments": [
+      { "text": "vit", "type": "root", "phon": "vaɪt", "meaning": "生命（拉丁 vita 生命）" },
+      { "text": "al", "type": "suffix", "phon": "æl", "meaning": "形容词后缀，……的" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀，性质、状态" }
+    ]
+  },
+  {
+    "word": "vivid",
+    "valid": true,
+    "phonetic": "/ˈvɪvɪd/",
+    "definition": "生动的；鲜明的",
+    "definition_en": "producing strong, clear images in the mind; bright",
+    "segments": [
+      { "text": "viv", "type": "root", "phon": "ˈvɪv", "meaning": "活、生命（拉丁 vivere 活）" },
+      { "text": "id", "type": "suffix", "phon": "ɪd", "meaning": "形容词后缀，处于……状态的" }
+    ]
+  },
+  {
+    "word": "vocabulary",
+    "valid": true,
+    "phonetic": "/vəˈkæbjələri/",
+    "definition": "词汇；词汇量",
+    "definition_en": "the body of words used in a language or by a person",
+    "segments": [
+      { "text": "vocabul", "type": "root", "phon": "vəˈkæbjəl", "meaning": "名称、词（拉丁 vocabulum 名称，源自 vox 声音）" },
+      { "text": "ary", "type": "suffix", "phon": "əri", "meaning": "名词后缀，集合、相关之物" }
+    ]
+  },
+  {
+    "word": "vocation",
+    "valid": true,
+    "phonetic": "/vəʊˈkeɪʃn/",
+    "definition": "职业；使命感",
+    "definition_en": "a strong feeling of suitability for a particular career; a calling",
+    "segments": [
+      { "text": "voc", "type": "root", "phon": "vəʊ", "meaning": "叫、声（拉丁 vocare 叫/vox 声）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈkeɪʃn", "meaning": "名词后缀，行为或结果" }
+    ]
+  },
+  {
+    "word": "voles",
+    "valid": true,
+    "phonetic": "/vəʊlz/",
+    "definition": "田鼠；水鼠（复数）",
+    "definition_en": "small mouse-like rodents",
+    "segments": [
+      { "text": "vole", "type": "root", "phon": "vəʊl", "meaning": "田鼠（源自挪威语 vollmus 田地鼠）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "voltage",
+    "valid": true,
+    "phonetic": "/ˈvəʊltɪdʒ/",
+    "definition": "电压；伏特数",
+    "definition_en": "an electromotive force expressed in volts",
+    "segments": [
+      { "text": "volt", "type": "root", "phon": "ˈvəʊlt", "meaning": "伏特（电压单位，源自人名 Volta）" },
+      { "text": "age", "type": "suffix", "phon": "ɪdʒ", "meaning": "名词后缀，量度、状态" }
+    ]
+  },
+  {
+    "word": "volume",
+    "valid": true,
+    "phonetic": "/ˈvɒljuːm/",
+    "definition": "体积；音量；卷",
+    "definition_en": "the amount of space something occupies; loudness; a book in a set",
+    "segments": [
+      { "text": "volume", "type": "root", "phon": "ˈvɒljuːm", "meaning": "卷轴、体积（拉丁 volumen 卷起之物）" }
+    ]
+  },
+  {
+    "word": "voyagers",
+    "valid": true,
+    "phonetic": "/ˈvɔɪɪdʒəz/",
+    "definition": "航海者；旅行者（复数）",
+    "definition_en": "people who go on long journeys, especially by sea",
+    "segments": [
+      { "text": "voyag", "type": "root", "phon": "ˈvɔɪɪdʒ", "meaning": "航行、旅行（拉丁 viaticum 旅费，源自 via 路）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀，做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "vulnerable",
+    "valid": true,
+    "phonetic": "/ˈvʌlnərəbl/",
+    "definition": "脆弱的；易受伤害的",
+    "definition_en": "exposed to the possibility of being attacked or harmed",
+    "segments": [
+      { "text": "vulner", "type": "root", "phon": "ˈvʌlnər", "meaning": "伤、创伤（拉丁 vulnus 伤口）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "形容词后缀，能……的、易……的" }
+    ]
+  },
+  {
+    "word": "wade",
+    "valid": true,
+    "phonetic": "/weɪd/",
+    "definition": "蹚水；费力地走",
+    "definition_en": "to walk through water or another substance that impedes movement",
+    "segments": [
+      { "text": "wade", "type": "root", "phon": "weɪd", "meaning": "蹚水而行（古英语 wadan）" }
+    ]
+  }
+]

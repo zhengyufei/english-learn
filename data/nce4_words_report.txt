@@ -1,0 +1,5 @@
+in=F:\code\english-learn\tools\nce4_ocr.txt
+raw_tokens=18305 dict_known=3958 KEPT=3669
+
+KEPT sample (first 120):
+a abandon abandoning abatement aberrant ability abject ablaze able about above abroad absolute absorb absorbing absurd absurdly accelerate accept accepted access accidental accidents accommodation accompanied accompaniment accord accordance according accordingly account accumulated accumulation accuracy accurate accuse accustomed achieve achieved achieving acidic acquire acquired acre acrobatic across act acted action actions active activities activity acts actuality actually added adding addition additional adds adequate administering administration administrative administrators admit admits adolescent adolescents adopted adults advance advanced advancing advantage adverse advice advisers aerodrome aesthetic affair affect affection affects afford afraid afresh after afternoon afterwards again against age ageing agents ages aggravates aggression aggressive ago agree agreement agreements aid aim aimed aims air aircraft alarming albatross alcohol alien alienate alive all allegation alleged ally

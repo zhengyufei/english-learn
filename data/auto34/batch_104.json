@@ -1,0 +1,370 @@
+[
+  {
+    "word": "superstructure",
+    "valid": true,
+    "phonetic": "/ˈsuːpəˌstrʌktʃə/",
+    "definition": "上层建筑；上部结构",
+    "definition_en": "the part of a building or structure above the foundations",
+    "segments": [
+      { "text": "super", "type": "prefix", "phon": "ˈsuːpə", "meaning": "上；超" },
+      { "text": "struct", "type": "root", "phon": "strʌkt", "meaning": "建造" },
+      { "text": "ure", "type": "suffix", "phon": "ʃə", "meaning": "表名词（行为/结果）" }
+    ]
+  },
+  {
+    "word": "supplemented",
+    "valid": true,
+    "phonetic": "/ˈsʌplɪmentɪd/",
+    "definition": "补充；增补（过去式）",
+    "definition_en": "added to in order to improve or complete",
+    "segments": [
+      { "text": "supple", "type": "root", "phon": "ˈsʌplɪ", "meaning": "填满（sub+ple，补足）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "表名词/动词" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "supplied",
+    "valid": true,
+    "phonetic": "/səˈplaɪd/",
+    "definition": "供应；提供（过去式）",
+    "definition_en": "provided something needed",
+    "segments": [
+      { "text": "suppli", "type": "root", "phon": "səˈplaɪ", "meaning": "供给（sub+ple，填满）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "supplying",
+    "valid": true,
+    "phonetic": "/səˈplaɪɪŋ/",
+    "definition": "供应；提供（现在分词）",
+    "definition_en": "providing something needed",
+    "segments": [
+      { "text": "supply", "type": "root", "phon": "səˈplaɪ", "meaning": "供给（sub+ple，填满）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "supporters",
+    "valid": true,
+    "phonetic": "/səˈpɔːtəz/",
+    "definition": "支持者；拥护者",
+    "definition_en": "people who support a person, group or cause",
+    "segments": [
+      { "text": "sup", "type": "prefix", "phon": "sə", "meaning": "在下（sub-，从下支撑）" },
+      { "text": "port", "type": "root", "phon": "ˈpɔːt", "meaning": "携带；支撑" },
+      { "text": "er", "type": "suffix", "phon": "tə", "meaning": "表人（做…者）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "supporting",
+    "valid": true,
+    "phonetic": "/səˈpɔːtɪŋ/",
+    "definition": "支持；支撑（现在分词）",
+    "definition_en": "giving help, encouragement or strength to",
+    "segments": [
+      { "text": "sup", "type": "prefix", "phon": "sə", "meaning": "在下（sub-，从下支撑）" },
+      { "text": "port", "type": "root", "phon": "ˈpɔːt", "meaning": "携带；支撑" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "supposing",
+    "valid": true,
+    "phonetic": "/səˈpəʊzɪŋ/",
+    "definition": "假设；假定（现在分词）",
+    "definition_en": "assuming as a hypothesis",
+    "segments": [
+      { "text": "sup", "type": "prefix", "phon": "sə", "meaning": "在下（sub-）" },
+      { "text": "pos", "type": "root", "phon": "ˈpəʊz", "meaning": "放置（pon/pos）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "supreme",
+    "valid": true,
+    "phonetic": "/suːˈpriːm/",
+    "definition": "至高的；最高的",
+    "definition_en": "highest in rank, power or quality",
+    "segments": [
+      { "text": "supreme", "type": "root", "phon": "suːˈpriːm", "meaning": "至高（源自拉丁supremus，最高）" }
+    ]
+  },
+  {
+    "word": "sur",
+    "valid": false,
+    "reason": "bare prefix fragment, not a standalone word"
+  },
+  {
+    "word": "surfaced",
+    "valid": true,
+    "phonetic": "/ˈsɜːfɪst/",
+    "definition": "浮出水面；显露（过去式）",
+    "definition_en": "rose or came to the surface",
+    "segments": [
+      { "text": "sur", "type": "prefix", "phon": "ˈsɜː", "meaning": "在上（super-，表面）" },
+      { "text": "face", "type": "root", "phon": "fɪs", "meaning": "面；脸" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "surgeons",
+    "valid": true,
+    "phonetic": "/ˈsɜːdʒənz/",
+    "definition": "外科医生（复数）",
+    "definition_en": "doctors who perform operations",
+    "segments": [
+      { "text": "surge", "type": "root", "phon": "ˈsɜːdʒ", "meaning": "用手操作（cheiro-+erg，手工）" },
+      { "text": "on", "type": "suffix", "phon": "ən", "meaning": "表人/名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "surprises",
+    "valid": true,
+    "phonetic": "/səˈpraɪzɪz/",
+    "definition": "惊讶；意外之事（复数）",
+    "definition_en": "unexpected events or things",
+    "segments": [
+      { "text": "sur", "type": "prefix", "phon": "sə", "meaning": "在上；过度（super-）" },
+      { "text": "prise", "type": "root", "phon": "ˈpraɪz", "meaning": "抓住（prehend/pris）" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "surprisingly",
+    "valid": true,
+    "phonetic": "/səˈpraɪzɪŋli/",
+    "definition": "令人惊讶地",
+    "definition_en": "in a way that causes surprise",
+    "segments": [
+      { "text": "sur", "type": "prefix", "phon": "sə", "meaning": "在上；过度（super-）" },
+      { "text": "pris", "type": "root", "phon": "ˈpraɪz", "meaning": "抓住（prehend/pris）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "surrounds",
+    "valid": true,
+    "phonetic": "/səˈraʊndz/",
+    "definition": "包围；环绕（第三人称单数）",
+    "definition_en": "is all around; encircles",
+    "segments": [
+      { "text": "sur", "type": "prefix", "phon": "sə", "meaning": "在上；周围（super-）" },
+      { "text": "round", "type": "root", "phon": "ˈraʊnd", "meaning": "圆；环绕" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "survival",
+    "valid": true,
+    "phonetic": "/səˈvaɪvl/",
+    "definition": "生存；幸存",
+    "definition_en": "the state of continuing to live or exist",
+    "segments": [
+      { "text": "sur", "type": "prefix", "phon": "sə", "meaning": "超过；之上（super-，活过）" },
+      { "text": "viv", "type": "root", "phon": "ˈvaɪv", "meaning": "活（viv=生命）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "表名词" }
+    ]
+  },
+  {
+    "word": "susceptible",
+    "valid": true,
+    "phonetic": "/səˈseptəbl/",
+    "definition": "易受影响的；敏感的",
+    "definition_en": "likely to be affected by something",
+    "segments": [
+      { "text": "sus", "type": "prefix", "phon": "sə", "meaning": "在下（sub-）" },
+      { "text": "cept", "type": "root", "phon": "ˈsept", "meaning": "拿取（cap/cept）" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "可…的；易…的" }
+    ]
+  },
+  {
+    "word": "suspend",
+    "valid": true,
+    "phonetic": "/səˈspend/",
+    "definition": "暂停；悬挂",
+    "definition_en": "to stop temporarily; to hang",
+    "segments": [
+      { "text": "sus", "type": "prefix", "phon": "sə", "meaning": "在下（sub-）" },
+      { "text": "pend", "type": "root", "phon": "ˈspend", "meaning": "悬挂；垂（pend）" }
+    ]
+  },
+  {
+    "word": "suspended",
+    "valid": true,
+    "phonetic": "/səˈspendɪd/",
+    "definition": "暂停；悬挂（过去式）",
+    "definition_en": "stopped temporarily; hung",
+    "segments": [
+      { "text": "sus", "type": "prefix", "phon": "sə", "meaning": "在下（sub-）" },
+      { "text": "pend", "type": "root", "phon": "ˈspend", "meaning": "悬挂；垂（pend）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "suspense",
+    "valid": true,
+    "phonetic": "/səˈspens/",
+    "definition": "悬念；焦虑等待",
+    "definition_en": "a state of anxious uncertainty",
+    "segments": [
+      { "text": "sus", "type": "prefix", "phon": "sə", "meaning": "在下（sub-）" },
+      { "text": "pense", "type": "root", "phon": "ˈspens", "meaning": "悬挂；称量（pend/pens）" }
+    ]
+  },
+  {
+    "word": "suspension",
+    "valid": true,
+    "phonetic": "/səˈspenʃn/",
+    "definition": "暂停；悬挂；悬浮",
+    "definition_en": "the act of suspending; a hanging system",
+    "segments": [
+      { "text": "sus", "type": "prefix", "phon": "sə", "meaning": "在下（sub-）" },
+      { "text": "pens", "type": "root", "phon": "ˈspen", "meaning": "悬挂；垂（pend/pens）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "表名词（行为/状态）" }
+    ]
+  },
+  {
+    "word": "sustain",
+    "valid": true,
+    "phonetic": "/səˈsteɪn/",
+    "definition": "维持；支撑；承受",
+    "definition_en": "to keep going; to support or endure",
+    "segments": [
+      { "text": "sus", "type": "prefix", "phon": "sə", "meaning": "在下（sub-，从下托住）" },
+      { "text": "tain", "type": "root", "phon": "ˈsteɪn", "meaning": "握持（ten/tain）" }
+    ]
+  },
+  {
+    "word": "sustenance",
+    "valid": true,
+    "phonetic": "/ˈsʌstənəns/",
+    "definition": "食物；营养；维持",
+    "definition_en": "food and drink that keeps one alive",
+    "segments": [
+      { "text": "sus", "type": "prefix", "phon": "ˈsʌs", "meaning": "在下（sub-）" },
+      { "text": "ten", "type": "root", "phon": "tə", "meaning": "握持（ten/tain）" },
+      { "text": "ance", "type": "suffix", "phon": "nəns", "meaning": "表名词（状态/行为）" }
+    ]
+  },
+  {
+    "word": "swarm",
+    "valid": true,
+    "phonetic": "/swɔːm/",
+    "definition": "蜂群；一大群",
+    "definition_en": "a large group of insects or people moving together",
+    "segments": [
+      { "text": "swarm", "type": "root", "phon": "swɔːm", "meaning": "蜂群；一大群" }
+    ]
+  },
+  {
+    "word": "swarming",
+    "valid": true,
+    "phonetic": "/ˈswɔːmɪŋ/",
+    "definition": "成群移动；挤满（现在分词）",
+    "definition_en": "moving in or being full of a large group",
+    "segments": [
+      { "text": "swarm", "type": "root", "phon": "ˈswɔːm", "meaning": "蜂群；成群" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "swarms",
+    "valid": true,
+    "phonetic": "/swɔːmz/",
+    "definition": "蜂群；一大群（复数）",
+    "definition_en": "large groups of insects or people",
+    "segments": [
+      { "text": "swarm", "type": "root", "phon": "swɔːm", "meaning": "蜂群；一大群" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数" }
+    ]
+  },
+  {
+    "word": "sway",
+    "valid": true,
+    "phonetic": "/sweɪ/",
+    "definition": "摇摆；摇动；影响",
+    "definition_en": "to move slowly from side to side; to influence",
+    "segments": [
+      { "text": "sway", "type": "root", "phon": "sweɪ", "meaning": "摇摆；摇动" }
+    ]
+  },
+  {
+    "word": "sweat",
+    "valid": true,
+    "phonetic": "/swet/",
+    "definition": "汗；出汗",
+    "definition_en": "moisture given off by the body; to perspire",
+    "segments": [
+      { "text": "sweat", "type": "root", "phon": "swet", "meaning": "汗；出汗" }
+    ]
+  },
+  {
+    "word": "swerved",
+    "valid": true,
+    "phonetic": "/swɜːvd/",
+    "definition": "急转弯；突然转向（过去式）",
+    "definition_en": "changed direction suddenly",
+    "segments": [
+      { "text": "swerve", "type": "root", "phon": "swɜːv", "meaning": "急转；偏离" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "swift",
+    "valid": true,
+    "phonetic": "/swɪft/",
+    "definition": "迅速的；敏捷的",
+    "definition_en": "happening or moving quickly",
+    "segments": [
+      { "text": "swift", "type": "root", "phon": "swɪft", "meaning": "迅速；敏捷" }
+    ]
+  },
+  {
+    "word": "swiftly",
+    "valid": true,
+    "phonetic": "/ˈswɪftli/",
+    "definition": "迅速地；敏捷地",
+    "definition_en": "in a quick manner",
+    "segments": [
+      { "text": "swift", "type": "root", "phon": "ˈswɪft", "meaning": "迅速；敏捷" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "switching",
+    "valid": true,
+    "phonetic": "/ˈswɪtʃɪŋ/",
+    "definition": "切换；转换（现在分词）",
+    "definition_en": "changing from one thing to another",
+    "segments": [
+      { "text": "switch", "type": "root", "phon": "ˈswɪtʃ", "meaning": "开关；转换" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "swoops",
+    "valid": true,
+    "phonetic": "/swuːps/",
+    "definition": "俯冲；猛扑（第三人称单数/复数）",
+    "definition_en": "moves down through the air suddenly; sudden descents",
+    "segments": [
+      { "text": "swoop", "type": "root", "phon": "swuːp", "meaning": "俯冲；猛扑" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "sworn",
+    "valid": true,
+    "phonetic": "/swɔːn/",
+    "definition": "宣过誓的；发过誓的（swear的过去分词）",
+    "definition_en": "having made a solemn promise; under oath",
+    "segments": [
+      { "text": "sworn", "type": "root", "phon": "swɔːn", "meaning": "发誓（swear的过去分词）" }
+    ]
+  }
+]

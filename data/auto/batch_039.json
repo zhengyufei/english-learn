@@ -1,0 +1,292 @@
+[
+  {
+    "word": "sale",
+    "valid": true,
+    "phonetic": "/seɪl/",
+    "definition": "出售；销售；廉价出售",
+    "definition_en": "the act of selling something",
+    "segments": [
+      { "text": "sale", "type": "root", "phon": "seɪl", "meaning": "出售" }
+    ]
+  },
+  {
+    "word": "sales",
+    "valid": true,
+    "phonetic": "/seɪlz/",
+    "definition": "销售（量）；销售额",
+    "definition_en": "the activity of selling; plural of sale",
+    "segments": [
+      { "text": "sale", "type": "root", "phon": "seɪl", "meaning": "出售" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "salesman",
+    "valid": true,
+    "phonetic": "/ˈseɪlzmən/",
+    "definition": "销售员；推销员",
+    "definition_en": "a man whose job is to sell goods",
+    "segments": [
+      { "text": "sales", "type": "root", "phon": "seɪlz", "meaning": "销售" },
+      { "text": "man", "type": "root", "phon": "mən", "meaning": "人；男人" }
+    ]
+  },
+  {
+    "word": "same",
+    "valid": true,
+    "phonetic": "/seɪm/",
+    "definition": "相同的；同样的",
+    "definition_en": "not different; identical",
+    "segments": [
+      { "text": "same", "type": "root", "phon": "seɪm", "meaning": "相同的" }
+    ]
+  },
+  {
+    "word": "samoa",
+    "valid": false,
+    "reason": "专有名词（萨摩亚，国名）"
+  },
+  {
+    "word": "san",
+    "valid": false,
+    "reason": "专有名词成分/非独立单词（如San Francisco）"
+  },
+  {
+    "word": "sans",
+    "valid": true,
+    "phonetic": "/sænz/",
+    "definition": "（古/谑）没有；缺少",
+    "definition_en": "without (archaic/literary)",
+    "segments": [
+      { "text": "sans", "type": "root", "phon": "sænz", "meaning": "没有" }
+    ]
+  },
+  {
+    "word": "sat",
+    "valid": true,
+    "phonetic": "/sæt/",
+    "definition": "坐（sit的过去式和过去分词）",
+    "definition_en": "past tense and past participle of sit",
+    "segments": [
+      { "text": "sat", "type": "root", "phon": "sæt", "meaning": "坐（过去式）" }
+    ]
+  },
+  {
+    "word": "saturday",
+    "valid": true,
+    "phonetic": "/ˈsætədeɪ/",
+    "definition": "星期六",
+    "definition_en": "the day of the week after Friday",
+    "segments": [
+      { "text": "satur", "type": "root", "phon": "ˈsætə", "meaning": "土星（源自Saturn）" },
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "日；天" }
+    ]
+  },
+  {
+    "word": "sava",
+    "valid": false,
+    "reason": "OCR噪声/非英语单词"
+  },
+  {
+    "word": "saw",
+    "valid": true,
+    "phonetic": "/sɔː/",
+    "definition": "看见（see的过去式）；锯",
+    "definition_en": "past tense of see; a tool for cutting",
+    "segments": [
+      { "text": "saw", "type": "root", "phon": "sɔː", "meaning": "看见（过去式）" }
+    ]
+  },
+  {
+    "word": "say",
+    "valid": true,
+    "phonetic": "/seɪ/",
+    "definition": "说；讲",
+    "definition_en": "to speak words; to utter",
+    "segments": [
+      { "text": "say", "type": "root", "phon": "seɪ", "meaning": "说" }
+    ]
+  },
+  {
+    "word": "says",
+    "valid": true,
+    "phonetic": "/sez/",
+    "definition": "说（say的第三人称单数）",
+    "definition_en": "third person singular of say",
+    "segments": [
+      { "text": "say", "type": "root", "phon": "seɪ", "meaning": "说" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "school",
+    "valid": true,
+    "phonetic": "/skuːl/",
+    "definition": "学校",
+    "definition_en": "a place for educating children",
+    "segments": [
+      { "text": "school", "type": "root", "phon": "skuːl", "meaning": "学校" }
+    ]
+  },
+  {
+    "word": "scold",
+    "valid": true,
+    "phonetic": "/skəʊld/",
+    "definition": "责骂；训斥",
+    "definition_en": "to angrily criticize someone",
+    "segments": [
+      { "text": "scold", "type": "root", "phon": "skəʊld", "meaning": "责骂" }
+    ]
+  },
+  {
+    "word": "sea",
+    "valid": true,
+    "phonetic": "/siː/",
+    "definition": "海；海洋",
+    "definition_en": "a large area of salt water",
+    "segments": [
+      { "text": "sea", "type": "root", "phon": "siː", "meaning": "海" }
+    ]
+  },
+  {
+    "word": "seaside",
+    "valid": true,
+    "phonetic": "/ˈsiːsaɪd/",
+    "definition": "海边；海滨",
+    "definition_en": "an area next to the sea",
+    "segments": [
+      { "text": "sea", "type": "root", "phon": "siː", "meaning": "海" },
+      { "text": "side", "type": "root", "phon": "saɪd", "meaning": "边；旁" }
+    ]
+  },
+  {
+    "word": "season",
+    "valid": true,
+    "phonetic": "/ˈsiːzn/",
+    "definition": "季节",
+    "definition_en": "one of the four periods of the year",
+    "segments": [
+      { "text": "season", "type": "root", "phon": "ˈsiːzn", "meaning": "季节" }
+    ]
+  },
+  {
+    "word": "seasons",
+    "valid": true,
+    "phonetic": "/ˈsiːznz/",
+    "definition": "季节（复数）",
+    "definition_en": "plural of season",
+    "segments": [
+      { "text": "season", "type": "root", "phon": "ˈsiːzn", "meaning": "季节" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "second",
+    "valid": true,
+    "phonetic": "/ˈsekənd/",
+    "definition": "第二的；秒",
+    "definition_en": "next after the first; a unit of time",
+    "segments": [
+      { "text": "second", "type": "root", "phon": "ˈsekənd", "meaning": "第二的" }
+    ]
+  },
+  {
+    "word": "see",
+    "valid": true,
+    "phonetic": "/siː/",
+    "definition": "看见；看到",
+    "definition_en": "to perceive with the eyes",
+    "segments": [
+      { "text": "see", "type": "root", "phon": "siː", "meaning": "看见" }
+    ]
+  },
+  {
+    "word": "seem",
+    "valid": true,
+    "phonetic": "/siːm/",
+    "definition": "似乎；好像",
+    "definition_en": "to appear to be",
+    "segments": [
+      { "text": "seem", "type": "root", "phon": "siːm", "meaning": "似乎" }
+    ]
+  },
+  {
+    "word": "seen",
+    "valid": true,
+    "phonetic": "/siːn/",
+    "definition": "看见（see的过去分词）",
+    "definition_en": "past participle of see",
+    "segments": [
+      { "text": "seen", "type": "root", "phon": "siːn", "meaning": "看见（过去分词）" }
+    ]
+  },
+  {
+    "word": "sees",
+    "valid": true,
+    "phonetic": "/siːz/",
+    "definition": "看见（see的第三人称单数）",
+    "definition_en": "third person singular of see",
+    "segments": [
+      { "text": "see", "type": "root", "phon": "siː", "meaning": "看见" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "self",
+    "valid": true,
+    "phonetic": "/self/",
+    "definition": "自己；自我",
+    "definition_en": "one's own person or identity",
+    "segments": [
+      { "text": "self", "type": "root", "phon": "self", "meaning": "自我" }
+    ]
+  },
+  {
+    "word": "sell",
+    "valid": true,
+    "phonetic": "/sel/",
+    "definition": "卖；出售",
+    "definition_en": "to give something in exchange for money",
+    "segments": [
+      { "text": "sell", "type": "root", "phon": "sel", "meaning": "卖" }
+    ]
+  },
+  {
+    "word": "sells",
+    "valid": true,
+    "phonetic": "/selz/",
+    "definition": "卖（sell的第三人称单数）",
+    "definition_en": "third person singular of sell",
+    "segments": [
+      { "text": "sell", "type": "root", "phon": "sel", "meaning": "卖" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "sen",
+    "valid": false,
+    "reason": "OCR噪声/非独立英语单词"
+  },
+  {
+    "word": "send",
+    "valid": true,
+    "phonetic": "/send/",
+    "definition": "送；寄；发送",
+    "definition_en": "to cause something to go somewhere",
+    "segments": [
+      { "text": "send", "type": "root", "phon": "send", "meaning": "送；发送" }
+    ]
+  },
+  {
+    "word": "sensational",
+    "valid": true,
+    "phonetic": "/senˈseɪʃənl/",
+    "definition": "轰动的；耸人听闻的；极好的",
+    "definition_en": "causing great excitement or interest",
+    "segments": [
+      { "text": "sens", "type": "root", "phon": "sens", "meaning": "感觉（源自sense）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃ(ə)n", "meaning": "名词后缀（动作/状态）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀（……的）" }
+    ]
+  }
+]

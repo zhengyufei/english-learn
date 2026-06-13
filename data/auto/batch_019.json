@@ -1,0 +1,314 @@
+[
+  {
+    "word": "grandfather",
+    "valid": true,
+    "phonetic": "/ˈɡrænˌfɑːðə/",
+    "definition": "祖父；外祖父",
+    "definition_en": "the father of one's parent",
+    "segments": [
+      { "text": "grand", "type": "root", "phon": "ɡrænd", "meaning": "（亲属关系上）隔代的；祖辈的" },
+      { "text": "father", "type": "root", "phon": "ˈfɑːðə", "meaning": "父亲" }
+    ]
+  },
+  {
+    "word": "grandmother",
+    "valid": true,
+    "phonetic": "/ˈɡrænˌmʌðə/",
+    "definition": "祖母；外祖母",
+    "definition_en": "the mother of one's parent",
+    "segments": [
+      { "text": "grand", "type": "root", "phon": "ɡrænd", "meaning": "（亲属关系上）隔代的；祖辈的" },
+      { "text": "mother", "type": "root", "phon": "ˈmʌðə", "meaning": "母亲" }
+    ]
+  },
+  {
+    "word": "grape",
+    "valid": true,
+    "phonetic": "/ɡreɪp/",
+    "definition": "葡萄",
+    "definition_en": "a small round fruit growing in clusters",
+    "segments": [
+      { "text": "grape", "type": "root", "phon": "ɡreɪp", "meaning": "葡萄" }
+    ]
+  },
+  {
+    "word": "grapes",
+    "valid": true,
+    "phonetic": "/ɡreɪps/",
+    "definition": "葡萄（复数）",
+    "definition_en": "grapes (plural)",
+    "segments": [
+      { "text": "grape", "type": "root", "phon": "ɡreɪp", "meaning": "葡萄" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "grass",
+    "valid": true,
+    "phonetic": "/ɡrɑːs/",
+    "definition": "草；草地",
+    "definition_en": "a common green plant covering the ground",
+    "segments": [
+      { "text": "grass", "type": "root", "phon": "ɡrɑːs", "meaning": "草" }
+    ]
+  },
+  {
+    "word": "green",
+    "valid": true,
+    "phonetic": "/ɡriːn/",
+    "definition": "绿色的；绿色",
+    "definition_en": "the colour of grass",
+    "segments": [
+      { "text": "green", "type": "root", "phon": "ɡriːn", "meaning": "绿色" }
+    ]
+  },
+  {
+    "word": "greengrocer",
+    "valid": true,
+    "phonetic": "/ˈɡriːnˌɡrəʊsə/",
+    "definition": "蔬菜水果商；果蔬店",
+    "definition_en": "a person who sells fruit and vegetables",
+    "segments": [
+      { "text": "green", "type": "root", "phon": "ɡriːn", "meaning": "绿色（指蔬果）" },
+      { "text": "grocer", "type": "root", "phon": "ˈɡrəʊsə", "meaning": "杂货商" }
+    ]
+  },
+  {
+    "word": "greet",
+    "valid": true,
+    "phonetic": "/ɡriːt/",
+    "definition": "问候；迎接",
+    "definition_en": "to welcome or address someone",
+    "segments": [
+      { "text": "greet", "type": "root", "phon": "ɡriːt", "meaning": "问候" }
+    ]
+  },
+  {
+    "word": "greeted",
+    "valid": true,
+    "phonetic": "/ˈɡriːtɪd/",
+    "definition": "问候（过去式）",
+    "definition_en": "greeted (past tense)",
+    "segments": [
+      { "text": "greet", "type": "root", "phon": "ɡriːt", "meaning": "问候" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "grew",
+    "valid": true,
+    "phonetic": "/ɡruː/",
+    "definition": "生长（grow 的过去式）",
+    "definition_en": "past tense of grow",
+    "segments": [
+      { "text": "grew", "type": "root", "phon": "ɡruː", "meaning": "生长（grow 的过去式）" }
+    ]
+  },
+  {
+    "word": "grey",
+    "valid": true,
+    "phonetic": "/ɡreɪ/",
+    "definition": "灰色的；灰色",
+    "definition_en": "a colour between black and white",
+    "segments": [
+      { "text": "grey", "type": "root", "phon": "ɡreɪ", "meaning": "灰色" }
+    ]
+  },
+  {
+    "word": "grist",
+    "valid": true,
+    "phonetic": "/ɡrɪst/",
+    "definition": "待磨的谷物",
+    "definition_en": "grain to be ground in a mill",
+    "segments": [
+      { "text": "grist", "type": "root", "phon": "ɡrɪst", "meaning": "待磨的谷物" }
+    ]
+  },
+  {
+    "word": "grocer",
+    "valid": true,
+    "phonetic": "/ˈɡrəʊsə/",
+    "definition": "食品杂货商",
+    "definition_en": "a person who sells food and household goods",
+    "segments": [
+      { "text": "groce", "type": "root", "phon": "ˈɡrəʊs", "meaning": "（杂货）批量货物" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "表人后缀（从事者）" }
+    ]
+  },
+  {
+    "word": "groceries",
+    "valid": true,
+    "phonetic": "/ˈɡrəʊsəriz/",
+    "definition": "食品杂货（复数）",
+    "definition_en": "food and household supplies",
+    "segments": [
+      { "text": "grocer", "type": "root", "phon": "ˈɡrəʊsə", "meaning": "杂货商" },
+      { "text": "ie", "type": "connector", "phon": "i", "meaning": "构词连接（y 变 i）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "grocers",
+    "valid": true,
+    "phonetic": "/ˈɡrəʊsəz/",
+    "definition": "杂货商（复数）；杂货店",
+    "definition_en": "grocers (plural); a grocer's shop",
+    "segments": [
+      { "text": "grocer", "type": "root", "phon": "ˈɡrəʊsə", "meaning": "杂货商" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "ground",
+    "valid": true,
+    "phonetic": "/ɡraʊnd/",
+    "definition": "地面；土地",
+    "definition_en": "the solid surface of the earth",
+    "segments": [
+      { "text": "ground", "type": "root", "phon": "ɡraʊnd", "meaning": "地面" }
+    ]
+  },
+  {
+    "word": "grow",
+    "valid": true,
+    "phonetic": "/ɡrəʊ/",
+    "definition": "生长；成长",
+    "definition_en": "to develop and become larger",
+    "segments": [
+      { "text": "grow", "type": "root", "phon": "ɡrəʊ", "meaning": "生长" }
+    ]
+  },
+  {
+    "word": "grown",
+    "valid": true,
+    "phonetic": "/ɡrəʊn/",
+    "definition": "长大的（grow 的过去分词）",
+    "definition_en": "past participle of grow",
+    "segments": [
+      { "text": "grow", "type": "root", "phon": "ɡrəʊ", "meaning": "生长" },
+      { "text": "n", "type": "suffix", "phon": "n", "meaning": "过去分词后缀" }
+    ]
+  },
+  {
+    "word": "guess",
+    "valid": true,
+    "phonetic": "/ɡes/",
+    "definition": "猜测",
+    "definition_en": "to estimate or suppose without sure knowledge",
+    "segments": [
+      { "text": "guess", "type": "root", "phon": "ɡes", "meaning": "猜测" }
+    ]
+  },
+  {
+    "word": "gut",
+    "valid": true,
+    "phonetic": "/ɡʌt/",
+    "definition": "肠；内脏",
+    "definition_en": "the stomach or intestines",
+    "segments": [
+      { "text": "gut", "type": "root", "phon": "ɡʌt", "meaning": "肠；内脏" }
+    ]
+  },
+  {
+    "word": "guy",
+    "valid": true,
+    "phonetic": "/ɡaɪ/",
+    "definition": "家伙；男人",
+    "definition_en": "a man; a fellow",
+    "segments": [
+      { "text": "guy", "type": "root", "phon": "ɡaɪ", "meaning": "家伙；男人" }
+    ]
+  },
+  {
+    "word": "had",
+    "valid": true,
+    "phonetic": "/hæd/",
+    "definition": "有（have 的过去式）",
+    "definition_en": "past tense of have",
+    "segments": [
+      { "text": "had", "type": "root", "phon": "hæd", "meaning": "有（have 的过去式）" }
+    ]
+  },
+  {
+    "word": "haircut",
+    "valid": true,
+    "phonetic": "/ˈheəkʌt/",
+    "definition": "理发；发型",
+    "definition_en": "the act or style of cutting the hair",
+    "segments": [
+      { "text": "hair", "type": "root", "phon": "heə", "meaning": "头发" },
+      { "text": "cut", "type": "root", "phon": "kʌt", "meaning": "剪；切" }
+    ]
+  },
+  {
+    "word": "hairdresser",
+    "valid": true,
+    "phonetic": "/ˈheəˌdresə/",
+    "definition": "理发师；美发师",
+    "definition_en": "a person who cuts and styles hair",
+    "segments": [
+      { "text": "hair", "type": "root", "phon": "heə", "meaning": "头发" },
+      { "text": "dress", "type": "root", "phon": "dres", "meaning": "整理；打理" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表人后缀（从事者）" }
+    ]
+  },
+  {
+    "word": "hairdressers",
+    "valid": true,
+    "phonetic": "/ˈheəˌdresəz/",
+    "definition": "理发师（复数）；理发店",
+    "definition_en": "hairdressers (plural); a hairdresser's shop",
+    "segments": [
+      { "text": "hair", "type": "root", "phon": "heə", "meaning": "头发" },
+      { "text": "dress", "type": "root", "phon": "dres", "meaning": "整理；打理" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表人后缀（从事者）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "hal",
+    "valid": false,
+    "reason": "OCR 片段／人名 Hal，非标准词汇"
+  },
+  {
+    "word": "half",
+    "valid": true,
+    "phonetic": "/hɑːf/",
+    "definition": "一半",
+    "definition_en": "one of two equal parts",
+    "segments": [
+      { "text": "half", "type": "root", "phon": "hɑːf", "meaning": "一半" }
+    ]
+  },
+  {
+    "word": "hammer",
+    "valid": true,
+    "phonetic": "/ˈhæmə/",
+    "definition": "锤子",
+    "definition_en": "a tool for hitting nails",
+    "segments": [
+      { "text": "hammer", "type": "root", "phon": "ˈhæmə", "meaning": "锤子" }
+    ]
+  },
+  {
+    "word": "hammers",
+    "valid": true,
+    "phonetic": "/ˈhæməz/",
+    "definition": "锤子（复数）",
+    "definition_en": "hammers (plural)",
+    "segments": [
+      { "text": "hammer", "type": "root", "phon": "ˈhæmə", "meaning": "锤子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "hand",
+    "valid": true,
+    "phonetic": "/hænd/",
+    "definition": "手",
+    "definition_en": "the part of the body at the end of the arm",
+    "segments": [
+      { "text": "hand", "type": "root", "phon": "hænd", "meaning": "手" }
+    ]
+  }
+]

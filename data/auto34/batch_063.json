@@ -1,0 +1,369 @@
+[
+  {
+    "word": "maintain",
+    "valid": true,
+    "phonetic": "/meɪnˈteɪn/",
+    "definition": "维持；保养；坚持",
+    "definition_en": "to keep in existence or in a certain state",
+    "segments": [
+      { "text": "main", "type": "prefix", "phon": "meɪn", "meaning": "手（main- 源自拉丁 manus 手）" },
+      { "text": "tain", "type": "root", "phon": "ˈteɪn", "meaning": "持有、保持（ten/tain）" }
+    ]
+  },
+  {
+    "word": "maintains",
+    "valid": true,
+    "phonetic": "/meɪnˈteɪnz/",
+    "definition": "维持；保养（第三人称单数）",
+    "definition_en": "keeps in existence (third person singular)",
+    "segments": [
+      { "text": "main", "type": "prefix", "phon": "meɪn", "meaning": "手（main- 源自拉丁 manus 手）" },
+      { "text": "tain", "type": "root", "phon": "ˈteɪn", "meaning": "持有、保持（ten/tain）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "majestic",
+    "valid": true,
+    "phonetic": "/məˈdʒestɪk/",
+    "definition": "雄伟的；庄严的",
+    "definition_en": "having grandeur or dignity",
+    "segments": [
+      { "text": "majest", "type": "root", "phon": "məˈdʒest", "meaning": "威严、宏大（majesty）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "major",
+    "valid": true,
+    "phonetic": "/ˈmeɪdʒə/",
+    "definition": "主要的；较大的",
+    "definition_en": "greater in size or importance",
+    "segments": [
+      { "text": "maj", "type": "root", "phon": "ˈmeɪdʒ", "meaning": "大（拉丁 magnus 大）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "比较级（拉丁 -or 更）" }
+    ]
+  },
+  {
+    "word": "majority",
+    "valid": true,
+    "phonetic": "/məˈdʒɒrəti/",
+    "definition": "多数；大多数",
+    "definition_en": "the greater number or part",
+    "segments": [
+      { "text": "major", "type": "root", "phon": "məˈdʒɒr", "meaning": "较大的、主要的" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "……性、状态（名词）" }
+    ]
+  },
+  {
+    "word": "makers",
+    "valid": true,
+    "phonetic": "/ˈmeɪkəz/",
+    "definition": "制造者；制作者（复数）",
+    "definition_en": "those who make things (plural)",
+    "segments": [
+      { "text": "make", "type": "root", "phon": "meɪk", "meaning": "制作、做" },
+      { "text": "r", "type": "suffix", "phon": "ə", "meaning": "……者（施动者）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "males",
+    "valid": true,
+    "phonetic": "/meɪlz/",
+    "definition": "男性；雄性（复数）",
+    "definition_en": "male individuals (plural)",
+    "segments": [
+      { "text": "male", "type": "root", "phon": "meɪl", "meaning": "雄性、男性" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "mammoth",
+    "valid": true,
+    "phonetic": "/ˈmæməθ/",
+    "definition": "猛犸象；庞大的",
+    "definition_en": "an extinct large elephant; huge",
+    "segments": [
+      { "text": "mammoth", "type": "root", "phon": "ˈmæməθ", "meaning": "猛犸象、巨大之物" }
+    ]
+  },
+  {
+    "word": "mammoths",
+    "valid": true,
+    "phonetic": "/ˈmæməθs/",
+    "definition": "猛犸象（复数）",
+    "definition_en": "mammoths (plural)",
+    "segments": [
+      { "text": "mammoth", "type": "root", "phon": "ˈmæməθ", "meaning": "猛犸象、巨大之物" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "manageable",
+    "valid": true,
+    "phonetic": "/ˈmænɪdʒəbl/",
+    "definition": "可管理的；易处理的",
+    "definition_en": "able to be managed or controlled",
+    "segments": [
+      { "text": "manage", "type": "root", "phon": "ˈmænɪdʒ", "meaning": "管理、控制（manus 手）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能……的、可……的" }
+    ]
+  },
+  {
+    "word": "management",
+    "valid": true,
+    "phonetic": "/ˈmænɪdʒmənt/",
+    "definition": "管理；经营",
+    "definition_en": "the act of managing or directing",
+    "segments": [
+      { "text": "manage", "type": "root", "phon": "ˈmænɪdʒ", "meaning": "管理、控制" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "……行为、结果（名词）" }
+    ]
+  },
+  {
+    "word": "managements",
+    "valid": true,
+    "phonetic": "/ˈmænɪdʒmənts/",
+    "definition": "管理；管理层（复数）",
+    "definition_en": "managements (plural)",
+    "segments": [
+      { "text": "manage", "type": "root", "phon": "ˈmænɪdʒ", "meaning": "管理、控制" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "……行为、结果（名词）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "managing",
+    "valid": true,
+    "phonetic": "/ˈmænɪdʒɪŋ/",
+    "definition": "管理（现在分词）",
+    "definition_en": "directing or controlling (present participle)",
+    "segments": [
+      { "text": "manag", "type": "root", "phon": "ˈmænɪdʒ", "meaning": "管理、控制" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词、动名词" }
+    ]
+  },
+  {
+    "word": "mani",
+    "valid": false,
+    "reason": "fragment/不是独立单词"
+  },
+  {
+    "word": "mania",
+    "valid": true,
+    "phonetic": "/ˈmeɪniə/",
+    "definition": "狂热；躁狂",
+    "definition_en": "excessive enthusiasm or madness",
+    "segments": [
+      { "text": "mania", "type": "root", "phon": "ˈmeɪniə", "meaning": "狂热、疯狂（希腊 mania）" }
+    ]
+  },
+  {
+    "word": "manifest",
+    "valid": true,
+    "phonetic": "/ˈmænɪfest/",
+    "definition": "显而易见的；显示",
+    "definition_en": "clear and obvious; to show clearly",
+    "segments": [
+      { "text": "mani", "type": "root", "phon": "ˈmænɪ", "meaning": "手（manus 手）" },
+      { "text": "fest", "type": "root", "phon": "fest", "meaning": "抓住、击打（引申为可触知的）" }
+    ]
+  },
+  {
+    "word": "mankind",
+    "valid": true,
+    "phonetic": "/mænˈkaɪnd/",
+    "definition": "人类",
+    "definition_en": "the human race",
+    "segments": [
+      { "text": "man", "type": "root", "phon": "mæn", "meaning": "人" },
+      { "text": "kind", "type": "root", "phon": "kaɪnd", "meaning": "种类、族类" }
+    ]
+  },
+  {
+    "word": "manner",
+    "valid": true,
+    "phonetic": "/ˈmænə/",
+    "definition": "方式；态度",
+    "definition_en": "a way in which something is done",
+    "segments": [
+      { "text": "manner", "type": "root", "phon": "ˈmænə", "meaning": "方式、举止（manus 手）" }
+    ]
+  },
+  {
+    "word": "mannered",
+    "valid": true,
+    "phonetic": "/ˈmænəd/",
+    "definition": "有……举止的；做作的",
+    "definition_en": "having manners of a specified kind",
+    "segments": [
+      { "text": "manner", "type": "root", "phon": "ˈmænə", "meaning": "方式、举止" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "具有……特性的（形容词）" }
+    ]
+  },
+  {
+    "word": "manners",
+    "valid": true,
+    "phonetic": "/ˈmænəz/",
+    "definition": "礼貌；规矩（复数）",
+    "definition_en": "polite social behaviour (plural)",
+    "segments": [
+      { "text": "manner", "type": "root", "phon": "ˈmænə", "meaning": "方式、举止" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "mantis",
+    "valid": true,
+    "phonetic": "/ˈmæntɪs/",
+    "definition": "螳螂",
+    "definition_en": "a predatory insect, the mantis",
+    "segments": [
+      { "text": "mantis", "type": "root", "phon": "ˈmæntɪs", "meaning": "螳螂（希腊 mantis 先知）" }
+    ]
+  },
+  {
+    "word": "manual",
+    "valid": true,
+    "phonetic": "/ˈmænjuəl/",
+    "definition": "手工的；手册",
+    "definition_en": "done by hand; a handbook",
+    "segments": [
+      { "text": "manu", "type": "root", "phon": "ˈmænju", "meaning": "手（manus 手）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "……的（形容词/名词）" }
+    ]
+  },
+  {
+    "word": "manufacture",
+    "valid": true,
+    "phonetic": "/ˌmænjuˈfæktʃə/",
+    "definition": "制造；生产",
+    "definition_en": "to make goods on a large scale",
+    "segments": [
+      { "text": "manu", "type": "root", "phon": "ˌmænju", "meaning": "手（manus 手）" },
+      { "text": "fact", "type": "root", "phon": "ˈfæk", "meaning": "做、制作（fac/fact）" },
+      { "text": "ure", "type": "suffix", "phon": "tʃə", "meaning": "……行为、过程（名词）" }
+    ]
+  },
+  {
+    "word": "manufactured",
+    "valid": true,
+    "phonetic": "/ˌmænjuˈfæktʃəd/",
+    "definition": "制造的（过去式/分词）",
+    "definition_en": "made on a large scale (past tense)",
+    "segments": [
+      { "text": "manu", "type": "root", "phon": "ˌmænju", "meaning": "手（manus 手）" },
+      { "text": "fact", "type": "root", "phon": "ˈfæk", "meaning": "做、制作（fac/fact）" },
+      { "text": "ure", "type": "suffix", "phon": "tʃə", "meaning": "……行为、过程（名词）" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式、过去分词" }
+    ]
+  },
+  {
+    "word": "manufacturer",
+    "valid": true,
+    "phonetic": "/ˌmænjuˈfæktʃərə/",
+    "definition": "制造商；生产商",
+    "definition_en": "a person or company that makes goods",
+    "segments": [
+      { "text": "manu", "type": "root", "phon": "ˌmænju", "meaning": "手（manus 手）" },
+      { "text": "fact", "type": "root", "phon": "ˈfæk", "meaning": "做、制作（fac/fact）" },
+      { "text": "ure", "type": "suffix", "phon": "tʃə", "meaning": "……行为、过程" },
+      { "text": "r", "type": "suffix", "phon": "rə", "meaning": "……者（施动者）" }
+    ]
+  },
+  {
+    "word": "manufacturers",
+    "valid": true,
+    "phonetic": "/ˌmænjuˈfæktʃərəz/",
+    "definition": "制造商（复数）",
+    "definition_en": "manufacturers (plural)",
+    "segments": [
+      { "text": "manu", "type": "root", "phon": "ˌmænju", "meaning": "手（manus 手）" },
+      { "text": "fact", "type": "root", "phon": "ˈfæk", "meaning": "做、制作（fac/fact）" },
+      { "text": "ure", "type": "suffix", "phon": "tʃə", "meaning": "……行为、过程" },
+      { "text": "r", "type": "suffix", "phon": "rə", "meaning": "……者（施动者）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "manufacturing",
+    "valid": true,
+    "phonetic": "/ˌmænjuˈfæktʃərɪŋ/",
+    "definition": "制造业；制造（现在分词）",
+    "definition_en": "the making of goods; manufacturing",
+    "segments": [
+      { "text": "manu", "type": "root", "phon": "ˌmænju", "meaning": "手（manus 手）" },
+      { "text": "fact", "type": "root", "phon": "ˈfæk", "meaning": "做、制作（fac/fact）" },
+      { "text": "ur", "type": "suffix", "phon": "tʃər", "meaning": "……行为、过程" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词、动名词" }
+    ]
+  },
+  {
+    "word": "map",
+    "valid": true,
+    "phonetic": "/mæp/",
+    "definition": "地图",
+    "definition_en": "a diagrammatic representation of an area",
+    "segments": [
+      { "text": "map", "type": "root", "phon": "mæp", "meaning": "地图" }
+    ]
+  },
+  {
+    "word": "maps",
+    "valid": true,
+    "phonetic": "/mæps/",
+    "definition": "地图（复数）",
+    "definition_en": "maps (plural)",
+    "segments": [
+      { "text": "map", "type": "root", "phon": "mæp", "meaning": "地图" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "marbles",
+    "valid": true,
+    "phonetic": "/ˈmɑːblz/",
+    "definition": "大理石；弹珠（复数）",
+    "definition_en": "marble pieces or small glass balls (plural)",
+    "segments": [
+      { "text": "marble", "type": "root", "phon": "ˈmɑːbl", "meaning": "大理石、弹珠" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "marine",
+    "valid": true,
+    "phonetic": "/məˈriːn/",
+    "definition": "海洋的；海事的",
+    "definition_en": "of or relating to the sea",
+    "segments": [
+      { "text": "mar", "type": "root", "phon": "məˈr", "meaning": "海（拉丁 mare 海）" },
+      { "text": "ine", "type": "suffix", "phon": "iːn", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "mariners",
+    "valid": true,
+    "phonetic": "/ˈmærɪnəz/",
+    "definition": "水手；海员（复数）",
+    "definition_en": "sailors or seamen (plural)",
+    "segments": [
+      { "text": "mar", "type": "root", "phon": "ˈmær", "meaning": "海（拉丁 mare 海）" },
+      { "text": "in", "type": "suffix", "phon": "ɪn", "meaning": "与海相关的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "……者（施动者）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "marked",
+    "valid": true,
+    "phonetic": "/mɑːkt/",
+    "definition": "标记的；明显的（过去式/分词）",
+    "definition_en": "noticeable; having a mark (past tense)",
+    "segments": [
+      { "text": "mark", "type": "root", "phon": "mɑːk", "meaning": "标记、记号" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式、过去分词" }
+    ]
+  }
+]

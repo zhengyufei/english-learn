@@ -1,0 +1,306 @@
+[
+  {
+    "word": "creams",
+    "valid": true,
+    "phonetic": "/kriːmz/",
+    "definition": "奶油；乳霜（复数）",
+    "definition_en": "creams (plural)",
+    "segments": [
+      { "text": "cream", "type": "root", "phon": "kriːm", "meaning": "奶油；乳霜" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "crowd",
+    "valid": true,
+    "phonetic": "/kraʊd/",
+    "definition": "人群",
+    "definition_en": "a large group of people",
+    "segments": [
+      { "text": "crowd", "type": "root", "phon": "kraʊd", "meaning": "人群" }
+    ]
+  },
+  {
+    "word": "crying",
+    "valid": true,
+    "phonetic": "/ˈkraɪɪŋ/",
+    "definition": "哭泣（现在分词）",
+    "definition_en": "crying (present participle)",
+    "segments": [
+      { "text": "cry", "type": "root", "phon": "kraɪ", "meaning": "哭" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/现在分词" }
+    ]
+  },
+  {
+    "word": "cums",
+    "valid": false,
+    "reason": "OCR/俚语噪声，非教材词汇"
+  },
+  {
+    "word": "cup",
+    "valid": true,
+    "phonetic": "/kʌp/",
+    "definition": "杯子",
+    "definition_en": "a cup",
+    "segments": [
+      { "text": "cup", "type": "root", "phon": "kʌp", "meaning": "杯子" }
+    ]
+  },
+  {
+    "word": "cupboard",
+    "valid": true,
+    "phonetic": "/ˈkʌbəd/",
+    "definition": "碗橱；橱柜",
+    "definition_en": "a cupboard",
+    "segments": [
+      { "text": "cup", "type": "root", "phon": "kʌ", "meaning": "杯子" },
+      { "text": "board", "type": "root", "phon": "bəd", "meaning": "板；架" }
+    ]
+  },
+  {
+    "word": "cupboards",
+    "valid": true,
+    "phonetic": "/ˈkʌbədz/",
+    "definition": "碗橱；橱柜（复数）",
+    "definition_en": "cupboards (plural)",
+    "segments": [
+      { "text": "cup", "type": "root", "phon": "kʌ", "meaning": "杯子" },
+      { "text": "board", "type": "root", "phon": "bəd", "meaning": "板；架" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cups",
+    "valid": true,
+    "phonetic": "/kʌps/",
+    "definition": "杯子（复数）",
+    "definition_en": "cups (plural)",
+    "segments": [
+      { "text": "cup", "type": "root", "phon": "kʌp", "meaning": "杯子" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "curiously",
+    "valid": true,
+    "phonetic": "/ˈkjʊəriəsli/",
+    "definition": "好奇地；奇怪地",
+    "definition_en": "in a curious manner",
+    "segments": [
+      { "text": "curious", "type": "root", "phon": "ˈkjʊəriəs", "meaning": "好奇的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "customer",
+    "valid": true,
+    "phonetic": "/ˈkʌstəmə/",
+    "definition": "顾客",
+    "definition_en": "a customer",
+    "segments": [
+      { "text": "custom", "type": "root", "phon": "ˈkʌstəm", "meaning": "惯例；惠顾" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人" }
+    ]
+  },
+  {
+    "word": "customs",
+    "valid": true,
+    "phonetic": "/ˈkʌstəmz/",
+    "definition": "海关；习俗（复数）",
+    "definition_en": "customs; customs office",
+    "segments": [
+      { "text": "custom", "type": "root", "phon": "ˈkʌstəm", "meaning": "习俗" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "cut",
+    "valid": true,
+    "phonetic": "/kʌt/",
+    "definition": "切；割",
+    "definition_en": "to cut",
+    "segments": [
+      { "text": "cut", "type": "root", "phon": "kʌt", "meaning": "切；割" }
+    ]
+  },
+  {
+    "word": "dairy",
+    "valid": true,
+    "phonetic": "/ˈdeəri/",
+    "definition": "乳制品；乳品店",
+    "definition_en": "dairy products; a dairy",
+    "segments": [
+      { "text": "dairy", "type": "root", "phon": "ˈdeəri", "meaning": "乳制品" }
+    ]
+  },
+  {
+    "word": "danish",
+    "valid": true,
+    "phonetic": "/ˈdeɪnɪʃ/",
+    "definition": "丹麦的；丹麦语",
+    "definition_en": "Danish",
+    "segments": [
+      { "text": "dane", "type": "root", "phon": "deɪn", "meaning": "丹麦人" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "……的（民族/语言）" }
+    ]
+  },
+  {
+    "word": "dark",
+    "valid": true,
+    "phonetic": "/dɑːk/",
+    "definition": "黑暗的",
+    "definition_en": "dark",
+    "segments": [
+      { "text": "dark", "type": "root", "phon": "dɑːk", "meaning": "黑暗的" }
+    ]
+  },
+  {
+    "word": "darling",
+    "valid": true,
+    "phonetic": "/ˈdɑːlɪŋ/",
+    "definition": "亲爱的人",
+    "definition_en": "a beloved person",
+    "segments": [
+      { "text": "dar", "type": "root", "phon": "ˈdɑː", "meaning": "亲爱（dear的古形）" },
+      { "text": "ling", "type": "suffix", "phon": "lɪŋ", "meaning": "表示小/亲昵" }
+    ]
+  },
+  {
+    "word": "daughter",
+    "valid": true,
+    "phonetic": "/ˈdɔːtə/",
+    "definition": "女儿",
+    "definition_en": "a daughter",
+    "segments": [
+      { "text": "daughter", "type": "root", "phon": "ˈdɔːtə", "meaning": "女儿" }
+    ]
+  },
+  {
+    "word": "day",
+    "valid": true,
+    "phonetic": "/deɪ/",
+    "definition": "天；白天",
+    "definition_en": "a day",
+    "segments": [
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "天；白天" }
+    ]
+  },
+  {
+    "word": "days",
+    "valid": true,
+    "phonetic": "/deɪz/",
+    "definition": "天（复数）",
+    "definition_en": "days (plural)",
+    "segments": [
+      { "text": "day", "type": "root", "phon": "deɪ", "meaning": "天" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "dean",
+    "valid": true,
+    "phonetic": "/diːn/",
+    "definition": "院长；系主任",
+    "definition_en": "a dean",
+    "segments": [
+      { "text": "dean", "type": "root", "phon": "diːn", "meaning": "院长" }
+    ]
+  },
+  {
+    "word": "dear",
+    "valid": true,
+    "phonetic": "/dɪə/",
+    "definition": "亲爱的；昂贵的",
+    "definition_en": "dear",
+    "segments": [
+      { "text": "dear", "type": "root", "phon": "dɪə", "meaning": "亲爱的" }
+    ]
+  },
+  {
+    "word": "december",
+    "valid": true,
+    "phonetic": "/dɪˈsembə/",
+    "definition": "十二月",
+    "definition_en": "December",
+    "segments": [
+      { "text": "december", "type": "root", "phon": "dɪˈsembə", "meaning": "十二月" }
+    ]
+  },
+  {
+    "word": "decide",
+    "valid": true,
+    "phonetic": "/dɪˈsaɪd/",
+    "definition": "决定",
+    "definition_en": "to decide",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "离开；彻底" },
+      { "text": "cide", "type": "root", "phon": "saɪd", "meaning": "切；决断" }
+    ]
+  },
+  {
+    "word": "decided",
+    "valid": true,
+    "phonetic": "/dɪˈsaɪdɪd/",
+    "definition": "决定（过去式/过去分词）",
+    "definition_en": "decided (past tense)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "离开；彻底" },
+      { "text": "cid", "type": "root", "phon": "saɪd", "meaning": "切；决断" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "deciding",
+    "valid": true,
+    "phonetic": "/dɪˈsaɪdɪŋ/",
+    "definition": "决定（现在分词）",
+    "definition_en": "deciding (present participle)",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "离开；彻底" },
+      { "text": "cid", "type": "root", "phon": "saɪd", "meaning": "切；决断" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/现在分词" }
+    ]
+  },
+  {
+    "word": "dee",
+    "valid": false,
+    "reason": "OCR噪声/字母名，非词汇"
+  },
+  {
+    "word": "del",
+    "valid": false,
+    "reason": "OCR片段/缩写，非独立单词"
+  },
+  {
+    "word": "dent",
+    "valid": true,
+    "phonetic": "/dent/",
+    "definition": "凹痕",
+    "definition_en": "a dent",
+    "segments": [
+      { "text": "dent", "type": "root", "phon": "dent", "meaning": "凹痕" }
+    ]
+  },
+  {
+    "word": "dentist",
+    "valid": true,
+    "phonetic": "/ˈdentɪst/",
+    "definition": "牙医",
+    "definition_en": "a dentist",
+    "segments": [
+      { "text": "dent", "type": "root", "phon": "dent", "meaning": "牙" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "从事……的人" }
+    ]
+  },
+  {
+    "word": "depend",
+    "valid": true,
+    "phonetic": "/dɪˈpend/",
+    "definition": "依靠；取决于",
+    "definition_en": "to depend",
+    "segments": [
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下" },
+      { "text": "pend", "type": "root", "phon": "pend", "meaning": "悬挂" }
+    ]
+  }
+]

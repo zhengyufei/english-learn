@@ -1,0 +1,361 @@
+[
+  {
+    "word": "miserable",
+    "valid": true,
+    "phonetic": "/ˈmɪzərəbl/",
+    "definition": "悲惨的；痛苦的",
+    "definition_en": "very unhappy or uncomfortable",
+    "segments": [
+      { "text": "miser", "type": "root", "phon": "ˈmɪzər", "meaning": "悲惨、痛苦" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的；…性质的" }
+    ]
+  },
+  {
+    "word": "misery",
+    "valid": true,
+    "phonetic": "/ˈmɪzəri/",
+    "definition": "苦难；悲惨",
+    "definition_en": "great suffering or unhappiness",
+    "segments": [
+      { "text": "miser", "type": "root", "phon": "ˈmɪzər", "meaning": "悲惨、痛苦" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "构成名词，状态" }
+    ]
+  },
+  {
+    "word": "misfortune",
+    "valid": true,
+    "phonetic": "/mɪsˈfɔːtʃuːn/",
+    "definition": "不幸；厄运",
+    "definition_en": "bad luck",
+    "segments": [
+      { "text": "mis", "type": "prefix", "phon": "mɪs", "meaning": "坏、错、不" },
+      { "text": "fortune", "type": "root", "phon": "ˈfɔːtʃuːn", "meaning": "运气、命运" }
+    ]
+  },
+  {
+    "word": "misread",
+    "valid": true,
+    "phonetic": "/ˌmɪsˈriːd/",
+    "definition": "误读；看错",
+    "definition_en": "to read or interpret wrongly",
+    "segments": [
+      { "text": "mis", "type": "prefix", "phon": "mɪs", "meaning": "错误地" },
+      { "text": "read", "type": "root", "phon": "riːd", "meaning": "读" }
+    ]
+  },
+  {
+    "word": "mistaken",
+    "valid": true,
+    "phonetic": "/mɪˈsteɪkən/",
+    "definition": "错误的；弄错的",
+    "definition_en": "wrong in one's opinion or judgement",
+    "segments": [
+      { "text": "mis", "type": "prefix", "phon": "mɪ", "meaning": "错误" },
+      { "text": "tak", "type": "root", "phon": "ˈsteɪk", "meaning": "拿、取（take）" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "构成过去分词/形容词" }
+    ]
+  },
+  {
+    "word": "mistook",
+    "valid": true,
+    "phonetic": "/mɪˈstʊk/",
+    "definition": "弄错（mistake的过去式）",
+    "definition_en": "past tense of mistake",
+    "segments": [
+      { "text": "mis", "type": "prefix", "phon": "mɪ", "meaning": "错误" },
+      { "text": "took", "type": "root", "phon": "ˈstʊk", "meaning": "拿、取（take的过去式）" }
+    ]
+  },
+  {
+    "word": "misunderstanding",
+    "valid": true,
+    "phonetic": "/ˌmɪsʌndəˈstændɪŋ/",
+    "definition": "误解；误会",
+    "definition_en": "a failure to understand correctly",
+    "segments": [
+      { "text": "mis", "type": "prefix", "phon": "mɪs", "meaning": "错误" },
+      { "text": "understand", "type": "root", "phon": "ʌndəˈstænd", "meaning": "理解" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "构成名词" }
+    ]
+  },
+  {
+    "word": "misunderstood",
+    "valid": true,
+    "phonetic": "/ˌmɪsʌndəˈstʊd/",
+    "definition": "误解（misunderstand的过去式/分词）",
+    "definition_en": "failed to understand correctly",
+    "segments": [
+      { "text": "mis", "type": "prefix", "phon": "mɪs", "meaning": "错误" },
+      { "text": "understood", "type": "root", "phon": "ʌndəˈstʊd", "meaning": "理解（过去式）" }
+    ]
+  },
+  {
+    "word": "mixture",
+    "valid": true,
+    "phonetic": "/ˈmɪkstʃə/",
+    "definition": "混合物；混合",
+    "definition_en": "a combination of different things",
+    "segments": [
+      { "text": "mix", "type": "root", "phon": "mɪks", "meaning": "混合" },
+      { "text": "ture", "type": "suffix", "phon": "tʃə", "meaning": "构成名词，行为或结果" }
+    ]
+  },
+  {
+    "word": "mobile",
+    "valid": true,
+    "phonetic": "/ˈməʊbaɪl/",
+    "definition": "可移动的；流动的",
+    "definition_en": "able to move or be moved easily",
+    "segments": [
+      { "text": "mob", "type": "root", "phon": "ˈməʊb", "meaning": "动（mov-，移动）" },
+      { "text": "ile", "type": "suffix", "phon": "aɪl", "meaning": "易于…的；有…性质的" }
+    ]
+  },
+  {
+    "word": "mock",
+    "valid": true,
+    "phonetic": "/mɒk/",
+    "definition": "嘲笑；模拟的",
+    "definition_en": "to ridicule; not real, imitation",
+    "segments": [
+      { "text": "mock", "type": "root", "phon": "mɒk", "meaning": "嘲笑、模拟" }
+    ]
+  },
+  {
+    "word": "mode",
+    "valid": true,
+    "phonetic": "/məʊd/",
+    "definition": "方式；模式",
+    "definition_en": "a way or manner of doing something",
+    "segments": [
+      { "text": "mode", "type": "root", "phon": "məʊd", "meaning": "方式、尺度" }
+    ]
+  },
+  {
+    "word": "modem",
+    "valid": true,
+    "phonetic": "/ˈməʊdem/",
+    "definition": "调制解调器",
+    "definition_en": "a device connecting a computer to a network",
+    "segments": [
+      { "text": "mo", "type": "root", "phon": "ˈməʊ", "meaning": "调制（modulator）" },
+      { "text": "dem", "type": "root", "phon": "dem", "meaning": "解调（demodulator）" }
+    ]
+  },
+  {
+    "word": "moderate",
+    "valid": true,
+    "phonetic": "/ˈmɒdərət/",
+    "definition": "适度的；缓和",
+    "definition_en": "average in amount or degree; not extreme",
+    "segments": [
+      { "text": "moder", "type": "root", "phon": "ˈmɒdər", "meaning": "尺度、限度（mod-）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "构成形容词/动词" }
+    ]
+  },
+  {
+    "word": "modest",
+    "valid": true,
+    "phonetic": "/ˈmɒdɪst/",
+    "definition": "谦虚的；适度的",
+    "definition_en": "humble; not large or extravagant",
+    "segments": [
+      { "text": "mod", "type": "root", "phon": "ˈmɒd", "meaning": "尺度、限度" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "构成形容词" }
+    ]
+  },
+  {
+    "word": "modified",
+    "valid": true,
+    "phonetic": "/ˈmɒdɪfaɪd/",
+    "definition": "修改的；改进的",
+    "definition_en": "changed or adjusted slightly",
+    "segments": [
+      { "text": "mod", "type": "root", "phon": "ˈmɒd", "meaning": "尺度、方式" },
+      { "text": "ifi", "type": "connector", "phon": "ɪf", "meaning": "使…（-ify变体）" },
+      { "text": "ed", "type": "suffix", "phon": "aɪd", "meaning": "构成过去式/分词" }
+    ]
+  },
+  {
+    "word": "moments",
+    "valid": true,
+    "phonetic": "/ˈməʊmənts/",
+    "definition": "时刻；瞬间（复数）",
+    "definition_en": "very short periods of time",
+    "segments": [
+      { "text": "mo", "type": "root", "phon": "ˈməʊ", "meaning": "动（mov-，移动）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "构成名词" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "mon",
+    "valid": false,
+    "reason": "bare fragment / not a standalone English word"
+  },
+  {
+    "word": "monastery",
+    "valid": true,
+    "phonetic": "/ˈmɒnəstri/",
+    "definition": "修道院",
+    "definition_en": "a building where monks live",
+    "segments": [
+      { "text": "mon", "type": "root", "phon": "ˈmɒn", "meaning": "独自（mon-，单一）" },
+      { "text": "aster", "type": "root", "phon": "əst", "meaning": "处所（-astery表场所）" },
+      { "text": "y", "type": "suffix", "phon": "ri", "meaning": "构成名词" }
+    ]
+  },
+  {
+    "word": "monetary",
+    "valid": true,
+    "phonetic": "/ˈmʌnɪtəri/",
+    "definition": "货币的；金融的",
+    "definition_en": "relating to money or currency",
+    "segments": [
+      { "text": "monet", "type": "root", "phon": "ˈmʌnɪt", "meaning": "钱、货币（monet-）" },
+      { "text": "ary", "type": "suffix", "phon": "əri", "meaning": "与…有关的" }
+    ]
+  },
+  {
+    "word": "monk",
+    "valid": true,
+    "phonetic": "/mʌŋk/",
+    "definition": "僧侣；修道士",
+    "definition_en": "a man living in a religious community",
+    "segments": [
+      { "text": "monk", "type": "root", "phon": "mʌŋk", "meaning": "僧侣" }
+    ]
+  },
+  {
+    "word": "monks",
+    "valid": true,
+    "phonetic": "/mʌŋks/",
+    "definition": "僧侣（复数）",
+    "definition_en": "men living in religious communities",
+    "segments": [
+      { "text": "monk", "type": "root", "phon": "mʌŋk", "meaning": "僧侣" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "monotonous",
+    "valid": true,
+    "phonetic": "/məˈnɒtənəs/",
+    "definition": "单调的；乏味的",
+    "definition_en": "dull and repetitive, lacking variety",
+    "segments": [
+      { "text": "mono", "type": "prefix", "phon": "məˈnɒ", "meaning": "单一" },
+      { "text": "ton", "type": "root", "phon": "tən", "meaning": "音调（ton-，声调）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "充满…的；有…性质的" }
+    ]
+  },
+  {
+    "word": "monotony",
+    "valid": true,
+    "phonetic": "/məˈnɒtəni/",
+    "definition": "单调；千篇一律",
+    "definition_en": "lack of variety; dull sameness",
+    "segments": [
+      { "text": "mono", "type": "prefix", "phon": "məˈnɒ", "meaning": "单一" },
+      { "text": "ton", "type": "root", "phon": "tə", "meaning": "音调（ton-，声调）" },
+      { "text": "y", "type": "suffix", "phon": "ni", "meaning": "构成名词" }
+    ]
+  },
+  {
+    "word": "monstrous",
+    "valid": true,
+    "phonetic": "/ˈmɒnstrəs/",
+    "definition": "可怕的；巨大的",
+    "definition_en": "huge and frightening; outrageous",
+    "segments": [
+      { "text": "monstr", "type": "root", "phon": "ˈmɒnstr", "meaning": "怪物（monstr-）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "充满…的；有…性质的" }
+    ]
+  },
+  {
+    "word": "moods",
+    "valid": true,
+    "phonetic": "/muːdz/",
+    "definition": "情绪；心情（复数）",
+    "definition_en": "states of mind or feeling",
+    "segments": [
+      { "text": "mood", "type": "root", "phon": "muːd", "meaning": "情绪、心情" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "moonlight",
+    "valid": true,
+    "phonetic": "/ˈmuːnlaɪt/",
+    "definition": "月光",
+    "definition_en": "the light of the moon",
+    "segments": [
+      { "text": "moon", "type": "root", "phon": "ˈmuːn", "meaning": "月亮" },
+      { "text": "light", "type": "root", "phon": "laɪt", "meaning": "光" }
+    ]
+  },
+  {
+    "word": "moons",
+    "valid": true,
+    "phonetic": "/muːnz/",
+    "definition": "月亮；卫星（复数）",
+    "definition_en": "natural satellites; moons",
+    "segments": [
+      { "text": "moon", "type": "root", "phon": "muːn", "meaning": "月亮、卫星" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "moor",
+    "valid": true,
+    "phonetic": "/mɔː/",
+    "definition": "荒野；停泊（船）",
+    "definition_en": "open uncultivated upland; to secure a boat",
+    "segments": [
+      { "text": "moor", "type": "root", "phon": "mɔː", "meaning": "荒野、沼泽地；系泊" }
+    ]
+  },
+  {
+    "word": "moored",
+    "valid": true,
+    "phonetic": "/mɔːd/",
+    "definition": "停泊的；系泊（过去式）",
+    "definition_en": "secured a boat with ropes or anchor",
+    "segments": [
+      { "text": "moor", "type": "root", "phon": "mɔː", "meaning": "系泊、停泊" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "构成过去式/分词" }
+    ]
+  },
+  {
+    "word": "moorland",
+    "valid": true,
+    "phonetic": "/ˈmɔːlænd/",
+    "definition": "荒野；高沼地",
+    "definition_en": "an area of open moor",
+    "segments": [
+      { "text": "moor", "type": "root", "phon": "ˈmɔː", "meaning": "荒野、沼泽地" },
+      { "text": "land", "type": "root", "phon": "lænd", "meaning": "土地" }
+    ]
+  },
+  {
+    "word": "moot",
+    "valid": true,
+    "phonetic": "/muːt/",
+    "definition": "有争议的；提出讨论",
+    "definition_en": "open to debate; to raise for discussion",
+    "segments": [
+      { "text": "moot", "type": "root", "phon": "muːt", "meaning": "争议、讨论" }
+    ]
+  },
+  {
+    "word": "moral",
+    "valid": true,
+    "phonetic": "/ˈmɒrəl/",
+    "definition": "道德的；寓意",
+    "definition_en": "concerning principles of right and wrong",
+    "segments": [
+      { "text": "mor", "type": "root", "phon": "ˈmɒr", "meaning": "习俗、品行（mor-）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "与…有关的" }
+    ]
+  }
+]

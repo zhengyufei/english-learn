@@ -1,0 +1,370 @@
+[
+  {
+    "word": "sympathy",
+    "valid": true,
+    "phonetic": "/ˈsɪmpəθi/",
+    "definition": "同情；共鸣",
+    "definition_en": "feeling of pity or shared emotion",
+    "segments": [
+      { "text": "sym", "type": "prefix", "phon": "sɪm", "meaning": "共同；一起" },
+      { "text": "path", "type": "root", "phon": "pə", "meaning": "感觉；情感" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "system",
+    "valid": true,
+    "phonetic": "/ˈsɪstəm/",
+    "definition": "系统；体系",
+    "definition_en": "a set of connected things forming a whole",
+    "segments": [
+      { "text": "sy", "type": "prefix", "phon": "sɪ", "meaning": "一起" },
+      { "text": "stem", "type": "root", "phon": "stəm", "meaning": "站立；放置" }
+    ]
+  },
+  {
+    "word": "systematic",
+    "valid": true,
+    "phonetic": "/ˌsɪstəˈmætɪk/",
+    "definition": "系统的；有条理的",
+    "definition_en": "done according to a fixed plan or system",
+    "segments": [
+      { "text": "system", "type": "root", "phon": "ˈsɪstəm", "meaning": "系统" },
+      { "text": "at", "type": "connector", "phon": "æt", "meaning": "连接成分" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "systematically",
+    "valid": true,
+    "phonetic": "/ˌsɪstəˈmætɪkli/",
+    "definition": "系统地；有条理地",
+    "definition_en": "in a systematic way",
+    "segments": [
+      { "text": "system", "type": "root", "phon": "ˈsɪstəm", "meaning": "系统" },
+      { "text": "at", "type": "connector", "phon": "æt", "meaning": "连接成分" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "ə", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "systems",
+    "valid": true,
+    "phonetic": "/ˈsɪstəmz/",
+    "definition": "系统（复数）",
+    "definition_en": "more than one system",
+    "segments": [
+      { "text": "sy", "type": "prefix", "phon": "sɪ", "meaning": "一起" },
+      { "text": "stem", "type": "root", "phon": "stəm", "meaning": "站立；放置" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "tablecloth",
+    "valid": true,
+    "phonetic": "/ˈteɪbəlklɒθ/",
+    "definition": "桌布；台布",
+    "definition_en": "a cloth used to cover a table",
+    "segments": [
+      { "text": "table", "type": "root", "phon": "ˈteɪbəl", "meaning": "桌子" },
+      { "text": "cloth", "type": "root", "phon": "klɒθ", "meaning": "布" }
+    ]
+  },
+  {
+    "word": "tables",
+    "valid": true,
+    "phonetic": "/ˈteɪbəlz/",
+    "definition": "桌子（复数）",
+    "definition_en": "more than one table",
+    "segments": [
+      { "text": "table", "type": "root", "phon": "ˈteɪbəl", "meaning": "桌子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "taboos",
+    "valid": true,
+    "phonetic": "/təˈbuːz/",
+    "definition": "禁忌（复数）",
+    "definition_en": "things forbidden by custom",
+    "segments": [
+      { "text": "taboo", "type": "root", "phon": "təˈbuː", "meaning": "禁忌" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "tackle",
+    "valid": true,
+    "phonetic": "/ˈtækəl/",
+    "definition": "处理；对付；擒抱",
+    "definition_en": "to deal with or grab hold of",
+    "segments": [
+      { "text": "tackle", "type": "root", "phon": "ˈtækəl", "meaning": "处理；对付" }
+    ]
+  },
+  {
+    "word": "tadpole",
+    "valid": true,
+    "phonetic": "/ˈtædpəʊl/",
+    "definition": "蝌蚪",
+    "definition_en": "the larva of a frog or toad",
+    "segments": [
+      { "text": "tad", "type": "root", "phon": "tæd", "meaning": "蟾蜍（古义）" },
+      { "text": "pole", "type": "root", "phon": "pəʊl", "meaning": "头（古义poll）" }
+    ]
+  },
+  {
+    "word": "tailing",
+    "valid": true,
+    "phonetic": "/ˈteɪlɪŋ/",
+    "definition": "尾随；跟踪",
+    "definition_en": "following closely behind",
+    "segments": [
+      { "text": "tail", "type": "root", "phon": "teɪl", "meaning": "尾巴；尾随" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "tain",
+    "valid": false,
+    "reason": "bare root fragment, not a standalone word"
+  },
+  {
+    "word": "taker",
+    "valid": true,
+    "phonetic": "/ˈteɪkə/",
+    "definition": "拿取者；接受者",
+    "definition_en": "one who takes something",
+    "segments": [
+      { "text": "tak", "type": "root", "phon": "teɪk", "meaning": "拿取" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人的后缀" }
+    ]
+  },
+  {
+    "word": "talent",
+    "valid": true,
+    "phonetic": "/ˈtælənt/",
+    "definition": "天赋；才能",
+    "definition_en": "natural ability or skill",
+    "segments": [
+      { "text": "talent", "type": "root", "phon": "ˈtælənt", "meaning": "天赋；才能" }
+    ]
+  },
+  {
+    "word": "tales",
+    "valid": true,
+    "phonetic": "/teɪlz/",
+    "definition": "故事（复数）",
+    "definition_en": "stories",
+    "segments": [
+      { "text": "tale", "type": "root", "phon": "teɪl", "meaning": "故事" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "tame",
+    "valid": true,
+    "phonetic": "/teɪm/",
+    "definition": "驯服的；驯化",
+    "definition_en": "not wild; to make gentle",
+    "segments": [
+      { "text": "tame", "type": "root", "phon": "teɪm", "meaning": "驯服的" }
+    ]
+  },
+  {
+    "word": "tangible",
+    "valid": true,
+    "phonetic": "/ˈtændʒəbəl/",
+    "definition": "有形的；可触摸的",
+    "definition_en": "able to be touched; real",
+    "segments": [
+      { "text": "tang", "type": "root", "phon": "tændʒ", "meaning": "触摸（tang=触）" },
+      { "text": "ible", "type": "suffix", "phon": "əbəl", "meaning": "可…的形容词后缀" }
+    ]
+  },
+  {
+    "word": "tank",
+    "valid": true,
+    "phonetic": "/tæŋk/",
+    "definition": "坦克；水箱",
+    "definition_en": "a large container or armoured vehicle",
+    "segments": [
+      { "text": "tank", "type": "root", "phon": "tæŋk", "meaning": "坦克；水箱" }
+    ]
+  },
+  {
+    "word": "tanker",
+    "valid": true,
+    "phonetic": "/ˈtæŋkə/",
+    "definition": "油轮；运输车",
+    "definition_en": "a ship or vehicle carrying liquid in tanks",
+    "segments": [
+      { "text": "tank", "type": "root", "phon": "tæŋk", "meaning": "水箱；油罐" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示物/工具的后缀" }
+    ]
+  },
+  {
+    "word": "tapping",
+    "valid": true,
+    "phonetic": "/ˈtæpɪŋ/",
+    "definition": "轻敲；开发利用",
+    "definition_en": "striking lightly; drawing from a source",
+    "segments": [
+      { "text": "tap", "type": "root", "phon": "tæp", "meaning": "轻敲" },
+      { "text": "p", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "tariffs",
+    "valid": true,
+    "phonetic": "/ˈtærɪfs/",
+    "definition": "关税（复数）",
+    "definition_en": "taxes on imported goods",
+    "segments": [
+      { "text": "tariff", "type": "root", "phon": "ˈtærɪf", "meaning": "关税" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "tasks",
+    "valid": true,
+    "phonetic": "/tɑːsks/",
+    "definition": "任务（复数）",
+    "definition_en": "pieces of work to be done",
+    "segments": [
+      { "text": "task", "type": "root", "phon": "tɑːsk", "meaning": "任务" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "taste",
+    "valid": true,
+    "phonetic": "/teɪst/",
+    "definition": "味道；品尝",
+    "definition_en": "the flavour of something; to sample",
+    "segments": [
+      { "text": "taste", "type": "root", "phon": "teɪst", "meaning": "味道；品尝" }
+    ]
+  },
+  {
+    "word": "tastes",
+    "valid": true,
+    "phonetic": "/teɪsts/",
+    "definition": "味道；品尝（第三人称单数/复数）",
+    "definition_en": "flavours; samples",
+    "segments": [
+      { "text": "taste", "type": "root", "phon": "teɪst", "meaning": "味道；品尝" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/三单后缀" }
+    ]
+  },
+  {
+    "word": "taunt",
+    "valid": true,
+    "phonetic": "/tɔːnt/",
+    "definition": "嘲讽；奚落",
+    "definition_en": "to mock or provoke with words",
+    "segments": [
+      { "text": "taunt", "type": "root", "phon": "tɔːnt", "meaning": "嘲讽" }
+    ]
+  },
+  {
+    "word": "taunts",
+    "valid": true,
+    "phonetic": "/tɔːnts/",
+    "definition": "嘲讽（复数/三单）",
+    "definition_en": "mocking remarks",
+    "segments": [
+      { "text": "taunt", "type": "root", "phon": "tɔːnt", "meaning": "嘲讽" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数/三单后缀" }
+    ]
+  },
+  {
+    "word": "tearing",
+    "valid": true,
+    "phonetic": "/ˈteərɪŋ/",
+    "definition": "撕裂；飞奔",
+    "definition_en": "ripping apart; moving very fast",
+    "segments": [
+      { "text": "tear", "type": "root", "phon": "teər", "meaning": "撕裂" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "technical",
+    "valid": true,
+    "phonetic": "/ˈteknɪkəl/",
+    "definition": "技术的；专业的",
+    "definition_en": "relating to a particular skill or technique",
+    "segments": [
+      { "text": "techn", "type": "root", "phon": "tekn", "meaning": "技艺；技术" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "technically",
+    "valid": true,
+    "phonetic": "/ˈteknɪkli/",
+    "definition": "技术上；严格来说",
+    "definition_en": "in a technical sense; strictly speaking",
+    "segments": [
+      { "text": "techn", "type": "root", "phon": "tekn", "meaning": "技艺；技术" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "ə", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "technician",
+    "valid": true,
+    "phonetic": "/tekˈnɪʃən/",
+    "definition": "技术员；技师",
+    "definition_en": "a person skilled in a technical field",
+    "segments": [
+      { "text": "techn", "type": "root", "phon": "tek", "meaning": "技艺；技术" },
+      { "text": "ic", "type": "suffix", "phon": "ɪ", "meaning": "形容词成分" },
+      { "text": "ian", "type": "suffix", "phon": "ʃən", "meaning": "表示人的后缀" }
+    ]
+  },
+  {
+    "word": "technicians",
+    "valid": true,
+    "phonetic": "/tekˈnɪʃənz/",
+    "definition": "技术员（复数）",
+    "definition_en": "people skilled in a technical field",
+    "segments": [
+      { "text": "techn", "type": "root", "phon": "tek", "meaning": "技艺；技术" },
+      { "text": "ic", "type": "suffix", "phon": "ɪ", "meaning": "形容词成分" },
+      { "text": "ian", "type": "suffix", "phon": "ʃən", "meaning": "表示人的后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "techniques",
+    "valid": true,
+    "phonetic": "/tekˈniːks/",
+    "definition": "技巧；技术（复数）",
+    "definition_en": "ways of doing something skilfully",
+    "segments": [
+      { "text": "techn", "type": "root", "phon": "tek", "meaning": "技艺；技术" },
+      { "text": "ique", "type": "suffix", "phon": "iːk", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "technological",
+    "valid": true,
+    "phonetic": "/ˌteknəˈlɒdʒɪkəl/",
+    "definition": "技术的；科技的",
+    "definition_en": "relating to technology",
+    "segments": [
+      { "text": "techn", "type": "root", "phon": "tek", "meaning": "技艺；技术" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "log", "type": "root", "phon": "lɒdʒ", "meaning": "学科；言说" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" }
+    ]
+  }
+]

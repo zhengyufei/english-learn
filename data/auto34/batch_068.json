@@ -1,0 +1,382 @@
+[
+  {
+    "word": "musty",
+    "valid": true,
+    "phonetic": "/ˈmʌsti/",
+    "definition": "霉味的；发霉的；陈腐的",
+    "definition_en": "having a stale, damp, or mouldy smell",
+    "segments": [
+      { "text": "must", "type": "root", "phon": "mʌst", "meaning": "霉味；陈腐（词根）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀，具有……性质的" }
+    ]
+  },
+  {
+    "word": "mutilate",
+    "valid": true,
+    "phonetic": "/ˈmjuːtɪleɪt/",
+    "definition": "使残缺；毁伤；肢解",
+    "definition_en": "to inflict serious damage on; to maim",
+    "segments": [
+      { "text": "mutil", "type": "root", "phon": "mjuːtɪl", "meaning": "残缺、损伤（拉丁词根 mutilus）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使……" }
+    ]
+  },
+  {
+    "word": "mutilated",
+    "valid": true,
+    "phonetic": "/ˈmjuːtɪleɪtɪd/",
+    "definition": "被肢解的；残缺不全的",
+    "definition_en": "having been maimed or seriously damaged",
+    "segments": [
+      { "text": "mutil", "type": "root", "phon": "mjuːtɪl", "meaning": "残缺、损伤（拉丁词根 mutilus）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使……" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "mutilating",
+    "valid": true,
+    "phonetic": "/ˈmjuːtɪleɪtɪŋ/",
+    "definition": "肢解；毁伤（进行时）",
+    "definition_en": "maiming or seriously damaging (present participle)",
+    "segments": [
+      { "text": "mutil", "type": "root", "phon": "mjuːtɪl", "meaning": "残缺、损伤（拉丁词根 mutilus）" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使……" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "myriad",
+    "valid": true,
+    "phonetic": "/ˈmɪriəd/",
+    "definition": "无数的；大量；无数",
+    "definition_en": "a countless or extremely great number",
+    "segments": [
+      { "text": "myriad", "type": "root", "phon": "ˈmɪriəd", "meaning": "无数、万（希腊词 myrias）" }
+    ]
+  },
+  {
+    "word": "mysteries",
+    "valid": true,
+    "phonetic": "/ˈmɪstəriz/",
+    "definition": "奥秘；神秘事物（复数）",
+    "definition_en": "things that are difficult to understand or explain (plural)",
+    "segments": [
+      { "text": "myster", "type": "root", "phon": "mɪstər", "meaning": "神秘、奥秘（希腊词根 mysterion）" },
+      { "text": "ie", "type": "suffix", "phon": "i", "meaning": "名词后缀（由 -y 变体）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "mysterious",
+    "valid": true,
+    "phonetic": "/mɪˈstɪəriəs/",
+    "definition": "神秘的；难以理解的",
+    "definition_en": "difficult or impossible to understand or explain",
+    "segments": [
+      { "text": "myster", "type": "root", "phon": "mɪstɪər", "meaning": "神秘、奥秘（希腊词根 mysterion）" },
+      { "text": "i", "type": "connector", "phon": "i", "meaning": "连接元音" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀，充满……的" }
+    ]
+  },
+  {
+    "word": "mysteriously",
+    "valid": true,
+    "phonetic": "/mɪˈstɪəriəsli/",
+    "definition": "神秘地；不可思议地",
+    "definition_en": "in a way that is difficult to understand or explain",
+    "segments": [
+      { "text": "myster", "type": "root", "phon": "mɪstɪər", "meaning": "神秘、奥秘（希腊词根 mysterion）" },
+      { "text": "i", "type": "connector", "phon": "i", "meaning": "连接元音" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀，充满……的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "mystified",
+    "valid": true,
+    "phonetic": "/ˈmɪstɪfaɪd/",
+    "definition": "使迷惑；困惑不解的",
+    "definition_en": "utterly bewildered or perplexed",
+    "segments": [
+      { "text": "myst", "type": "root", "phon": "mɪst", "meaning": "神秘、奥秘（希腊词根 mystos）" },
+      { "text": "i", "type": "connector", "phon": "ɪ", "meaning": "连接元音" },
+      { "text": "fi", "type": "suffix", "phon": "faɪ", "meaning": "动词后缀，使……（-fy 变体）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "mythology",
+    "valid": true,
+    "phonetic": "/mɪˈθɒlədʒi/",
+    "definition": "神话；神话学",
+    "definition_en": "a collection of myths; the study of myths",
+    "segments": [
+      { "text": "myth", "type": "root", "phon": "mɪθ", "meaning": "神话（希腊词根 mythos）" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "log", "type": "root", "phon": "lɒdʒ", "meaning": "学说、言语（希腊词根 logos）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀，……学/学科" }
+    ]
+  },
+  {
+    "word": "myxomatosis",
+    "valid": true,
+    "phonetic": "/ˌmɪksəməˈtəʊsɪs/",
+    "definition": "黏液瘤病（兔类的一种致命病毒病）",
+    "definition_en": "a fatal viral disease of rabbits",
+    "segments": [
+      { "text": "myx", "type": "root", "phon": "mɪks", "meaning": "黏液（希腊词根 myxa）" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "mat", "type": "root", "phon": "mə", "meaning": "瘤、肿物（希腊词根 -oma）" },
+      { "text": "osis", "type": "suffix", "phon": "ˈtəʊsɪs", "meaning": "名词后缀，表病变状态" }
+    ]
+  },
+  {
+    "word": "nag",
+    "valid": true,
+    "phonetic": "/næɡ/",
+    "definition": "唠叨；不停地烦扰",
+    "definition_en": "to harass by persistent nagging or fault-finding",
+    "segments": [
+      { "text": "nag", "type": "root", "phon": "næɡ", "meaning": "唠叨、烦扰" }
+    ]
+  },
+  {
+    "word": "nagged",
+    "valid": true,
+    "phonetic": "/næɡd/",
+    "definition": "唠叨；不停烦扰（过去式）",
+    "definition_en": "harassed by persistent fault-finding (past tense)",
+    "segments": [
+      { "text": "nag", "type": "root", "phon": "næɡ", "meaning": "唠叨、烦扰" },
+      { "text": "g", "type": "connector", "phon": "", "meaning": "辅音重复（拼写变化）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "nail",
+    "valid": true,
+    "phonetic": "/neɪl/",
+    "definition": "钉子；指甲；钉牢",
+    "definition_en": "a metal spike; a fingernail; to fasten with nails",
+    "segments": [
+      { "text": "nail", "type": "root", "phon": "neɪl", "meaning": "钉子、指甲" }
+    ]
+  },
+  {
+    "word": "nailed",
+    "valid": true,
+    "phonetic": "/neɪld/",
+    "definition": "钉牢；钉住（过去式）",
+    "definition_en": "fastened with nails (past tense)",
+    "segments": [
+      { "text": "nail", "type": "root", "phon": "neɪl", "meaning": "钉子、指甲" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "naive",
+    "valid": true,
+    "phonetic": "/naɪˈiːv/",
+    "definition": "天真的；幼稚的；轻信的",
+    "definition_en": "showing a lack of experience or judgement",
+    "segments": [
+      { "text": "naive", "type": "root", "phon": "naɪˈiːv", "meaning": "天真、纯朴（源自拉丁 nativus）" }
+    ]
+  },
+  {
+    "word": "namely",
+    "valid": true,
+    "phonetic": "/ˈneɪmli/",
+    "definition": "即；也就是说",
+    "definition_en": "that is to say; specifically",
+    "segments": [
+      { "text": "name", "type": "root", "phon": "neɪm", "meaning": "名字、名称" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "narrated",
+    "valid": true,
+    "phonetic": "/nəˈreɪtɪd/",
+    "definition": "叙述；讲述（过去式）",
+    "definition_en": "gave a spoken or written account of (past tense)",
+    "segments": [
+      { "text": "narr", "type": "root", "phon": "nə", "meaning": "讲述、知晓（拉丁词根 narrare）" },
+      { "text": "ate", "type": "suffix", "phon": "reɪt", "meaning": "动词后缀" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "narrator",
+    "valid": true,
+    "phonetic": "/nəˈreɪtə/",
+    "definition": "叙述者；解说员",
+    "definition_en": "a person who narrates something",
+    "segments": [
+      { "text": "narr", "type": "root", "phon": "nə", "meaning": "讲述、知晓（拉丁词根 narrare）" },
+      { "text": "at", "type": "suffix", "phon": "reɪt", "meaning": "动词后缀" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "名词后缀，做……的人" }
+    ]
+  },
+  {
+    "word": "narrowly",
+    "valid": true,
+    "phonetic": "/ˈnærəʊli/",
+    "definition": "勉强地；狭窄地；仔细地",
+    "definition_en": "by only a small margin; closely",
+    "segments": [
+      { "text": "narrow", "type": "root", "phon": "nærəʊ", "meaning": "狭窄的、勉强的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "nary",
+    "valid": true,
+    "phonetic": "/ˈneəri/",
+    "definition": "一个也没有；毫无（方言/古语）",
+    "definition_en": "not one; not any (dialectal)",
+    "segments": [
+      { "text": "nary", "type": "root", "phon": "ˈneəri", "meaning": "一个也没有（ne'er a 的缩合）" }
+    ]
+  },
+  {
+    "word": "nation",
+    "valid": true,
+    "phonetic": "/ˈneɪʃn/",
+    "definition": "国家；民族",
+    "definition_en": "a large body of people united by territory or descent",
+    "segments": [
+      { "text": "nat", "type": "root", "phon": "neɪ", "meaning": "出生、种族（拉丁词根 natus）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，表状态/集合" }
+    ]
+  },
+  {
+    "word": "nations",
+    "valid": true,
+    "phonetic": "/ˈneɪʃnz/",
+    "definition": "国家；民族（复数）",
+    "definition_en": "large bodies of people united by territory (plural)",
+    "segments": [
+      { "text": "nat", "type": "root", "phon": "neɪ", "meaning": "出生、种族（拉丁词根 natus）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，表状态/集合" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "natural",
+    "valid": true,
+    "phonetic": "/ˈnætʃrəl/",
+    "definition": "自然的；天然的；天生的",
+    "definition_en": "existing in or derived from nature",
+    "segments": [
+      { "text": "nat", "type": "root", "phon": "næ", "meaning": "出生、生成（拉丁词根 natus）" },
+      { "text": "ur", "type": "suffix", "phon": "tʃr", "meaning": "名词后缀，性质（-ure 变体）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "naturally",
+    "valid": true,
+    "phonetic": "/ˈnætʃrəli/",
+    "definition": "自然地；天生地；当然",
+    "definition_en": "in a natural manner; of course",
+    "segments": [
+      { "text": "nat", "type": "root", "phon": "næ", "meaning": "出生、生成（拉丁词根 natus）" },
+      { "text": "ur", "type": "suffix", "phon": "tʃr", "meaning": "名词后缀，性质（-ure 变体）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀，……的" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "nature",
+    "valid": true,
+    "phonetic": "/ˈneɪtʃə/",
+    "definition": "自然；本性；性质",
+    "definition_en": "the physical world; the basic qualities of a thing",
+    "segments": [
+      { "text": "nat", "type": "root", "phon": "neɪ", "meaning": "出生、生成（拉丁词根 natus）" },
+      { "text": "ure", "type": "suffix", "phon": "tʃə", "meaning": "名词后缀，表状态/性质" }
+    ]
+  },
+  {
+    "word": "naval",
+    "valid": true,
+    "phonetic": "/ˈneɪvl/",
+    "definition": "海军的；军舰的",
+    "definition_en": "relating to a navy or warships",
+    "segments": [
+      { "text": "nav", "type": "root", "phon": "neɪv", "meaning": "船（拉丁词根 navis）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "navigation",
+    "valid": true,
+    "phonetic": "/ˌnævɪˈɡeɪʃn/",
+    "definition": "航行；导航；航海术",
+    "definition_en": "the process of accurately ascertaining one's position and route",
+    "segments": [
+      { "text": "nav", "type": "root", "phon": "næv", "meaning": "船（拉丁词根 navis）" },
+      { "text": "ig", "type": "root", "phon": "ɪ", "meaning": "驾驶、行驶（拉丁词根 agere）" },
+      { "text": "at", "type": "suffix", "phon": "ˈɡeɪ", "meaning": "动词后缀" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，表行为/过程" }
+    ]
+  },
+  {
+    "word": "navy",
+    "valid": true,
+    "phonetic": "/ˈneɪvi/",
+    "definition": "海军；舰队",
+    "definition_en": "a country's warships and naval forces",
+    "segments": [
+      { "text": "nav", "type": "root", "phon": "neɪv", "meaning": "船（拉丁词根 navis）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀，表集合" }
+    ]
+  },
+  {
+    "word": "nears",
+    "valid": true,
+    "phonetic": "/nɪəz/",
+    "definition": "接近；临近（第三人称单数）",
+    "definition_en": "approaches; comes near to (third person singular)",
+    "segments": [
+      { "text": "near", "type": "root", "phon": "nɪə", "meaning": "接近、靠近" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "neatly",
+    "valid": true,
+    "phonetic": "/ˈniːtli/",
+    "definition": "整洁地；利落地；巧妙地",
+    "definition_en": "in a tidy or skilfully done manner",
+    "segments": [
+      { "text": "neat", "type": "root", "phon": "niːt", "meaning": "整洁的、干净的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "nebulae",
+    "valid": true,
+    "phonetic": "/ˈnebjuliː/",
+    "definition": "星云（nebula 的复数）",
+    "definition_en": "clouds of gas or dust in outer space (plural of nebula)",
+    "segments": [
+      { "text": "nebul", "type": "root", "phon": "nebjul", "meaning": "云、雾（拉丁词根 nebula）" },
+      { "text": "ae", "type": "suffix", "phon": "iː", "meaning": "拉丁语复数后缀" }
+    ]
+  },
+  {
+    "word": "necessities",
+    "valid": true,
+    "phonetic": "/nɪˈsesətiz/",
+    "definition": "必需品；必要之物（复数）",
+    "definition_en": "things that are essential or indispensable (plural)",
+    "segments": [
+      { "text": "necess", "type": "root", "phon": "nɪˈses", "meaning": "必需、必要（拉丁词根 necesse）" },
+      { "text": "iti", "type": "suffix", "phon": "ət", "meaning": "名词后缀，表性质（-ity 变体）" },
+      { "text": "es", "type": "suffix", "phon": "iz", "meaning": "复数后缀" }
+    ]
+  }
+]

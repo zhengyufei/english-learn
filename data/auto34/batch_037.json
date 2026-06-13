@@ -1,0 +1,386 @@
+[
+  {
+    "word": "entry",
+    "valid": true,
+    "phonetic": "/ˈentri/",
+    "definition": "进入；入口；条目",
+    "definition_en": "the act of entering; a way in; a record",
+    "segments": [
+      { "text": "entr", "type": "root", "phon": "entr", "meaning": "进入" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "environment",
+    "valid": true,
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "definition": "环境",
+    "definition_en": "the surroundings or conditions in which one lives",
+    "segments": [
+      { "text": "environ", "type": "root", "phon": "ɪnˈvaɪrən", "meaning": "围绕、环绕" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表状态/结果" }
+    ]
+  },
+  {
+    "word": "envisioned",
+    "valid": true,
+    "phonetic": "/ɪnˈvɪʒənd/",
+    "definition": "设想；展望",
+    "definition_en": "imagined or pictured in the mind",
+    "segments": [
+      { "text": "en", "type": "prefix", "phon": "ɪn", "meaning": "使、置于…中" },
+      { "text": "vision", "type": "root", "phon": "ˈvɪʒən", "meaning": "看、视觉" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "epic",
+    "valid": true,
+    "phonetic": "/ˈepɪk/",
+    "definition": "史诗；宏大的",
+    "definition_en": "a long narrative poem; grand in scale",
+    "segments": [
+      { "text": "epic", "type": "root", "phon": "ˈepɪk", "meaning": "史诗" }
+    ]
+  },
+  {
+    "word": "epidemics",
+    "valid": true,
+    "phonetic": "/ˌepɪˈdemɪks/",
+    "definition": "流行病（复数）",
+    "definition_en": "widespread occurrences of disease",
+    "segments": [
+      { "text": "epi", "type": "prefix", "phon": "ˌepɪ", "meaning": "在…之上、among" },
+      { "text": "dem", "type": "root", "phon": "ˈdem", "meaning": "人民" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词/名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "episode",
+    "valid": true,
+    "phonetic": "/ˈepɪsəʊd/",
+    "definition": "一集；一段经历；插曲",
+    "definition_en": "an event or one part of a series",
+    "segments": [
+      { "text": "epi", "type": "prefix", "phon": "ˈepɪ", "meaning": "在…之上、附加" },
+      { "text": "sode", "type": "root", "phon": "səʊd", "meaning": "进入、路径（hodos=路）" }
+    ]
+  },
+  {
+    "word": "epithets",
+    "valid": true,
+    "phonetic": "/ˈepɪθets/",
+    "definition": "称号；绰号（复数）",
+    "definition_en": "descriptive words or phrases applied to a person",
+    "segments": [
+      { "text": "epi", "type": "prefix", "phon": "ˈepɪ", "meaning": "在…之上、附加" },
+      { "text": "thet", "type": "root", "phon": "θet", "meaning": "放置（tithenai=放）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "equally",
+    "valid": true,
+    "phonetic": "/ˈiːkwəli/",
+    "definition": "同样地；平等地",
+    "definition_en": "in an equal manner; to the same degree",
+    "segments": [
+      { "text": "equal", "type": "root", "phon": "ˈiːkwəl", "meaning": "相等的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "equals",
+    "valid": true,
+    "phonetic": "/ˈiːkwəlz/",
+    "definition": "等于；相等的事物",
+    "definition_en": "is equal to; things that are equal",
+    "segments": [
+      { "text": "equal", "type": "root", "phon": "ˈiːkwəl", "meaning": "相等的" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "equilibrium",
+    "valid": true,
+    "phonetic": "/ˌiːkwɪˈlɪbriəm/",
+    "definition": "平衡；均衡",
+    "definition_en": "a state of balance",
+    "segments": [
+      { "text": "equi", "type": "prefix", "phon": "ˌiːkwɪ", "meaning": "相等的" },
+      { "text": "libr", "type": "root", "phon": "ˈlɪbr", "meaning": "天平、平衡" },
+      { "text": "ium", "type": "suffix", "phon": "iəm", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "equipment",
+    "valid": true,
+    "phonetic": "/ɪˈkwɪpmənt/",
+    "definition": "设备；装备",
+    "definition_en": "the tools or items needed for a purpose",
+    "segments": [
+      { "text": "equip", "type": "root", "phon": "ɪˈkwɪp", "meaning": "装备、配备" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "equipped",
+    "valid": true,
+    "phonetic": "/ɪˈkwɪpt/",
+    "definition": "装备的；配备",
+    "definition_en": "supplied with what is needed",
+    "segments": [
+      { "text": "equip", "type": "root", "phon": "ɪˈkwɪp", "meaning": "装备、配备" },
+      { "text": "ped", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "era",
+    "valid": true,
+    "phonetic": "/ˈɪərə/",
+    "definition": "时代；纪元",
+    "definition_en": "a long and distinct period of time",
+    "segments": [
+      { "text": "era", "type": "root", "phon": "ˈɪərə", "meaning": "时代" }
+    ]
+  },
+  {
+    "word": "erase",
+    "valid": true,
+    "phonetic": "/ɪˈreɪz/",
+    "definition": "擦除；抹去",
+    "definition_en": "to rub out or remove completely",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出、向外" },
+      { "text": "rase", "type": "root", "phon": "ˈreɪz", "meaning": "刮、擦（radere=刮）" }
+    ]
+  },
+  {
+    "word": "erasing",
+    "valid": true,
+    "phonetic": "/ɪˈreɪzɪŋ/",
+    "definition": "擦除（进行时）",
+    "definition_en": "removing or rubbing out",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出、向外" },
+      { "text": "ras", "type": "root", "phon": "ˈreɪz", "meaning": "刮、擦（radere=刮）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "eroded",
+    "valid": true,
+    "phonetic": "/ɪˈrəʊdɪd/",
+    "definition": "侵蚀；逐渐损耗",
+    "definition_en": "gradually worn away",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出、向外" },
+      { "text": "rod", "type": "root", "phon": "ˈrəʊd", "meaning": "啃、咬（rodere=啃）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "error",
+    "valid": true,
+    "phonetic": "/ˈerə/",
+    "definition": "错误",
+    "definition_en": "a mistake",
+    "segments": [
+      { "text": "err", "type": "root", "phon": "ˈer", "meaning": "犯错、偏离（errare=漫游/出错）" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "errors",
+    "valid": true,
+    "phonetic": "/ˈerəz/",
+    "definition": "错误（复数）",
+    "definition_en": "mistakes",
+    "segments": [
+      { "text": "err", "type": "root", "phon": "ˈer", "meaning": "犯错、偏离" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "名词后缀，表状态" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "escapist",
+    "valid": true,
+    "phonetic": "/ɪˈskeɪpɪst/",
+    "definition": "逃避现实的（人）",
+    "definition_en": "relating to escape from reality; one who avoids reality",
+    "segments": [
+      { "text": "escap", "type": "root", "phon": "ɪˈskeɪp", "meaning": "逃脱、逃避" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "…者、…主义" }
+    ]
+  },
+  {
+    "word": "espionage",
+    "valid": true,
+    "phonetic": "/ˈespiənɑːʒ/",
+    "definition": "间谍活动",
+    "definition_en": "the practice of spying",
+    "segments": [
+      { "text": "espion", "type": "root", "phon": "ˈespiən", "meaning": "侦察、窥探（spy）" },
+      { "text": "age", "type": "suffix", "phon": "ɑːʒ", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "essays",
+    "valid": true,
+    "phonetic": "/ˈeseɪz/",
+    "definition": "散文；论文（复数）",
+    "definition_en": "short pieces of writing on a subject",
+    "segments": [
+      { "text": "essay", "type": "root", "phon": "ˈeseɪ", "meaning": "尝试、文章" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "essence",
+    "valid": true,
+    "phonetic": "/ˈesns/",
+    "definition": "本质；精华",
+    "definition_en": "the basic or essential nature of something",
+    "segments": [
+      { "text": "ess", "type": "root", "phon": "ˈes", "meaning": "存在、是（esse=存在）" },
+      { "text": "ence", "type": "suffix", "phon": "ns", "meaning": "名词后缀，表状态/性质" }
+    ]
+  },
+  {
+    "word": "essential",
+    "valid": true,
+    "phonetic": "/ɪˈsenʃl/",
+    "definition": "必要的；本质的",
+    "definition_en": "absolutely necessary; fundamental",
+    "segments": [
+      { "text": "ess", "type": "root", "phon": "ɪˈs", "meaning": "存在、是（esse=存在）" },
+      { "text": "ent", "type": "suffix", "phon": "en", "meaning": "形容词/名词后缀" },
+      { "text": "ial", "type": "suffix", "phon": "ʃl", "meaning": "形容词后缀，表…的" }
+    ]
+  },
+  {
+    "word": "essentially",
+    "valid": true,
+    "phonetic": "/ɪˈsenʃəli/",
+    "definition": "本质上；实质上",
+    "definition_en": "basically; fundamentally",
+    "segments": [
+      { "text": "ess", "type": "root", "phon": "ɪˈs", "meaning": "存在、是（esse=存在）" },
+      { "text": "ent", "type": "suffix", "phon": "en", "meaning": "形容词/名词后缀" },
+      { "text": "ial", "type": "suffix", "phon": "ʃ", "meaning": "形容词后缀，表…的" },
+      { "text": "ly", "type": "suffix", "phon": "əli", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "establish",
+    "valid": true,
+    "phonetic": "/ɪˈstæblɪʃ/",
+    "definition": "建立；确立",
+    "definition_en": "to set up or found firmly",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出、加强语气" },
+      { "text": "stabl", "type": "root", "phon": "ˈstæbl", "meaning": "稳定、站立（stare=站）" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "established",
+    "valid": true,
+    "phonetic": "/ɪˈstæblɪʃt/",
+    "definition": "已建立的；确立的",
+    "definition_en": "set up or accepted as established",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出、加强语气" },
+      { "text": "stabl", "type": "root", "phon": "ˈstæbl", "meaning": "稳定、站立" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "动词后缀，使…" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "establishing",
+    "valid": true,
+    "phonetic": "/ɪˈstæblɪʃɪŋ/",
+    "definition": "建立（进行时）",
+    "definition_en": "setting up or founding",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出、加强语气" },
+      { "text": "stabl", "type": "root", "phon": "ˈstæbl", "meaning": "稳定、站立" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "动词后缀，使…" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "establishment",
+    "valid": true,
+    "phonetic": "/ɪˈstæblɪʃmənt/",
+    "definition": "建立；机构；当权派",
+    "definition_en": "the act of establishing; an organization",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出、加强语气" },
+      { "text": "stabl", "type": "root", "phon": "ˈstæbl", "meaning": "稳定、站立" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "动词后缀，使…" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "estimated",
+    "valid": true,
+    "phonetic": "/ˈestɪmeɪtɪd/",
+    "definition": "估计的；估算",
+    "definition_en": "calculated approximately",
+    "segments": [
+      { "text": "estim", "type": "root", "phon": "ˈestɪm", "meaning": "估价、评价（aestimare）" },
+      { "text": "ate", "type": "suffix", "phon": "meɪt", "meaning": "动词后缀，使…" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "eternal",
+    "valid": true,
+    "phonetic": "/ɪˈtɜːnl/",
+    "definition": "永恒的；永久的",
+    "definition_en": "lasting forever; without end",
+    "segments": [
+      { "text": "etern", "type": "root", "phon": "ɪˈtɜːn", "meaning": "永恒（aeternus）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "evaluation",
+    "valid": true,
+    "phonetic": "/ɪˌvæljuˈeɪʃn/",
+    "definition": "评估；评价",
+    "definition_en": "the act of assessing value or quality",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出、向外" },
+      { "text": "valu", "type": "root", "phon": "ˌvælju", "meaning": "价值（value）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "名词后缀，表行为/结果" }
+    ]
+  },
+  {
+    "word": "evaporated",
+    "valid": true,
+    "phonetic": "/ɪˈvæpəreɪtɪd/",
+    "definition": "蒸发；消失",
+    "definition_en": "turned into vapour; disappeared",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出、向外" },
+      { "text": "vapor", "type": "root", "phon": "ˈvæpə", "meaning": "蒸气（vapor）" },
+      { "text": "ate", "type": "suffix", "phon": "reɪt", "meaning": "动词后缀，使…" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "evenings",
+    "valid": true,
+    "phonetic": "/ˈiːvnɪŋz/",
+    "definition": "傍晚；晚上（复数）",
+    "definition_en": "the periods of time in the late day",
+    "segments": [
+      { "text": "even", "type": "root", "phon": "ˈiːvn", "meaning": "傍晚、夜晚" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

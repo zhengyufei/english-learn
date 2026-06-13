@@ -1,0 +1,381 @@
+[
+  {
+    "word": "obtaining",
+    "valid": true,
+    "phonetic": "/əbˈteɪnɪŋ/",
+    "definition": "获得；得到",
+    "definition_en": "getting or acquiring something",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "əb", "meaning": "朝向；向" },
+      { "text": "tain", "type": "root", "phon": "teɪn", "meaning": "持有；握住" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "occasional",
+    "valid": true,
+    "phonetic": "/əˈkeɪʒənəl/",
+    "definition": "偶尔的；不经常的",
+    "definition_en": "happening from time to time",
+    "segments": [
+      { "text": "occasion", "type": "root", "phon": "əˈkeɪʒən", "meaning": "时机；场合" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "occasioned",
+    "valid": true,
+    "phonetic": "/əˈkeɪʒənd/",
+    "definition": "引起；导致",
+    "definition_en": "caused or brought about",
+    "segments": [
+      { "text": "occasion", "type": "root", "phon": "əˈkeɪʒən", "meaning": "引起；场合" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "occupation",
+    "valid": true,
+    "phonetic": "/ˌɒkjʊˈpeɪʃən/",
+    "definition": "职业；占领",
+    "definition_en": "a job or the act of occupying",
+    "segments": [
+      { "text": "occup", "type": "root", "phon": "ˌɒkjʊ", "meaning": "占据；占用" },
+      { "text": "ation", "type": "suffix", "phon": "ˈpeɪʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "occupied",
+    "valid": true,
+    "phonetic": "/ˈɒkjʊpaɪd/",
+    "definition": "占用的；忙碌的",
+    "definition_en": "being used or busy",
+    "segments": [
+      { "text": "occupi", "type": "root", "phon": "ˈɒkjʊpaɪ", "meaning": "占据；占用" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "occupying",
+    "valid": true,
+    "phonetic": "/ˈɒkjʊpaɪɪŋ/",
+    "definition": "占据；占用",
+    "definition_en": "taking up or filling",
+    "segments": [
+      { "text": "occupy", "type": "root", "phon": "ˈɒkjʊpaɪ", "meaning": "占据；占用" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "occurrence",
+    "valid": true,
+    "phonetic": "/əˈkʌrəns/",
+    "definition": "发生；事件",
+    "definition_en": "an event or the act of occurring",
+    "segments": [
+      { "text": "oc", "type": "prefix", "phon": "ə", "meaning": "朝向（ob-变体）" },
+      { "text": "curr", "type": "root", "phon": "ˈkʌr", "meaning": "跑；发生" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "occurs",
+    "valid": true,
+    "phonetic": "/əˈkɜːz/",
+    "definition": "发生；出现",
+    "definition_en": "happens or takes place",
+    "segments": [
+      { "text": "oc", "type": "prefix", "phon": "ə", "meaning": "朝向（ob-变体）" },
+      { "text": "cur", "type": "root", "phon": "ˈkɜː", "meaning": "跑；发生" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "octopus",
+    "valid": true,
+    "phonetic": "/ˈɒktəpəs/",
+    "definition": "章鱼",
+    "definition_en": "a sea creature with eight arms",
+    "segments": [
+      { "text": "oct", "type": "root", "phon": "ˈɒkt", "meaning": "八" },
+      { "text": "o", "type": "connector", "phon": "ə", "meaning": "连接元音" },
+      { "text": "pus", "type": "root", "phon": "pəs", "meaning": "脚；足" }
+    ]
+  },
+  {
+    "word": "oddly",
+    "valid": true,
+    "phonetic": "/ˈɒdli/",
+    "definition": "奇怪地；古怪地",
+    "definition_en": "in a strange way",
+    "segments": [
+      { "text": "odd", "type": "root", "phon": "ˈɒd", "meaning": "奇怪的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "odds",
+    "valid": true,
+    "phonetic": "/ɒdz/",
+    "definition": "可能性；几率；不利条件",
+    "definition_en": "the likelihood or chances of something",
+    "segments": [
+      { "text": "odd", "type": "root", "phon": "ɒd", "meaning": "单个；奇" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "odyssey",
+    "valid": true,
+    "phonetic": "/ˈɒdɪsi/",
+    "definition": "漫长的冒险旅程",
+    "definition_en": "a long adventurous journey",
+    "segments": [
+      { "text": "odyssey", "type": "root", "phon": "ˈɒdɪsi", "meaning": "长征；历险旅程" }
+    ]
+  },
+  {
+    "word": "offend",
+    "valid": true,
+    "phonetic": "/əˈfend/",
+    "definition": "冒犯；触怒",
+    "definition_en": "to cause anger or hurt feelings",
+    "segments": [
+      { "text": "of", "type": "prefix", "phon": "ə", "meaning": "朝向（ob-变体）" },
+      { "text": "fend", "type": "root", "phon": "fend", "meaning": "打击；冲撞" }
+    ]
+  },
+  {
+    "word": "offender",
+    "valid": true,
+    "phonetic": "/əˈfendə/",
+    "definition": "罪犯；冒犯者",
+    "definition_en": "a person who commits an offence",
+    "segments": [
+      { "text": "of", "type": "prefix", "phon": "ə", "meaning": "朝向（ob-变体）" },
+      { "text": "fend", "type": "root", "phon": "fend", "meaning": "打击；冲撞" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做…的人" }
+    ]
+  },
+  {
+    "word": "offenders",
+    "valid": true,
+    "phonetic": "/əˈfendəz/",
+    "definition": "罪犯（复数）",
+    "definition_en": "people who commit offences",
+    "segments": [
+      { "text": "of", "type": "prefix", "phon": "ə", "meaning": "朝向（ob-变体）" },
+      { "text": "fend", "type": "root", "phon": "fend", "meaning": "打击；冲撞" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "offensive",
+    "valid": true,
+    "phonetic": "/əˈfensɪv/",
+    "definition": "冒犯的；进攻的",
+    "definition_en": "causing offence or attacking",
+    "segments": [
+      { "text": "of", "type": "prefix", "phon": "ə", "meaning": "朝向（ob-变体）" },
+      { "text": "fens", "type": "root", "phon": "fens", "meaning": "打击；冲撞" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "offers",
+    "valid": true,
+    "phonetic": "/ˈɒfəz/",
+    "definition": "提供；提议",
+    "definition_en": "presents or proposes something",
+    "segments": [
+      { "text": "of", "type": "prefix", "phon": "ˈɒ", "meaning": "朝向（ob-变体）" },
+      { "text": "fer", "type": "root", "phon": "fə", "meaning": "带来；提供" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "offices",
+    "valid": true,
+    "phonetic": "/ˈɒfɪsɪz/",
+    "definition": "办公室；职务（复数）",
+    "definition_en": "rooms or buildings for work; positions",
+    "segments": [
+      { "text": "offic", "type": "root", "phon": "ˈɒfɪs", "meaning": "职务；办公处" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "officious",
+    "valid": true,
+    "phonetic": "/əˈfɪʃəs/",
+    "definition": "爱管闲事的；多管闲事的",
+    "definition_en": "too eager to give orders or advice",
+    "segments": [
+      { "text": "offic", "type": "root", "phon": "əˈfɪʃ", "meaning": "职务；插手事务" },
+      { "text": "ious", "type": "suffix", "phon": "əs", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "ointment",
+    "valid": true,
+    "phonetic": "/ˈɔɪntmənt/",
+    "definition": "药膏；油膏",
+    "definition_en": "a cream rubbed on the skin",
+    "segments": [
+      { "text": "oint", "type": "root", "phon": "ˈɔɪnt", "meaning": "涂抹；油" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "okay",
+    "valid": true,
+    "phonetic": "/əʊˈkeɪ/",
+    "definition": "好的；可以",
+    "definition_en": "all right; satisfactory",
+    "segments": [
+      { "text": "okay", "type": "root", "phon": "əʊˈkeɪ", "meaning": "好；可以" }
+    ]
+  },
+  {
+    "word": "ombudsman",
+    "valid": true,
+    "phonetic": "/ˈɒmbʊdzmən/",
+    "definition": "监察专员；调查官",
+    "definition_en": "an official who investigates complaints",
+    "segments": [
+      { "text": "ombuds", "type": "root", "phon": "ˈɒmbʊdz", "meaning": "代理；委托" },
+      { "text": "man", "type": "root", "phon": "mən", "meaning": "人；男人" }
+    ]
+  },
+  {
+    "word": "omen",
+    "valid": true,
+    "phonetic": "/ˈəʊmən/",
+    "definition": "预兆；征兆",
+    "definition_en": "a sign of future good or evil",
+    "segments": [
+      { "text": "omen", "type": "root", "phon": "ˈəʊmən", "meaning": "预兆；征兆" }
+    ]
+  },
+  {
+    "word": "omens",
+    "valid": true,
+    "phonetic": "/ˈəʊmənz/",
+    "definition": "预兆（复数）",
+    "definition_en": "signs of future events",
+    "segments": [
+      { "text": "omen", "type": "root", "phon": "ˈəʊmən", "meaning": "预兆；征兆" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "ominously",
+    "valid": true,
+    "phonetic": "/ˈɒmɪnəsli/",
+    "definition": "不祥地；预示凶兆地",
+    "definition_en": "in a way suggesting something bad",
+    "segments": [
+      { "text": "omin", "type": "root", "phon": "ˈɒmɪn", "meaning": "预兆；征兆" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "omitted",
+    "valid": true,
+    "phonetic": "/əˈmɪtɪd/",
+    "definition": "省略；遗漏",
+    "definition_en": "left out or failed to include",
+    "segments": [
+      { "text": "o", "type": "prefix", "phon": "ə", "meaning": "向；离开（ob-变体）" },
+      { "text": "mit", "type": "root", "phon": "ˈmɪt", "meaning": "送；放" },
+      { "text": "t", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "ongoing",
+    "valid": true,
+    "phonetic": "/ˈɒnɡəʊɪŋ/",
+    "definition": "进行中的；持续的",
+    "definition_en": "continuing to happen",
+    "segments": [
+      { "text": "on", "type": "prefix", "phon": "ˈɒn", "meaning": "在…上；持续" },
+      { "text": "go", "type": "root", "phon": "ɡəʊ", "meaning": "走；进行" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "opaque",
+    "valid": true,
+    "phonetic": "/əʊˈpeɪk/",
+    "definition": "不透明的；晦涩的",
+    "definition_en": "not allowing light through",
+    "segments": [
+      { "text": "opaque", "type": "root", "phon": "əʊˈpeɪk", "meaning": "不透明的" }
+    ]
+  },
+  {
+    "word": "operating",
+    "valid": true,
+    "phonetic": "/ˈɒpəreɪtɪŋ/",
+    "definition": "操作；运转",
+    "definition_en": "working or functioning",
+    "segments": [
+      { "text": "oper", "type": "root", "phon": "ˈɒpə", "meaning": "工作；操作" },
+      { "text": "at", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "opportunities",
+    "valid": true,
+    "phonetic": "/ˌɒpəˈtjuːnɪtiz/",
+    "definition": "机会（复数）",
+    "definition_en": "favourable chances or occasions",
+    "segments": [
+      { "text": "op", "type": "prefix", "phon": "ˌɒp", "meaning": "朝向（ob-变体）" },
+      { "text": "portun", "type": "root", "phon": "əˈtjuːn", "meaning": "港口；时机" },
+      { "text": "iti", "type": "suffix", "phon": "ɪti", "meaning": "名词后缀" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "opposites",
+    "valid": true,
+    "phonetic": "/ˈɒpəzɪts/",
+    "definition": "对立面；相反的事物（复数）",
+    "definition_en": "things completely different",
+    "segments": [
+      { "text": "op", "type": "prefix", "phon": "ˈɒp", "meaning": "对着；相反（ob-变体）" },
+      { "text": "posit", "type": "root", "phon": "əzɪt", "meaning": "放置" },
+      { "text": "e", "type": "connector", "phon": "", "meaning": "拼写元音" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "opposition",
+    "valid": true,
+    "phonetic": "/ˌɒpəˈzɪʃən/",
+    "definition": "反对；对立",
+    "definition_en": "resistance or disagreement",
+    "segments": [
+      { "text": "op", "type": "prefix", "phon": "ˌɒp", "meaning": "对着；相反（ob-变体）" },
+      { "text": "posit", "type": "root", "phon": "əˈzɪt", "meaning": "放置" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "oppressed",
+    "valid": true,
+    "phonetic": "/əˈprest/",
+    "definition": "受压迫的",
+    "definition_en": "treated cruelly or unjustly",
+    "segments": [
+      { "text": "op", "type": "prefix", "phon": "ə", "meaning": "向下；对着（ob-变体）" },
+      { "text": "press", "type": "root", "phon": "ˈpres", "meaning": "压；按" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

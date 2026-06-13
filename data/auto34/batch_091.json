@@ -1,0 +1,350 @@
+[
+  {
+    "word": "role",
+    "valid": true,
+    "phonetic": "/rəʊl/",
+    "definition": "角色；作用",
+    "definition_en": "a part played by an actor or a function",
+    "segments": [
+      { "text": "role", "type": "root", "phon": "rəʊl", "meaning": "角色" }
+    ]
+  },
+  {
+    "word": "roll",
+    "valid": true,
+    "phonetic": "/rəʊl/",
+    "definition": "滚动；卷",
+    "definition_en": "to move by turning over; a cylindrical thing",
+    "segments": [
+      { "text": "roll", "type": "root", "phon": "rəʊl", "meaning": "滚动" }
+    ]
+  },
+  {
+    "word": "rom",
+    "valid": false,
+    "reason": "OCR fragment, not a standalone word"
+  },
+  {
+    "word": "romantic",
+    "valid": true,
+    "phonetic": "/rəˈmæntɪk/",
+    "definition": "浪漫的",
+    "definition_en": "relating to love or idealized emotion",
+    "segments": [
+      { "text": "roman", "type": "root", "phon": "rəˈmæn", "meaning": "罗曼史/罗马的" },
+      { "text": "t", "type": "connector", "phon": "t", "meaning": "连接音" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "romanticized",
+    "valid": true,
+    "phonetic": "/rəˈmæntɪsaɪzd/",
+    "definition": "使浪漫化（过去式/分词）",
+    "definition_en": "made to seem more romantic than reality",
+    "segments": [
+      { "text": "roman", "type": "root", "phon": "rəˈmæn", "meaning": "罗曼史/罗马的" },
+      { "text": "t", "type": "connector", "phon": "t", "meaning": "连接音" },
+      { "text": "ic", "type": "suffix", "phon": "ɪ", "meaning": "…的（形容词后缀）" },
+      { "text": "ize", "type": "suffix", "phon": "saɪz", "meaning": "使…化（动词后缀）" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rooted",
+    "valid": true,
+    "phonetic": "/ˈruːtɪd/",
+    "definition": "生根的；根深蒂固的",
+    "definition_en": "fixed firmly; having roots",
+    "segments": [
+      { "text": "root", "type": "root", "phon": "ruːt", "meaning": "根" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "roots",
+    "valid": true,
+    "phonetic": "/ruːts/",
+    "definition": "根；根源（复数）",
+    "definition_en": "the parts of a plant in soil; origins",
+    "segments": [
+      { "text": "root", "type": "root", "phon": "ruːt", "meaning": "根" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "rotated",
+    "valid": true,
+    "phonetic": "/rəʊˈteɪtɪd/",
+    "definition": "旋转（过去式/分词）",
+    "definition_en": "turned around an axis",
+    "segments": [
+      { "text": "rot", "type": "root", "phon": "rəʊt", "meaning": "转（rota=轮）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "使…（动词后缀）" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rotted",
+    "valid": true,
+    "phonetic": "/ˈrɒtɪd/",
+    "definition": "腐烂（过去式/分词）",
+    "definition_en": "decayed or became rotten",
+    "segments": [
+      { "text": "rot", "type": "root", "phon": "rɒt", "meaning": "腐烂" },
+      { "text": "t", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "roughly",
+    "valid": true,
+    "phonetic": "/ˈrʌfli/",
+    "definition": "大致地；粗暴地",
+    "definition_en": "approximately; in a rough manner",
+    "segments": [
+      { "text": "rough", "type": "root", "phon": "rʌf", "meaning": "粗糙的；大致的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "…地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "routes",
+    "valid": true,
+    "phonetic": "/ruːts/",
+    "definition": "路线（复数）",
+    "definition_en": "ways or courses taken to a destination",
+    "segments": [
+      { "text": "route", "type": "root", "phon": "ruːt", "meaning": "路线" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "routine",
+    "valid": true,
+    "phonetic": "/ruːˈtiːn/",
+    "definition": "常规；例行公事",
+    "definition_en": "a regular fixed sequence of actions",
+    "segments": [
+      { "text": "rout", "type": "root", "phon": "ruːt", "meaning": "路线/常走的路" },
+      { "text": "ine", "type": "suffix", "phon": "iːn", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "rowed",
+    "valid": true,
+    "phonetic": "/rəʊd/",
+    "definition": "划船（过去式/分词）",
+    "definition_en": "propelled a boat with oars",
+    "segments": [
+      { "text": "row", "type": "root", "phon": "rəʊ", "meaning": "划（船）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rub",
+    "valid": true,
+    "phonetic": "/rʌb/",
+    "definition": "摩擦；揉",
+    "definition_en": "to move something over a surface with pressure",
+    "segments": [
+      { "text": "rub", "type": "root", "phon": "rʌb", "meaning": "摩擦" }
+    ]
+  },
+  {
+    "word": "rubbed",
+    "valid": true,
+    "phonetic": "/rʌbd/",
+    "definition": "摩擦（过去式/分词）",
+    "definition_en": "moved something over a surface with pressure",
+    "segments": [
+      { "text": "rub", "type": "root", "phon": "rʌb", "meaning": "摩擦" },
+      { "text": "b", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rubble",
+    "valid": true,
+    "phonetic": "/ˈrʌbl̩/",
+    "definition": "瓦砾；碎石",
+    "definition_en": "broken fragments of stone or brick",
+    "segments": [
+      { "text": "rubble", "type": "root", "phon": "ˈrʌbl̩", "meaning": "瓦砾" }
+    ]
+  },
+  {
+    "word": "rudder",
+    "valid": true,
+    "phonetic": "/ˈrʌdə/",
+    "definition": "舵",
+    "definition_en": "a flat piece used for steering a boat or plane",
+    "segments": [
+      { "text": "rudder", "type": "root", "phon": "ˈrʌdə", "meaning": "舵" }
+    ]
+  },
+  {
+    "word": "rugged",
+    "valid": true,
+    "phonetic": "/ˈrʌɡɪd/",
+    "definition": "崎岖的；粗犷的",
+    "definition_en": "rough and rocky; sturdy",
+    "segments": [
+      { "text": "rugged", "type": "root", "phon": "ˈrʌɡɪd", "meaning": "崎岖的" }
+    ]
+  },
+  {
+    "word": "rugs",
+    "valid": true,
+    "phonetic": "/rʌɡz/",
+    "definition": "小地毯（复数）",
+    "definition_en": "small floor coverings",
+    "segments": [
+      { "text": "rug", "type": "root", "phon": "rʌɡ", "meaning": "小地毯" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "ruin",
+    "valid": true,
+    "phonetic": "/ˈruːɪn/",
+    "definition": "毁灭；废墟",
+    "definition_en": "to destroy; the remains of a destroyed building",
+    "segments": [
+      { "text": "ruin", "type": "root", "phon": "ˈruːɪn", "meaning": "毁灭" }
+    ]
+  },
+  {
+    "word": "ruined",
+    "valid": true,
+    "phonetic": "/ˈruːɪnd/",
+    "definition": "被毁的（过去式/分词）",
+    "definition_en": "destroyed or spoiled",
+    "segments": [
+      { "text": "ruin", "type": "root", "phon": "ˈruːɪn", "meaning": "毁灭" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "rule",
+    "valid": true,
+    "phonetic": "/ruːl/",
+    "definition": "规则；统治",
+    "definition_en": "a regulation; to govern",
+    "segments": [
+      { "text": "rule", "type": "root", "phon": "ruːl", "meaning": "规则；统治" }
+    ]
+  },
+  {
+    "word": "ruled",
+    "valid": true,
+    "phonetic": "/ruːld/",
+    "definition": "统治（过去式/分词）",
+    "definition_en": "governed; decided officially",
+    "segments": [
+      { "text": "rule", "type": "root", "phon": "ruːl", "meaning": "规则；统治" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "ruling",
+    "valid": true,
+    "phonetic": "/ˈruːlɪŋ/",
+    "definition": "统治的；裁定",
+    "definition_en": "governing; an official decision",
+    "segments": [
+      { "text": "rul", "type": "root", "phon": "ruːl", "meaning": "规则；统治" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "rum",
+    "valid": true,
+    "phonetic": "/rʌm/",
+    "definition": "朗姆酒",
+    "definition_en": "an alcoholic spirit made from sugarcane",
+    "segments": [
+      { "text": "rum", "type": "root", "phon": "rʌm", "meaning": "朗姆酒" }
+    ]
+  },
+  {
+    "word": "rumbling",
+    "valid": true,
+    "phonetic": "/ˈrʌmblɪŋ/",
+    "definition": "隆隆声；隆隆作响的",
+    "definition_en": "a continuous deep heavy sound",
+    "segments": [
+      { "text": "rumble", "type": "root", "phon": "ˈrʌmbl̩", "meaning": "隆隆响" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "runs",
+    "valid": true,
+    "phonetic": "/rʌnz/",
+    "definition": "跑；运行（第三人称单数）",
+    "definition_en": "moves quickly on foot; operates",
+    "segments": [
+      { "text": "run", "type": "root", "phon": "rʌn", "meaning": "跑" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "rural",
+    "valid": true,
+    "phonetic": "/ˈrʊərəl/",
+    "definition": "乡村的",
+    "definition_en": "relating to the countryside",
+    "segments": [
+      { "text": "rur", "type": "root", "phon": "ˈrʊər", "meaning": "乡村（rus=乡村）" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "rushing",
+    "valid": true,
+    "phonetic": "/ˈrʌʃɪŋ/",
+    "definition": "匆忙；冲（进行）",
+    "definition_en": "moving or doing something very quickly",
+    "segments": [
+      { "text": "rush", "type": "root", "phon": "rʌʃ", "meaning": "匆忙；冲" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "rust",
+    "valid": true,
+    "phonetic": "/rʌst/",
+    "definition": "铁锈；生锈",
+    "definition_en": "the reddish coating formed on iron",
+    "segments": [
+      { "text": "rust", "type": "root", "phon": "rʌst", "meaning": "铁锈" }
+    ]
+  },
+  {
+    "word": "rusting",
+    "valid": true,
+    "phonetic": "/ˈrʌstɪŋ/",
+    "definition": "生锈（进行）",
+    "definition_en": "becoming covered with rust",
+    "segments": [
+      { "text": "rust", "type": "root", "phon": "rʌst", "meaning": "铁锈" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "ruthless",
+    "valid": true,
+    "phonetic": "/ˈruːθləs/",
+    "definition": "无情的；冷酷的",
+    "definition_en": "having no pity or compassion",
+    "segments": [
+      { "text": "ruth", "type": "root", "phon": "ruːθ", "meaning": "怜悯" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "无…的（否定后缀）" }
+    ]
+  },
+  {
+    "word": "sab",
+    "valid": false,
+    "reason": "OCR fragment, not a standalone word"
+  }
+]

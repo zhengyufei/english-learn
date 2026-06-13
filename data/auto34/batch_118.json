@@ -1,0 +1,344 @@
+[
+  {
+    "word": "windowsill",
+    "valid": true,
+    "phonetic": "/ˈwɪndəʊsɪl/",
+    "definition": "窗台",
+    "definition_en": "the ledge at the bottom of a window",
+    "segments": [
+      { "text": "window", "type": "root", "phon": "ˈwɪndəʊ", "meaning": "窗户" },
+      { "text": "sill", "type": "root", "phon": "sɪl", "meaning": "台；横档" }
+    ]
+  },
+  {
+    "word": "windscreen",
+    "valid": true,
+    "phonetic": "/ˈwɪndskriːn/",
+    "definition": "（汽车的）挡风玻璃",
+    "definition_en": "the front window of a vehicle",
+    "segments": [
+      { "text": "wind", "type": "root", "phon": "wɪnd", "meaning": "风" },
+      { "text": "screen", "type": "root", "phon": "skriːn", "meaning": "屏；遮挡物" }
+    ]
+  },
+  {
+    "word": "wing",
+    "valid": true,
+    "phonetic": "/wɪŋ/",
+    "definition": "翅膀；机翼",
+    "definition_en": "a limb or part used for flying",
+    "segments": [
+      { "text": "wing", "type": "root", "phon": "wɪŋ", "meaning": "翅膀" }
+    ]
+  },
+  {
+    "word": "wings",
+    "valid": true,
+    "phonetic": "/wɪŋz/",
+    "definition": "翅膀（复数）",
+    "definition_en": "more than one wing",
+    "segments": [
+      { "text": "wing", "type": "root", "phon": "wɪŋ", "meaning": "翅膀" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "winked",
+    "valid": true,
+    "phonetic": "/wɪŋkt/",
+    "definition": "眨了眼；使眼色（过去式）",
+    "definition_en": "closed and opened one eye quickly (past tense)",
+    "segments": [
+      { "text": "wink", "type": "root", "phon": "wɪŋk", "meaning": "眨眼" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "winters",
+    "valid": true,
+    "phonetic": "/ˈwɪntəz/",
+    "definition": "冬季（复数）",
+    "definition_en": "the cold seasons of the year",
+    "segments": [
+      { "text": "winter", "type": "root", "phon": "ˈwɪntə", "meaning": "冬天" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "wisdom",
+    "valid": true,
+    "phonetic": "/ˈwɪzdəm/",
+    "definition": "智慧",
+    "definition_en": "the quality of having knowledge and good judgement",
+    "segments": [
+      { "text": "wis", "type": "root", "phon": "wɪz", "meaning": "明智（wise）" },
+      { "text": "dom", "type": "suffix", "phon": "dəm", "meaning": "状态；性质" }
+    ]
+  },
+  {
+    "word": "withdrawn",
+    "valid": true,
+    "phonetic": "/wɪðˈdrɔːn/",
+    "definition": "撤回的；孤僻的（过去分词）",
+    "definition_en": "removed or pulled back; reserved (past participle)",
+    "segments": [
+      { "text": "with", "type": "prefix", "phon": "wɪð", "meaning": "back；向后" },
+      { "text": "draw", "type": "root", "phon": "drɔː", "meaning": "拉；抽" },
+      { "text": "n", "type": "suffix", "phon": "n", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "witness",
+    "valid": true,
+    "phonetic": "/ˈwɪtnəs/",
+    "definition": "目击者；见证",
+    "definition_en": "a person who sees an event; to see",
+    "segments": [
+      { "text": "wit", "type": "root", "phon": "wɪt", "meaning": "知道；见识" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "状态；性质" }
+    ]
+  },
+  {
+    "word": "witnessed",
+    "valid": true,
+    "phonetic": "/ˈwɪtnəst/",
+    "definition": "目击；见证（过去式）",
+    "definition_en": "saw an event happen (past tense)",
+    "segments": [
+      { "text": "wit", "type": "root", "phon": "wɪt", "meaning": "知道；见识" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "状态；性质" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "wives",
+    "valid": true,
+    "phonetic": "/waɪvz/",
+    "definition": "妻子（复数）",
+    "definition_en": "married women (plural of wife)",
+    "segments": [
+      { "text": "wive", "type": "root", "phon": "waɪv", "meaning": "妻子（wife）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "woken",
+    "valid": true,
+    "phonetic": "/ˈwəʊkən/",
+    "definition": "醒来；唤醒（过去分词）",
+    "definition_en": "awakened from sleep (past participle of wake)",
+    "segments": [
+      { "text": "wok", "type": "root", "phon": "wəʊk", "meaning": "醒（wake）" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "过去分词" }
+    ]
+  },
+  {
+    "word": "wonders",
+    "valid": true,
+    "phonetic": "/ˈwʌndəz/",
+    "definition": "奇迹；惊叹（复数/第三人称）",
+    "definition_en": "amazing things; marvels",
+    "segments": [
+      { "text": "wonder", "type": "root", "phon": "ˈwʌndə", "meaning": "奇迹；惊奇" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "workings",
+    "valid": true,
+    "phonetic": "/ˈwɜːkɪŋz/",
+    "definition": "运作方式；工作原理",
+    "definition_en": "the way something operates",
+    "segments": [
+      { "text": "work", "type": "root", "phon": "wɜːk", "meaning": "工作；运转" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "workstations",
+    "valid": true,
+    "phonetic": "/ˈwɜːksteɪʃənz/",
+    "definition": "工作站（复数）",
+    "definition_en": "areas or computers for one person's work",
+    "segments": [
+      { "text": "work", "type": "root", "phon": "wɜːk", "meaning": "工作" },
+      { "text": "station", "type": "root", "phon": "ˈsteɪʃən", "meaning": "站；位置" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "worldwide",
+    "valid": true,
+    "phonetic": "/ˌwɜːldˈwaɪd/",
+    "definition": "全世界的；遍及全球地",
+    "definition_en": "existing or happening throughout the world",
+    "segments": [
+      { "text": "world", "type": "root", "phon": "wɜːld", "meaning": "世界" },
+      { "text": "wide", "type": "root", "phon": "waɪd", "meaning": "宽广；遍及" }
+    ]
+  },
+  {
+    "word": "worship",
+    "valid": true,
+    "phonetic": "/ˈwɜːʃɪp/",
+    "definition": "崇拜；敬奉",
+    "definition_en": "to show deep respect for a god or person",
+    "segments": [
+      { "text": "wor", "type": "root", "phon": "wɜː", "meaning": "价值（worth）" },
+      { "text": "ship", "type": "suffix", "phon": "ʃɪp", "meaning": "状态；性质" }
+    ]
+  },
+  {
+    "word": "worthwhile",
+    "valid": true,
+    "phonetic": "/ˌwɜːθˈwaɪl/",
+    "definition": "值得做的",
+    "definition_en": "worth the time, money, or effort spent",
+    "segments": [
+      { "text": "worth", "type": "root", "phon": "wɜːθ", "meaning": "价值" },
+      { "text": "while", "type": "root", "phon": "waɪl", "meaning": "时间；一段时间" }
+    ]
+  },
+  {
+    "word": "wounded",
+    "valid": true,
+    "phonetic": "/ˈwuːndɪd/",
+    "definition": "受伤的（过去式/分词）",
+    "definition_en": "injured, especially by a weapon",
+    "segments": [
+      { "text": "wound", "type": "root", "phon": "wuːnd", "meaning": "伤口；使受伤" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/分词" }
+    ]
+  },
+  {
+    "word": "wounds",
+    "valid": true,
+    "phonetic": "/wuːndz/",
+    "definition": "伤口（复数）",
+    "definition_en": "injuries to the body",
+    "segments": [
+      { "text": "wound", "type": "root", "phon": "wuːnd", "meaning": "伤口" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "wreath",
+    "valid": true,
+    "phonetic": "/riːθ/",
+    "definition": "花圈；花环",
+    "definition_en": "a ring of flowers or leaves",
+    "segments": [
+      { "text": "wreath", "type": "root", "phon": "riːθ", "meaning": "花环" }
+    ]
+  },
+  {
+    "word": "wretched",
+    "valid": true,
+    "phonetic": "/ˈretʃɪd/",
+    "definition": "悲惨的；可怜的",
+    "definition_en": "very unhappy or in a poor state",
+    "segments": [
+      { "text": "wretch", "type": "root", "phon": "retʃ", "meaning": "可怜虫；不幸的人" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "writers",
+    "valid": true,
+    "phonetic": "/ˈraɪtəz/",
+    "definition": "作家（复数）",
+    "definition_en": "people who write books or articles",
+    "segments": [
+      { "text": "writ", "type": "root", "phon": "raɪt", "meaning": "写" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "writings",
+    "valid": true,
+    "phonetic": "/ˈraɪtɪŋz/",
+    "definition": "著作；作品（复数）",
+    "definition_en": "written works",
+    "segments": [
+      { "text": "writ", "type": "root", "phon": "raɪt", "meaning": "写" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "yearly",
+    "valid": true,
+    "phonetic": "/ˈjɪəli/",
+    "definition": "每年的；一年一度地",
+    "definition_en": "happening once a year",
+    "segments": [
+      { "text": "year", "type": "root", "phon": "jɪə", "meaning": "年" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "yeast",
+    "valid": true,
+    "phonetic": "/jiːst/",
+    "definition": "酵母",
+    "definition_en": "a fungus used in baking and brewing",
+    "segments": [
+      { "text": "yeast", "type": "root", "phon": "jiːst", "meaning": "酵母" }
+    ]
+  },
+  {
+    "word": "zealously",
+    "valid": true,
+    "phonetic": "/ˈzeləsli/",
+    "definition": "热心地；狂热地",
+    "definition_en": "in an enthusiastic and eager way",
+    "segments": [
+      { "text": "zeal", "type": "root", "phon": "ziːl", "meaning": "热情；热忱" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "充满……的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "zen",
+    "valid": true,
+    "phonetic": "/zen/",
+    "definition": "禅；禅宗",
+    "definition_en": "a form of Buddhism emphasizing meditation",
+    "segments": [
+      { "text": "zen", "type": "root", "phon": "zen", "meaning": "禅" }
+    ]
+  },
+  {
+    "word": "zero",
+    "valid": true,
+    "phonetic": "/ˈzɪərəʊ/",
+    "definition": "零",
+    "definition_en": "the number 0; nothing",
+    "segments": [
+      { "text": "zero", "type": "root", "phon": "ˈzɪərəʊ", "meaning": "零" }
+    ]
+  },
+  {
+    "word": "zigzag",
+    "valid": true,
+    "phonetic": "/ˈzɪɡzæɡ/",
+    "definition": "之字形；曲折前进",
+    "definition_en": "a line with sharp alternating turns",
+    "segments": [
+      { "text": "zig", "type": "root", "phon": "zɪɡ", "meaning": "急转（拟声重叠）" },
+      { "text": "zag", "type": "root", "phon": "zæɡ", "meaning": "急转（拟声重叠）" }
+    ]
+  },
+  {
+    "word": "zoo",
+    "valid": true,
+    "phonetic": "/zuː/",
+    "definition": "动物园",
+    "definition_en": "a place where wild animals are kept for viewing",
+    "segments": [
+      { "text": "zoo", "type": "root", "phon": "zuː", "meaning": "动物园" }
+    ]
+  }
+]

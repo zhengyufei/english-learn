@@ -1,0 +1,310 @@
+[
+  {
+    "word": "card",
+    "valid": true,
+    "phonetic": "/kɑːd/",
+    "definition": "卡片；纸牌",
+    "definition_en": "a piece of stiff paper or thin pasteboard",
+    "segments": [
+      { "text": "card", "type": "root", "phon": "kɑːd", "meaning": "卡片" }
+    ]
+  },
+  {
+    "word": "careful",
+    "valid": true,
+    "phonetic": "/ˈkeəfl/",
+    "definition": "小心的；仔细的",
+    "definition_en": "taking care to avoid harm or mistakes",
+    "segments": [
+      { "text": "care", "type": "root", "phon": "keə", "meaning": "关心；小心" },
+      { "text": "ful", "type": "suffix", "phon": "fl", "meaning": "充满……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "carefully",
+    "valid": true,
+    "phonetic": "/ˈkeəfəli/",
+    "definition": "小心地；仔细地",
+    "definition_en": "in a careful manner",
+    "segments": [
+      { "text": "care", "type": "root", "phon": "keə", "meaning": "关心；小心" },
+      { "text": "ful", "type": "suffix", "phon": "fə", "meaning": "充满……的（形容词后缀）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "carly",
+    "valid": false,
+    "reason": "专有名词/人名"
+  },
+  {
+    "word": "carpet",
+    "valid": true,
+    "phonetic": "/ˈkɑːpɪt/",
+    "definition": "地毯",
+    "definition_en": "a thick fabric floor covering",
+    "segments": [
+      { "text": "carpet", "type": "root", "phon": "ˈkɑːpɪt", "meaning": "地毯" }
+    ]
+  },
+  {
+    "word": "carry",
+    "valid": true,
+    "phonetic": "/ˈkæri/",
+    "definition": "携带；搬运",
+    "definition_en": "to hold and move something",
+    "segments": [
+      { "text": "carry", "type": "root", "phon": "ˈkæri", "meaning": "携带；搬运" }
+    ]
+  },
+  {
+    "word": "carrying",
+    "valid": true,
+    "phonetic": "/ˈkæriɪŋ/",
+    "definition": "携带（carry的现在分词）",
+    "definition_en": "present participle of carry",
+    "segments": [
+      { "text": "carry", "type": "root", "phon": "ˈkæri", "meaning": "携带；搬运" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "cars",
+    "valid": true,
+    "phonetic": "/kɑːz/",
+    "definition": "汽车（car的复数）",
+    "definition_en": "plural of car",
+    "segments": [
+      { "text": "car", "type": "root", "phon": "kɑː", "meaning": "汽车" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "case",
+    "valid": true,
+    "phonetic": "/keɪs/",
+    "definition": "情况；箱子；案例",
+    "definition_en": "an instance or a container",
+    "segments": [
+      { "text": "case", "type": "root", "phon": "keɪs", "meaning": "情况；箱子" }
+    ]
+  },
+  {
+    "word": "cases",
+    "valid": true,
+    "phonetic": "/ˈkeɪsɪz/",
+    "definition": "情况；箱子（case的复数）",
+    "definition_en": "plural of case",
+    "segments": [
+      { "text": "case", "type": "root", "phon": "keɪs", "meaning": "情况；箱子" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "cat",
+    "valid": true,
+    "phonetic": "/kæt/",
+    "definition": "猫",
+    "definition_en": "a small domesticated feline animal",
+    "segments": [
+      { "text": "cat", "type": "root", "phon": "kæt", "meaning": "猫" }
+    ]
+  },
+  {
+    "word": "catch",
+    "valid": true,
+    "phonetic": "/kætʃ/",
+    "definition": "抓住；接住",
+    "definition_en": "to seize or grasp something moving",
+    "segments": [
+      { "text": "catch", "type": "root", "phon": "kætʃ", "meaning": "抓住" }
+    ]
+  },
+  {
+    "word": "cats",
+    "valid": true,
+    "phonetic": "/kæts/",
+    "definition": "猫（cat的复数）",
+    "definition_en": "plural of cat",
+    "segments": [
+      { "text": "cat", "type": "root", "phon": "kæt", "meaning": "猫" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "caught",
+    "valid": true,
+    "phonetic": "/kɔːt/",
+    "definition": "抓住（catch的过去式）",
+    "definition_en": "past tense of catch",
+    "segments": [
+      { "text": "caught", "type": "root", "phon": "kɔːt", "meaning": "抓住（过去式）" }
+    ]
+  },
+  {
+    "word": "certainly",
+    "valid": true,
+    "phonetic": "/ˈsɜːtnli/",
+    "definition": "当然；肯定地",
+    "definition_en": "without doubt; definitely",
+    "segments": [
+      { "text": "certain", "type": "root", "phon": "ˈsɜːtn", "meaning": "确定的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "chair",
+    "valid": true,
+    "phonetic": "/tʃeə/",
+    "definition": "椅子",
+    "definition_en": "a seat for one person",
+    "segments": [
+      { "text": "chair", "type": "root", "phon": "tʃeə", "meaning": "椅子" }
+    ]
+  },
+  {
+    "word": "chairs",
+    "valid": true,
+    "phonetic": "/tʃeəz/",
+    "definition": "椅子（chair的复数）",
+    "definition_en": "plural of chair",
+    "segments": [
+      { "text": "chair", "type": "root", "phon": "tʃeə", "meaning": "椅子" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "chalk",
+    "valid": true,
+    "phonetic": "/tʃɔːk/",
+    "definition": "粉笔；白垩",
+    "definition_en": "a soft white stone used for writing",
+    "segments": [
+      { "text": "chalk", "type": "root", "phon": "tʃɔːk", "meaning": "粉笔" }
+    ]
+  },
+  {
+    "word": "change",
+    "valid": true,
+    "phonetic": "/tʃeɪndʒ/",
+    "definition": "改变；零钱",
+    "definition_en": "to make or become different",
+    "segments": [
+      { "text": "change", "type": "root", "phon": "tʃeɪndʒ", "meaning": "改变" }
+    ]
+  },
+  {
+    "word": "changes",
+    "valid": true,
+    "phonetic": "/ˈtʃeɪndʒɪz/",
+    "definition": "改变（change的复数/第三人称单数）",
+    "definition_en": "plural or third person singular of change",
+    "segments": [
+      { "text": "change", "type": "root", "phon": "tʃeɪndʒ", "meaning": "改变" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "charge",
+    "valid": true,
+    "phonetic": "/tʃɑːdʒ/",
+    "definition": "收费；负责；充电",
+    "definition_en": "to demand payment or to load with energy",
+    "segments": [
+      { "text": "charge", "type": "root", "phon": "tʃɑːdʒ", "meaning": "收费；负责" }
+    ]
+  },
+  {
+    "word": "cheap",
+    "valid": true,
+    "phonetic": "/tʃiːp/",
+    "definition": "便宜的",
+    "definition_en": "low in price",
+    "segments": [
+      { "text": "cheap", "type": "root", "phon": "tʃiːp", "meaning": "便宜的" }
+    ]
+  },
+  {
+    "word": "cheaper",
+    "valid": true,
+    "phonetic": "/ˈtʃiːpə/",
+    "definition": "更便宜的（cheap的比较级）",
+    "definition_en": "comparative of cheap",
+    "segments": [
+      { "text": "cheap", "type": "root", "phon": "tʃiːp", "meaning": "便宜的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级后缀" }
+    ]
+  },
+  {
+    "word": "check",
+    "valid": true,
+    "phonetic": "/tʃek/",
+    "definition": "检查；核对",
+    "definition_en": "to examine or verify",
+    "segments": [
+      { "text": "check", "type": "root", "phon": "tʃek", "meaning": "检查" }
+    ]
+  },
+  {
+    "word": "cheer",
+    "valid": true,
+    "phonetic": "/tʃɪə/",
+    "definition": "欢呼；振奋",
+    "definition_en": "to shout in joy or encouragement",
+    "segments": [
+      { "text": "cheer", "type": "root", "phon": "tʃɪə", "meaning": "欢呼" }
+    ]
+  },
+  {
+    "word": "cheese",
+    "valid": true,
+    "phonetic": "/tʃiːz/",
+    "definition": "奶酪",
+    "definition_en": "a food made from milk",
+    "segments": [
+      { "text": "cheese", "type": "root", "phon": "tʃiːz", "meaning": "奶酪" }
+    ]
+  },
+  {
+    "word": "chemist",
+    "valid": true,
+    "phonetic": "/ˈkemɪst/",
+    "definition": "药剂师；化学家",
+    "definition_en": "a pharmacist or a scientist of chemistry",
+    "segments": [
+      { "text": "chem", "type": "root", "phon": "kem", "meaning": "化学" },
+      { "text": "ist", "type": "suffix", "phon": "ɪst", "meaning": "从事……的人（名词后缀）" }
+    ]
+  },
+  {
+    "word": "chicken",
+    "valid": true,
+    "phonetic": "/ˈtʃɪkɪn/",
+    "definition": "鸡；鸡肉",
+    "definition_en": "a domestic fowl or its meat",
+    "segments": [
+      { "text": "chicken", "type": "root", "phon": "ˈtʃɪkɪn", "meaning": "鸡" }
+    ]
+  },
+  {
+    "word": "child",
+    "valid": true,
+    "phonetic": "/tʃaɪld/",
+    "definition": "孩子",
+    "definition_en": "a young human being",
+    "segments": [
+      { "text": "child", "type": "root", "phon": "tʃaɪld", "meaning": "孩子" }
+    ]
+  },
+  {
+    "word": "children",
+    "valid": true,
+    "phonetic": "/ˈtʃɪldrən/",
+    "definition": "孩子们（child的复数）",
+    "definition_en": "plural of child",
+    "segments": [
+      { "text": "child", "type": "root", "phon": "tʃɪld", "meaning": "孩子" },
+      { "text": "ren", "type": "suffix", "phon": "rən", "meaning": "复数后缀（不规则）" }
+    ]
+  }
+]

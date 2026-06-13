@@ -1,0 +1,351 @@
+[
+  {
+    "word": "thousandth",
+    "valid": true,
+    "phonetic": "/ˈθaʊzəntθ/",
+    "definition": "第一千；千分之一",
+    "definition_en": "ordinal of one thousand; one part in a thousand",
+    "segments": [
+      { "text": "thousand", "type": "root", "phon": "ˈθaʊzənd", "meaning": "一千" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "序数词后缀" }
+    ]
+  },
+  {
+    "word": "threatens",
+    "valid": true,
+    "phonetic": "/ˈθretənz/",
+    "definition": "威胁；恐吓",
+    "definition_en": "intends to harm or endanger",
+    "segments": [
+      { "text": "threaten", "type": "root", "phon": "ˈθretən", "meaning": "威胁" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "thrifty",
+    "valid": true,
+    "phonetic": "/ˈθrɪfti/",
+    "definition": "节俭的；节约的",
+    "definition_en": "careful with money; frugal",
+    "segments": [
+      { "text": "thrift", "type": "root", "phon": "ˈθrɪft", "meaning": "节俭" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀，具有…性质" }
+    ]
+  },
+  {
+    "word": "thrive",
+    "valid": true,
+    "phonetic": "/θraɪv/",
+    "definition": "兴旺；茁壮成长",
+    "definition_en": "to grow or develop well; flourish",
+    "segments": [
+      { "text": "thrive", "type": "root", "phon": "θraɪv", "meaning": "兴旺，繁荣" }
+    ]
+  },
+  {
+    "word": "throng",
+    "valid": true,
+    "phonetic": "/θrɒŋ/",
+    "definition": "人群；蜂拥",
+    "definition_en": "a large crowd; to crowd together",
+    "segments": [
+      { "text": "throng", "type": "root", "phon": "θrɒŋ", "meaning": "人群，蜂拥" }
+    ]
+  },
+  {
+    "word": "thronged",
+    "valid": true,
+    "phonetic": "/θrɒŋd/",
+    "definition": "挤满；蜂拥而至",
+    "definition_en": "crowded; filled with a crowd",
+    "segments": [
+      { "text": "throng", "type": "root", "phon": "θrɒŋ", "meaning": "人群，蜂拥" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "throughout",
+    "valid": true,
+    "phonetic": "/θruːˈaʊt/",
+    "definition": "遍及；自始至终",
+    "definition_en": "in every part; during the whole period",
+    "segments": [
+      { "text": "through", "type": "root", "phon": "θruː", "meaning": "穿过，贯穿" },
+      { "text": "out", "type": "root", "phon": "aʊt", "meaning": "出，向外" }
+    ]
+  },
+  {
+    "word": "thrust",
+    "valid": true,
+    "phonetic": "/θrʌst/",
+    "definition": "猛推；刺；推力",
+    "definition_en": "to push forcibly; a forceful push",
+    "segments": [
+      { "text": "thrust", "type": "root", "phon": "θrʌst", "meaning": "猛推，刺" }
+    ]
+  },
+  {
+    "word": "thundered",
+    "valid": true,
+    "phonetic": "/ˈθʌndəd/",
+    "definition": "打雷；轰鸣",
+    "definition_en": "made a loud thunderous noise",
+    "segments": [
+      { "text": "thunder", "type": "root", "phon": "ˈθʌndə", "meaning": "雷，打雷" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "thundering",
+    "valid": true,
+    "phonetic": "/ˈθʌndərɪŋ/",
+    "definition": "雷鸣般的；轰隆作响的",
+    "definition_en": "making a loud thunderous noise",
+    "segments": [
+      { "text": "thunder", "type": "root", "phon": "ˈθʌndər", "meaning": "雷，打雷" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "thunderstorms",
+    "valid": true,
+    "phonetic": "/ˈθʌndəstɔːmz/",
+    "definition": "雷暴；雷雨",
+    "definition_en": "storms with thunder and lightning",
+    "segments": [
+      { "text": "thunder", "type": "root", "phon": "ˈθʌndə", "meaning": "雷" },
+      { "text": "storm", "type": "root", "phon": "stɔːm", "meaning": "暴风雨" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "thus",
+    "valid": true,
+    "phonetic": "/ðʌs/",
+    "definition": "因此；这样",
+    "definition_en": "as a result; in this way",
+    "segments": [
+      { "text": "thus", "type": "root", "phon": "ðʌs", "meaning": "因此，这样" }
+    ]
+  },
+  {
+    "word": "ticklish",
+    "valid": true,
+    "phonetic": "/ˈtɪklɪʃ/",
+    "definition": "怕痒的；棘手的",
+    "definition_en": "sensitive to tickling; tricky",
+    "segments": [
+      { "text": "tickl", "type": "root", "phon": "ˈtɪkl", "meaning": "胳肢，使发痒" },
+      { "text": "ish", "type": "suffix", "phon": "ɪʃ", "meaning": "形容词后缀，有…性质的" }
+    ]
+  },
+  {
+    "word": "tide",
+    "valid": true,
+    "phonetic": "/taɪd/",
+    "definition": "潮汐；潮流",
+    "definition_en": "the rise and fall of the sea",
+    "segments": [
+      { "text": "tide", "type": "root", "phon": "taɪd", "meaning": "潮汐" }
+    ]
+  },
+  {
+    "word": "tightening",
+    "valid": true,
+    "phonetic": "/ˈtaɪtənɪŋ/",
+    "definition": "收紧；变紧",
+    "definition_en": "making or becoming tight",
+    "segments": [
+      { "text": "tight", "type": "root", "phon": "taɪt", "meaning": "紧的" },
+      { "text": "en", "type": "suffix", "phon": "ən", "meaning": "动词后缀，使…" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "tighter",
+    "valid": true,
+    "phonetic": "/ˈtaɪtə/",
+    "definition": "更紧的",
+    "definition_en": "more tight",
+    "segments": [
+      { "text": "tight", "type": "root", "phon": "taɪt", "meaning": "紧的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级" }
+    ]
+  },
+  {
+    "word": "tightrope",
+    "valid": true,
+    "phonetic": "/ˈtaɪtrəʊp/",
+    "definition": "绷紧的钢丝绳",
+    "definition_en": "a tightly stretched rope for acrobatics",
+    "segments": [
+      { "text": "tight", "type": "root", "phon": "taɪt", "meaning": "紧的" },
+      { "text": "rope", "type": "root", "phon": "rəʊp", "meaning": "绳子" }
+    ]
+  },
+  {
+    "word": "tim",
+    "valid": false,
+    "reason": "proper noun / personal name (Tim)"
+  },
+  {
+    "word": "timber",
+    "valid": true,
+    "phonetic": "/ˈtɪmbə/",
+    "definition": "木材；木料",
+    "definition_en": "wood prepared for building",
+    "segments": [
+      { "text": "timber", "type": "root", "phon": "ˈtɪmbə", "meaning": "木材" }
+    ]
+  },
+  {
+    "word": "timetable",
+    "valid": true,
+    "phonetic": "/ˈtaɪmteɪbl/",
+    "definition": "时间表；时刻表",
+    "definition_en": "a schedule of times",
+    "segments": [
+      { "text": "time", "type": "root", "phon": "taɪm", "meaning": "时间" },
+      { "text": "table", "type": "root", "phon": "teɪbl", "meaning": "表格" }
+    ]
+  },
+  {
+    "word": "timetables",
+    "valid": true,
+    "phonetic": "/ˈtaɪmteɪblz/",
+    "definition": "时间表；时刻表（复数）",
+    "definition_en": "schedules of times",
+    "segments": [
+      { "text": "time", "type": "root", "phon": "taɪm", "meaning": "时间" },
+      { "text": "table", "type": "root", "phon": "teɪbl", "meaning": "表格" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "timing",
+    "valid": true,
+    "phonetic": "/ˈtaɪmɪŋ/",
+    "definition": "时间安排；时机选择",
+    "definition_en": "the choice or arrangement of a time",
+    "segments": [
+      { "text": "tim", "type": "root", "phon": "taɪm", "meaning": "时间" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词" }
+    ]
+  },
+  {
+    "word": "tinted",
+    "valid": true,
+    "phonetic": "/ˈtɪntɪd/",
+    "definition": "染色的；着淡色的",
+    "definition_en": "slightly coloured",
+    "segments": [
+      { "text": "tint", "type": "root", "phon": "tɪnt", "meaning": "淡色，色调" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "tires",
+    "valid": true,
+    "phonetic": "/ˈtaɪəz/",
+    "definition": "使疲倦；轮胎（复数）",
+    "definition_en": "makes weary; tyres",
+    "segments": [
+      { "text": "tire", "type": "root", "phon": "ˈtaɪə", "meaning": "使疲倦；轮胎" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数/复数" }
+    ]
+  },
+  {
+    "word": "tiring",
+    "valid": true,
+    "phonetic": "/ˈtaɪərɪŋ/",
+    "definition": "令人疲倦的",
+    "definition_en": "causing weariness",
+    "segments": [
+      { "text": "tir", "type": "root", "phon": "ˈtaɪər", "meaning": "使疲倦" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "tissues",
+    "valid": true,
+    "phonetic": "/ˈtɪʃuːz/",
+    "definition": "组织；纸巾（复数）",
+    "definition_en": "body tissues; paper tissues",
+    "segments": [
+      { "text": "tissue", "type": "root", "phon": "ˈtɪʃuː", "meaning": "组织；薄纸" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "tivoli",
+    "valid": false,
+    "reason": "proper noun / place name (Tivoli)"
+  },
+  {
+    "word": "toiled",
+    "valid": true,
+    "phonetic": "/tɔɪld/",
+    "definition": "辛劳；苦干",
+    "definition_en": "worked hard; laboured",
+    "segments": [
+      { "text": "toil", "type": "root", "phon": "tɔɪl", "meaning": "辛劳，苦干" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "tolerable",
+    "valid": true,
+    "phonetic": "/ˈtɒlərəbl/",
+    "definition": "可忍受的；尚可的",
+    "definition_en": "able to be endured; fairly good",
+    "segments": [
+      { "text": "toler", "type": "root", "phon": "ˈtɒlər", "meaning": "忍受（拉丁词根 tolerare）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "形容词后缀，可…的" }
+    ]
+  },
+  {
+    "word": "tolerance",
+    "valid": true,
+    "phonetic": "/ˈtɒlərəns/",
+    "definition": "宽容；忍耐力",
+    "definition_en": "willingness to accept; capacity to endure",
+    "segments": [
+      { "text": "toler", "type": "root", "phon": "ˈtɒlər", "meaning": "忍受" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀，表状态/性质" }
+    ]
+  },
+  {
+    "word": "tolerant",
+    "valid": true,
+    "phonetic": "/ˈtɒlərənt/",
+    "definition": "宽容的；容忍的",
+    "definition_en": "willing to accept others' views or behaviour",
+    "segments": [
+      { "text": "toler", "type": "root", "phon": "ˈtɒlər", "meaning": "忍受" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀，具有…的" }
+    ]
+  },
+  {
+    "word": "tolerate",
+    "valid": true,
+    "phonetic": "/ˈtɒləreɪt/",
+    "definition": "容忍；忍受",
+    "definition_en": "to allow or endure",
+    "segments": [
+      { "text": "toler", "type": "root", "phon": "ˈtɒlər", "meaning": "忍受" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "tolerated",
+    "valid": true,
+    "phonetic": "/ˈtɒləreɪtɪd/",
+    "definition": "容忍；忍受（过去式）",
+    "definition_en": "allowed or endured",
+    "segments": [
+      { "text": "toler", "type": "root", "phon": "ˈtɒlər", "meaning": "忍受" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

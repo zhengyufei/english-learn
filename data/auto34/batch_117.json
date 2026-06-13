@@ -1,0 +1,363 @@
+[
+  {
+    "word": "weaknesses",
+    "valid": true,
+    "phonetic": "/ˈwiːknəsɪz/",
+    "definition": "弱点；缺点（复数）",
+    "definition_en": "points of being weak; flaws (plural)",
+    "segments": [
+      { "text": "weak", "type": "root", "phon": "wiːk", "meaning": "弱的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀，表性质状态" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "wealthy",
+    "valid": true,
+    "phonetic": "/ˈwelθi/",
+    "definition": "富有的",
+    "definition_en": "having a lot of money; rich",
+    "segments": [
+      { "text": "wealth", "type": "root", "phon": "welθ", "meaning": "财富" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "形容词后缀，多……的" }
+    ]
+  },
+  {
+    "word": "weapon",
+    "valid": true,
+    "phonetic": "/ˈwepən/",
+    "definition": "武器",
+    "definition_en": "a thing used for fighting or attack",
+    "segments": [
+      { "text": "weapon", "type": "root", "phon": "ˈwepən", "meaning": "武器" }
+    ]
+  },
+  {
+    "word": "weapons",
+    "valid": true,
+    "phonetic": "/ˈwepənz/",
+    "definition": "武器（复数）",
+    "definition_en": "things used for fighting (plural)",
+    "segments": [
+      { "text": "weapon", "type": "root", "phon": "ˈwepən", "meaning": "武器" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "weariness",
+    "valid": true,
+    "phonetic": "/ˈwɪərinəs/",
+    "definition": "疲倦；厌倦",
+    "definition_en": "the state of being tired",
+    "segments": [
+      { "text": "weari", "type": "root", "phon": "ˈwɪəri", "meaning": "疲倦的（weary 变体）" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀，表性质状态" }
+    ]
+  },
+  {
+    "word": "weekends",
+    "valid": true,
+    "phonetic": "/ˌwiːkˈendz/",
+    "definition": "周末（复数）",
+    "definition_en": "Saturday and Sunday (plural)",
+    "segments": [
+      { "text": "week", "type": "root", "phon": "wiːk", "meaning": "星期；周" },
+      { "text": "end", "type": "root", "phon": "end", "meaning": "末尾；结束" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "weekly",
+    "valid": true,
+    "phonetic": "/ˈwiːkli/",
+    "definition": "每周的；每周地",
+    "definition_en": "happening once a week",
+    "segments": [
+      { "text": "week", "type": "root", "phon": "wiːk", "meaning": "星期；周" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地/……的" }
+    ]
+  },
+  {
+    "word": "weighing",
+    "valid": true,
+    "phonetic": "/ˈweɪɪŋ/",
+    "definition": "称重；权衡（现在分词）",
+    "definition_en": "measuring weight; considering",
+    "segments": [
+      { "text": "weigh", "type": "root", "phon": "weɪ", "meaning": "称重；权衡" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "weighting",
+    "valid": true,
+    "phonetic": "/ˈweɪtɪŋ/",
+    "definition": "加权；权重",
+    "definition_en": "a value or factor assigned by importance",
+    "segments": [
+      { "text": "weight", "type": "root", "phon": "weɪt", "meaning": "重量；权重" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词后缀" }
+    ]
+  },
+  {
+    "word": "weird",
+    "valid": true,
+    "phonetic": "/wɪəd/",
+    "definition": "奇怪的；怪异的",
+    "definition_en": "strange; uncanny",
+    "segments": [
+      { "text": "weird", "type": "root", "phon": "wɪəd", "meaning": "奇怪的" }
+    ]
+  },
+  {
+    "word": "wells",
+    "valid": true,
+    "phonetic": "/welz/",
+    "definition": "井（复数）",
+    "definition_en": "holes dug for water (plural)",
+    "segments": [
+      { "text": "well", "type": "root", "phon": "wel", "meaning": "井" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "whatever",
+    "valid": true,
+    "phonetic": "/wɒtˈevə/",
+    "definition": "无论什么；任何……",
+    "definition_en": "anything or everything that",
+    "segments": [
+      { "text": "what", "type": "root", "phon": "wɒt", "meaning": "什么" },
+      { "text": "ever", "type": "suffix", "phon": "ˈevə", "meaning": "无论；究竟（强调）" }
+    ]
+  },
+  {
+    "word": "wheelbarrow",
+    "valid": true,
+    "phonetic": "/ˈwiːlbærəʊ/",
+    "definition": "独轮手推车",
+    "definition_en": "a small one-wheeled cart pushed by hand",
+    "segments": [
+      { "text": "wheel", "type": "root", "phon": "wiːl", "meaning": "轮子" },
+      { "text": "barrow", "type": "root", "phon": "ˈbærəʊ", "meaning": "手推车" }
+    ]
+  },
+  {
+    "word": "wheeled",
+    "valid": true,
+    "phonetic": "/wiːld/",
+    "definition": "有轮的；推（过去式）",
+    "definition_en": "having wheels; pushed on wheels",
+    "segments": [
+      { "text": "wheel", "type": "root", "phon": "wiːl", "meaning": "轮子" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/形容词后缀" }
+    ]
+  },
+  {
+    "word": "whereabouts",
+    "valid": true,
+    "phonetic": "/ˈweərəbaʊts/",
+    "definition": "下落；行踪；在何处",
+    "definition_en": "the place where someone or something is",
+    "segments": [
+      { "text": "where", "type": "root", "phon": "weə", "meaning": "在哪里" },
+      { "text": "abouts", "type": "suffix", "phon": "rəbaʊts", "meaning": "大约位置（about+s）" }
+    ]
+  },
+  {
+    "word": "wherever",
+    "valid": true,
+    "phonetic": "/weərˈevə/",
+    "definition": "无论在哪里",
+    "definition_en": "in or to whatever place",
+    "segments": [
+      { "text": "where", "type": "root", "phon": "weə", "meaning": "在哪里" },
+      { "text": "ever", "type": "suffix", "phon": "ˈrevə", "meaning": "无论；究竟（强调）" }
+    ]
+  },
+  {
+    "word": "whimsical",
+    "valid": true,
+    "phonetic": "/ˈwɪmzɪkl/",
+    "definition": "异想天开的；古怪的",
+    "definition_en": "playfully odd or fanciful",
+    "segments": [
+      { "text": "whimsi", "type": "root", "phon": "ˈwɪmzɪ", "meaning": "奇想（whimsy 变体）" },
+      { "text": "c", "type": "connector", "phon": "k", "meaning": "连接辅音" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，……的" }
+    ]
+  },
+  {
+    "word": "whine",
+    "valid": true,
+    "phonetic": "/waɪn/",
+    "definition": "哀鸣；抱怨",
+    "definition_en": "to make a long high complaining sound",
+    "segments": [
+      { "text": "whine", "type": "root", "phon": "waɪn", "meaning": "哀鸣；抱怨" }
+    ]
+  },
+  {
+    "word": "whining",
+    "valid": true,
+    "phonetic": "/ˈwaɪnɪŋ/",
+    "definition": "哀鸣；抱怨（现在分词）",
+    "definition_en": "complaining in a high whining way",
+    "segments": [
+      { "text": "whin", "type": "root", "phon": "waɪn", "meaning": "哀鸣；抱怨（whine 去 e）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "whiter",
+    "valid": true,
+    "phonetic": "/ˈwaɪtə/",
+    "definition": "更白的",
+    "definition_en": "more white",
+    "segments": [
+      { "text": "whit", "type": "root", "phon": "waɪt", "meaning": "白的（white 去 e）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级后缀，更……" }
+    ]
+  },
+  {
+    "word": "whoever",
+    "valid": true,
+    "phonetic": "/huːˈevə/",
+    "definition": "无论谁；任何人",
+    "definition_en": "any person who; no matter who",
+    "segments": [
+      { "text": "who", "type": "root", "phon": "huː", "meaning": "谁" },
+      { "text": "ever", "type": "suffix", "phon": "ˈevə", "meaning": "无论；究竟（强调）" }
+    ]
+  },
+  {
+    "word": "wholly",
+    "valid": true,
+    "phonetic": "/ˈhəʊlli/",
+    "definition": "完全地；全部地",
+    "definition_en": "completely; entirely",
+    "segments": [
+      { "text": "whol", "type": "root", "phon": "həʊl", "meaning": "整个的（whole 去 e）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "wickedly",
+    "valid": true,
+    "phonetic": "/ˈwɪkɪdli/",
+    "definition": "邪恶地；淘气地",
+    "definition_en": "in an evil or mischievous way",
+    "segments": [
+      { "text": "wicked", "type": "root", "phon": "ˈwɪkɪd", "meaning": "邪恶的；淘气的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "widely",
+    "valid": true,
+    "phonetic": "/ˈwaɪdli/",
+    "definition": "广泛地",
+    "definition_en": "over a wide area; greatly",
+    "segments": [
+      { "text": "wide", "type": "root", "phon": "waɪd", "meaning": "宽的；广的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "wider",
+    "valid": true,
+    "phonetic": "/ˈwaɪdə/",
+    "definition": "更宽的；更广的",
+    "definition_en": "more wide",
+    "segments": [
+      { "text": "wid", "type": "root", "phon": "waɪd", "meaning": "宽的（wide 去 e）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级后缀，更……" }
+    ]
+  },
+  {
+    "word": "widespread",
+    "valid": true,
+    "phonetic": "/ˌwaɪdˈspred/",
+    "definition": "广泛的；普遍的",
+    "definition_en": "spread over a large area; common",
+    "segments": [
+      { "text": "wide", "type": "root", "phon": "waɪd", "meaning": "宽的；广的" },
+      { "text": "spread", "type": "root", "phon": "spred", "meaning": "传播；散布" }
+    ]
+  },
+  {
+    "word": "wield",
+    "valid": true,
+    "phonetic": "/wiːld/",
+    "definition": "挥舞；运用（权力）",
+    "definition_en": "to hold and use; to exercise power",
+    "segments": [
+      { "text": "wield", "type": "root", "phon": "wiːld", "meaning": "挥舞；运用" }
+    ]
+  },
+  {
+    "word": "wild",
+    "valid": true,
+    "phonetic": "/waɪld/",
+    "definition": "野生的；狂野的",
+    "definition_en": "living in nature; uncontrolled",
+    "segments": [
+      { "text": "wild", "type": "root", "phon": "waɪld", "meaning": "野生的；狂野的" }
+    ]
+  },
+  {
+    "word": "wilderness",
+    "valid": true,
+    "phonetic": "/ˈwɪldənəs/",
+    "definition": "荒野；荒原",
+    "definition_en": "a wild uncultivated region",
+    "segments": [
+      { "text": "wilder", "type": "root", "phon": "ˈwɪldə", "meaning": "荒野的（古英语 wild deor 之源）" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀，表状态/地域" }
+    ]
+  },
+  {
+    "word": "wildest",
+    "valid": true,
+    "phonetic": "/ˈwaɪldɪst/",
+    "definition": "最野的；最狂野的",
+    "definition_en": "most wild",
+    "segments": [
+      { "text": "wild", "type": "root", "phon": "waɪld", "meaning": "野生的；狂野的" },
+      { "text": "est", "type": "suffix", "phon": "ɪst", "meaning": "最高级后缀，最……" }
+    ]
+  },
+  {
+    "word": "wildly",
+    "valid": true,
+    "phonetic": "/ˈwaɪldli/",
+    "definition": "狂野地；极其",
+    "definition_en": "in an uncontrolled way; extremely",
+    "segments": [
+      { "text": "wild", "type": "root", "phon": "waɪld", "meaning": "野生的；狂野的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "willingly",
+    "valid": true,
+    "phonetic": "/ˈwɪlɪŋli/",
+    "definition": "乐意地；自愿地",
+    "definition_en": "readily; without reluctance",
+    "segments": [
+      { "text": "will", "type": "root", "phon": "wɪl", "meaning": "意愿；愿意" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀（现在分词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词后缀）" }
+    ]
+  },
+  {
+    "word": "winch",
+    "valid": true,
+    "phonetic": "/wɪntʃ/",
+    "definition": "绞车；卷扬机",
+    "definition_en": "a machine for hauling with a rope or chain",
+    "segments": [
+      { "text": "winch", "type": "root", "phon": "wɪntʃ", "meaning": "绞车" }
+    ]
+  }
+]

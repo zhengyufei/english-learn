@@ -1,0 +1,402 @@
+[
+  {
+    "word": "imprisonment",
+    "valid": true,
+    "phonetic": "/ɪmˈprɪznmənt/",
+    "definition": "监禁，关押",
+    "definition_en": "the state of being put in prison",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "进入，使" },
+      { "text": "prison", "type": "root", "phon": "ˈprɪzn", "meaning": "监狱" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "improve",
+    "valid": true,
+    "phonetic": "/ɪmˈpruːv/",
+    "definition": "改善，提高",
+    "definition_en": "to make or become better",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内，使" },
+      { "text": "prove", "type": "root", "phon": "pruːv", "meaning": "源自旧法语prou，意为益处" }
+    ]
+  },
+  {
+    "word": "improved",
+    "valid": true,
+    "phonetic": "/ɪmˈpruːvd/",
+    "definition": "改善了的，提高了的",
+    "definition_en": "made better",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内，使" },
+      { "text": "prov", "type": "root", "phon": "pruːv", "meaning": "源自旧法语prou，意为益处" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "improvement",
+    "valid": true,
+    "phonetic": "/ɪmˈpruːvmənt/",
+    "definition": "改进，改善",
+    "definition_en": "the act of making something better",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内，使" },
+      { "text": "prove", "type": "root", "phon": "pruːv", "meaning": "源自旧法语prou，意为益处" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表结果" }
+    ]
+  },
+  {
+    "word": "improvised",
+    "valid": true,
+    "phonetic": "/ˈɪmprəvaɪzd/",
+    "definition": "即兴的，临时凑合的",
+    "definition_en": "created or done without preparation",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "不，非" },
+      { "text": "provis", "type": "root", "phon": "ˈprəvaɪz", "meaning": "预见，准备（pro+vis看）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "形容词/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "impulse",
+    "valid": true,
+    "phonetic": "/ˈɪmpʌls/",
+    "definition": "冲动；推动力",
+    "definition_en": "a sudden urge or driving force",
+    "segments": [
+      { "text": "im", "type": "prefix", "phon": "ɪm", "meaning": "向内，朝向" },
+      { "text": "pulse", "type": "root", "phon": "pʌls", "meaning": "推，驱动（puls）" }
+    ]
+  },
+  {
+    "word": "inability",
+    "valid": true,
+    "phonetic": "/ˌɪnəˈbɪləti/",
+    "definition": "无能，无力",
+    "definition_en": "the lack of ability to do something",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，无" },
+      { "text": "abil", "type": "root", "phon": "əˈbɪl", "meaning": "能够（abil）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀，表性质" }
+    ]
+  },
+  {
+    "word": "inaccessible",
+    "valid": true,
+    "phonetic": "/ˌɪnəkˈsesəbl/",
+    "definition": "难以接近的，无法到达的",
+    "definition_en": "unable to be reached or entered",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "ac", "type": "prefix", "phon": "ək", "meaning": "向，朝（ad-同化）" },
+      { "text": "cess", "type": "root", "phon": "ses", "meaning": "走，接近（cess）" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "inactivity",
+    "valid": true,
+    "phonetic": "/ˌɪnækˈtɪvəti/",
+    "definition": "不活动，无所事事",
+    "definition_en": "the state of being inactive",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "act", "type": "root", "phon": "ækt", "meaning": "行动，做（act）" },
+      { "text": "iv", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀（-ive）" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "inadequate",
+    "valid": true,
+    "phonetic": "/ɪnˈædɪkwət/",
+    "definition": "不充分的，不足的",
+    "definition_en": "not enough or not good enough",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "向，朝" },
+      { "text": "equ", "type": "root", "phon": "ɪk", "meaning": "相等，相当（equ）" },
+      { "text": "ate", "type": "suffix", "phon": "wət", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "incessantly",
+    "valid": true,
+    "phonetic": "/ɪnˈsesntli/",
+    "definition": "不停地，持续不断地",
+    "definition_en": "without stopping; continuously",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "cess", "type": "root", "phon": "ses", "meaning": "走，停止（cess）" },
+      { "text": "ant", "type": "suffix", "phon": "nt", "meaning": "形容词后缀，表性质" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "incident",
+    "valid": true,
+    "phonetic": "/ˈɪnsɪdənt/",
+    "definition": "事件，事故",
+    "definition_en": "an event, especially an unusual one",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在…上，向" },
+      { "text": "cid", "type": "root", "phon": "sɪd", "meaning": "落下，发生（cid/cad）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "incidentally",
+    "valid": true,
+    "phonetic": "/ˌɪnsɪˈdentli/",
+    "definition": "顺便提一句，附带地",
+    "definition_en": "by the way; as a minor point",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在…上，向" },
+      { "text": "cid", "type": "root", "phon": "sɪd", "meaning": "落下，发生（cid/cad）" },
+      { "text": "ent", "type": "suffix", "phon": "ent", "meaning": "形容词/名词后缀" },
+      { "text": "al", "type": "suffix", "phon": "əl", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "i", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "inclement",
+    "valid": true,
+    "phonetic": "/ɪnˈklemənt/",
+    "definition": "（天气）恶劣的，严酷的",
+    "definition_en": "(of weather) unpleasantly cold or stormy",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "clement", "type": "root", "phon": "ˈklemənt", "meaning": "温和的，仁慈的" }
+    ]
+  },
+  {
+    "word": "inclination",
+    "valid": true,
+    "phonetic": "/ˌɪnklɪˈneɪʃn/",
+    "definition": "倾向，意向；倾斜",
+    "definition_en": "a tendency or leaning; a slope",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向，朝" },
+      { "text": "clin", "type": "root", "phon": "klɪ", "meaning": "倾斜，弯（clin）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈneɪʃn", "meaning": "名词后缀，表动作/状态" }
+    ]
+  },
+  {
+    "word": "inclined",
+    "valid": true,
+    "phonetic": "/ɪnˈklaɪnd/",
+    "definition": "倾向于…的；倾斜的",
+    "definition_en": "having a tendency; sloping",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向，朝" },
+      { "text": "clin", "type": "root", "phon": "klaɪn", "meaning": "倾斜，弯（clin）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "形容词/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "including",
+    "valid": true,
+    "phonetic": "/ɪnˈkluːdɪŋ/",
+    "definition": "包括，包含",
+    "definition_en": "containing as part of a whole",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内" },
+      { "text": "clud", "type": "root", "phon": "kluːd", "meaning": "关闭，封闭（clud）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "incoming",
+    "valid": true,
+    "phonetic": "/ˈɪnkʌmɪŋ/",
+    "definition": "进来的，即将到来的",
+    "definition_en": "coming in or arriving",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内，进来" },
+      { "text": "com", "type": "root", "phon": "kʌm", "meaning": "来（come）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词后缀" }
+    ]
+  },
+  {
+    "word": "incompetent",
+    "valid": true,
+    "phonetic": "/ɪnˈkɒmpɪtənt/",
+    "definition": "无能的，不胜任的",
+    "definition_en": "not having the skill to do something",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "com", "type": "prefix", "phon": "ˈkɒm", "meaning": "共同，一起" },
+      { "text": "pet", "type": "root", "phon": "pɪt", "meaning": "追求，争取（pet）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "incomprehensible",
+    "valid": true,
+    "phonetic": "/ɪnˌkɒmprɪˈhensəbl/",
+    "definition": "无法理解的，费解的",
+    "definition_en": "impossible to understand",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "com", "type": "prefix", "phon": "ˌkɒm", "meaning": "共同，完全" },
+      { "text": "prehens", "type": "root", "phon": "prɪˈhens", "meaning": "抓住，把握（prehend）" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "inconceivable",
+    "valid": true,
+    "phonetic": "/ˌɪnkənˈsiːvəbl/",
+    "definition": "难以想象的，不可思议的",
+    "definition_en": "impossible to imagine or believe",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "完全，一起" },
+      { "text": "ceiv", "type": "root", "phon": "ˈsiːv", "meaning": "拿取，构想（cept/ceiv）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  },
+  {
+    "word": "inconsiderate",
+    "valid": true,
+    "phonetic": "/ˌɪnkənˈsɪdərət/",
+    "definition": "不体谅人的，欠考虑的",
+    "definition_en": "not thinking about others' feelings",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "完全，加强" },
+      { "text": "sider", "type": "root", "phon": "ˈsɪdər", "meaning": "观察，思考（sider，源自星辰）" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "inconvenience",
+    "valid": true,
+    "phonetic": "/ˌɪnkənˈviːniəns/",
+    "definition": "不便，麻烦",
+    "definition_en": "trouble or difficulty",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "一起，共同" },
+      { "text": "ven", "type": "root", "phon": "ˈviːn", "meaning": "来（ven）" },
+      { "text": "ience", "type": "suffix", "phon": "iəns", "meaning": "名词后缀，表状态" }
+    ]
+  },
+  {
+    "word": "inconveniences",
+    "valid": true,
+    "phonetic": "/ˌɪnkənˈviːniənsɪz/",
+    "definition": "不便（复数）；给…带来不便",
+    "definition_en": "troubles; causes difficulty for",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "一起，共同" },
+      { "text": "ven", "type": "root", "phon": "ˈviːn", "meaning": "来（ven）" },
+      { "text": "ience", "type": "suffix", "phon": "iəns", "meaning": "名词后缀，表状态" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数/第三人称单数后缀" }
+    ]
+  },
+  {
+    "word": "incorrect",
+    "valid": true,
+    "phonetic": "/ˌɪnkəˈrekt/",
+    "definition": "不正确的，错误的",
+    "definition_en": "not correct; wrong",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "cor", "type": "prefix", "phon": "kə", "meaning": "完全（com-同化）" },
+      { "text": "rect", "type": "root", "phon": "ˈrekt", "meaning": "直，正（rect）" }
+    ]
+  },
+  {
+    "word": "increases",
+    "valid": true,
+    "phonetic": "/ɪnˈkriːsɪz/",
+    "definition": "增加，增长（第三人称单数/复数）",
+    "definition_en": "becomes or makes greater; instances of growth",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内，向上" },
+      { "text": "creas", "type": "root", "phon": "ˈkriːs", "meaning": "生长，增长（cresc/creas）" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数/复数后缀" }
+    ]
+  },
+  {
+    "word": "increasing",
+    "valid": true,
+    "phonetic": "/ɪnˈkriːsɪŋ/",
+    "definition": "增长的，不断增加的",
+    "definition_en": "becoming greater in amount",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内，向上" },
+      { "text": "creas", "type": "root", "phon": "ˈkriːs", "meaning": "生长，增长（cresc/creas）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "increasingly",
+    "valid": true,
+    "phonetic": "/ɪnˈkriːsɪŋli/",
+    "definition": "越来越多地，日益",
+    "definition_en": "more and more",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内，向上" },
+      { "text": "creas", "type": "root", "phon": "ˈkriːs", "meaning": "生长，增长（cresc/creas）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "incredulous",
+    "valid": true,
+    "phonetic": "/ɪnˈkredjələs/",
+    "definition": "怀疑的，不相信的",
+    "definition_en": "unwilling or unable to believe",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "cred", "type": "root", "phon": "ˈkred", "meaning": "相信（cred）" },
+      { "text": "ulous", "type": "suffix", "phon": "jələs", "meaning": "形容词后缀，表倾向" }
+    ]
+  },
+  {
+    "word": "incumbent",
+    "valid": true,
+    "phonetic": "/ɪnˈkʌmbənt/",
+    "definition": "现任者；义不容辞的",
+    "definition_en": "current holder of an office; obligatory",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在…上" },
+      { "text": "cumb", "type": "root", "phon": "ˈkʌmb", "meaning": "躺，倚（cumb）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "名词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "incur",
+    "valid": true,
+    "phonetic": "/ɪnˈkɜː/",
+    "definition": "招致，蒙受",
+    "definition_en": "to become subject to something unpleasant",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内，朝向" },
+      { "text": "cur", "type": "root", "phon": "ˈkɜː", "meaning": "跑（cur）" }
+    ]
+  },
+  {
+    "word": "ind",
+    "valid": false,
+    "reason": "OCR碎片，非完整单词"
+  },
+  {
+    "word": "indescribable",
+    "valid": true,
+    "phonetic": "/ˌɪndɪˈskraɪbəbl/",
+    "definition": "难以形容的，无法描述的",
+    "definition_en": "too great or extreme to be described",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不，非" },
+      { "text": "de", "type": "prefix", "phon": "dɪ", "meaning": "向下，记录" },
+      { "text": "scrib", "type": "root", "phon": "ˈskraɪb", "meaning": "写（scrib/script）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的" }
+    ]
+  }
+]

@@ -1,0 +1,399 @@
+[
+  {
+    "word": "inherited",
+    "valid": true,
+    "phonetic": "/ɪnˈherɪtɪd/",
+    "definition": "继承的；遗传的",
+    "definition_en": "received from a predecessor or ancestor",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入；使" },
+      { "text": "herit", "type": "root", "phon": "herɪt", "meaning": "继承（拉丁 heres 继承人）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "initial",
+    "valid": true,
+    "phonetic": "/ɪˈnɪʃl/",
+    "definition": "最初的；开头的",
+    "definition_en": "existing at the beginning; first",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪ", "meaning": "进入；向内" },
+      { "text": "it", "type": "root", "phon": "nɪ", "meaning": "走（拉丁 ire 去）" },
+      { "text": "ial", "type": "suffix", "phon": "ʃl", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "initiative",
+    "valid": true,
+    "phonetic": "/ɪˈnɪʃətɪv/",
+    "definition": "主动性；倡议；主动权",
+    "definition_en": "the ability to act independently; a first step",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪ", "meaning": "进入；开始" },
+      { "text": "iti", "type": "root", "phon": "nɪʃ", "meaning": "走；开始（拉丁 ire/initium）" },
+      { "text": "ative", "type": "suffix", "phon": "ətɪv", "meaning": "具有……性质的（名词/形容词后缀）" }
+    ]
+  },
+  {
+    "word": "inject",
+    "valid": true,
+    "phonetic": "/ɪnˈdʒekt/",
+    "definition": "注射；注入",
+    "definition_en": "to introduce a fluid by force; to add",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入；向内" },
+      { "text": "ject", "type": "root", "phon": "dʒekt", "meaning": "投掷（拉丁 jacere）" }
+    ]
+  },
+  {
+    "word": "injuries",
+    "valid": true,
+    "phonetic": "/ˈɪndʒəriz/",
+    "definition": "伤害；损伤（复数）",
+    "definition_en": "instances of physical harm (plural)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不；非" },
+      { "text": "jur", "type": "root", "phon": "dʒə", "meaning": "法律；公正（拉丁 jus）" },
+      { "text": "ies", "type": "suffix", "phon": "riz", "meaning": "复数（-y→-ies）" }
+    ]
+  },
+  {
+    "word": "injury",
+    "valid": true,
+    "phonetic": "/ˈɪndʒəri/",
+    "definition": "伤害；损伤",
+    "definition_en": "physical harm or damage",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不；非" },
+      { "text": "jur", "type": "root", "phon": "dʒə", "meaning": "法律；公正（拉丁 jus）" },
+      { "text": "y", "type": "suffix", "phon": "ri", "meaning": "名词后缀（状态）" }
+    ]
+  },
+  {
+    "word": "inner",
+    "valid": true,
+    "phonetic": "/ˈɪnə/",
+    "definition": "内部的；内心的",
+    "definition_en": "situated inside; interior",
+    "segments": [
+      { "text": "inn", "type": "root", "phon": "ɪn", "meaning": "在内（古英语 in）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级/方位后缀" }
+    ]
+  },
+  {
+    "word": "innocence",
+    "valid": true,
+    "phonetic": "/ˈɪnəsns/",
+    "definition": "清白；无辜；天真",
+    "definition_en": "the state of being innocent or guiltless",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪ", "meaning": "不；非" },
+      { "text": "noc", "type": "root", "phon": "nə", "meaning": "伤害（拉丁 nocere）" },
+      { "text": "ence", "type": "suffix", "phon": "sns", "meaning": "名词后缀（状态/性质）" }
+    ]
+  },
+  {
+    "word": "innocent",
+    "valid": true,
+    "phonetic": "/ˈɪnəsnt/",
+    "definition": "无辜的；清白的；天真的",
+    "definition_en": "not guilty; free from harm or evil",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪ", "meaning": "不；非" },
+      { "text": "noc", "type": "root", "phon": "nə", "meaning": "伤害（拉丁 nocere）" },
+      { "text": "ent", "type": "suffix", "phon": "snt", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "innovators",
+    "valid": true,
+    "phonetic": "/ˈɪnəveɪtəz/",
+    "definition": "创新者；革新者（复数）",
+    "definition_en": "people who introduce new ideas (plural)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪ", "meaning": "进入；使" },
+      { "text": "nov", "type": "root", "phon": "nə", "meaning": "新（拉丁 novus）" },
+      { "text": "at", "type": "connector", "phon": "veɪt", "meaning": "动词化连接成分" },
+      { "text": "or", "type": "suffix", "phon": "ə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "inns",
+    "valid": true,
+    "phonetic": "/ɪnz/",
+    "definition": "小旅馆；客栈（复数）",
+    "definition_en": "small hotels or pubs (plural)",
+    "segments": [
+      { "text": "inn", "type": "root", "phon": "ɪn", "meaning": "客栈；旅馆" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "innumerable",
+    "valid": true,
+    "phonetic": "/ɪˈnjuːmərəbl/",
+    "definition": "数不清的；无数的",
+    "definition_en": "too many to be counted",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪ", "meaning": "不；非" },
+      { "text": "numer", "type": "root", "phon": "njuːmər", "meaning": "数（拉丁 numerus）" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可……的" }
+    ]
+  },
+  {
+    "word": "inquiry",
+    "valid": true,
+    "phonetic": "/ɪnˈkwaɪəri/",
+    "definition": "询问；调查",
+    "definition_en": "an act of asking or investigating",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；加强" },
+      { "text": "quir", "type": "root", "phon": "kwaɪər", "meaning": "寻求（拉丁 quaerere）" },
+      { "text": "y", "type": "suffix", "phon": "i", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "inscribed",
+    "valid": true,
+    "phonetic": "/ɪnˈskraɪbd/",
+    "definition": "刻写的；题写的",
+    "definition_en": "written or carved on a surface",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在……上；向内" },
+      { "text": "scrib", "type": "root", "phon": "skraɪb", "meaning": "写（拉丁 scribere）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "insect",
+    "valid": true,
+    "phonetic": "/ˈɪnsekt/",
+    "definition": "昆虫",
+    "definition_en": "a small invertebrate animal with six legs",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入；向内" },
+      { "text": "sect", "type": "root", "phon": "sekt", "meaning": "切（拉丁 secare，身体分节）" }
+    ]
+  },
+  {
+    "word": "insects",
+    "valid": true,
+    "phonetic": "/ˈɪnsekts/",
+    "definition": "昆虫（复数）",
+    "definition_en": "small six-legged invertebrate animals (plural)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "进入；向内" },
+      { "text": "sect", "type": "root", "phon": "sekt", "meaning": "切（拉丁 secare，身体分节）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "insidious",
+    "valid": true,
+    "phonetic": "/ɪnˈsɪdiəs/",
+    "definition": "阴险的；潜伏的；暗中危害的",
+    "definition_en": "proceeding harmfully in a subtle, stealthy way",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；在……上" },
+      { "text": "sid", "type": "root", "phon": "sɪd", "meaning": "坐；潜伏（拉丁 sedere）" },
+      { "text": "ious", "type": "suffix", "phon": "iəs", "meaning": "充满……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "insignificant",
+    "valid": true,
+    "phonetic": "/ˌɪnsɪɡˈnɪfɪkənt/",
+    "definition": "微不足道的；无关紧要的",
+    "definition_en": "too small or unimportant to matter",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不；非" },
+      { "text": "sign", "type": "root", "phon": "sɪɡ", "meaning": "记号（拉丁 signum）" },
+      { "text": "ific", "type": "root", "phon": "nɪfɪk", "meaning": "做；使（拉丁 facere）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "insinuate",
+    "valid": true,
+    "phonetic": "/ɪnˈsɪnjueɪt/",
+    "definition": "暗示；含沙射影；巧妙地使进入",
+    "definition_en": "to suggest something unpleasant indirectly",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；进入" },
+      { "text": "sinu", "type": "root", "phon": "sɪnju", "meaning": "弯曲；凹处（拉丁 sinus）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "使……（动词后缀）" }
+    ]
+  },
+  {
+    "word": "insistence",
+    "valid": true,
+    "phonetic": "/ɪnˈsɪstəns/",
+    "definition": "坚持；坚决主张",
+    "definition_en": "the act of demanding something firmly",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在……上；加强" },
+      { "text": "sist", "type": "root", "phon": "sɪst", "meaning": "站立（拉丁 sistere）" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀（状态）" }
+    ]
+  },
+  {
+    "word": "insistent",
+    "valid": true,
+    "phonetic": "/ɪnˈsɪstənt/",
+    "definition": "坚持的；执意的",
+    "definition_en": "demanding something firmly and repeatedly",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在……上；加强" },
+      { "text": "sist", "type": "root", "phon": "sɪst", "meaning": "站立（拉丁 sistere）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "……的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "insoluble",
+    "valid": true,
+    "phonetic": "/ɪnˈsɒljəbl/",
+    "definition": "不能溶解的；无法解决的",
+    "definition_en": "unable to be dissolved or solved",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "不；非" },
+      { "text": "solu", "type": "root", "phon": "sɒlj", "meaning": "松开；溶解（拉丁 solvere）" },
+      { "text": "ble", "type": "suffix", "phon": "əbl", "meaning": "可……的" }
+    ]
+  },
+  {
+    "word": "inspect",
+    "valid": true,
+    "phonetic": "/ɪnˈspekt/",
+    "definition": "检查；视察",
+    "definition_en": "to examine carefully",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；仔细" },
+      { "text": "spect", "type": "root", "phon": "spekt", "meaning": "看（拉丁 spectare）" }
+    ]
+  },
+  {
+    "word": "inspection",
+    "valid": true,
+    "phonetic": "/ɪnˈspekʃn/",
+    "definition": "检查；视察",
+    "definition_en": "the act of examining something carefully",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；仔细" },
+      { "text": "spect", "type": "root", "phon": "spek", "meaning": "看（拉丁 spectare）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀（动作）" }
+    ]
+  },
+  {
+    "word": "inspectors",
+    "valid": true,
+    "phonetic": "/ɪnˈspektəz/",
+    "definition": "检查员；视察员（复数）",
+    "definition_en": "people who inspect or examine (plural)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；仔细" },
+      { "text": "spect", "type": "root", "phon": "spek", "meaning": "看（拉丁 spectare）" },
+      { "text": "or", "type": "suffix", "phon": "tə", "meaning": "做……的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "inspiration",
+    "valid": true,
+    "phonetic": "/ˌɪnspəˈreɪʃn/",
+    "definition": "灵感；鼓舞；启发",
+    "definition_en": "stimulation of the mind to creativity",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；吸入" },
+      { "text": "spir", "type": "root", "phon": "spə", "meaning": "呼吸（拉丁 spirare）" },
+      { "text": "ation", "type": "suffix", "phon": "reɪʃn", "meaning": "名词后缀（动作/状态）" }
+    ]
+  },
+  {
+    "word": "installing",
+    "valid": true,
+    "phonetic": "/ɪnˈstɔːlɪŋ/",
+    "definition": "安装；安置（进行时）",
+    "definition_en": "the act of setting up equipment in position",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；进入" },
+      { "text": "stall", "type": "root", "phon": "stɔːl", "meaning": "位置；安放（拉丁 stallum）" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "进行/动名词" }
+    ]
+  },
+  {
+    "word": "instances",
+    "valid": true,
+    "phonetic": "/ˈɪnstənsɪz/",
+    "definition": "例子；情况（复数）",
+    "definition_en": "examples or particular cases (plural)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在……上；靠近" },
+      { "text": "stan", "type": "root", "phon": "stən", "meaning": "站立（拉丁 stare）" },
+      { "text": "ce", "type": "suffix", "phon": "s", "meaning": "名词后缀" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "instantly",
+    "valid": true,
+    "phonetic": "/ˈɪnstəntli/",
+    "definition": "立即地；即刻地",
+    "definition_en": "immediately; at once",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在……上；靠近" },
+      { "text": "stant", "type": "root", "phon": "stənt", "meaning": "站立（拉丁 stare）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "instinctively",
+    "valid": true,
+    "phonetic": "/ɪnˈstɪŋktɪvli/",
+    "definition": "本能地；直觉地",
+    "definition_en": "in a way prompted by natural instinct",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；加强" },
+      { "text": "stinct", "type": "root", "phon": "stɪŋkt", "meaning": "刺；驱动（拉丁 stinguere）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "……的（形容词后缀）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "instincts",
+    "valid": true,
+    "phonetic": "/ˈɪnstɪŋkts/",
+    "definition": "本能；直觉（复数）",
+    "definition_en": "innate natural impulses (plural)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；加强" },
+      { "text": "stinct", "type": "root", "phon": "stɪŋkt", "meaning": "刺；驱动（拉丁 stinguere）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "institute",
+    "valid": true,
+    "phonetic": "/ˈɪnstɪtjuːt/",
+    "definition": "机构；学会；设立",
+    "definition_en": "an organization for promotion; to establish",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；上" },
+      { "text": "stitut", "type": "root", "phon": "stɪtjuːt", "meaning": "建立；设置（拉丁 statuere）" },
+      { "text": "e", "type": "suffix", "phon": "", "meaning": "词尾" }
+    ]
+  },
+  {
+    "word": "institution",
+    "valid": true,
+    "phonetic": "/ˌɪnstɪˈtjuːʃn/",
+    "definition": "机构；制度；惯例",
+    "definition_en": "an established organization or custom",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；上" },
+      { "text": "stitut", "type": "root", "phon": "stɪtjuː", "meaning": "建立；设置（拉丁 statuere）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀（动作/状态）" }
+    ]
+  }
+]

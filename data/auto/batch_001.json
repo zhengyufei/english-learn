@@ -1,0 +1,300 @@
+[
+  {
+    "word": "ale",
+    "valid": true,
+    "phonetic": "/eɪl/",
+    "definition": "麦芽酒，淡色啤酒",
+    "definition_en": "a type of beer",
+    "segments": [
+      { "text": "ale", "type": "root", "phon": "eɪl", "meaning": "麦芽酒" }
+    ]
+  },
+  {
+    "word": "all",
+    "valid": true,
+    "phonetic": "/ɔːl/",
+    "definition": "全部，所有",
+    "definition_en": "the whole of; every one",
+    "segments": [
+      { "text": "all", "type": "root", "phon": "ɔːl", "meaning": "全部" }
+    ]
+  },
+  {
+    "word": "along",
+    "valid": true,
+    "phonetic": "/əˈlɒŋ/",
+    "definition": "沿着，顺着",
+    "definition_en": "moving in a constant direction on a path",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "在…，向…（古英语on）" },
+      { "text": "long", "type": "root", "phon": "lɒŋ", "meaning": "长的（此处指沿其长度）" }
+    ]
+  },
+  {
+    "word": "already",
+    "valid": true,
+    "phonetic": "/ɔːlˈredi/",
+    "definition": "已经",
+    "definition_en": "before or by now",
+    "segments": [
+      { "text": "al", "type": "root", "phon": "ɔːl", "meaning": "全部（all的弱化形式）" },
+      { "text": "ready", "type": "root", "phon": "redi", "meaning": "准备好的" }
+    ]
+  },
+  {
+    "word": "always",
+    "valid": true,
+    "phonetic": "/ˈɔːlweɪz/",
+    "definition": "总是，一直",
+    "definition_en": "at all times; on every occasion",
+    "segments": [
+      { "text": "al", "type": "root", "phon": "ɔːl", "meaning": "全部（all的弱化形式）" },
+      { "text": "way", "type": "root", "phon": "weɪ", "meaning": "路途，方式" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "副词性词尾" }
+    ]
+  },
+  {
+    "word": "am",
+    "valid": true,
+    "phonetic": "/æm/",
+    "definition": "是（be动词第一人称单数）",
+    "definition_en": "first person singular of 'be'",
+    "segments": [
+      { "text": "am", "type": "root", "phon": "æm", "meaning": "是" }
+    ]
+  },
+  {
+    "word": "american",
+    "valid": true,
+    "phonetic": "/əˈmerɪkən/",
+    "definition": "美国的；美国人",
+    "definition_en": "relating to America; an American person",
+    "segments": [
+      { "text": "america", "type": "root", "phon": "əˈmerɪkə", "meaning": "美洲，美国" },
+      { "text": "n", "type": "suffix", "phon": "n", "meaning": "…的；…人（-an）" }
+    ]
+  },
+  {
+    "word": "among",
+    "valid": true,
+    "phonetic": "/əˈmʌŋ/",
+    "definition": "在…之中",
+    "definition_en": "surrounded by; in the middle of",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "在…（古英语on）" },
+      { "text": "mong", "type": "root", "phon": "mʌŋ", "meaning": "人群，混合（古英语gemong）" }
+    ]
+  },
+  {
+    "word": "amp",
+    "valid": true,
+    "phonetic": "/æmp/",
+    "definition": "安培；放大器",
+    "definition_en": "ampere; an amplifier",
+    "segments": [
+      { "text": "amp", "type": "root", "phon": "æmp", "meaning": "安培／放大器" }
+    ]
+  },
+  {
+    "word": "amused",
+    "valid": true,
+    "phonetic": "/əˈmjuːzd/",
+    "definition": "感到好笑的，被逗乐的",
+    "definition_en": "finding something funny; entertained",
+    "segments": [
+      { "text": "amuse", "type": "root", "phon": "əˈmjuːz", "meaning": "逗乐，使发笑" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式／过去分词词尾" }
+    ]
+  },
+  {
+    "word": "amy",
+    "valid": false,
+    "reason": "人名（专有名词）"
+  },
+  {
+    "word": "ane",
+    "valid": false,
+    "reason": "OCR噪声/非独立词"
+  },
+  {
+    "word": "anew",
+    "valid": true,
+    "phonetic": "/əˈnjuː/",
+    "definition": "重新，再一次",
+    "definition_en": "again, in a new way",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "向…，处于…（古英语of/on）" },
+      { "text": "new", "type": "root", "phon": "njuː", "meaning": "新的" }
+    ]
+  },
+  {
+    "word": "ann",
+    "valid": false,
+    "reason": "人名（专有名词）"
+  },
+  {
+    "word": "another",
+    "valid": true,
+    "phonetic": "/əˈnʌðə/",
+    "definition": "另一个，又一个",
+    "definition_en": "one more; a different one",
+    "segments": [
+      { "text": "an", "type": "prefix", "phon": "ən", "meaning": "一个（不定冠词）" },
+      { "text": "other", "type": "root", "phon": "ʌðə", "meaning": "其他的，别的" }
+    ]
+  },
+  {
+    "word": "answered",
+    "valid": true,
+    "phonetic": "/ˈɑːnsəd/",
+    "definition": "回答了，应答了",
+    "definition_en": "replied; responded",
+    "segments": [
+      { "text": "answer", "type": "root", "phon": "ˈɑːnsə", "meaning": "回答" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式／过去分词词尾" }
+    ]
+  },
+  {
+    "word": "answers",
+    "valid": true,
+    "phonetic": "/ˈɑːnsəz/",
+    "definition": "回答（复数）；（第三人称单数）回答",
+    "definition_en": "replies; (he/she) answers",
+    "segments": [
+      { "text": "answer", "type": "root", "phon": "ˈɑːnsə", "meaning": "回答" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数／第三人称单数词尾" }
+    ]
+  },
+  {
+    "word": "ant",
+    "valid": true,
+    "phonetic": "/ænt/",
+    "definition": "蚂蚁",
+    "definition_en": "a small insect that lives in colonies",
+    "segments": [
+      { "text": "ant", "type": "root", "phon": "ænt", "meaning": "蚂蚁" }
+    ]
+  },
+  {
+    "word": "anybody",
+    "valid": true,
+    "phonetic": "/ˈenibɒdi/",
+    "definition": "任何人",
+    "definition_en": "any person",
+    "segments": [
+      { "text": "any", "type": "root", "phon": "ˈeni", "meaning": "任何" },
+      { "text": "body", "type": "root", "phon": "bɒdi", "meaning": "身体；人" }
+    ]
+  },
+  {
+    "word": "anyone",
+    "valid": true,
+    "phonetic": "/ˈeniwʌn/",
+    "definition": "任何人",
+    "definition_en": "any person",
+    "segments": [
+      { "text": "any", "type": "root", "phon": "ˈeni", "meaning": "任何" },
+      { "text": "one", "type": "root", "phon": "wʌn", "meaning": "一个；人" }
+    ]
+  },
+  {
+    "word": "anything",
+    "valid": true,
+    "phonetic": "/ˈeniθɪŋ/",
+    "definition": "任何事物",
+    "definition_en": "any thing",
+    "segments": [
+      { "text": "any", "type": "root", "phon": "ˈeni", "meaning": "任何" },
+      { "text": "thing", "type": "root", "phon": "θɪŋ", "meaning": "东西，事物" }
+    ]
+  },
+  {
+    "word": "anywhere",
+    "valid": true,
+    "phonetic": "/ˈeniweə/",
+    "definition": "任何地方",
+    "definition_en": "in or to any place",
+    "segments": [
+      { "text": "any", "type": "root", "phon": "ˈeni", "meaning": "任何" },
+      { "text": "where", "type": "root", "phon": "weə", "meaning": "地方" }
+    ]
+  },
+  {
+    "word": "apiece",
+    "valid": true,
+    "phonetic": "/əˈpiːs/",
+    "definition": "每个，各",
+    "definition_en": "to or for each one",
+    "segments": [
+      { "text": "a", "type": "prefix", "phon": "ə", "meaning": "每，按（古英语on）" },
+      { "text": "piece", "type": "root", "phon": "piːs", "meaning": "件，块" }
+    ]
+  },
+  {
+    "word": "apple",
+    "valid": true,
+    "phonetic": "/ˈæpl/",
+    "definition": "苹果",
+    "definition_en": "a round fruit with red or green skin",
+    "segments": [
+      { "text": "apple", "type": "root", "phon": "ˈæpl", "meaning": "苹果" }
+    ]
+  },
+  {
+    "word": "apples",
+    "valid": true,
+    "phonetic": "/ˈæplz/",
+    "definition": "苹果（复数）",
+    "definition_en": "more than one apple",
+    "segments": [
+      { "text": "apple", "type": "root", "phon": "ˈæpl", "meaning": "苹果" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数词尾" }
+    ]
+  },
+  {
+    "word": "appointment",
+    "valid": true,
+    "phonetic": "/əˈpɔɪntmənt/",
+    "definition": "约会，预约；任命",
+    "definition_en": "an arrangement to meet; a job assignment",
+    "segments": [
+      { "text": "appoint", "type": "root", "phon": "əˈpɔɪnt", "meaning": "约定，任命" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表行为或结果" }
+    ]
+  },
+  {
+    "word": "april",
+    "valid": true,
+    "phonetic": "/ˈeɪprəl/",
+    "definition": "四月",
+    "definition_en": "the fourth month of the year",
+    "segments": [
+      { "text": "april", "type": "root", "phon": "ˈeɪprəl", "meaning": "四月" }
+    ]
+  },
+  {
+    "word": "area",
+    "valid": true,
+    "phonetic": "/ˈeəriə/",
+    "definition": "面积；地区，区域",
+    "definition_en": "a region; the size of a surface",
+    "segments": [
+      { "text": "area", "type": "root", "phon": "ˈeəriə", "meaning": "区域，面积" }
+    ]
+  },
+  {
+    "word": "ares",
+    "valid": false,
+    "reason": "专有名词（希腊战神）／OCR噪声"
+  },
+  {
+    "word": "aria",
+    "valid": true,
+    "phonetic": "/ˈɑːriə/",
+    "definition": "咏叹调（歌剧独唱曲）",
+    "definition_en": "a long song for a solo voice in an opera",
+    "segments": [
+      { "text": "aria", "type": "root", "phon": "ˈɑːriə", "meaning": "咏叹调" }
+    ]
+  }
+]

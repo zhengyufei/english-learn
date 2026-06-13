@@ -1,0 +1,283 @@
+[
+  {
+    "word": "fib",
+    "valid": true,
+    "phonetic": "/fɪb/",
+    "definition": "小谎言；说小谎",
+    "definition_en": "a small, harmless lie",
+    "segments": [
+      { "text": "fib", "type": "root", "phon": "fɪb", "meaning": "小谎" }
+    ]
+  },
+  {
+    "word": "fid",
+    "valid": false,
+    "reason": "OCR noise / not a standard Book 1 vocabulary word"
+  },
+  {
+    "word": "fie",
+    "valid": false,
+    "reason": "OCR noise / archaic interjection, not Book 1 vocabulary"
+  },
+  {
+    "word": "fifteen",
+    "valid": true,
+    "phonetic": "/ˌfɪfˈtiːn/",
+    "definition": "十五",
+    "definition_en": "the number fifteen (15)",
+    "segments": [
+      { "text": "fif", "type": "root", "phon": "fɪf", "meaning": "五" },
+      { "text": "teen", "type": "suffix", "phon": "tiːn", "meaning": "十几（构成13-19）" }
+    ]
+  },
+  {
+    "word": "fifth",
+    "valid": true,
+    "phonetic": "/fɪfθ/",
+    "definition": "第五",
+    "definition_en": "fifth; coming after the fourth",
+    "segments": [
+      { "text": "fif", "type": "root", "phon": "fɪf", "meaning": "五" },
+      { "text": "th", "type": "suffix", "phon": "θ", "meaning": "构成序数词" }
+    ]
+  },
+  {
+    "word": "fifty",
+    "valid": true,
+    "phonetic": "/ˈfɪfti/",
+    "definition": "五十",
+    "definition_en": "the number fifty (50)",
+    "segments": [
+      { "text": "fif", "type": "root", "phon": "fɪf", "meaning": "五" },
+      { "text": "ty", "type": "suffix", "phon": "ti", "meaning": "构成整十数" }
+    ]
+  },
+  {
+    "word": "fill",
+    "valid": true,
+    "phonetic": "/fɪl/",
+    "definition": "装满，填满",
+    "definition_en": "to make or become full",
+    "segments": [
+      { "text": "fill", "type": "root", "phon": "fɪl", "meaning": "填满" }
+    ]
+  },
+  {
+    "word": "film",
+    "valid": true,
+    "phonetic": "/fɪlm/",
+    "definition": "电影；胶卷",
+    "definition_en": "a movie; photographic film",
+    "segments": [
+      { "text": "film", "type": "root", "phon": "fɪlm", "meaning": "电影；胶片" }
+    ]
+  },
+  {
+    "word": "find",
+    "valid": true,
+    "phonetic": "/faɪnd/",
+    "definition": "找到，发现",
+    "definition_en": "to discover or locate",
+    "segments": [
+      { "text": "find", "type": "root", "phon": "faɪnd", "meaning": "找到" }
+    ]
+  },
+  {
+    "word": "fine",
+    "valid": true,
+    "phonetic": "/faɪn/",
+    "definition": "好的；细的；罚款",
+    "definition_en": "good; of high quality; fine",
+    "segments": [
+      { "text": "fine", "type": "root", "phon": "faɪn", "meaning": "好的；优良的" }
+    ]
+  },
+  {
+    "word": "finish",
+    "valid": true,
+    "phonetic": "/ˈfɪnɪʃ/",
+    "definition": "完成，结束",
+    "definition_en": "to complete or end",
+    "segments": [
+      { "text": "finish", "type": "root", "phon": "ˈfɪnɪʃ", "meaning": "完成" }
+    ]
+  },
+  {
+    "word": "finished",
+    "valid": true,
+    "phonetic": "/ˈfɪnɪʃt/",
+    "definition": "完成的；已结束的",
+    "definition_en": "completed; ended",
+    "segments": [
+      { "text": "finish", "type": "root", "phon": "ˈfɪnɪʃ", "meaning": "完成" },
+      { "text": "ed", "type": "suffix", "phon": "t", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "finland",
+    "valid": false,
+    "reason": "proper noun / country name (Finland)"
+  },
+  {
+    "word": "fir",
+    "valid": true,
+    "phonetic": "/fɜː/",
+    "definition": "冷杉，枞树",
+    "definition_en": "a fir tree (evergreen conifer)",
+    "segments": [
+      { "text": "fir", "type": "root", "phon": "fɜː", "meaning": "冷杉" }
+    ]
+  },
+  {
+    "word": "first",
+    "valid": true,
+    "phonetic": "/fɜːst/",
+    "definition": "第一；首先",
+    "definition_en": "first; before all others",
+    "segments": [
+      { "text": "first", "type": "root", "phon": "fɜːst", "meaning": "第一" }
+    ]
+  },
+  {
+    "word": "fish",
+    "valid": true,
+    "phonetic": "/fɪʃ/",
+    "definition": "鱼",
+    "definition_en": "a fish",
+    "segments": [
+      { "text": "fish", "type": "root", "phon": "fɪʃ", "meaning": "鱼" }
+    ]
+  },
+  {
+    "word": "fit",
+    "valid": true,
+    "phonetic": "/fɪt/",
+    "definition": "合适；健康的",
+    "definition_en": "to be the right size; healthy",
+    "segments": [
+      { "text": "fit", "type": "root", "phon": "fɪt", "meaning": "合适" }
+    ]
+  },
+  {
+    "word": "fits",
+    "valid": true,
+    "phonetic": "/fɪts/",
+    "definition": "合适（第三人称单数）",
+    "definition_en": "fits (third person singular of fit)",
+    "segments": [
+      { "text": "fit", "type": "root", "phon": "fɪt", "meaning": "合适" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "five",
+    "valid": true,
+    "phonetic": "/faɪv/",
+    "definition": "五",
+    "definition_en": "the number five (5)",
+    "segments": [
+      { "text": "five", "type": "root", "phon": "faɪv", "meaning": "五" }
+    ]
+  },
+  {
+    "word": "fla",
+    "valid": false,
+    "reason": "OCR noise / nonsense fragment"
+  },
+  {
+    "word": "flail",
+    "valid": true,
+    "phonetic": "/fleɪl/",
+    "definition": "连枷；挥舞，乱动",
+    "definition_en": "to wave arms wildly; a threshing tool",
+    "segments": [
+      { "text": "flail", "type": "root", "phon": "fleɪl", "meaning": "挥舞；连枷" }
+    ]
+  },
+  {
+    "word": "flat",
+    "valid": true,
+    "phonetic": "/flæt/",
+    "definition": "平的；公寓",
+    "definition_en": "flat; a level surface; an apartment",
+    "segments": [
+      { "text": "flat", "type": "root", "phon": "flæt", "meaning": "平的；公寓" }
+    ]
+  },
+  {
+    "word": "flew",
+    "valid": true,
+    "phonetic": "/fluː/",
+    "definition": "飞（fly的过去式）",
+    "definition_en": "flew (past tense of fly)",
+    "segments": [
+      { "text": "flew", "type": "root", "phon": "fluː", "meaning": "飞（过去式）" }
+    ]
+  },
+  {
+    "word": "flo",
+    "valid": false,
+    "reason": "OCR noise / proper name fragment, not a word"
+  },
+  {
+    "word": "floor",
+    "valid": true,
+    "phonetic": "/flɔː/",
+    "definition": "地板；楼层",
+    "definition_en": "the floor; a storey of a building",
+    "segments": [
+      { "text": "floor", "type": "root", "phon": "flɔː", "meaning": "地板；楼层" }
+    ]
+  },
+  {
+    "word": "flower",
+    "valid": true,
+    "phonetic": "/ˈflaʊə/",
+    "definition": "花",
+    "definition_en": "a flower",
+    "segments": [
+      { "text": "flower", "type": "root", "phon": "ˈflaʊə", "meaning": "花" }
+    ]
+  },
+  {
+    "word": "flowers",
+    "valid": true,
+    "phonetic": "/ˈflaʊəz/",
+    "definition": "花（复数）",
+    "definition_en": "flowers (plural)",
+    "segments": [
+      { "text": "flower", "type": "root", "phon": "ˈflaʊə", "meaning": "花" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "flown",
+    "valid": true,
+    "phonetic": "/fləʊn/",
+    "definition": "飞（fly的过去分词）",
+    "definition_en": "flown (past participle of fly)",
+    "segments": [
+      { "text": "flown", "type": "root", "phon": "fləʊn", "meaning": "飞（过去分词）" }
+    ]
+  },
+  {
+    "word": "flu",
+    "valid": true,
+    "phonetic": "/fluː/",
+    "definition": "流感",
+    "definition_en": "influenza; the flu",
+    "segments": [
+      { "text": "flu", "type": "root", "phon": "fluː", "meaning": "流感" }
+    ]
+  },
+  {
+    "word": "fly",
+    "valid": true,
+    "phonetic": "/flaɪ/",
+    "definition": "飞；苍蝇",
+    "definition_en": "to fly; a fly (insect)",
+    "segments": [
+      { "text": "fly", "type": "root", "phon": "flaɪ", "meaning": "飞；苍蝇" }
+    ]
+  }
+]

@@ -1,0 +1,384 @@
+[
+  {
+    "word": "northern",
+    "valid": true,
+    "phonetic": "/ˈnɔːðən/",
+    "definition": "北方的，北部的",
+    "definition_en": "of or in the north",
+    "segments": [
+      { "text": "north", "type": "root", "phon": "nɔːθ", "meaning": "北方" },
+      { "text": "ern", "type": "suffix", "phon": "ən", "meaning": "……方向的" }
+    ]
+  },
+  {
+    "word": "nostril",
+    "valid": true,
+    "phonetic": "/ˈnɒstrəl/",
+    "definition": "鼻孔",
+    "definition_en": "either of the two openings in the nose",
+    "segments": [
+      { "text": "nostril", "type": "root", "phon": "ˈnɒstrəl", "meaning": "鼻孔" }
+    ]
+  },
+  {
+    "word": "nostrils",
+    "valid": true,
+    "phonetic": "/ˈnɒstrəlz/",
+    "definition": "鼻孔（复数）",
+    "definition_en": "the openings in the nose (plural)",
+    "segments": [
+      { "text": "nostril", "type": "root", "phon": "ˈnɒstrəl", "meaning": "鼻孔" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "notable",
+    "valid": true,
+    "phonetic": "/ˈnəʊtəbl/",
+    "definition": "值得注意的，显著的",
+    "definition_en": "worthy of attention; remarkable",
+    "segments": [
+      { "text": "not", "type": "root", "phon": "nəʊt", "meaning": "标记，注意" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可……的" }
+    ]
+  },
+  {
+    "word": "noticeable",
+    "valid": true,
+    "phonetic": "/ˈnəʊtɪsəbl/",
+    "definition": "显而易见的，明显的",
+    "definition_en": "easy to see or notice",
+    "segments": [
+      { "text": "notice", "type": "root", "phon": "ˈnəʊtɪs", "meaning": "注意，察觉" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可……的" }
+    ]
+  },
+  {
+    "word": "noticeably",
+    "valid": true,
+    "phonetic": "/ˈnəʊtɪsəbli/",
+    "definition": "明显地，显著地",
+    "definition_en": "in a way that is easy to notice",
+    "segments": [
+      { "text": "notice", "type": "root", "phon": "ˈnəʊtɪs", "meaning": "注意，察觉" },
+      { "text": "ab", "type": "suffix", "phon": "əb", "meaning": "可……的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "noticing",
+    "valid": true,
+    "phonetic": "/ˈnəʊtɪsɪŋ/",
+    "definition": "注意，察觉（现在分词）",
+    "definition_en": "becoming aware of (present participle)",
+    "segments": [
+      { "text": "notic", "type": "root", "phon": "ˈnəʊtɪs", "meaning": "注意，察觉" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "notoriously",
+    "valid": true,
+    "phonetic": "/nəˈtɔːriəsli/",
+    "definition": "臭名昭著地，众所周知地",
+    "definition_en": "in a way that is famous for something bad",
+    "segments": [
+      { "text": "notori", "type": "root", "phon": "nəˈtɔːri", "meaning": "众所周知（多指坏事）" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "……的（形容词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "novice",
+    "valid": true,
+    "phonetic": "/ˈnɒvɪs/",
+    "definition": "新手，初学者",
+    "definition_en": "a person new to something; a beginner",
+    "segments": [
+      { "text": "nov", "type": "root", "phon": "nɒv", "meaning": "新" },
+      { "text": "ice", "type": "suffix", "phon": "ɪs", "meaning": "……的人/名词后缀" }
+    ]
+  },
+  {
+    "word": "novices",
+    "valid": true,
+    "phonetic": "/ˈnɒvɪsɪz/",
+    "definition": "新手，初学者（复数）",
+    "definition_en": "beginners (plural)",
+    "segments": [
+      { "text": "nov", "type": "root", "phon": "nɒv", "meaning": "新" },
+      { "text": "ic", "type": "suffix", "phon": "ɪs", "meaning": "……的人/名词后缀" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "nowadays",
+    "valid": true,
+    "phonetic": "/ˈnaʊədeɪz/",
+    "definition": "现今，如今",
+    "definition_en": "at the present time; these days",
+    "segments": [
+      { "text": "now", "type": "root", "phon": "naʊ", "meaning": "现在" },
+      { "text": "a", "type": "connector", "phon": "ə", "meaning": "连接成分（在……）" },
+      { "text": "days", "type": "root", "phon": "deɪz", "meaning": "日子" }
+    ]
+  },
+  {
+    "word": "numbered",
+    "valid": true,
+    "phonetic": "/ˈnʌmbəd/",
+    "definition": "编号的，标数字的",
+    "definition_en": "marked with numbers (past/past participle)",
+    "segments": [
+      { "text": "number", "type": "root", "phon": "ˈnʌmbə", "meaning": "数字，编号" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "numerical",
+    "valid": true,
+    "phonetic": "/njuːˈmerɪkl/",
+    "definition": "数字的，数值的",
+    "definition_en": "relating to numbers",
+    "segments": [
+      { "text": "numer", "type": "root", "phon": "njuːmer", "meaning": "数，数字" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "……的（形容词）" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "numerous",
+    "valid": true,
+    "phonetic": "/ˈnjuːmərəs/",
+    "definition": "许多的，众多的",
+    "definition_en": "many; existing in large numbers",
+    "segments": [
+      { "text": "numer", "type": "root", "phon": "ˈnjuːmər", "meaning": "数，数字" },
+      { "text": "ous", "type": "suffix", "phon": "əs", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "nursery",
+    "valid": true,
+    "phonetic": "/ˈnɜːsəri/",
+    "definition": "托儿所，育儿室；苗圃",
+    "definition_en": "a place where young children or plants are cared for",
+    "segments": [
+      { "text": "nurs", "type": "root", "phon": "nɜːs", "meaning": "照料，护理" },
+      { "text": "ery", "type": "suffix", "phon": "əri", "meaning": "……的场所" }
+    ]
+  },
+  {
+    "word": "nut",
+    "valid": true,
+    "phonetic": "/nʌt/",
+    "definition": "坚果；螺母",
+    "definition_en": "a hard-shelled fruit; a small metal block",
+    "segments": [
+      { "text": "nut", "type": "root", "phon": "nʌt", "meaning": "坚果；螺母" }
+    ]
+  },
+  {
+    "word": "obi",
+    "valid": true,
+    "phonetic": "/ˈəʊbi/",
+    "definition": "和服腰带（日式宽腰带）",
+    "definition_en": "a wide sash worn with a Japanese kimono",
+    "segments": [
+      { "text": "obi", "type": "root", "phon": "ˈəʊbi", "meaning": "和服腰带" }
+    ]
+  },
+  {
+    "word": "objective",
+    "valid": true,
+    "phonetic": "/əbˈdʒektɪv/",
+    "definition": "目标；客观的",
+    "definition_en": "an aim; not influenced by personal feelings",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "əb", "meaning": "朝向，对着" },
+      { "text": "ject", "type": "root", "phon": "dʒekt", "meaning": "投掷，扔" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "……的（形容词/名词）" }
+    ]
+  },
+  {
+    "word": "obligation",
+    "valid": true,
+    "phonetic": "/ˌɒblɪˈɡeɪʃn/",
+    "definition": "义务，责任",
+    "definition_en": "a duty or commitment",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "ɒb", "meaning": "朝向" },
+      { "text": "lig", "type": "root", "phon": "lɪɡ", "meaning": "捆绑" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "……的行为/状态（名词）" }
+    ]
+  },
+  {
+    "word": "obligations",
+    "valid": true,
+    "phonetic": "/ˌɒblɪˈɡeɪʃnz/",
+    "definition": "义务，责任（复数）",
+    "definition_en": "duties or commitments (plural)",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "ɒb", "meaning": "朝向" },
+      { "text": "lig", "type": "root", "phon": "lɪɡ", "meaning": "捆绑" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃn", "meaning": "……的行为/状态（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "oblige",
+    "valid": true,
+    "phonetic": "/əˈblaɪdʒ/",
+    "definition": "迫使，使负义务；施恩",
+    "definition_en": "to require or compel; to do a favour",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "ə", "meaning": "朝向" },
+      { "text": "lige", "type": "root", "phon": "blaɪdʒ", "meaning": "捆绑" }
+    ]
+  },
+  {
+    "word": "obliged",
+    "valid": true,
+    "phonetic": "/əˈblaɪdʒd/",
+    "definition": "有义务的，被迫的；感激的",
+    "definition_en": "compelled to do; grateful",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "ə", "meaning": "朝向" },
+      { "text": "lig", "type": "root", "phon": "blaɪdʒ", "meaning": "捆绑" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "obscure",
+    "valid": true,
+    "phonetic": "/əbˈskjʊə/",
+    "definition": "模糊的，晦涩的；使模糊",
+    "definition_en": "not clearly understood; to make unclear",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "əb", "meaning": "覆盖，遮蔽" },
+      { "text": "scure", "type": "root", "phon": "ˈskjʊə", "meaning": "覆盖" }
+    ]
+  },
+  {
+    "word": "obscurity",
+    "valid": true,
+    "phonetic": "/əbˈskjʊərəti/",
+    "definition": "默默无闻；晦涩，模糊",
+    "definition_en": "the state of being unknown or unclear",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "əb", "meaning": "覆盖，遮蔽" },
+      { "text": "scur", "type": "root", "phon": "ˈskjʊər", "meaning": "覆盖" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "……的状态（名词）" }
+    ]
+  },
+  {
+    "word": "observant",
+    "valid": true,
+    "phonetic": "/əbˈzɜːvənt/",
+    "definition": "观察敏锐的，善于观察的",
+    "definition_en": "quick to notice things",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "əb", "meaning": "朝向，对着" },
+      { "text": "serv", "type": "root", "phon": "zɜːv", "meaning": "保持，注视" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "……的（形容词）" }
+    ]
+  },
+  {
+    "word": "observation",
+    "valid": true,
+    "phonetic": "/ˌɒbzəˈveɪʃn/",
+    "definition": "观察，观测；评论",
+    "definition_en": "the act of watching carefully; a remark",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "ɒb", "meaning": "朝向，对着" },
+      { "text": "serv", "type": "root", "phon": "zə", "meaning": "保持，注视" },
+      { "text": "ation", "type": "suffix", "phon": "ˈveɪʃn", "meaning": "……的行为（名词）" }
+    ]
+  },
+  {
+    "word": "observer",
+    "valid": true,
+    "phonetic": "/əbˈzɜːvə/",
+    "definition": "观察者，观察员",
+    "definition_en": "a person who watches or observes",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "əb", "meaning": "朝向，对着" },
+      { "text": "serv", "type": "root", "phon": "zɜːv", "meaning": "保持，注视" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "……的人" }
+    ]
+  },
+  {
+    "word": "observes",
+    "valid": true,
+    "phonetic": "/əbˈzɜːvz/",
+    "definition": "观察，注意到（第三人称单数）",
+    "definition_en": "watches carefully (third person singular)",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "əb", "meaning": "朝向，对着" },
+      { "text": "serv", "type": "root", "phon": "zɜːv", "meaning": "保持，注视" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "obstacle",
+    "valid": true,
+    "phonetic": "/ˈɒbstəkl/",
+    "definition": "障碍，障碍物",
+    "definition_en": "something that blocks the way",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "ɒb", "meaning": "对着，反对" },
+      { "text": "sta", "type": "root", "phon": "stə", "meaning": "站立" },
+      { "text": "cle", "type": "suffix", "phon": "kl", "meaning": "小东西/工具（名词）" }
+    ]
+  },
+  {
+    "word": "obstacles",
+    "valid": true,
+    "phonetic": "/ˈɒbstəklz/",
+    "definition": "障碍，障碍物（复数）",
+    "definition_en": "things that block the way (plural)",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "ɒb", "meaning": "对着，反对" },
+      { "text": "sta", "type": "root", "phon": "stə", "meaning": "站立" },
+      { "text": "cle", "type": "suffix", "phon": "kl", "meaning": "小东西/工具（名词）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "obstinately",
+    "valid": true,
+    "phonetic": "/ˈɒbstɪnətli/",
+    "definition": "固执地，顽固地",
+    "definition_en": "in a stubborn way",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "ɒb", "meaning": "对着，反对" },
+      { "text": "stin", "type": "root", "phon": "stɪn", "meaning": "站立，坚持" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "……的（形容词）" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "……地（副词）" }
+    ]
+  },
+  {
+    "word": "obstruction",
+    "valid": true,
+    "phonetic": "/əbˈstrʌkʃn/",
+    "definition": "阻碍，障碍物",
+    "definition_en": "something that blocks; the act of blocking",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "əb", "meaning": "对着，反对" },
+      { "text": "struct", "type": "root", "phon": "strʌk", "meaning": "建造，堆积" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "……的行为/状态（名词）" }
+    ]
+  },
+  {
+    "word": "obtainable",
+    "valid": true,
+    "phonetic": "/əbˈteɪnəbl/",
+    "definition": "可获得的，可得到的",
+    "definition_en": "able to be obtained",
+    "segments": [
+      { "text": "ob", "type": "prefix", "phon": "əb", "meaning": "朝向" },
+      { "text": "tain", "type": "root", "phon": "teɪn", "meaning": "持有，抓住" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可……的" }
+    ]
+  }
+]

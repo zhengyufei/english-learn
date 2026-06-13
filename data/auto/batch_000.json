@@ -1,0 +1,107 @@
+[
+  { "word": "aah", "valid": false, "reason": "interjection/OCR noise, not core vocabulary" },
+  { "word": "abet", "valid": true, "phonetic": "/əˈbet/", "definition": "教唆；怂恿", "definition_en": "to encourage or assist in wrongdoing", "segments": [
+    { "text": "a", "type": "prefix", "phon": "ə", "meaning": "朝向（向）" },
+    { "text": "bet", "type": "root", "phon": "bet", "meaning": "怂恿（源自古法语 abeter）" }
+  ]},
+  { "word": "about", "valid": true, "phonetic": "/əˈbaʊt/", "definition": "关于；大约", "definition_en": "concerning; approximately", "segments": [
+    { "text": "a", "type": "prefix", "phon": "ə", "meaning": "在…（古英语 on）" },
+    { "text": "bout", "type": "root", "phon": "baʊt", "meaning": "周围、外侧（古英语 būtan）" }
+  ]},
+  { "word": "abroad", "valid": true, "phonetic": "/əˈbrɔːd/", "definition": "在国外；到国外", "definition_en": "in or to a foreign country", "segments": [
+    { "text": "a", "type": "prefix", "phon": "ə", "meaning": "在…（古英语 on）" },
+    { "text": "broad", "type": "root", "phon": "brɔːd", "meaning": "宽广的；广大处" }
+  ]},
+  { "word": "absent", "valid": true, "phonetic": "/ˈæbsənt/", "definition": "缺席的；不在的", "definition_en": "not present", "segments": [
+    { "text": "ab", "type": "prefix", "phon": "æb", "meaning": "离开、远离" },
+    { "text": "sent", "type": "root", "phon": "sənt", "meaning": "存在（拉丁 esse 的现在分词 sens-）" }
+  ]},
+  { "word": "ache", "valid": true, "phonetic": "/eɪk/", "definition": "疼痛", "definition_en": "a continuous dull pain", "segments": [
+    { "text": "ache", "type": "root", "phon": "eɪk", "meaning": "疼痛" }
+  ]},
+  { "word": "across", "valid": true, "phonetic": "/əˈkrɒs/", "definition": "横过；在对面", "definition_en": "from one side to the other", "segments": [
+    { "text": "a", "type": "prefix", "phon": "ə", "meaning": "在…（古英语 on）" },
+    { "text": "cross", "type": "root", "phon": "krɒs", "meaning": "十字、交叉" }
+  ]},
+  { "word": "actor", "valid": true, "phonetic": "/ˈæktə/", "definition": "男演员", "definition_en": "a person who acts in plays or films", "segments": [
+    { "text": "act", "type": "root", "phon": "ækt", "meaning": "表演、行动" },
+    { "text": "or", "type": "suffix", "phon": "ə", "meaning": "…的人（施动者）" }
+  ]},
+  { "word": "actress", "valid": true, "phonetic": "/ˈæktrəs/", "definition": "女演员", "definition_en": "a female actor", "segments": [
+    { "text": "act", "type": "root", "phon": "ækt", "meaning": "表演、行动" },
+    { "text": "ress", "type": "suffix", "phon": "rəs", "meaning": "表示女性的施动者" }
+  ]},
+  { "word": "actuality", "valid": true, "phonetic": "/ˌæktʃuˈæləti/", "definition": "实际；现实", "definition_en": "actual existence; reality", "segments": [
+    { "text": "actual", "type": "root", "phon": "ˈæktʃuəl", "meaning": "实际的" },
+    { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "表示性质/状态的名词后缀" }
+  ]},
+  { "word": "address", "valid": true, "phonetic": "/əˈdres/", "definition": "地址；演说", "definition_en": "the details of where someone lives; to speak to", "segments": [
+    { "text": "ad", "type": "prefix", "phon": "ə", "meaning": "朝向、向" },
+    { "text": "dress", "type": "root", "phon": "dres", "meaning": "引导、使笔直（拉丁 directiare）" }
+  ]},
+  { "word": "adjective", "valid": true, "phonetic": "/ˈædʒɪktɪv/", "definition": "形容词", "definition_en": "a word that describes a noun", "segments": [
+    { "text": "ad", "type": "prefix", "phon": "æd", "meaning": "朝向、添加" },
+    { "text": "ject", "type": "root", "phon": "dʒɪk", "meaning": "投、掷（拉丁 jacere）" },
+    { "text": "ive", "type": "suffix", "phon": "tɪv", "meaning": "形容词后缀" }
+  ]},
+  { "word": "advice", "valid": true, "phonetic": "/ədˈvaɪs/", "definition": "建议（名词）", "definition_en": "guidance or recommendations (noun)", "segments": [
+    { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "朝向、向" },
+    { "text": "vice", "type": "root", "phon": "vaɪs", "meaning": "看、视（拉丁 visum）" }
+  ]},
+  { "word": "advise", "valid": true, "phonetic": "/ədˈvaɪz/", "definition": "建议（动词）", "definition_en": "to give advice (verb)", "segments": [
+    { "text": "ad", "type": "prefix", "phon": "əd", "meaning": "朝向、向" },
+    { "text": "vise", "type": "root", "phon": "vaɪz", "meaning": "看、视（拉丁 visum）" }
+  ]},
+  { "word": "afford", "valid": true, "phonetic": "/əˈfɔːd/", "definition": "买得起；负担得起", "definition_en": "to have enough money or time for", "segments": [
+    { "text": "af", "type": "prefix", "phon": "ə", "meaning": "向、加强（古英语 ge-）" },
+    { "text": "ford", "type": "root", "phon": "fɔːd", "meaning": "促进、提供（古英语 forthian）" }
+  ]},
+  { "word": "afraid", "valid": true, "phonetic": "/əˈfreɪd/", "definition": "害怕的", "definition_en": "feeling fear", "segments": [
+    { "text": "a", "type": "prefix", "phon": "ə", "meaning": "加强（古英语 of-）" },
+    { "text": "fraid", "type": "root", "phon": "freɪd", "meaning": "使惊吓（affray 的过去分词）" }
+  ]},
+  { "word": "aft", "valid": true, "phonetic": "/ɑːft/", "definition": "在船尾；向船尾", "definition_en": "at or towards the stern of a ship", "segments": [
+    { "text": "aft", "type": "root", "phon": "ɑːft", "meaning": "船尾、后部" }
+  ]},
+  { "word": "after", "valid": true, "phonetic": "/ˈɑːftə/", "definition": "在…之后", "definition_en": "following in time or place", "segments": [
+    { "text": "after", "type": "root", "phon": "ˈɑːftə", "meaning": "在…之后" }
+  ]},
+  { "word": "afternoon", "valid": true, "phonetic": "/ˌɑːftəˈnuːn/", "definition": "下午", "definition_en": "the time from noon to evening", "segments": [
+    { "text": "after", "type": "root", "phon": "ˈɑːftə", "meaning": "在…之后" },
+    { "text": "noon", "type": "root", "phon": "nuːn", "meaning": "中午、正午" }
+  ]},
+  { "word": "again", "valid": true, "phonetic": "/əˈɡen/", "definition": "再一次", "definition_en": "once more", "segments": [
+    { "text": "again", "type": "root", "phon": "əˈɡen", "meaning": "再次、又" }
+  ]},
+  { "word": "agate", "valid": true, "phonetic": "/ˈæɡət/", "definition": "玛瑙", "definition_en": "a hard semiprecious stone", "segments": [
+    { "text": "agate", "type": "root", "phon": "ˈæɡət", "meaning": "玛瑙" }
+  ]},
+  { "word": "age", "valid": true, "phonetic": "/eɪdʒ/", "definition": "年龄；时代", "definition_en": "the length of time a person has lived; an era", "segments": [
+    { "text": "age", "type": "root", "phon": "eɪdʒ", "meaning": "年龄、时代" }
+  ]},
+  { "word": "aged", "valid": true, "phonetic": "/eɪdʒd/", "definition": "…岁的；年老的", "definition_en": "having a specified age; old", "segments": [
+    { "text": "age", "type": "root", "phon": "eɪdʒ", "meaning": "年龄" },
+    { "text": "d", "type": "suffix", "phon": "d", "meaning": "形容词/过去分词后缀 -ed" }
+  ]},
+  { "word": "ago", "valid": true, "phonetic": "/əˈɡəʊ/", "definition": "以前", "definition_en": "in the past", "segments": [
+    { "text": "a", "type": "prefix", "phon": "ə", "meaning": "加强（古英语 of-）" },
+    { "text": "go", "type": "root", "phon": "ɡəʊ", "meaning": "去、过去" }
+  ]},
+  { "word": "air", "valid": true, "phonetic": "/eə/", "definition": "空气", "definition_en": "the mixture of gases we breathe", "segments": [
+    { "text": "air", "type": "root", "phon": "eə", "meaning": "空气" }
+  ]},
+  { "word": "aired", "valid": true, "phonetic": "/eəd/", "definition": "播放（过去式）；晾晒过的", "definition_en": "broadcast or ventilated (past tense)", "segments": [
+    { "text": "air", "type": "root", "phon": "eə", "meaning": "空气；通风、播放" },
+    { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词后缀" }
+  ]},
+  { "word": "airing", "valid": true, "phonetic": "/ˈeərɪŋ/", "definition": "通风；播放", "definition_en": "exposure to air; broadcasting", "segments": [
+    { "text": "air", "type": "root", "phon": "eə", "meaning": "空气；通风、播放" },
+    { "text": "ing", "type": "suffix", "phon": "rɪŋ", "meaning": "现在分词/动名词后缀" }
+  ]},
+  { "word": "airs", "valid": true, "phonetic": "/eəz/", "definition": "做作的姿态；空气（复数）", "definition_en": "affected manners; airs (plural)", "segments": [
+    { "text": "air", "type": "root", "phon": "eə", "meaning": "空气；姿态" },
+    { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数/第三人称单数后缀" }
+  ]},
+  { "word": "ais", "valid": false, "reason": "OCR noise / not a standalone English word" },
+  { "word": "aldo", "valid": false, "reason": "proper noun / personal name" }
+]

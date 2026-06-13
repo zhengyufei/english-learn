@@ -1,0 +1,361 @@
+[
+  {
+    "word": "pilots",
+    "valid": true,
+    "phonetic": "/ˈpaɪləts/",
+    "definition": "飞行员；引航员（复数）",
+    "definition_en": "people who fly aircraft (plural)",
+    "segments": [
+      { "text": "pilot", "type": "root", "phon": "ˈpaɪlət", "meaning": "飞行员" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pin",
+    "valid": true,
+    "phonetic": "/pɪn/",
+    "definition": "大头针；别针",
+    "definition_en": "a thin piece of metal used to fasten things",
+    "segments": [
+      { "text": "pin", "type": "root", "phon": "pɪn", "meaning": "大头针" }
+    ]
+  },
+  {
+    "word": "pioneer",
+    "valid": true,
+    "phonetic": "/ˌpaɪəˈnɪə/",
+    "definition": "先驱；开拓者",
+    "definition_en": "a person who is among the first to explore or develop something",
+    "segments": [
+      { "text": "pioneer", "type": "root", "phon": "ˌpaɪəˈnɪə", "meaning": "先驱" }
+    ]
+  },
+  {
+    "word": "pioneering",
+    "valid": true,
+    "phonetic": "/ˌpaɪəˈnɪərɪŋ/",
+    "definition": "开拓性的；首创的",
+    "definition_en": "introducing new and better methods or ideas for the first time",
+    "segments": [
+      { "text": "pioneer", "type": "root", "phon": "ˌpaɪəˈnɪər", "meaning": "先驱" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "形容词/现在分词后缀" }
+    ]
+  },
+  {
+    "word": "pioneers",
+    "valid": true,
+    "phonetic": "/ˌpaɪəˈnɪəz/",
+    "definition": "先驱；开拓者（复数）",
+    "definition_en": "people who are among the first to explore or develop something (plural)",
+    "segments": [
+      { "text": "pioneer", "type": "root", "phon": "ˌpaɪəˈnɪə", "meaning": "先驱" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "piped",
+    "valid": true,
+    "phonetic": "/paɪpt/",
+    "definition": "用管道输送（过去式）",
+    "definition_en": "conveyed through a pipe (past tense)",
+    "segments": [
+      { "text": "pipe", "type": "root", "phon": "paɪp", "meaning": "管子；输送" },
+      { "text": "d", "type": "suffix", "phon": "t", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "pitch",
+    "valid": true,
+    "phonetic": "/pɪtʃ/",
+    "definition": "投掷；音高；球场",
+    "definition_en": "to throw; the highness of a sound; a sports field",
+    "segments": [
+      { "text": "pitch", "type": "root", "phon": "pɪtʃ", "meaning": "投掷；音高" }
+    ]
+  },
+  {
+    "word": "pitfall",
+    "valid": true,
+    "phonetic": "/ˈpɪtfɔːl/",
+    "definition": "陷阱；隐患",
+    "definition_en": "a hidden or unexpected danger or difficulty",
+    "segments": [
+      { "text": "pit", "type": "root", "phon": "pɪt", "meaning": "坑" },
+      { "text": "fall", "type": "root", "phon": "fɔːl", "meaning": "落下" }
+    ]
+  },
+  {
+    "word": "pitfalls",
+    "valid": true,
+    "phonetic": "/ˈpɪtfɔːlz/",
+    "definition": "陷阱；隐患（复数）",
+    "definition_en": "hidden or unexpected dangers or difficulties (plural)",
+    "segments": [
+      { "text": "pit", "type": "root", "phon": "pɪt", "meaning": "坑" },
+      { "text": "fall", "type": "root", "phon": "fɔːl", "meaning": "落下" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pits",
+    "valid": true,
+    "phonetic": "/pɪts/",
+    "definition": "坑；矿井（复数）",
+    "definition_en": "holes or hollows in the ground (plural)",
+    "segments": [
+      { "text": "pit", "type": "root", "phon": "pɪt", "meaning": "坑" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pitted",
+    "valid": true,
+    "phonetic": "/ˈpɪtɪd/",
+    "definition": "有凹痕的；使较量（过去式）",
+    "definition_en": "marked with small hollows; set in competition (past tense)",
+    "segments": [
+      { "text": "pit", "type": "root", "phon": "pɪt", "meaning": "坑；凹痕" },
+      { "text": "t", "type": "connector", "phon": "", "meaning": "重复辅音" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/形容词后缀" }
+    ]
+  },
+  {
+    "word": "placid",
+    "valid": true,
+    "phonetic": "/ˈplæsɪd/",
+    "definition": "平静的；温和的",
+    "definition_en": "calm and peaceful, not easily upset",
+    "segments": [
+      { "text": "plac", "type": "root", "phon": "ˈplæs", "meaning": "平静；使愉悦" },
+      { "text": "id", "type": "suffix", "phon": "ɪd", "meaning": "形容词后缀（具有…性质的）" }
+    ]
+  },
+  {
+    "word": "placing",
+    "valid": true,
+    "phonetic": "/ˈpleɪsɪŋ/",
+    "definition": "放置（动名词/现在分词）",
+    "definition_en": "putting something in a particular position",
+    "segments": [
+      { "text": "plac", "type": "root", "phon": "pleɪs", "meaning": "放置；位置" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "planet",
+    "valid": true,
+    "phonetic": "/ˈplænɪt/",
+    "definition": "行星",
+    "definition_en": "a large body in space that orbits a star",
+    "segments": [
+      { "text": "planet", "type": "root", "phon": "ˈplænɪt", "meaning": "行星" }
+    ]
+  },
+  {
+    "word": "planets",
+    "valid": true,
+    "phonetic": "/ˈplænɪts/",
+    "definition": "行星（复数）",
+    "definition_en": "large bodies in space that orbit a star (plural)",
+    "segments": [
+      { "text": "planet", "type": "root", "phon": "ˈplænɪt", "meaning": "行星" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "plank",
+    "valid": true,
+    "phonetic": "/plæŋk/",
+    "definition": "厚木板",
+    "definition_en": "a long flat piece of timber",
+    "segments": [
+      { "text": "plank", "type": "root", "phon": "plæŋk", "meaning": "厚木板" }
+    ]
+  },
+  {
+    "word": "planks",
+    "valid": true,
+    "phonetic": "/plæŋks/",
+    "definition": "厚木板（复数）",
+    "definition_en": "long flat pieces of timber (plural)",
+    "segments": [
+      { "text": "plank", "type": "root", "phon": "plæŋk", "meaning": "厚木板" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "plantations",
+    "valid": true,
+    "phonetic": "/plænˈteɪʃənz/",
+    "definition": "种植园（复数）",
+    "definition_en": "large estates where crops are grown (plural)",
+    "segments": [
+      { "text": "plant", "type": "root", "phon": "plænt", "meaning": "种植；植物" },
+      { "text": "ation", "type": "suffix", "phon": "ˈeɪʃən", "meaning": "名词后缀（行为/场所）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "plants",
+    "valid": true,
+    "phonetic": "/plɑːnts/",
+    "definition": "植物；工厂（复数）",
+    "definition_en": "living things that grow in soil; factories (plural)",
+    "segments": [
+      { "text": "plant", "type": "root", "phon": "plɑːnt", "meaning": "植物；种植" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "plaster",
+    "valid": true,
+    "phonetic": "/ˈplɑːstə/",
+    "definition": "灰泥；膏药",
+    "definition_en": "a soft mixture used to coat walls; a medical dressing",
+    "segments": [
+      { "text": "plaster", "type": "root", "phon": "ˈplɑːstə", "meaning": "灰泥；膏药" }
+    ]
+  },
+  {
+    "word": "plateau",
+    "valid": true,
+    "phonetic": "/ˈplætəʊ/",
+    "definition": "高原；稳定期",
+    "definition_en": "an area of high flat land; a stable period",
+    "segments": [
+      { "text": "plateau", "type": "root", "phon": "ˈplætəʊ", "meaning": "高原" }
+    ]
+  },
+  {
+    "word": "platforms",
+    "valid": true,
+    "phonetic": "/ˈplætfɔːmz/",
+    "definition": "平台；站台（复数）",
+    "definition_en": "raised level surfaces; railway platforms (plural)",
+    "segments": [
+      { "text": "platform", "type": "root", "phon": "ˈplætfɔːm", "meaning": "平台；站台" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "plausible",
+    "valid": true,
+    "phonetic": "/ˈplɔːzəbl/",
+    "definition": "貌似有理的；可信的",
+    "definition_en": "seeming reasonable or probable",
+    "segments": [
+      { "text": "plaus", "type": "root", "phon": "ˈplɔːz", "meaning": "鼓掌；赞同（plaud）" },
+      { "text": "ible", "type": "suffix", "phon": "əbl", "meaning": "可…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "players",
+    "valid": true,
+    "phonetic": "/ˈpleɪəz/",
+    "definition": "运动员；演奏者（复数）",
+    "definition_en": "people who take part in a game or play music (plural)",
+    "segments": [
+      { "text": "play", "type": "root", "phon": "pleɪ", "meaning": "玩；演奏" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "plea",
+    "valid": true,
+    "phonetic": "/pliː/",
+    "definition": "恳求；辩护；抗辩",
+    "definition_en": "an urgent emotional request; a defendant's answer in court",
+    "segments": [
+      { "text": "plea", "type": "root", "phon": "pliː", "meaning": "恳求；辩护" }
+    ]
+  },
+  {
+    "word": "plead",
+    "valid": true,
+    "phonetic": "/pliːd/",
+    "definition": "恳求；辩护；申辩",
+    "definition_en": "to make an emotional appeal; to state one's case in court",
+    "segments": [
+      { "text": "plead", "type": "root", "phon": "pliːd", "meaning": "恳求；辩护" }
+    ]
+  },
+  {
+    "word": "pleaded",
+    "valid": true,
+    "phonetic": "/ˈpliːdɪd/",
+    "definition": "恳求；辩护（过去式）",
+    "definition_en": "made an emotional appeal; stated one's case (past tense)",
+    "segments": [
+      { "text": "plead", "type": "root", "phon": "pliːd", "meaning": "恳求；辩护" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式" }
+    ]
+  },
+  {
+    "word": "pleading",
+    "valid": true,
+    "phonetic": "/ˈpliːdɪŋ/",
+    "definition": "恳求的；辩护（动名词/现在分词）",
+    "definition_en": "making an earnest appeal; the act of pleading",
+    "segments": [
+      { "text": "plead", "type": "root", "phon": "pliːd", "meaning": "恳求；辩护" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "pleadings",
+    "valid": true,
+    "phonetic": "/ˈpliːdɪŋz/",
+    "definition": "辩护状；诉状（复数）",
+    "definition_en": "formal written statements in a lawsuit (plural)",
+    "segments": [
+      { "text": "plead", "type": "root", "phon": "pliːd", "meaning": "恳求；辩护" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pleas",
+    "valid": true,
+    "phonetic": "/pliːz/",
+    "definition": "恳求；辩护（复数）",
+    "definition_en": "urgent emotional requests; court answers (plural)",
+    "segments": [
+      { "text": "plea", "type": "root", "phon": "pliː", "meaning": "恳求；辩护" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "pleases",
+    "valid": true,
+    "phonetic": "/ˈpliːzɪz/",
+    "definition": "使高兴；取悦（第三人称单数）",
+    "definition_en": "makes someone happy or satisfied (third person singular)",
+    "segments": [
+      { "text": "pleas", "type": "root", "phon": "pliːz", "meaning": "取悦；使愉快" },
+      { "text": "es", "type": "suffix", "phon": "ɪz", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "pleasurable",
+    "valid": true,
+    "phonetic": "/ˈpleʒərəbl/",
+    "definition": "令人愉快的",
+    "definition_en": "giving a feeling of enjoyment or satisfaction",
+    "segments": [
+      { "text": "pleasur", "type": "root", "phon": "ˈpleʒər", "meaning": "愉快；乐趣" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "可…的（形容词后缀）" }
+    ]
+  },
+  {
+    "word": "pleasures",
+    "valid": true,
+    "phonetic": "/ˈpleʒəz/",
+    "definition": "愉快；乐趣（复数）",
+    "definition_en": "feelings of happiness or enjoyment (plural)",
+    "segments": [
+      { "text": "pleasure", "type": "root", "phon": "ˈpleʒə", "meaning": "愉快；乐趣" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  }
+]

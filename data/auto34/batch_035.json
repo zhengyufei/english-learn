@@ -1,0 +1,399 @@
+[
+  {
+    "word": "educational",
+    "valid": true,
+    "phonetic": "/ˌedʒuˈkeɪʃənl/",
+    "definition": "教育的；有教育意义的",
+    "definition_en": "relating to education or providing instruction",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "e", "meaning": "出，向外（ex-变体）" },
+      { "text": "duc", "type": "root", "phon": "dʒuˈk", "meaning": "引导" },
+      { "text": "ation", "type": "suffix", "phon": "eɪʃən", "meaning": "构成名词，行为/过程" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "effective",
+    "valid": true,
+    "phonetic": "/ɪˈfektɪv/",
+    "definition": "有效的；起作用的",
+    "definition_en": "successful in producing a desired result",
+    "segments": [
+      { "text": "ef", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "fect", "type": "root", "phon": "fekt", "meaning": "做，造成（fac/fect）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，有…性质的" }
+    ]
+  },
+  {
+    "word": "effectively",
+    "valid": true,
+    "phonetic": "/ɪˈfektɪvli/",
+    "definition": "有效地；实际上",
+    "definition_en": "in an effective way; in effect",
+    "segments": [
+      { "text": "ef", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "fect", "type": "root", "phon": "fekt", "meaning": "做，造成（fac/fect）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，有…性质的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "effectiveness",
+    "valid": true,
+    "phonetic": "/ɪˈfektɪvnəs/",
+    "definition": "有效性；效力",
+    "definition_en": "the degree to which something is successful in producing a result",
+    "segments": [
+      { "text": "ef", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "fect", "type": "root", "phon": "fekt", "meaning": "做，造成（fac/fect）" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，有…性质的" },
+      { "text": "ness", "type": "suffix", "phon": "nəs", "meaning": "名词后缀，状态/性质" }
+    ]
+  },
+  {
+    "word": "effects",
+    "valid": true,
+    "phonetic": "/ɪˈfekts/",
+    "definition": "效果；影响（复数）",
+    "definition_en": "results or consequences (plural)",
+    "segments": [
+      { "text": "ef", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "fect", "type": "root", "phon": "fekt", "meaning": "做，造成（fac/fect）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "efficiency",
+    "valid": true,
+    "phonetic": "/ɪˈfɪʃnsi/",
+    "definition": "效率；功效",
+    "definition_en": "the ability to do something without wasting resources",
+    "segments": [
+      { "text": "ef", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "fic", "type": "root", "phon": "fɪʃ", "meaning": "做，造成（fac/fic）" },
+      { "text": "i", "type": "connector", "phon": "", "meaning": "连接成分" },
+      { "text": "ency", "type": "suffix", "phon": "nsi", "meaning": "名词后缀，性质/状态" }
+    ]
+  },
+  {
+    "word": "effortlessly",
+    "valid": true,
+    "phonetic": "/ˈefətləsli/",
+    "definition": "毫不费力地；轻松地",
+    "definition_en": "without apparent effort",
+    "segments": [
+      { "text": "ef", "type": "prefix", "phon": "e", "meaning": "出，向外（ex-变体）" },
+      { "text": "fort", "type": "root", "phon": "fət", "meaning": "力量，努力（fort=强）" },
+      { "text": "less", "type": "suffix", "phon": "ləs", "meaning": "形容词后缀，无…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "ego",
+    "valid": true,
+    "phonetic": "/ˈiːɡəʊ/",
+    "definition": "自我；自尊心",
+    "definition_en": "a person's sense of self-esteem or self-importance",
+    "segments": [
+      { "text": "ego", "type": "root", "phon": "ˈiːɡəʊ", "meaning": "我，自我（拉丁语 ego）" }
+    ]
+  },
+  {
+    "word": "elaborate",
+    "valid": true,
+    "phonetic": "/ɪˈlæbərət/",
+    "definition": "精心制作的；详尽阐述",
+    "definition_en": "involving many carefully arranged parts; to develop in detail",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "labor", "type": "root", "phon": "ˈlæbə", "meaning": "劳动，工作" },
+      { "text": "ate", "type": "suffix", "phon": "rət", "meaning": "动词/形容词后缀" }
+    ]
+  },
+  {
+    "word": "elbow",
+    "valid": true,
+    "phonetic": "/ˈelbəʊ/",
+    "definition": "肘部",
+    "definition_en": "the joint between the forearm and the upper arm",
+    "segments": [
+      { "text": "ell", "type": "root", "phon": "el", "meaning": "前臂（古英语 eln）" },
+      { "text": "bow", "type": "root", "phon": "bəʊ", "meaning": "弯曲" }
+    ]
+  },
+  {
+    "word": "elders",
+    "valid": true,
+    "phonetic": "/ˈeldəz/",
+    "definition": "长者；前辈（复数）",
+    "definition_en": "older or senior people (plural)",
+    "segments": [
+      { "text": "eld", "type": "root", "phon": "eld", "meaning": "年老（old的比较级词根）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "名词后缀，人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "electrical",
+    "valid": true,
+    "phonetic": "/ɪˈlektrɪkl/",
+    "definition": "电的；与电有关的",
+    "definition_en": "relating to or operated by electricity",
+    "segments": [
+      { "text": "electr", "type": "root", "phon": "ɪˈlektr", "meaning": "电（希腊语 ēlektron 琥珀）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "electricians",
+    "valid": true,
+    "phonetic": "/ɪˌlekˈtrɪʃnz/",
+    "definition": "电工（复数）",
+    "definition_en": "people who install and maintain electrical equipment (plural)",
+    "segments": [
+      { "text": "electr", "type": "root", "phon": "ɪˌlekˈtr", "meaning": "电（希腊语 ēlektron 琥珀）" },
+      { "text": "ic", "type": "suffix", "phon": "ɪ", "meaning": "形容词成分" },
+      { "text": "ian", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，从事…的人" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "electrodes",
+    "valid": true,
+    "phonetic": "/ɪˈlektrəʊdz/",
+    "definition": "电极（复数）",
+    "definition_en": "conductors through which electricity enters or leaves (plural)",
+    "segments": [
+      { "text": "electr", "type": "root", "phon": "ɪˈlektr", "meaning": "电（希腊语 ēlektron）" },
+      { "text": "ode", "type": "root", "phon": "əʊd", "meaning": "路径，途径（希腊语 hodos）" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "electronic",
+    "valid": true,
+    "phonetic": "/ɪˌlekˈtrɒnɪk/",
+    "definition": "电子的",
+    "definition_en": "relating to devices using electrons or electronics",
+    "segments": [
+      { "text": "electron", "type": "root", "phon": "ɪˌlekˈtrɒn", "meaning": "电子" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "electronics",
+    "valid": true,
+    "phonetic": "/ɪˌlekˈtrɒnɪks/",
+    "definition": "电子学；电子设备",
+    "definition_en": "the study or technology of electronic devices",
+    "segments": [
+      { "text": "electron", "type": "root", "phon": "ɪˌlekˈtrɒn", "meaning": "电子" },
+      { "text": "ic", "type": "suffix", "phon": "ɪk", "meaning": "形容词成分" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "名词后缀，学科" }
+    ]
+  },
+  {
+    "word": "elegant",
+    "valid": true,
+    "phonetic": "/ˈelɪɡənt/",
+    "definition": "优雅的；精致的",
+    "definition_en": "graceful and stylish in appearance or manner",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ˈe", "meaning": "出（ex-变体）" },
+      { "text": "leg", "type": "root", "phon": "lɪɡ", "meaning": "选择，挑选（leg=选）" },
+      { "text": "ant", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "element",
+    "valid": true,
+    "phonetic": "/ˈelɪmənt/",
+    "definition": "元素；要素",
+    "definition_en": "a basic part or component of something",
+    "segments": [
+      { "text": "element", "type": "root", "phon": "ˈelɪmənt", "meaning": "元素，基本成分（拉丁 elementum）" }
+    ]
+  },
+  {
+    "word": "elements",
+    "valid": true,
+    "phonetic": "/ˈelɪmənts/",
+    "definition": "元素；要素（复数）",
+    "definition_en": "basic parts or components (plural)",
+    "segments": [
+      { "text": "element", "type": "root", "phon": "ˈelɪmənt", "meaning": "元素，基本成分" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "elephants",
+    "valid": true,
+    "phonetic": "/ˈelɪfənts/",
+    "definition": "大象（复数）",
+    "definition_en": "large mammals with trunks and tusks (plural)",
+    "segments": [
+      { "text": "elephant", "type": "root", "phon": "ˈelɪfənt", "meaning": "大象（希腊 elephas）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "eliminate",
+    "valid": true,
+    "phonetic": "/ɪˈlɪmɪneɪt/",
+    "definition": "消除；排除",
+    "definition_en": "to completely remove or get rid of something",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "limin", "type": "root", "phon": "ˈlɪmɪn", "meaning": "门槛，界限（limen=门槛）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "elsewhere",
+    "valid": true,
+    "phonetic": "/ˌelsˈweə/",
+    "definition": "在别处；到别处",
+    "definition_en": "in, at, or to some other place",
+    "segments": [
+      { "text": "else", "type": "root", "phon": "els", "meaning": "其他，别的" },
+      { "text": "where", "type": "root", "phon": "weə", "meaning": "地方，何处" }
+    ]
+  },
+  {
+    "word": "embarrassment",
+    "valid": true,
+    "phonetic": "/ɪmˈbærəsmənt/",
+    "definition": "尴尬；窘迫",
+    "definition_en": "a feeling of self-consciousness or awkwardness",
+    "segments": [
+      { "text": "em", "type": "prefix", "phon": "ɪm", "meaning": "使，进入（en-变体）" },
+      { "text": "barrass", "type": "root", "phon": "ˈbærəs", "meaning": "阻碍，束缚（barra=横木）" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，状态/结果" }
+    ]
+  },
+  {
+    "word": "embedded",
+    "valid": true,
+    "phonetic": "/ɪmˈbedɪd/",
+    "definition": "嵌入的；牢固植入的",
+    "definition_en": "fixed firmly within a surrounding mass",
+    "segments": [
+      { "text": "em", "type": "prefix", "phon": "ɪm", "meaning": "使，进入（en-变体）" },
+      { "text": "bed", "type": "root", "phon": "bed", "meaning": "床，基底" },
+      { "text": "d", "type": "connector", "phon": "", "meaning": "重复辅音（拼写变化）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词后缀" }
+    ]
+  },
+  {
+    "word": "emerged",
+    "valid": true,
+    "phonetic": "/ɪˈmɜːdʒd/",
+    "definition": "出现；浮现（过去式）",
+    "definition_en": "came out or became visible (past tense)",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "merg", "type": "root", "phon": "ˈmɜːdʒ", "meaning": "浸入，沉（merg=浸）" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "emigrate",
+    "valid": true,
+    "phonetic": "/ˈemɪɡreɪt/",
+    "definition": "移居国外；移民",
+    "definition_en": "to leave one's own country to settle in another",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ˈe", "meaning": "出，向外（ex-变体）" },
+      { "text": "migr", "type": "root", "phon": "mɪɡr", "meaning": "迁移（migr=移动）" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀" }
+    ]
+  },
+  {
+    "word": "eminent",
+    "valid": true,
+    "phonetic": "/ˈemɪnənt/",
+    "definition": "著名的；杰出的",
+    "definition_en": "famous and respected within a particular sphere",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ˈe", "meaning": "出，向外（ex-变体）" },
+      { "text": "min", "type": "root", "phon": "mɪn", "meaning": "突出，伸出（min=突起）" },
+      { "text": "ent", "type": "suffix", "phon": "ənt", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "emission",
+    "valid": true,
+    "phonetic": "/ɪˈmɪʃn/",
+    "definition": "排放；散发",
+    "definition_en": "the production and discharge of something, such as gas or radiation",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "miss", "type": "root", "phon": "mɪ", "meaning": "送，放（mit/miss=送）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，行为/过程" }
+    ]
+  },
+  {
+    "word": "emit",
+    "valid": true,
+    "phonetic": "/ɪˈmɪt/",
+    "definition": "发出；排放",
+    "definition_en": "to produce and discharge something such as light, heat, or gas",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "mit", "type": "root", "phon": "ˈmɪt", "meaning": "送，放（mit=送）" }
+    ]
+  },
+  {
+    "word": "emitted",
+    "valid": true,
+    "phonetic": "/ɪˈmɪtɪd/",
+    "definition": "发出；排放（过去式）",
+    "definition_en": "produced and discharged (past tense)",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "mit", "type": "root", "phon": "ˈmɪt", "meaning": "送，放（mit=送）" },
+      { "text": "t", "type": "connector", "phon": "", "meaning": "重复辅音（拼写变化）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "emotion",
+    "valid": true,
+    "phonetic": "/ɪˈməʊʃn/",
+    "definition": "情感；情绪",
+    "definition_en": "a strong feeling such as joy, anger, or fear",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "mot", "type": "root", "phon": "ˈməʊ", "meaning": "移动，运动（mot=动）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃn", "meaning": "名词后缀，行为/状态" }
+    ]
+  },
+  {
+    "word": "emotional",
+    "valid": true,
+    "phonetic": "/ɪˈməʊʃənl/",
+    "definition": "情感的；易动感情的",
+    "definition_en": "relating to or arousing emotions",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "mot", "type": "root", "phon": "ˈməʊ", "meaning": "移动，运动（mot=动）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "al", "type": "suffix", "phon": "l", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "emotionally",
+    "valid": true,
+    "phonetic": "/ɪˈməʊʃənəli/",
+    "definition": "在情感上；动感情地",
+    "definition_en": "in a way relating to emotions or feelings",
+    "segments": [
+      { "text": "e", "type": "prefix", "phon": "ɪ", "meaning": "出，向外（ex-变体）" },
+      { "text": "mot", "type": "root", "phon": "ˈməʊ", "meaning": "移动，运动（mot=动）" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀" },
+      { "text": "al", "type": "suffix", "phon": "ə", "meaning": "形容词后缀" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，…地" }
+    ]
+  }
+]

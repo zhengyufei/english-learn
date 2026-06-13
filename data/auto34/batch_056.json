@@ -1,0 +1,401 @@
+[
+  {
+    "word": "institutions",
+    "valid": true,
+    "phonetic": "/ˌɪnstɪˈtjuːʃənz/",
+    "definition": "机构；制度",
+    "definition_en": "established organizations or established laws/customs",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向内；进入" },
+      { "text": "stitut", "type": "root", "phon": "stɪˈtjuːt", "meaning": "建立；设置(statuere)" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，表行为/结果" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "instructing",
+    "valid": true,
+    "phonetic": "/ɪnˈstrʌktɪŋ/",
+    "definition": "指导；教导",
+    "definition_en": "teaching or giving orders",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在内；上" },
+      { "text": "struct", "type": "root", "phon": "strʌkt", "meaning": "建造；堆积(struere)" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "instruction",
+    "valid": true,
+    "phonetic": "/ɪnˈstrʌkʃən/",
+    "definition": "指示；说明；教学",
+    "definition_en": "a direction or teaching",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在内；上" },
+      { "text": "struct", "type": "root", "phon": "strʌk", "meaning": "建造；堆积(struere)" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，表行为/结果" }
+    ]
+  },
+  {
+    "word": "instructs",
+    "valid": true,
+    "phonetic": "/ɪnˈstrʌkts/",
+    "definition": "指导；命令(第三人称单数)",
+    "definition_en": "teaches or orders (third person singular)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在内；上" },
+      { "text": "struct", "type": "root", "phon": "strʌkt", "meaning": "建造；堆积(struere)" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "instruments",
+    "valid": true,
+    "phonetic": "/ˈɪnstrəmənts/",
+    "definition": "工具；乐器；仪器",
+    "definition_en": "tools or musical/measuring devices",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "在内；上" },
+      { "text": "stru", "type": "root", "phon": "strə", "meaning": "建造；装备(struere)" },
+      { "text": "ment", "type": "suffix", "phon": "mənt", "meaning": "名词后缀，表工具/手段" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "insurance",
+    "valid": true,
+    "phonetic": "/ɪnˈʃʊərəns/",
+    "definition": "保险",
+    "definition_en": "protection against loss provided by a contract",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "使；加强语气" },
+      { "text": "sur", "type": "root", "phon": "ʃʊər", "meaning": "确定；安全(securus)" },
+      { "text": "ance", "type": "suffix", "phon": "əns", "meaning": "名词后缀，表状态/行为" }
+    ]
+  },
+  {
+    "word": "insure",
+    "valid": true,
+    "phonetic": "/ɪnˈʃʊə/",
+    "definition": "给…保险；确保",
+    "definition_en": "to protect by insurance; to make sure",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "使；加强语气" },
+      { "text": "sure", "type": "root", "phon": "ʃʊə", "meaning": "确定；安全(securus)" }
+    ]
+  },
+  {
+    "word": "insured",
+    "valid": true,
+    "phonetic": "/ɪnˈʃʊəd/",
+    "definition": "已投保的；确保(过去式)",
+    "definition_en": "covered by insurance; made sure (past)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "使；加强语气" },
+      { "text": "sure", "type": "root", "phon": "ʃʊə", "meaning": "确定；安全(securus)" },
+      { "text": "d", "type": "suffix", "phon": "d", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "insures",
+    "valid": true,
+    "phonetic": "/ɪnˈʃʊəz/",
+    "definition": "给…保险；确保(第三人称单数)",
+    "definition_en": "insures; makes sure (third person singular)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "使；加强语气" },
+      { "text": "sure", "type": "root", "phon": "ʃʊə", "meaning": "确定；安全(securus)" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "insuring",
+    "valid": true,
+    "phonetic": "/ɪnˈʃʊərɪŋ/",
+    "definition": "给…保险；确保(进行式)",
+    "definition_en": "insuring; making sure (continuous)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "使；加强语气" },
+      { "text": "sur", "type": "root", "phon": "ʃʊər", "meaning": "确定；安全(securus)" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "insurmountable",
+    "valid": true,
+    "phonetic": "/ˌɪnsəˈmaʊntəbl/",
+    "definition": "无法克服的；不可逾越的",
+    "definition_en": "too great to be overcome",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "否定，不" },
+      { "text": "sur", "type": "prefix", "phon": "sə", "meaning": "在…之上(super)" },
+      { "text": "mount", "type": "root", "phon": "ˈmaʊnt", "meaning": "登上；山(montare)" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能…的，可…的" }
+    ]
+  },
+  {
+    "word": "integrated",
+    "valid": true,
+    "phonetic": "/ˈɪntɪɡreɪtɪd/",
+    "definition": "综合的；整合的",
+    "definition_en": "combined into a whole",
+    "segments": [
+      { "text": "integr", "type": "root", "phon": "ˈɪntɪɡr", "meaning": "完整；整体(integer)" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "integrity",
+    "valid": true,
+    "phonetic": "/ɪnˈteɡrəti/",
+    "definition": "正直；完整",
+    "definition_en": "honesty; the state of being whole",
+    "segments": [
+      { "text": "integr", "type": "root", "phon": "ɪnˈteɡr", "meaning": "完整；整体(integer)" },
+      { "text": "ity", "type": "suffix", "phon": "əti", "meaning": "名词后缀，表性质/状态" }
+    ]
+  },
+  {
+    "word": "intellectual",
+    "valid": true,
+    "phonetic": "/ˌɪntəˈlektʃuəl/",
+    "definition": "智力的；知识分子",
+    "definition_en": "relating to the intellect; a thinker",
+    "segments": [
+      { "text": "intel", "type": "prefix", "phon": "ˌɪntə", "meaning": "在…之间(inter)" },
+      { "text": "lect", "type": "root", "phon": "ˈlek", "meaning": "选择；读(legere)" },
+      { "text": "ual", "type": "suffix", "phon": "tʃuəl", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "intellectuals",
+    "valid": true,
+    "phonetic": "/ˌɪntəˈlektʃuəlz/",
+    "definition": "知识分子(复数)",
+    "definition_en": "thinkers; people of intellect (plural)",
+    "segments": [
+      { "text": "intel", "type": "prefix", "phon": "ˌɪntə", "meaning": "在…之间(inter)" },
+      { "text": "lect", "type": "root", "phon": "ˈlek", "meaning": "选择；读(legere)" },
+      { "text": "ual", "type": "suffix", "phon": "tʃuəl", "meaning": "形容词后缀，…的" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "intelligence",
+    "valid": true,
+    "phonetic": "/ɪnˈtelɪdʒəns/",
+    "definition": "智力；情报",
+    "definition_en": "the ability to learn and understand; information",
+    "segments": [
+      { "text": "intel", "type": "prefix", "phon": "ɪnˈte", "meaning": "在…之间(inter)" },
+      { "text": "lig", "type": "root", "phon": "lɪ", "meaning": "选择；收集(legere)" },
+      { "text": "ence", "type": "suffix", "phon": "dʒəns", "meaning": "名词后缀，表性质/状态" }
+    ]
+  },
+  {
+    "word": "intelligences",
+    "valid": true,
+    "phonetic": "/ɪnˈtelɪdʒənsɪz/",
+    "definition": "智力；情报(复数)",
+    "definition_en": "intelligences; mental abilities (plural)",
+    "segments": [
+      { "text": "intel", "type": "prefix", "phon": "ɪnˈte", "meaning": "在…之间(inter)" },
+      { "text": "lig", "type": "root", "phon": "lɪ", "meaning": "选择；收集(legere)" },
+      { "text": "ence", "type": "suffix", "phon": "dʒəns", "meaning": "名词后缀，表性质/状态" },
+      { "text": "s", "type": "suffix", "phon": "ɪz", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "intending",
+    "valid": true,
+    "phonetic": "/ɪnˈtendɪŋ/",
+    "definition": "打算；意图",
+    "definition_en": "planning or meaning to do something",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向；朝" },
+      { "text": "tend", "type": "root", "phon": "ˈtend", "meaning": "伸展；拉(tendere)" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词/动名词" }
+    ]
+  },
+  {
+    "word": "intense",
+    "valid": true,
+    "phonetic": "/ɪnˈtens/",
+    "definition": "强烈的；剧烈的",
+    "definition_en": "very strong or extreme",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向；加强语气" },
+      { "text": "tense", "type": "root", "phon": "ˈtens", "meaning": "拉紧；伸展(tendere)" }
+    ]
+  },
+  {
+    "word": "intensely",
+    "valid": true,
+    "phonetic": "/ɪnˈtensli/",
+    "definition": "强烈地；剧烈地",
+    "definition_en": "in a very strong or extreme way",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向；加强语气" },
+      { "text": "tense", "type": "root", "phon": "ˈtens", "meaning": "拉紧；伸展(tendere)" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "intensive",
+    "valid": true,
+    "phonetic": "/ɪnˈtensɪv/",
+    "definition": "密集的；加强的",
+    "definition_en": "concentrated; thorough",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向；加强语气" },
+      { "text": "tens", "type": "root", "phon": "ˈtens", "meaning": "拉紧；伸展(tendere)" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀，有…性质的" }
+    ]
+  },
+  {
+    "word": "intentionally",
+    "valid": true,
+    "phonetic": "/ɪnˈtenʃənəli/",
+    "definition": "故意地；有意地",
+    "definition_en": "on purpose; deliberately",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "向；朝" },
+      { "text": "tent", "type": "root", "phon": "ˈtent", "meaning": "伸展；意图(tendere)" },
+      { "text": "ion", "type": "suffix", "phon": "ʃən", "meaning": "名词后缀，表行为/结果" },
+      { "text": "al", "type": "suffix", "phon": "ə", "meaning": "形容词后缀，…的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀，…地" }
+    ]
+  },
+  {
+    "word": "interference",
+    "valid": true,
+    "phonetic": "/ˌɪntəˈfɪərəns/",
+    "definition": "干涉；干扰",
+    "definition_en": "the act of interfering or obstructing",
+    "segments": [
+      { "text": "inter", "type": "prefix", "phon": "ˌɪntə", "meaning": "在…之间" },
+      { "text": "fer", "type": "root", "phon": "ˈfɪər", "meaning": "带；碰撞(ferire)" },
+      { "text": "ence", "type": "suffix", "phon": "əns", "meaning": "名词后缀，表行为/状态" }
+    ]
+  },
+  {
+    "word": "interior",
+    "valid": true,
+    "phonetic": "/ɪnˈtɪəriə/",
+    "definition": "内部的；内部",
+    "definition_en": "the inside part",
+    "segments": [
+      { "text": "inter", "type": "root", "phon": "ɪnˈtɪər", "meaning": "内部(interus)" },
+      { "text": "ior", "type": "suffix", "phon": "iə", "meaning": "比较级后缀，较…的" }
+    ]
+  },
+  {
+    "word": "interminable",
+    "valid": true,
+    "phonetic": "/ɪnˈtɜːmɪnəbl/",
+    "definition": "无尽的；冗长的",
+    "definition_en": "endless; seeming to last forever",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "否定，不" },
+      { "text": "termin", "type": "root", "phon": "ˈtɜːmɪn", "meaning": "界限；终结(terminus)" },
+      { "text": "able", "type": "suffix", "phon": "əbl", "meaning": "能…的，可…的" }
+    ]
+  },
+  {
+    "word": "international",
+    "valid": true,
+    "phonetic": "/ˌɪntəˈnæʃənl/",
+    "definition": "国际的",
+    "definition_en": "involving more than one nation",
+    "segments": [
+      { "text": "inter", "type": "prefix", "phon": "ˌɪntə", "meaning": "在…之间" },
+      { "text": "nation", "type": "root", "phon": "ˈnæʃ", "meaning": "国家；民族(natio)" },
+      { "text": "al", "type": "suffix", "phon": "ənl", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "interrogated",
+    "valid": true,
+    "phonetic": "/ɪnˈterəɡeɪtɪd/",
+    "definition": "审问；盘问(过去式)",
+    "definition_en": "questioned closely or formally (past)",
+    "segments": [
+      { "text": "inter", "type": "prefix", "phon": "ɪnˈter", "meaning": "在…之间" },
+      { "text": "rog", "type": "root", "phon": "əɡ", "meaning": "询问；要求(rogare)" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  },
+  {
+    "word": "interstellar",
+    "valid": true,
+    "phonetic": "/ˌɪntəˈstelə/",
+    "definition": "星际的",
+    "definition_en": "between or among the stars",
+    "segments": [
+      { "text": "inter", "type": "prefix", "phon": "ˌɪntə", "meaning": "在…之间" },
+      { "text": "stell", "type": "root", "phon": "ˈstel", "meaning": "星(stella)" },
+      { "text": "ar", "type": "suffix", "phon": "ə", "meaning": "形容词后缀，…的" }
+    ]
+  },
+  {
+    "word": "interval",
+    "valid": true,
+    "phonetic": "/ˈɪntəvl/",
+    "definition": "间隔；间歇",
+    "definition_en": "a period or gap between two points",
+    "segments": [
+      { "text": "inter", "type": "prefix", "phon": "ˈɪntə", "meaning": "在…之间" },
+      { "text": "val", "type": "root", "phon": "vl", "meaning": "壁；防御工事(vallum)" }
+    ]
+  },
+  {
+    "word": "interviews",
+    "valid": true,
+    "phonetic": "/ˈɪntəvjuːz/",
+    "definition": "采访；面试(复数)",
+    "definition_en": "formal meetings for questioning (plural)",
+    "segments": [
+      { "text": "inter", "type": "prefix", "phon": "ˈɪntə", "meaning": "在…之间；相互" },
+      { "text": "view", "type": "root", "phon": "vjuː", "meaning": "看；视(videre)" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数" }
+    ]
+  },
+  {
+    "word": "intimate",
+    "valid": true,
+    "phonetic": "/ˈɪntɪmət/",
+    "definition": "亲密的；私密的",
+    "definition_en": "very close or personal",
+    "segments": [
+      { "text": "intim", "type": "root", "phon": "ˈɪntɪm", "meaning": "最内的(intimus)" },
+      { "text": "ate", "type": "suffix", "phon": "ət", "meaning": "形容词后缀，有…的" }
+    ]
+  },
+  {
+    "word": "intimidate",
+    "valid": true,
+    "phonetic": "/ɪnˈtɪmɪdeɪt/",
+    "definition": "恐吓；威胁",
+    "definition_en": "to frighten or threaten someone",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "使；进入" },
+      { "text": "timid", "type": "root", "phon": "ˈtɪmɪd", "meaning": "胆怯；害怕(timidus)" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" }
+    ]
+  },
+  {
+    "word": "intimidated",
+    "valid": true,
+    "phonetic": "/ɪnˈtɪmɪdeɪtɪd/",
+    "definition": "受到恐吓的(过去式)",
+    "definition_en": "frightened or threatened (past)",
+    "segments": [
+      { "text": "in", "type": "prefix", "phon": "ɪn", "meaning": "使；进入" },
+      { "text": "timid", "type": "root", "phon": "ˈtɪmɪd", "meaning": "胆怯；害怕(timidus)" },
+      { "text": "ate", "type": "suffix", "phon": "eɪt", "meaning": "动词后缀，使…" },
+      { "text": "d", "type": "suffix", "phon": "ɪd", "meaning": "过去式/过去分词" }
+    ]
+  }
+]

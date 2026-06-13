@@ -1,0 +1,325 @@
+[
+  {
+    "word": "cold",
+    "valid": true,
+    "phonetic": "/kəʊld/",
+    "definition": "寒冷的；感冒",
+    "definition_en": "having a low temperature; a common illness",
+    "segments": [
+      { "text": "cold", "type": "root", "phon": "kəʊld", "meaning": "寒冷的" }
+    ]
+  },
+  {
+    "word": "colder",
+    "valid": true,
+    "phonetic": "/ˈkəʊldə/",
+    "definition": "更冷的",
+    "definition_en": "more cold (comparative)",
+    "segments": [
+      { "text": "cold", "type": "root", "phon": "kəʊld", "meaning": "寒冷的" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "更……（比较级）" }
+    ]
+  },
+  {
+    "word": "come",
+    "valid": true,
+    "phonetic": "/kʌm/",
+    "definition": "来；到来",
+    "definition_en": "to move toward the speaker or a place",
+    "segments": [
+      { "text": "come", "type": "root", "phon": "kʌm", "meaning": "来" }
+    ]
+  },
+  {
+    "word": "comes",
+    "valid": true,
+    "phonetic": "/kʌmz/",
+    "definition": "来（第三人称单数）",
+    "definition_en": "come (third person singular)",
+    "segments": [
+      { "text": "come", "type": "root", "phon": "kʌm", "meaning": "来" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "coming",
+    "valid": true,
+    "phonetic": "/ˈkʌmɪŋ/",
+    "definition": "来（现在分词）",
+    "definition_en": "come (present participle)",
+    "segments": [
+      { "text": "com", "type": "root", "phon": "kʌm", "meaning": "来" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "现在分词" }
+    ]
+  },
+  {
+    "word": "compact",
+    "valid": true,
+    "phonetic": "/kəmˈpækt/",
+    "definition": "紧凑的；小巧的",
+    "definition_en": "closely and neatly packed together",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "一起；共同" },
+      { "text": "pact", "type": "root", "phon": "pækt", "meaning": "捆紧；固定" }
+    ]
+  },
+  {
+    "word": "company",
+    "valid": true,
+    "phonetic": "/ˈkʌmpəni/",
+    "definition": "公司；陪伴",
+    "definition_en": "a business organization; companionship",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kʌm", "meaning": "一起；共同" },
+      { "text": "pan", "type": "root", "phon": "pə", "meaning": "面包（同伴义源）" },
+      { "text": "y", "type": "suffix", "phon": "ni", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": "compare",
+    "valid": true,
+    "phonetic": "/kəmˈpeə/",
+    "definition": "比较；对比",
+    "definition_en": "to examine for similarities or differences",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "一起；共同" },
+      { "text": "pare", "type": "root", "phon": "peə", "meaning": "使相等；配对" }
+    ]
+  },
+  {
+    "word": "complete",
+    "valid": true,
+    "phonetic": "/kəmˈpliːt/",
+    "definition": "完整的；完成",
+    "definition_en": "having all parts; to finish",
+    "segments": [
+      { "text": "com", "type": "prefix", "phon": "kəm", "meaning": "完全地（强调）" },
+      { "text": "plete", "type": "root", "phon": "pliːt", "meaning": "填满；充满" }
+    ]
+  },
+  {
+    "word": "conductor",
+    "valid": true,
+    "phonetic": "/kənˈdʌktə/",
+    "definition": "售票员；指挥；导体",
+    "definition_en": "a person who collects fares or leads an orchestra; a material that conducts",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kən", "meaning": "一起；共同" },
+      { "text": "duct", "type": "root", "phon": "dʌkt", "meaning": "引导；带领" },
+      { "text": "or", "type": "suffix", "phon": "tə", "meaning": "做……的人或物" }
+    ]
+  },
+  {
+    "word": "conversation",
+    "valid": true,
+    "phonetic": "/ˌkɒnvəˈseɪʃn/",
+    "definition": "谈话；交谈",
+    "definition_en": "an informal talk between people",
+    "segments": [
+      { "text": "con", "type": "prefix", "phon": "kɒn", "meaning": "一起；共同" },
+      { "text": "vers", "type": "root", "phon": "və", "meaning": "转；转向（交流）" },
+      { "text": "ation", "type": "suffix", "phon": "ˈseɪʃn", "meaning": "动作或状态（名词）" }
+    ]
+  },
+  {
+    "word": "cook",
+    "valid": true,
+    "phonetic": "/kʊk/",
+    "definition": "烹饪；厨师",
+    "definition_en": "to prepare food by heating; a person who cooks",
+    "segments": [
+      { "text": "cook", "type": "root", "phon": "kʊk", "meaning": "烹饪" }
+    ]
+  },
+  {
+    "word": "cooker",
+    "valid": true,
+    "phonetic": "/ˈkʊkə/",
+    "definition": "炊具；灶具",
+    "definition_en": "an appliance for cooking food",
+    "segments": [
+      { "text": "cook", "type": "root", "phon": "kʊk", "meaning": "烹饪" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的器具" }
+    ]
+  },
+  {
+    "word": "cooking",
+    "valid": true,
+    "phonetic": "/ˈkʊkɪŋ/",
+    "definition": "烹饪；做饭",
+    "definition_en": "the activity of preparing food",
+    "segments": [
+      { "text": "cook", "type": "root", "phon": "kʊk", "meaning": "烹饪" },
+      { "text": "ing", "type": "suffix", "phon": "ɪŋ", "meaning": "动名词；现在分词" }
+    ]
+  },
+  {
+    "word": "cool",
+    "valid": true,
+    "phonetic": "/kuːl/",
+    "definition": "凉爽的；冷静的",
+    "definition_en": "moderately cold; calm",
+    "segments": [
+      { "text": "cool", "type": "root", "phon": "kuːl", "meaning": "凉爽的" }
+    ]
+  },
+  {
+    "word": "correct",
+    "valid": true,
+    "phonetic": "/kəˈrekt/",
+    "definition": "正确的；改正",
+    "definition_en": "free from error; to set right",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "kə", "meaning": "完全地（强调）" },
+      { "text": "rect", "type": "root", "phon": "rekt", "meaning": "直的；正的" }
+    ]
+  },
+  {
+    "word": "corrected",
+    "valid": true,
+    "phonetic": "/kəˈrektɪd/",
+    "definition": "改正了的（过去式/分词）",
+    "definition_en": "correct (past tense / past participle)",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "kə", "meaning": "完全地（强调）" },
+      { "text": "rect", "type": "root", "phon": "rekt", "meaning": "直的；正的" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式；过去分词" }
+    ]
+  },
+  {
+    "word": "corrects",
+    "valid": true,
+    "phonetic": "/kəˈrekts/",
+    "definition": "改正（第三人称单数）",
+    "definition_en": "correct (third person singular)",
+    "segments": [
+      { "text": "cor", "type": "prefix", "phon": "kə", "meaning": "完全地（强调）" },
+      { "text": "rect", "type": "root", "phon": "rekt", "meaning": "直的；正的" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数" }
+    ]
+  },
+  {
+    "word": "cost",
+    "valid": true,
+    "phonetic": "/kɒst/",
+    "definition": "花费；成本",
+    "definition_en": "the price of something; to require payment",
+    "segments": [
+      { "text": "cost", "type": "root", "phon": "kɒst", "meaning": "花费" }
+    ]
+  },
+  {
+    "word": "costs",
+    "valid": true,
+    "phonetic": "/kɒsts/",
+    "definition": "花费（第三人称单数/复数）",
+    "definition_en": "cost (third person singular / plural)",
+    "segments": [
+      { "text": "cost", "type": "root", "phon": "kɒst", "meaning": "花费" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "第三人称单数；复数" }
+    ]
+  },
+  {
+    "word": "could",
+    "valid": true,
+    "phonetic": "/kʊd/",
+    "definition": "能；可以（can的过去式）",
+    "definition_en": "past tense of can; expressing possibility",
+    "segments": [
+      { "text": "could", "type": "root", "phon": "kʊd", "meaning": "能；可以" }
+    ]
+  },
+  {
+    "word": "count",
+    "valid": true,
+    "phonetic": "/kaʊnt/",
+    "definition": "数；计算",
+    "definition_en": "to determine the total number",
+    "segments": [
+      { "text": "count", "type": "root", "phon": "kaʊnt", "meaning": "数；计算" }
+    ]
+  },
+  {
+    "word": "counted",
+    "valid": true,
+    "phonetic": "/ˈkaʊntɪd/",
+    "definition": "数了的（过去式/分词）",
+    "definition_en": "count (past tense / past participle)",
+    "segments": [
+      { "text": "count", "type": "root", "phon": "kaʊnt", "meaning": "数；计算" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式；过去分词" }
+    ]
+  },
+  {
+    "word": "counter",
+    "valid": true,
+    "phonetic": "/ˈkaʊntə/",
+    "definition": "柜台；计数器",
+    "definition_en": "a flat surface in a shop; a device for counting",
+    "segments": [
+      { "text": "count", "type": "root", "phon": "kaʊnt", "meaning": "数；计算" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "做……的物或地方" }
+    ]
+  },
+  {
+    "word": "country",
+    "valid": true,
+    "phonetic": "/ˈkʌntri/",
+    "definition": "国家；乡村",
+    "definition_en": "a nation; rural land",
+    "segments": [
+      { "text": "country", "type": "root", "phon": "ˈkʌntri", "meaning": "国家；乡村" }
+    ]
+  },
+  {
+    "word": "course",
+    "valid": true,
+    "phonetic": "/kɔːs/",
+    "definition": "课程；路线",
+    "definition_en": "a series of lessons; a route or direction",
+    "segments": [
+      { "text": "course", "type": "root", "phon": "kɔːs", "meaning": "课程；进程" }
+    ]
+  },
+  {
+    "word": "cover",
+    "valid": true,
+    "phonetic": "/ˈkʌvə/",
+    "definition": "覆盖；盖子",
+    "definition_en": "to put something over; a lid or top",
+    "segments": [
+      { "text": "cover", "type": "root", "phon": "ˈkʌvə", "meaning": "覆盖" }
+    ]
+  },
+  {
+    "word": "covered",
+    "valid": true,
+    "phonetic": "/ˈkʌvəd/",
+    "definition": "覆盖了的（过去式/分词）",
+    "definition_en": "cover (past tense / past participle)",
+    "segments": [
+      { "text": "cover", "type": "root", "phon": "ˈkʌvə", "meaning": "覆盖" },
+      { "text": "ed", "type": "suffix", "phon": "d", "meaning": "过去式；过去分词" }
+    ]
+  },
+  {
+    "word": "crash",
+    "valid": true,
+    "phonetic": "/kræʃ/",
+    "definition": "碰撞；坠毁",
+    "definition_en": "a violent collision; to collide noisily",
+    "segments": [
+      { "text": "crash", "type": "root", "phon": "kræʃ", "meaning": "碰撞" }
+    ]
+  },
+  {
+    "word": "cream",
+    "valid": true,
+    "phonetic": "/kriːm/",
+    "definition": "奶油；乳霜",
+    "definition_en": "the fatty part of milk; a soft substance",
+    "segments": [
+      { "text": "cream", "type": "root", "phon": "kriːm", "meaning": "奶油" }
+    ]
+  }
+]

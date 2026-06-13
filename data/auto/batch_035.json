@@ -1,0 +1,322 @@
+[
+  {
+    "word": "policeman",
+    "valid": true,
+    "phonetic": "/pəˈliːsmən/",
+    "definition": "男警察",
+    "definition_en": "a male police officer",
+    "segments": [
+      { "text": "police", "type": "root", "phon": "pəˈliːs", "meaning": "警察" },
+      { "text": "man", "type": "root", "phon": "mən", "meaning": "男人" }
+    ]
+  },
+  {
+    "word": "policemen",
+    "valid": true,
+    "phonetic": "/pəˈliːsmən/",
+    "definition": "男警察（复数）",
+    "definition_en": "male police officers (plural)",
+    "segments": [
+      { "text": "police", "type": "root", "phon": "pəˈliːs", "meaning": "警察" },
+      { "text": "men", "type": "root", "phon": "mən", "meaning": "男人（复数）" }
+    ]
+  },
+  {
+    "word": "policewoman",
+    "valid": true,
+    "phonetic": "/pəˈliːswʊmən/",
+    "definition": "女警察",
+    "definition_en": "a female police officer",
+    "segments": [
+      { "text": "police", "type": "root", "phon": "pəˈliːs", "meaning": "警察" },
+      { "text": "woman", "type": "root", "phon": "wʊmən", "meaning": "女人" }
+    ]
+  },
+  {
+    "word": "policewomen",
+    "valid": true,
+    "phonetic": "/pəˈliːswɪmɪn/",
+    "definition": "女警察（复数）",
+    "definition_en": "female police officers (plural)",
+    "segments": [
+      { "text": "police", "type": "root", "phon": "pəˈliːs", "meaning": "警察" },
+      { "text": "women", "type": "root", "phon": "wɪmɪn", "meaning": "女人（复数）" }
+    ]
+  },
+  {
+    "word": "pool",
+    "valid": true,
+    "phonetic": "/puːl/",
+    "definition": "水池；游泳池",
+    "definition_en": "a small body of still water; a swimming pool",
+    "segments": [
+      { "text": "pool", "type": "root", "phon": "puːl", "meaning": "水池；游泳池" }
+    ]
+  },
+  {
+    "word": "pools",
+    "valid": true,
+    "phonetic": "/puːlz/",
+    "definition": "水池（复数）",
+    "definition_en": "pools (plural)",
+    "segments": [
+      { "text": "pool", "type": "root", "phon": "puːl", "meaning": "水池；游泳池" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "poor",
+    "valid": true,
+    "phonetic": "/pʊə/",
+    "definition": "贫穷的；可怜的",
+    "definition_en": "having little money; deserving pity",
+    "segments": [
+      { "text": "poor", "type": "root", "phon": "pʊə", "meaning": "贫穷的；可怜的" }
+    ]
+  },
+  {
+    "word": "porter",
+    "valid": true,
+    "phonetic": "/ˈpɔːtə/",
+    "definition": "搬运工；门房",
+    "definition_en": "a person who carries luggage or attends a door",
+    "segments": [
+      { "text": "port", "type": "root", "phon": "pɔːt", "meaning": "搬运（拉丁语 portare）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "表示人的后缀" }
+    ]
+  },
+  {
+    "word": "possessive",
+    "valid": true,
+    "phonetic": "/pəˈzesɪv/",
+    "definition": "占有欲强的；所有格的",
+    "definition_en": "showing a desire to own; (grammar) showing possession",
+    "segments": [
+      { "text": "possess", "type": "root", "phon": "pəˈzes", "meaning": "拥有" },
+      { "text": "ive", "type": "suffix", "phon": "ɪv", "meaning": "形容词后缀" }
+    ]
+  },
+  {
+    "word": "post",
+    "valid": true,
+    "phonetic": "/pəʊst/",
+    "definition": "邮件；邮政；柱子",
+    "definition_en": "mail; the postal system; a pole",
+    "segments": [
+      { "text": "post", "type": "root", "phon": "pəʊst", "meaning": "邮件；邮政" }
+    ]
+  },
+  {
+    "word": "postman",
+    "valid": true,
+    "phonetic": "/ˈpəʊstmən/",
+    "definition": "邮递员",
+    "definition_en": "a man who delivers mail",
+    "segments": [
+      { "text": "post", "type": "root", "phon": "pəʊst", "meaning": "邮件；邮政" },
+      { "text": "man", "type": "root", "phon": "mən", "meaning": "男人" }
+    ]
+  },
+  {
+    "word": "postmen",
+    "valid": true,
+    "phonetic": "/ˈpəʊstmən/",
+    "definition": "邮递员（复数）",
+    "definition_en": "men who deliver mail (plural)",
+    "segments": [
+      { "text": "post", "type": "root", "phon": "pəʊst", "meaning": "邮件；邮政" },
+      { "text": "men", "type": "root", "phon": "mən", "meaning": "男人（复数）" }
+    ]
+  },
+  {
+    "word": "pot",
+    "valid": true,
+    "phonetic": "/pɒt/",
+    "definition": "锅；罐",
+    "definition_en": "a deep round container for cooking or storage",
+    "segments": [
+      { "text": "pot", "type": "root", "phon": "pɒt", "meaning": "锅；罐" }
+    ]
+  },
+  {
+    "word": "potato",
+    "valid": true,
+    "phonetic": "/pəˈteɪtəʊ/",
+    "definition": "土豆；马铃薯",
+    "definition_en": "a starchy edible tuber",
+    "segments": [
+      { "text": "potato", "type": "root", "phon": "pəˈteɪtəʊ", "meaning": "土豆；马铃薯" }
+    ]
+  },
+  {
+    "word": "potatoes",
+    "valid": true,
+    "phonetic": "/pəˈteɪtəʊz/",
+    "definition": "土豆（复数）",
+    "definition_en": "potatoes (plural)",
+    "segments": [
+      { "text": "potato", "type": "root", "phon": "pəˈteɪtəʊ", "meaning": "土豆；马铃薯" },
+      { "text": "es", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "pound",
+    "valid": true,
+    "phonetic": "/paʊnd/",
+    "definition": "磅；英镑",
+    "definition_en": "a unit of weight; British currency",
+    "segments": [
+      { "text": "pound", "type": "root", "phon": "paʊnd", "meaning": "磅；英镑" }
+    ]
+  },
+  {
+    "word": "pounds",
+    "valid": true,
+    "phonetic": "/paʊndz/",
+    "definition": "磅；英镑（复数）",
+    "definition_en": "pounds (plural)",
+    "segments": [
+      { "text": "pound", "type": "root", "phon": "paʊnd", "meaning": "磅；英镑" },
+      { "text": "s", "type": "suffix", "phon": "z", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "powder",
+    "valid": true,
+    "phonetic": "/ˈpaʊdə/",
+    "definition": "粉；粉末",
+    "definition_en": "a fine dry substance of tiny particles",
+    "segments": [
+      { "text": "powder", "type": "root", "phon": "ˈpaʊdə", "meaning": "粉；粉末" }
+    ]
+  },
+  {
+    "word": "prep",
+    "valid": true,
+    "phonetic": "/prep/",
+    "definition": "预习；准备（功课）",
+    "definition_en": "preparation; homework or study",
+    "segments": [
+      { "text": "prep", "type": "root", "phon": "prep", "meaning": "预习；准备" }
+    ]
+  },
+  {
+    "word": "present",
+    "valid": true,
+    "phonetic": "/ˈprezənt/",
+    "definition": "礼物；现在的；出席的",
+    "definition_en": "a gift; current; in attendance",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前；预先" },
+      { "text": "sent", "type": "root", "phon": "zənt", "meaning": "在场（拉丁语 esse）" }
+    ]
+  },
+  {
+    "word": "presents",
+    "valid": true,
+    "phonetic": "/ˈprezənts/",
+    "definition": "礼物（复数）",
+    "definition_en": "gifts (plural)",
+    "segments": [
+      { "text": "pre", "type": "prefix", "phon": "prɪ", "meaning": "在前；预先" },
+      { "text": "sent", "type": "root", "phon": "zənt", "meaning": "在场（拉丁语 esse）" },
+      { "text": "s", "type": "suffix", "phon": "s", "meaning": "复数后缀" }
+    ]
+  },
+  {
+    "word": "prettier",
+    "valid": true,
+    "phonetic": "/ˈprɪtiə/",
+    "definition": "更漂亮的（比较级）",
+    "definition_en": "more pretty (comparative)",
+    "segments": [
+      { "text": "pretti", "type": "root", "phon": "ˈprɪti", "meaning": "漂亮的（pretty 变体）" },
+      { "text": "er", "type": "suffix", "phon": "ə", "meaning": "比较级后缀" }
+    ]
+  },
+  {
+    "word": "pretty",
+    "valid": true,
+    "phonetic": "/ˈprɪti/",
+    "definition": "漂亮的；相当地",
+    "definition_en": "attractive; fairly",
+    "segments": [
+      { "text": "pretty", "type": "root", "phon": "ˈprɪti", "meaning": "漂亮的" }
+    ]
+  },
+  {
+    "word": "price",
+    "valid": true,
+    "phonetic": "/praɪs/",
+    "definition": "价格",
+    "definition_en": "the amount of money for which something is sold",
+    "segments": [
+      { "text": "price", "type": "root", "phon": "praɪs", "meaning": "价格" }
+    ]
+  },
+  {
+    "word": "probably",
+    "valid": true,
+    "phonetic": "/ˈprɒbəbli/",
+    "definition": "很可能；大概",
+    "definition_en": "almost certainly; very likely",
+    "segments": [
+      { "text": "prob", "type": "root", "phon": "prɒb", "meaning": "证明；可能（拉丁语 probare）" },
+      { "text": "able", "type": "suffix", "phon": "əb", "meaning": "能够……的" },
+      { "text": "ly", "type": "suffix", "phon": "li", "meaning": "副词后缀" }
+    ]
+  },
+  {
+    "word": "problem",
+    "valid": true,
+    "phonetic": "/ˈprɒbləm/",
+    "definition": "问题；难题",
+    "definition_en": "a matter or situation that is difficult to deal with",
+    "segments": [
+      { "text": "problem", "type": "root", "phon": "ˈprɒbləm", "meaning": "问题；难题" }
+    ]
+  },
+  {
+    "word": "prom",
+    "valid": true,
+    "phonetic": "/prɒm/",
+    "definition": "（学校的）正式舞会",
+    "definition_en": "a formal school dance",
+    "segments": [
+      { "text": "prom", "type": "root", "phon": "prɒm", "meaning": "正式舞会" }
+    ]
+  },
+  {
+    "word": "prosecute",
+    "valid": true,
+    "phonetic": "/ˈprɒsɪkjuːt/",
+    "definition": "起诉；检举",
+    "definition_en": "to bring legal action against someone",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "ˈprɒ", "meaning": "向前" },
+      { "text": "secute", "type": "root", "phon": "sɪkjuːt", "meaning": "跟随（拉丁语 sequi）" }
+    ]
+  },
+  {
+    "word": "prosecuted",
+    "valid": true,
+    "phonetic": "/ˈprɒsɪkjuːtɪd/",
+    "definition": "起诉（过去式/过去分词）",
+    "definition_en": "prosecuted (past tense)",
+    "segments": [
+      { "text": "pro", "type": "prefix", "phon": "ˈprɒ", "meaning": "向前" },
+      { "text": "secut", "type": "root", "phon": "sɪkjuːt", "meaning": "跟随（拉丁语 sequi）" },
+      { "text": "ed", "type": "suffix", "phon": "ɪd", "meaning": "过去式后缀" }
+    ]
+  },
+  {
+    "word": "puma",
+    "valid": true,
+    "phonetic": "/ˈpjuːmə/",
+    "definition": "美洲狮",
+    "definition_en": "a large wild cat of the Americas; cougar",
+    "segments": [
+      { "text": "puma", "type": "root", "phon": "ˈpjuːmə", "meaning": "美洲狮" }
+    ]
+  }
+]
