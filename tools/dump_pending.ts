@@ -1,5 +1,6 @@
+// @ts-nocheck
 // 导出所有待拆解(decomposed=0)的单词到 data/pending.json
-import { queries } from '../db.js';
+import { queries } from '../src/server/db';
 import { writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';

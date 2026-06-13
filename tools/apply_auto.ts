@@ -1,13 +1,14 @@
+// @ts-nocheck
 // 应用工作流产出的 data/auto/batch_*.json：
 //   valid 词 -> 入库拆解；valid:false 的词（OCR 噪声/人名）-> 从库删除。
-// 用法：node tools/apply_auto.mjs
-import db, { queries } from '../db.js';
+// 用法：npm run apply:auto
+import db, { queries } from '../src/server/db';
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-// 可传入批文件目录（默认 data/auto）：node apply_auto.mjs data/auto34
+// 可传入批文件目录（默认 data/auto）：tsx tools/apply_auto.ts data/auto34
 const dir = path.isAbsolute(process.argv[2] || '')
   ? process.argv[2]
   : path.join(__dirname, '..', process.argv[2] || path.join('data', 'auto'));

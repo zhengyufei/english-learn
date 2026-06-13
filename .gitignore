@@ -1,6 +1,10 @@
 node_modules/
 audio/
 .claude/
+.next/
+coverage/
+logs/
+*.tsbuildinfo
 
 words.db-shm
 words.db-wal

@@ -1,9 +1,10 @@
+// @ts-nocheck
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-import db from '../db.js';
+import db from '../src/server/db';
 
 const OUT = process.argv[2] || 'data/nce2_enriched.json';
 const IPA_MAP = process.argv[3] || 'data/nce2_ipa_map.json';

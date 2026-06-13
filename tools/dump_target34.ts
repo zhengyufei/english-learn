@@ -1,3 +1,4 @@
+// @ts-nocheck
 // 计算 NCE3+NCE4 的待拆解目标词：(nce3_words ∪ nce4_words) ∩ (DB中 decomposed=0)
 // 这样只处理 3/4 册的词，不碰 NCE2(并行任务) 的数据。输出 data/pending_nce34.json
 import Database from 'better-sqlite3';
